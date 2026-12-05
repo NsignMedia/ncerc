@@ -6,11 +6,23 @@ import FooterSection from "@/components/home/FooterSection";
 import {
     ArrowUpRight,
     Award,
+    BrainCircuit,
+    CheckCircle2,
+    ChevronRight,
+    Code2,
+    Cpu,
+    GraduationCap,
     Laptop,
+    Network,
+    Quote,
+    Rocket,
+    ShieldCheck,
+    Target,
     ArrowRight,
 } from "lucide-react";
 import McaNavigation from "./mcanavigation/mcanavigation";
 import Image from "next/image";
+
 
 const Page = () => {
     return (
@@ -20,6 +32,7 @@ const Page = () => {
             {/* =====================================================
                 HERO
             ===================================================== */}
+
             <section className="relative overflow-hidden bg-[#20235A]">
                 <div className="mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-16">
                     <div className="grid min-h-[720px] items-stretch lg:grid-cols-[1fr_0.82fr]">
@@ -151,6 +164,28 @@ const Page = () => {
             </section> */}
 
             <McaNavigation />
+
+           
+
+          
+
+         
+
+          
+
+           
+
+           
+
+           
+
+           
+
+           
+
+          
+
+            
 
             <FooterSection />
         </main>

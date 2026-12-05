@@ -383,7 +383,10 @@ export default function FacilitiesPage() {
                             </Link>
 
                             {/* LIBRARY */}
-                            <div className="group relative flex flex-col overflow-hidden border border-[#20235A]/10 bg-white transition-all duration-500 hover:-translate-y-1 hover:border-[#D2B87C] hover:shadow-[0_18px_45px_rgba(32,35,90,0.10)]">
+                            <Link
+                                href="/department/applied-science-and-humanities/facilities/library"
+                                className="group relative flex flex-col overflow-hidden border border-[#20235A]/10 bg-white transition-all duration-500 hover:-translate-y-1 hover:border-[#D2B87C] hover:shadow-[0_18px_45px_rgba(32,35,90,0.10)]"
+                            >
                                 <div className="relative aspect-[5/4] overflow-hidden bg-[#F2EFE8]">
                                     <Image
                                         src="https://i.pinimg.com/736x/90/2b/99/902b99f2d416142988afbd25ef0da95d.jpg"
@@ -424,10 +427,13 @@ export default function FacilitiesPage() {
                                         </span>
                                     </div>
                                 </div>
-                            </div>
+                            </Link>
 
                             {/* SMART CLASSROOMS */}
-                            <div className="group relative flex flex-col overflow-hidden border border-[#20235A]/10 bg-white transition-all duration-500 hover:-translate-y-1 hover:border-[#D2B87C] hover:shadow-[0_18px_45px_rgba(32,35,90,0.10)]">
+                            <Link
+                                href="/department/applied-science-and-humanities/facilities/smart-classrooms"
+                                className="group relative flex flex-col overflow-hidden border border-[#20235A]/10 bg-white transition-all duration-500 hover:-translate-y-1 hover:border-[#D2B87C] hover:shadow-[0_18px_45px_rgba(32,35,90,0.10)]"
+                            >
                                 <div className="relative aspect-[5/4] overflow-hidden bg-[#F2EFE8]">
                                     <Image
                                         src="https://i.pinimg.com/736x/7c/61/95/7c61954ad7e66bcdcffed09f51ce4adc.jpg"
@@ -468,7 +474,7 @@ export default function FacilitiesPage() {
                                         </span>
                                     </div>
                                 </div>
-                            </div>
+                            </Link>
 
                         </div>
                     </div>

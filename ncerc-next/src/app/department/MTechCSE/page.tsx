@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 import React from "react";
 
-const page = () => {
+const MTechCSEPage = () => {
     const curriculumAreas = [
         "Advances in Operating Systems",
         "Advances in DBMS",
@@ -106,12 +106,13 @@ const page = () => {
                             </div>
 
                             {/* Hero Image */}
-                            <div className="relative min-h-[430px] overflow-hidden lg:min-h-full">
+                            <div className="relative min-h-[430px] w-full overflow-hidden lg:min-h-full">
                                 <Image
                                     src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=90"
                                     alt="Advanced computer science and technology"
                                     fill
-                                    sizes="100vw"
+                                    priority
+                                    sizes="(max-width: 1024px) 100vw, 45vw"
                                     className="object-cover"
                                 />
 
@@ -444,4 +445,4 @@ const page = () => {
     );
 };
 
-export default page;
+export default MTechCSEPage;
