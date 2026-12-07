@@ -9,7 +9,7 @@ const schema = z.object({
   MONGODB_URI: z.string().min(1, 'MONGODB_URI is required'),
 
   ADMIN_FRONTEND_URL: z.string().url().default('https://ncerc-admin-portal.netlify.app'),
-  NCERC_WEBSITE_URL: z.string().url().default('https://ncerc.netlify.app'),
+  NCERC_WEBSITE_URL: z.string().url().default('https://ncerc.ac.in'),
   EXTRA_ALLOWED_ORIGINS: z.string().default(''),
 
   JWT_ACCESS_SECRET: z.string().min(32, 'JWT_ACCESS_SECRET must be at least 32 characters'),
