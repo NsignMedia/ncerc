@@ -1,0 +1,23 @@
+
+version: 1
+
+applications:
+  - appRoot: ncerc-next
+    frontend:
+      phases:
+        preBuild:
+          commands:
+            - pnpm install --frozen-lockfile
+
+        build:
+          commands:
+            - pnpm run build
+
+      artifacts:
+        baseDirectory: .next
+        files:
+          - '**/*'
+
+      cache:
+        paths:
+          - node_modules/**/*
