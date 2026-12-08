@@ -12,8 +12,8 @@ import aboutimage from "../../../public/images/campus_two.png";
 const highlights = [
     { icon: Award, value: "20+", label: "Years of\nExcellence" },
     { icon: BadgeCheck, value: "NAAC", label: "Accredited\nInstitution" },
-    { icon: Briefcase, value: "Industry", label: "Focused\nEducation" },
-    { icon: Lightbulb, value: "Innovation", label: "Driven\nCampus" },
+    { icon: Briefcase, value: "Career", label: "Driven\nEducation" },
+    { icon: Lightbulb, value: "Smart", label: "Learning\nCampus" },
 ];
 
 export default function AboutSection({
@@ -85,19 +85,15 @@ export default function AboutSection({
                     </div>
 
                     <h2 className="mt-4 font-display text-4xl font-semibold leading-tight text-navy-950 sm:text-5xl">
-                        Where Knowledge
+                        Building Possibilities
                         <br />
-                        Meets Innovation
+                        Engineering the Future
                     </h2>
 
                     <div className="my-6 h-1 w-16 bg-gold-500" />
 
-                    <p className="max-w-xl text-base leading-relaxed text-slate-600">
-                        Nehru College of Engineering and Research Centre (NCERC),
-                        established in 2002, is a premier engineering institution
-                        committed to academic excellence, research, and holistic
-                        development. We nurture aspiring engineers into innovative
-                        problem solvers and responsible global citizens.
+                    <p className=" text-base leading-relaxed text-slate-600">
+                        Established in 2002, Nehru College of Engineering and Research Centre (NCERC) is a leading autonomous institution dedicated to academic excellence, research, and innovation. Recognized as one of the best engineering colleges in Kerala, NCERC equips aspiring engineers for dynamic professional careers through industry-oriented learning, sophisticated infrastructure, and comprehensive skill development.
                     </p>
 
                     <div className="mt-10 grid grid-cols-2 gap-y-8 sm:grid-cols-4">

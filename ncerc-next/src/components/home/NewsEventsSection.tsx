@@ -8,48 +8,48 @@ import {
     Megaphone,
 } from "lucide-react";
 
-import LivingLegecy from "../../../public/images/events/livinglegecy.webp";
+import LivingLegecy from "../../../public/images/events/Nsite_2026_1.webp";
 import Graduation from "../../../public/images/events/graduation_day.webp";
 import Inducation from "../../../public/images/events/induction_ceremony.webp";
 
 const news = [
     {
         image: LivingLegecy,
-        day: "03",
-        month: "Jul",
+        day: "01",
+        month: "Dec",
         year: "2026",
         category: "Event",
         icon: Calendar,
         title: "Living the Legacy",
         description:
-            "A grand ceremony celebrating the legacy and contributions of our founders and visionaries.",
-        href: "/news-events/living-the-legacy",
+            "NSITE 2026 | A Spectacular Beginning to the Future of Innovation",
+        href: "https://ncerc.ac.in/media_gallery/news_and_events/view?slug=nsite-2026-a-spectacular-beginning-to-the-future-of-innovation",
         accent: "bg-[#20235A]",
     },
     {
         image: Graduation,
-        day: "24",
-        month: "Jul",
+        day: "27",
+        month: "Nov",
         year: "2026",
-        category: "Academics",
+        category: "Sports",
         icon: GraduationCap,
-        title: "Graduation Day Ceremony 2026",
+        title: "Cricket Championship 3rd Position",
         description:
-            "Honoring the achievements of our graduates as they step into a bright and promising future.",
-        href: "/news-events/graduation-day-2026",
+            "NCERC - Cricket Championship 3rd Position",
+        href: "https://ncerc.ac.in/media_gallery/news_and_events/view?slug=cricket-championship-3rd-position",
         accent: "bg-[#D2B87C]",
     },
     {
         image: Inducation,
-        day: "22",
-        month: "Jul",
+        day: "08",
+        month: "Dec",
         year: "2026",
-        category: "Announcement",
+        category: "Event",
         icon: Megaphone,
         title: "NCERC (Autonomous) Proudly...",
         description:
-            "A proud moment as NCERC (Autonomous) continues to achieve new milestones in education.",
-        href: "/news-events/ncerc-autonomous",
+            "NSITE 2026 Concludes",
+        href: "https://ncerc.ac.in/media_gallery/news_and_events/view?slug=nsite-2026-concludes-on-a-grand-note-attracts-over-25-000-visitors",
         accent: "bg-[#20235A]",
     },
 ];

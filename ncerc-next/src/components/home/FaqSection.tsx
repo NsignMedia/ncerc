@@ -12,7 +12,7 @@ const faqs = [
     {
         question: "What makes an NBA-accredited engineering programme at NCERC valuable for students planning higher studies or technical careers?",
         answer:
-            "NBA accreditation indicates that an eligible engineering programme has undergone an outcome-based quality assessment. At NCERC, NBA-accredited programmes provide students with an academic environment focused on programme outcomes, technical competencies, practical learning, and continuous improvement—useful foundations for higher studies and engineering careers.",
+            "NBA accreditation indicates that an eligible engineering programme has undergone an outcome-based quality assessment. At NCERC, NBA-accredited programmes provide students with an academic environment focused on programme outcomes, technical competencies, practical learning, and continuous improvement useful foundations for higher studies and engineering careers.",
     },
     {
         question: "Does NCERC offer international collaboration and global learning opportunities?",
@@ -63,46 +63,50 @@ const faqs = [
     {
         question: "Why is Nehru College of Engineering and Research Centre considered one of the best engineering colleges in Kerala?",
         answer:
-            "Nehru College of Engineering and Research Centre is known for its academic excellence, autonomous status, advanced laboratories, experienced faculty, industry-oriented education, and strong focus on innovation and research."
+            "Nehru College of Engineering and Research Centre is known for its academic excellence, autonomous status, advanced laboratories, experienced faculty, industry-oriented education, and strong focus on innovation and research.",
     },
     {
         question: "What are the advantages of studying at Nehru College of Engineering and Research Centre?",
         answer:
-            "Students at NCERC benefit from modern campus facilities, industry collaborations, technical workshops, innovation programs, research opportunities, and skill-based engineering education that prepares them for successful careers."
+            "Students at NCERC benefit from modern campus facilities, industry collaborations, technical workshops, innovation programs, research opportunities, and skill-based engineering education that prepares them for successful careers.",
     },
     {
         question: "How does Nehru College of Engineering and Research Centre prepare students for future careers?",
         answer:
-            "NCERC- Top engineering college in Kerala, focuses on practical learning, research activities, technical skill development, industry exposure, and project-based education to help students become skilled professionals and future innovators."
+            "NCERC - Top engineering college in Kerala, focuses on practical learning, research activities, technical skill development, industry exposure, and project-based education to help students become skilled professionals and future innovators.",
     },
     {
         question: "Which is the best engineering college in Kerala for quality education and placements?",
-        answer: "Nehru College of Engineering and Research Centre (NCERC) is widely regarded as one of the best engineering colleges in Kerala, known for academic excellence, industry-oriented curriculum, strong placement support, and a legacy of quality education under the Nehru Group of Institutions."
+        answer:
+            "Nehru College of Engineering and Research Centre (NCERC) is widely regarded as one of the best engineering colleges in Kerala, known for academic excellence, industry-oriented curriculum, strong placement support, and a legacy of quality education under the Nehru Group of Institutions.",
     },
     {
         question: "Is NCERC an autonomous engineering college in Kerala?",
-        answer: "Yes. NCERC is a leading autonomous engineering college in Kerala, affiliated to APJ Abdul Kalam Technological University (KTU). Its autonomous status allows academic flexibility, updated curriculum, and outcome-based education aligned with industry requirements."
+        answer:
+            "Yes. NCERC is a leading autonomous engineering college in Kerala, affiliated to APJ Abdul Kalam Technological University (KTU). Its autonomous status allows academic flexibility, updated curriculum, and outcome-based education aligned with industry requirements.",
     },
     {
         question: "What engineering courses are offered at NCERC?",
-        answer: "NCERC offers B.Tech, M.Tech, MBA, and MCA programs in core and emerging disciplines including Mechanical Engineering, Electrical & Electronics Engineering, Civil Engineering, Computer Science & Engineering, Artificial Intelligence & Data Science, Mechatronics Engineering, and more."
+        answer:
+            "NCERC offers B.Tech, M.Tech, MBA, and MCA programs in core and emerging disciplines including Mechanical Engineering, Electrical & Electronics Engineering, Civil Engineering, Computer Science & Engineering, Artificial Intelligence & Data Science, Mechatronics Engineering, and more.",
     },
     {
         question: "Why should students choose NCERC for engineering studies in Kerala?",
-        answer: "Students choose NCERC because it combines the advantages of being the best engineering college in Kerala with autonomous status, experienced faculty, advanced laboratories, strong industry partnerships, innovation-driven learning, and holistic student development."
+        answer:
+            "Students choose NCERC because it combines the advantages of being the best engineering college in Kerala with autonomous status, experienced faculty, advanced laboratories, strong industry partnerships, innovation-driven learning, and holistic student development.",
     },
     {
         question: "How are placements at Nehru College of Engineering and Research Centre?",
-        answer: "NCERC has a dedicated Training & Placement Cell that provides career guidance, skill training, internships, and campus recruitment opportunities, ensuring excellent placement support for students across disciplines."
-    }
-
+        answer:
+            "NCERC has a dedicated Training & Placement Cell that provides career guidance, skill training, internships, and campus recruitment opportunities, ensuring excellent placement support for students across disciplines.",
+    },
 ];
 
 export default function FaqSection() {
     const [openIndex, setOpenIndex] = useState<number | null>(1);
 
     return (
-        <section className="relative overflow-hidden bg-slate-50 pt-16 pb-8 sm:pt-20 sm:pb-12">
+        <section className="relative overflow-hidden bg-slate-50 pt-16 pb-10 sm:pt-20 sm:pb-14">
             {/* Soft background blobs */}
             <div
                 aria-hidden
@@ -135,31 +139,31 @@ export default function FaqSection() {
                 }}
             />
 
-            <div className="relative mx-auto max-w-4xl px-6">
+            <div className="relative mx-auto max-w-4xl px-4 sm:px-6">
                 {/* Heading */}
                 <div className="text-center">
                     <div className="flex -mt-6 items-center justify-center gap-3">
-                        <span className="h-px w-14 bg-gold-500" />
+                        <span className="h-px w-10 bg-gold-500 sm:w-14" />
                         <span className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-500">
                             FAQ
                         </span>
-                        <span className="h-px w-14 bg-gold-500" />
+                        <span className="h-px w-10 bg-gold-500 sm:w-14" />
                     </div>
 
-                    <h2 className="mt-4 font-display text-4xl font-semibold leading-tight text-navy-950 sm:text-5xl">
+                    <h2 className="mt-4 font-display text-3xl font-semibold leading-tight text-navy-950 sm:text-4xl lg:text-5xl">
                         Frequently Asked Questions
                     </h2>
 
-                    <div className="mx-auto my-6 h-1 w-16 bg-gold-500" />
+                    <div className="mx-auto my-5 h-1 w-16 bg-gold-500 sm:my-6" />
 
-                    <p className="mx-auto max-w-md text-base leading-relaxed text-slate-600">
+                    <p className="mx-auto max-w-md text-sm leading-relaxed text-slate-600 sm:text-base">
                         Find answers to the most common questions about NCERC, our
                         programs, admissions, and campus life.
                     </p>
                 </div>
 
                 {/* Accordion */}
-                <div className="mt-14 overflow-hidden rounded-2xl bg-white shadow-xl shadow-navy-950/5">
+                <div className="mt-10 overflow-hidden rounded-2xl border border-slate-200/70 bg-white shadow-xl shadow-navy-950/5 sm:mt-14">
                     {faqs.map((faq, index) => {
                         const isOpen = index === openIndex;
                         const number = String(index + 1).padStart(2, "0");
@@ -173,33 +177,36 @@ export default function FaqSection() {
                                     type="button"
                                     onClick={() => setOpenIndex(isOpen ? null : index)}
                                     aria-expanded={isOpen}
-                                    className={`flex w-full items-center gap-5 px-6 py-5 text-left transition sm:px-8 ${isOpen ? "bg-slate-50" : "bg-white"
+                                    className={`flex w-full items-start gap-3.5 px-4 py-4 text-left transition sm:items-center sm:gap-5 sm:px-8 sm:py-5 ${isOpen ? "bg-slate-50" : "bg-white hover:bg-slate-50/60"
                                         }`}
                                 >
                                     <span
-                                        className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-bold transition ${isOpen ? "bg-navy-950 text-white" : "bg-gold-500/15 text-navy-950"
+                                        className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-bold transition sm:mt-0 sm:h-9 sm:w-9 sm:text-sm ${isOpen
+                                            ? "bg-navy-950 text-white"
+                                            : "bg-gold-500/15 text-navy-950"
                                             }`}
                                     >
                                         {number}
                                     </span>
 
-                                    <span className="flex-1 text-sm font-semibold text-navy-950 sm:text-base">
+                                    <span className="min-w-0 flex-1 break-words text-left text-sm font-semibold leading-snug text-navy-950 sm:text-base">
                                         {faq.question}
                                     </span>
 
                                     <span
-                                        className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition ${isOpen
-                                            ? "border-navy-950 text-navy-950"
+                                        className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border transition sm:mt-0 sm:h-8 sm:w-8 ${isOpen
+                                            ? "border-navy-950 bg-navy-950 text-white"
                                             : "border-navy-950/30 text-navy-950/70"
                                             }`}
                                     >
-                                        {isOpen ? <Minus size={16} /> : <Plus size={16} />}
+                                        {isOpen ? <Minus size={15} /> : <Plus size={15} />}
                                     </span>
                                 </button>
+
                                 {isOpen && (
-                                    <div className="bg-slate-50 px-6 pb-6 sm:px-8">
-                                        <div className="ml-14 border-l-2 border-gold-500 pl-4 sm:ml-[3.75rem]">
-                                            <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+                                    <div className="w-full bg-slate-50 px-4 pb-5 pt-1 text-left sm:px-8 sm:pb-6">
+                                        <div className="ml-0 min-w-0 border-l-2 border-gold-500 pl-3.5 sm:ml-14 sm:pl-4">
+                                            <p className="w-full break-words text-left text-sm leading-relaxed text-slate-600 sm:text-base">
                                                 {faq.answer}
                                             </p>
                                         </div>

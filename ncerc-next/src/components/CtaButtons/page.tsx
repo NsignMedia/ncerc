@@ -33,7 +33,7 @@ const CtaButtons = () => {
                 WHATSAPP CTA
             ===================================================== */}
             <a
-                href="https://wa.me/919876543210"
+                href="https://wa.me/+919656000005"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Chat with us on WhatsApp"
@@ -66,7 +66,7 @@ const CtaButtons = () => {
                 PHONE CTA
             ===================================================== */}
             <a
-                href="tel:+919876543210"
+                href="tel:+919656000005"
                 aria-label="Call us"
                 className="
                     flex h-12 w-12 items-center justify-center

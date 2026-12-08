@@ -15,7 +15,7 @@ import collegeImage from "../../../public/images/footerlogo.webp";
 
 const quickLinks = [
     { label: "Home", href: "/" },
-    { label: "About Us", href: "/about-ncerc" },
+    { label: "About Us", href: "/about" },
     { label: "Admission", href: "/admission-procedure" },
     { label: "Placements", href: "/placement-status" },
     { label: "Alumni", href: "/alumni" },

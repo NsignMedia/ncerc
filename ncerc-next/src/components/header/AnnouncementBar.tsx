@@ -1,39 +1,29 @@
-const announcements = [
+
+"use client";
+
+type Announcement = {
+  text: string;
+  href: string;
+  external?: boolean;
+  label?: string;
+};
+
+const announcements: Announcement[] = [
   {
-    label: "New",
-    text: "20th Anniversary celebration of Nehru College of Engineering and Research Centre",
-    href: "/news/437",
-  },
-  {
-    text: "21st Induction Programme 2022 conducted on 14.10.2022",
-    href: "/gallerydetails.php?id=51",
-  },
-  {
-    text: 'IEDC NCERC: 2-day National level workshop on "Drone Technology"',
-    href: "/news/431",
-  },
-  {
-    text: "Admission schedule - merit quota 2026",
-    href: "/news/415",
-  },
-  {
-    text: "Educational loan for NGI students by Indian Bank",
-    href: "/news/397",
-  },
-  {
-    text: "Fulbright-Nehru fellowships now open for applications",
-    href: "https://www.usief.org.in/",
+    text: "Study in India",
+    href: "https://ncerc.ac.in/study-in-india.php",
     external: true,
+    label: "Important",
   },
   {
-    text: "Proud moment: NCERC secured 262 offers from 42 companies",
-    href: "/placement-status",
+    text: "New Admissions Open 2027",
+    href: "https://admissions.nehrucolleges.com/application-form",
+    external: true,
+    label: "New",
   },
 ];
 
 export default function AnnouncementBar() {
-  const track = [...announcements, ...announcements];
-
   return (
     <section className="border-t border-white/10 bg-navy-950 text-white">
       <div className="mx-auto flex max-w-8xl items-stretch">
@@ -41,28 +31,61 @@ export default function AnnouncementBar() {
           Announcements
         </div>
 
-        <div className="overflow-hidden">
-          <ul className="announcement-track flex items-center gap-10 whitespace-nowrap py-2.5 pl-4 pr-4">
-            {track.map((item, index) => (
-              <li key={`${item.text}-${index}`}>
-                <a
-                  href={item.href}
-                  target={item.external ? "_blank" : undefined}
-                  rel={item.external ? "noopener noreferrer" : undefined}
-                  className="flex items-center gap-2 text-sm text-white/85 transition hover:text-gold-400"
-                >
-                  {item.label && (
-                    <span className="rounded-sm bg-red-500 px-1.5 py-0.5 text-[10px] font-semibold uppercase text-white">
-                      {item.label}
-                    </span>
-                  )}
-                  {item.text}
-                </a>
-              </li>
+        <div className="relative flex min-w-0 flex-1 items-center overflow-hidden py-3">
+          <div className="announcement-track flex w-max items-center">
+            {[0, 1].map((group) => (
+              <div
+                key={group}
+                className="flex shrink-0 items-center"
+                aria-hidden={group === 1}
+              >
+                {announcements.map((item, index) => (
+                  <a
+                    key={`${group}-${index}`}
+                    href={item.href}
+                    target={item.external ? "_blank" : undefined}
+                    rel={item.external ? "noopener noreferrer" : undefined}
+                    className="mx-8 inline-flex shrink-0 items-center gap-2 whitespace-nowrap text-sm text-white/85 hover:text-gold-400"
+                  >
+                    {item.label && (
+                      <span className="rounded-sm bg-red-500 px-1.5 py-0.5 text-[10px] font-semibold uppercase text-white">
+                        {item.label}
+                      </span>
+                    )}
+                    {item.text}
+                  </a>
+                ))}
+              </div>
             ))}
-          </ul>
+          </div>
         </div>
       </div>
+
+      <style jsx>{`
+        .announcement-track {
+          animation: marquee 30s linear infinite;
+          will-change: transform;
+        }
+
+        .announcement-track:hover {
+          animation-play-state: paused;
+        }
+
+        @keyframes marquee {
+          from {
+            transform: translateX(0);
+          }
+          to {
+            transform: translateX(-50%);
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .announcement-track {
+            animation: none;
+          }
+        }
+      `}</style>
     </section>
   );
 }

@@ -485,8 +485,8 @@ export default function Page() {
                                                 }, 50);
                                             }}
                                             className={`rounded-xl px-4 py-3 text-xs font-semibold transition-all duration-300 sm:px-7 ${isActive
-                                                    ? "bg-[#20235A] text-white shadow-sm"
-                                                    : "text-[#20235A]/55 hover:bg-white hover:text-[#20235A]"
+                                                ? "bg-[#20235A] text-white shadow-sm"
+                                                : "text-[#20235A]/55 hover:bg-white hover:text-[#20235A]"
                                                 }`}
                                         >
                                             ICETSSI {year}

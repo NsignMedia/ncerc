@@ -27,7 +27,6 @@ const navigationItems: NavigationItem[] = [
     { label: "Achievements", href: "/department/appliedScience/achievements" },
     { label: "Activities", href: "/department/appliedScience/activities" },
     { label: "Association", href: "#" },
-    // { label: "Career Scope", href: "/department/mechanical-engineering/career-scope" },
     { label: "E-Bulletin", href: "#" },
     { label: "E-RESOURCES", href: "#" },
     { label: "Facilities", href: "/department/appliedScience/facilities" },
@@ -35,10 +34,7 @@ const navigationItems: NavigationItem[] = [
     { label: "Hod's Desk", href: "/department/appliedScience/hod_desk" },
     // { label: "Industry Connect", href: "#" },
     // { label: "Placement", href: "#" },
-    // { label: "TEACHING & LEARNING PROCESS", href: "/department/mechanical-engineering/tlp" },
     { label: "SYLLABUS", href: "/department/appliedScience/syllabus" },
-    // { label: "Downloads", href: "/department/mechanical-engineering/downloads" },
-    // { label: "Committee", href: "/department/mechanical-engineering/committee" },
 ];
 
 const normalizePath = (path: string) => path.replace(/\/+$/, "") || "/";

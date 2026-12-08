@@ -191,9 +191,7 @@ const ExploreCampus = () => {
                             text-slate-600
                         "
                     >
-                        Take a complete virtual tour of our campus and experience
-                        the vibrant academic environment, modern facilities and
-                        inspiring spaces that make NCERC unique.
+                        Take a virtual tour of NCERC to experience our dynamic academic environment and inspiring campus spaces that position us among the top engineering colleges in Kerala. Discover the resources that empower the next generation of engineers.
                     </p>
 
                     {/* =================================================
@@ -246,7 +244,7 @@ const ExploreCampus = () => {
 
                         {/* CTA */}
                         <Link
-                            href="https://ncerc.ac.in/360/"
+                            href="https://newdemo.ncerc.ac.in/360/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="

@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -8,14 +9,20 @@ import {
     GraduationCap,
     Landmark,
     Users,
+    ArrowUpRight,
+    type LucideIcon,
 } from "lucide-react";
 
-const stats = [
-    { icon: Landmark, value: "7", label: "Affiliated\nUniversities" },
-    { icon: Users, value: "30000+", label: "Students" },
-    { icon: BookOpen, value: "180+", label: "Courses" },
-    { icon: GraduationCap, value: "3 Lakh+", label: "Alumni" },
-];
+const stats: {
+    icon: LucideIcon;
+    value: string;
+    label: string;
+}[] = [
+        { icon: Landmark, value: "7", label: "Affiliated Universities" },
+        { icon: Users, value: "30000+", label: "Students" },
+        { icon: BookOpen, value: "180+", label: "Courses" },
+        { icon: GraduationCap, value: "3 Lakh+", label: "Alumni" },
+    ];
 
 const institutionsStat = {
     icon: Building2,
@@ -23,10 +30,6 @@ const institutionsStat = {
     label: "Institutions",
 };
 
-/**
- * Animated Number Counter Component
- * Triggers counting animation when `trigger` becomes true.
- */
 function AnimatedCounter({
     rawValue,
     trigger,
@@ -35,91 +38,104 @@ function AnimatedCounter({
     trigger: boolean;
 }) {
     const [count, setCount] = useState(0);
+    const frameRef = useRef<number | null>(null);
 
-    // Parse out numeric component vs suffix/prefix text
-    const numericMatch = rawValue.match(/[\d,]+/);
-
-    const targetNumber = numericMatch
-        ? parseInt(numericMatch[0].replace(/,/g, ""), 10)
+    const match = rawValue.match(/[\d,]+/);
+    const target = match
+        ? parseInt(match[0].replace(/,/g, ""), 10)
         : 0;
 
-    // Extract text around the number
-    const prefix = rawValue.substring(
-        0,
-        rawValue.indexOf(numericMatch?.[0] || "")
-    );
+    const prefix = match
+        ? rawValue.slice(0, rawValue.indexOf(match[0]))
+        : "";
 
-    const suffix = rawValue.substring(
-        rawValue.indexOf(numericMatch?.[0] || "") +
-        (numericMatch?.[0].length || 0)
-    );
+    const suffix = match
+        ? rawValue.slice(
+            rawValue.indexOf(match[0]) + match[0].length
+        )
+        : "";
 
     useEffect(() => {
-        if (!trigger || targetNumber === 0) return;
+        if (!trigger || !target) return;
 
-        let startTimestamp: number | null = null;
-        const duration = 2000;
+        let startTime: number | null = null;
+        const duration = 1400;
 
-        const step = (timestamp: number) => {
-            if (!startTimestamp) startTimestamp = timestamp;
+        const animate = (timestamp: number) => {
+            if (startTime === null) startTime = timestamp;
 
             const progress = Math.min(
-                (timestamp - startTimestamp) / duration,
+                (timestamp - startTime) / duration,
                 1
             );
 
-            // Easing function for smooth slowdown near the end
-            const easeProgress =
-                1 - (1 - progress) * (1 - progress);
+            const eased = 1 - Math.pow(1 - progress, 3);
 
-            setCount(Math.floor(easeProgress * targetNumber));
+            setCount(Math.floor(eased * target));
 
             if (progress < 1) {
-                window.requestAnimationFrame(step);
+                frameRef.current = requestAnimationFrame(animate);
             } else {
-                setCount(targetNumber);
+                setCount(target);
             }
         };
 
-        const animId = window.requestAnimationFrame(step);
+        frameRef.current = requestAnimationFrame(animate);
 
-        return () => window.cancelAnimationFrame(animId);
-    }, [trigger, targetNumber]);
+        return () => {
+            if (frameRef.current !== null) {
+                cancelAnimationFrame(frameRef.current);
+            }
+        };
+    }, [trigger, target]);
 
-    if (!numericMatch) {
-        return <span>{rawValue}</span>;
-    }
+    if (!match) return <>{rawValue}</>;
 
     return (
-        <span>
+        <>
             {prefix}
-            {trigger ? count.toLocaleString() : 0}
+            {trigger ? count.toLocaleString("en-IN") : "0"}
             {suffix}
-        </span>
+        </>
     );
 }
 
-function CardShell({
-    children,
-    className = "",
+function StatCard({
+    icon: Icon,
+    value,
+    label,
+    visible,
 }: {
-    children: React.ReactNode;
-    className?: string;
+    icon: LucideIcon;
+    value: string;
+    label: string;
+    visible: boolean;
 }) {
     return (
-        <div
-            className={`relative overflow-hidden rounded-2xl border border-slate-100 bg-white/95 p-8 shadow-xl shadow-slate-200/50 backdrop-blur-sm transition-transform duration-300 hover:-translate-y-1 ${className}`}
-        >
-            {/* Folded-corner accent, bottom-left */}
-            <span
-                aria-hidden
-                className="absolute bottom-0 left-0 h-4 w-4 bg-amber-500/80"
-                style={{
-                    clipPath: "polygon(0 0, 0 100%, 100% 100%)",
-                }}
-            />
+        <div className="group flex min-h-[130px] flex-col justify-between rounded-xl border border-[#20235A]/10 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C]/70 hover:shadow-lg hover:shadow-[#20235A]/[0.06] sm:min-h-[145px] sm:p-6">
+            <div className="flex items-center justify-between">
+                <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#20235A]/[0.06] text-[#20235A] transition-colors duration-300 group-hover:bg-[#20235A] group-hover:text-[#D2B87C]">
+                    <Icon size={19} strokeWidth={1.6} />
+                </div>
 
-            {children}
+                <ArrowUpRight
+                    size={16}
+                    className="text-[#20235A]/25 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#B39455]"
+                />
+            </div>
+
+            <div className="mt-5">
+                <p className="font-display text-3xl font-semibold leading-none text-[#20235A] sm:text-4xl">
+                    <AnimatedCounter
+                        rawValue={value}
+                        trigger={visible}
+                    />
+                </p>
+
+                <p className="mt-2 text-xs font-medium tracking-wide text-slate-500 sm:text-sm">
+                    {label}
+                </p>
+            </div>
         </div>
     );
 }
@@ -133,6 +149,9 @@ export default function HighlightsSection({
     const [isVisible, setIsVisible] = useState(false);
 
     useEffect(() => {
+        const element = sectionRef.current;
+        if (!element) return;
+
         const observer = new IntersectionObserver(
             ([entry]) => {
                 if (entry.isIntersecting) {
@@ -140,187 +159,148 @@ export default function HighlightsSection({
                     observer.disconnect();
                 }
             },
-            { threshold: 0.25 }
+            { threshold: 0.15 }
         );
 
-        if (sectionRef.current) {
-            observer.observe(sectionRef.current);
-        }
+        observer.observe(element);
 
         return () => observer.disconnect();
     }, []);
 
+    const InstitutionsIcon = institutionsStat.icon;
+
     return (
         <section
             ref={sectionRef}
-            className="relative isolate min-h-screen overflow-hidden bg-[#FAFCFF] py-24 sm:py-18 lg:py-22"
+            className="relative isolate overflow-hidden  lg:flex lg:min-h-[100svh] lg:flex-col lg:justify-center lg:py-8"
         >
-            {/* Top-right dotted grid pattern */}
+            {/* Subtle background details */}
             <div
                 aria-hidden
-                className="pointer-events-none absolute right-6 top-6 hidden h-32 w-32 lg:block"
-                style={{
-                    backgroundImage:
-                        "radial-gradient(#d9a441 1.5px, transparent 1.5px)",
-                    backgroundSize: "14px 14px",
-                    opacity: 0.35,
-                }}
+                className="pointer-events-none absolute -right-32 top-0 h-96 w-96 rounded-full border border-[#D2B87C]/20"
+            />
+            <div
+                aria-hidden
+                className="pointer-events-none absolute -right-20 top-12 h-72 w-72 rounded-full border border-[#D2B87C]/15"
             />
 
-            {/* Right side faint circuit line SVG backdrop */}
-            <svg
-                aria-hidden
-                viewBox="0 0 500 500"
-                className="pointer-events-none absolute bottom-0 right-0 hidden h-full w-1/2 text-amber-500/15 lg:block"
-                fill="none"
-            >
-                <path
-                    d="M 100 450 H 300 L 400 350 V 150 L 450 100 H 500"
-                    stroke="currentColor"
-                    strokeWidth="1"
-                />
+            <div className="relative mx-auto w-full max-w-[1380px] px-5 py-14 sm:px-8 lg:px-12 lg:py-0">
 
-                <path
-                    d="M 200 500 V 400 L 350 250 H 480"
-                    stroke="currentColor"
-                    strokeWidth="1"
-                />
-
-                <circle
-                    cx="300"
-                    cy="450"
-                    r="3"
-                    fill="currentColor"
-                />
-
-                <circle
-                    cx="400"
-                    cy="350"
-                    r="3"
-                    fill="currentColor"
-                />
-
-                <circle
-                    cx="350"
-                    cy="250"
-                    r="3"
-                    fill="currentColor"
-                />
-            </svg>
-
-            <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
-                <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
-
-                    {/* Left Column: Heading + Copy + Image */}
-                    <div className="flex flex-col justify-between lg:col-span-5">
-                        <div>
-                        <div className="flex items-center gap-2 py-4 pl-2">
-                            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-600">
-                                Highlights of NCERC
+                {/* Heading */}
+                <div className="mb-8 grid gap-5 lg:mb-9 lg:grid-cols-12 lg:items-end lg:gap-12">
+                    <div className="lg:col-span-5">
+                        <div className="mb-3 flex items-center gap-3">
+                            <span className="h-[2px] w-8 bg-[#D2B87C]" />
+                            <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9B7B3E]">
+                                The NCERC Difference
                             </span>
                         </div>
 
-                            <h2 className="mt-4 font-display text-4xl font-semibold leading-tight text-navy-950 sm:text-5xl">
-                                Building Excellence.
+                        <h2 className="font-display text-3xl font-semibold leading-[1.08] tracking-tight text-[#20235A] sm:text-5xl">
+                            Where Excellence Begins.
+                            <br />
+                            <span className="text-[#B39455]">
+                                Where Futures Evolve.
+                            </span>
+                        </h2>
+                    </div>
+
+                    <div className="lg:col-span-7">
+                        <p className="max-w-3xl  text-base leading-7 text-slate-600 sm:text-base sm:leading-7">
+                            As one of the best autonomous engineering colleges in Kerala, NCERC excels in academic excellence, innovation and research with strong industry connections. Our powerful network connection offers internships, industrial visits and placement opportunities, which prepare students for professional success. Our goal is not limited to academic excellence; we want our students to strive towards a better future with strong roots in ethical values. This nurtures socially responsible individuals capable of making a meaningful difference in society.
+                        </p>
+                    </div>
+                </div>
+
+                {/* Main layout */}
+                <div className="grid gap-6 lg:grid-cols-12 lg:items-stretch lg:gap-7">
+
+                    {/* Smaller campus image */}
+                    <div className="relative min-h-[280px] overflow-hidden rounded-xl lg:col-span-4 lg:min-h-[390px]">
+                        <Image
+                            src={image}
+                            alt="NCERC Campus"
+                            fill
+                            priority
+                            sizes="(max-width: 1024px) 100vw, 34vw"
+                            className="object-cover transition-transform duration-700 hover:scale-105"
+                        />
+
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#15183C]/85 via-transparent to-[#15183C]/10" />
+
+                        <div className="absolute left-5 top-5">
+                            <span className="rounded-full border border-white/30 bg-white/10 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-white backdrop-blur-md">
+                                NCERC at a glance
+                            </span>
+                        </div>
+
+                        <div className="absolute bottom-0 left-0 p-6 sm:p-7">
+                            <span className="mb-3 block text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                                Learn. Lead. Transform.
+                            </span>
+
+                            <h3 className="font-display text-3xl font-semibold leading-tight text-white sm:text-4xl">
+                                Shaping ideas.
                                 <br />
-                                Creating Impact
-                                <span className="text-amber-500">.</span>
-                            </h2>
+                                Inspiring futures.
+                            </h3>
+                        </div>
+                    </div>
 
-                            <div className="my-6 h-0.5 w-12 bg-amber-500" />
+                    {/* Statistics area */}
+                    <div className="flex flex-col gap-5 lg:col-span-8">
 
-                            <p className="text-base leading-relaxed text-slate-600">
-                                NCERC stands out as a premier educational
-                                institution due to its unwavering commitment
-                                to academic excellence, innovation, and
-                                research. With a strong industry connect,
-                                NCERC provides students with invaluable
-                                opportunities for internships, industrial
-                                visits, and placements in leading companies.
-                                The institution&apos;s focus on holistic
-                                development and ethical values ensures that
-                                students not only excel academically but also
-                                grow into responsible, ethical leaders ready
-                                to make a positive impact on society.
+                        <div className="grid flex-1 gap-4 sm:grid-cols-2 lg:gap-5  ">
+                            {stats.map((stat) => (
+                                <StatCard
+                                    key={stat.label}
+                                    icon={stat.icon}
+                                    value={stat.value}
+                                    label={stat.label}
+                                    visible={isVisible}
+                                />
+                            ))}
+                        </div>
+
+                        {/* Institutions strip */}
+                        <div className="flex items-center justify-between rounded-xl border border-[#D2B87C]/40 bg-white px-5 py-4 sm:px-7 sm:py-5">
+                            <div className="flex items-center gap-4">
+                                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#20235A] text-[#D2B87C]">
+                                    <InstitutionsIcon
+                                        size={21}
+                                        strokeWidth={1.6}
+                                    />
+                                </div>
+
+                                <div>
+                                    <p className="text-xs font-semibold  text-left tracking-[0.16em] text-slate-500">
+                                        A strong educational network
+                                    </p>
+                                    <p className="mt-1 text-sm font-medium text-[#20235A]">
+                                        Institutions
+                                    </p>
+                                </div>
+                            </div>
+
+                            <p className="font-display text-3xl font-semibold text-[#20235A] sm:text-4xl">
+                                <AnimatedCounter
+                                    rawValue={institutionsStat.value}
+                                    trigger={isVisible}
+                                />
                             </p>
                         </div>
-
-                        {/* Campus Photo */}
-                        <div className="relative mt-8 h-64 w-full overflow-hidden rounded-2xl shadow-lg lg:-ml-6 lg:mt-12 lg:h-72 lg:w-[115%]">
-                            <Image
-                                src={image}
-                                alt="NCERC Campus"
-                                fill
-                                priority
-                                className="object-cover object-center"
-                            />
-
-                            {/* Subtle edge fade gradient to blend with background */}
-                            <div className="absolute inset-0 hidden bg-gradient-to-r from-transparent via-transparent to-[#FAFCFF] opacity-90 lg:block" />
-                        </div>
                     </div>
+                </div>
 
-                    {/* Right Column: Stat Cards Grid */}
-                    <div className="lg:col-span-7">
-                        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-rows-[1fr_1fr]">
+                {/* Footer detail */}
+                <div className="mt-7 hidden items-center justify-between border-t border-[#20235A]/10 pt-4 lg:flex">
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400">
+                        Nehru College of Engineering and Research Centre
+                    </span>
 
-                            {stats.map(
-                                ({ icon: Icon, value, label }) => (
-                                    <CardShell
-                                        key={label}
-                                        className="flex flex-col items-center text-center"
-                                    >
-                                        <Icon
-                                            size={44}
-                                            strokeWidth={1}
-                                            className="text-amber-500"
-                                        />
-
-                                        <p className="mt-4 font-display text-4xl font-bold text-navy-950 sm:text-5xl">
-                                            <AnimatedCounter
-                                                rawValue={value}
-                                                trigger={isVisible}
-                                            />
-                                        </p>
-
-                                        <span className="mt-3 block h-0.5 w-8 bg-amber-500/60" />
-
-                                        <p className="mt-3 whitespace-pre-line text-sm font-semibold text-navy-900">
-                                            {label}
-                                        </p>
-                                    </CardShell>
-                                )
-                            )}
-
-                            {/* Full-width Institutions Card */}
-                            <CardShell className="sm:col-span-2">
-                                <div className="flex flex-col items-center justify-center gap-6 sm:flex-row sm:text-left">
-                                    <institutionsStat.icon
-                                        size={48}
-                                        strokeWidth={1}
-                                        className="shrink-0 text-amber-500"
-                                    />
-
-                                    <div className="flex flex-col items-center sm:items-start">
-                                        <p className="font-display text-4xl font-bold text-navy-950 sm:text-5xl">
-                                            <AnimatedCounter
-                                                rawValue={
-                                                    institutionsStat.value
-                                                }
-                                                trigger={isVisible}
-                                            />
-                                        </p>
-
-                                        <span className="mt-2 block h-0.5 w-8 bg-amber-500/60" />
-
-                                        <p className="mt-2 text-sm font-semibold text-navy-900">
-                                            {institutionsStat.label}
-                                        </p>
-                                    </div>
-                                </div>
-                            </CardShell>
-                        </div>
-                    </div>
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#9B7B3E]">
+                        A legacy of excellence
+                    </span>
                 </div>
             </div>
         </section>

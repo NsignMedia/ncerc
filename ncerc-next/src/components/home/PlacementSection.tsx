@@ -271,7 +271,7 @@ const PlacementSection = () => {
                                     sm:text-sm
                                 "
                             >
-                                Our Students – Placement &amp; Career Success
+                                Our Students  – Placement &amp; Career Success
                             </span>
 
                             <span
@@ -302,9 +302,9 @@ const PlacementSection = () => {
                                 xl:text-[61px]
                             "
                         >
-                            Our Students Are
+                            Shaping Careers.
                             <br />
-                            Making Their Mark
+                            Creating Success.
                         </h2>
 
                         {/* Gold underline */}
@@ -323,14 +323,10 @@ const PlacementSection = () => {
                                 text-base
                                 leading-relaxed
                                 text-[#29415f]
-                                xl:text-lg
+                                xl:text-md
                             "
                         >
-                            At NCERC, we believe in turning potential into
-                            progress. Our students have been placed in reputed
-                            companies across diverse industries, carrying
-                            forward the values and excellence of our
-                            institution.
+                            At NCERC, we transform potential into professional excellence through quality education, industry exposure and career-focused training. As one of the top engineering colleges in Kerala, we take pride in our students securing placements in reputed companies across diverse industries and building successful careers.
                         </p>
 
                         {/* CTA */}
@@ -797,6 +793,7 @@ const PlacementSection = () => {
                                             text-sm
                                             leading-relaxed
                                             text-[#10213b]
+                                            text-center
                                         "
                                     >
                                         Students Placed in
@@ -837,7 +834,7 @@ const PlacementSection = () => {
                                             m-0
                                             text-sm
                                             leading-relaxed
-                                            text-[#10213b]
+                                            text-[#10213b] text-center
                                         "
                                     >
                                         Strong Industry Ties
@@ -878,7 +875,7 @@ const PlacementSection = () => {
                                             m-0
                                             text-sm
                                             leading-relaxed
-                                            text-[#10213b]
+                                            text-[#10213b] text-center
                                         "
                                     >
                                         Growing Packages
@@ -919,7 +916,7 @@ const PlacementSection = () => {
                                             m-0
                                             text-sm
                                             leading-relaxed
-                                            text-[#10213b]
+                                            text-[#10213b]  text-center
                                         "
                                     >
                                         Alumni Network Across

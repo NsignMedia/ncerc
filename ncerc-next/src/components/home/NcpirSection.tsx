@@ -16,19 +16,19 @@ import {
 const points = [
     {
         icon: GraduationCap,
-        text: "NCPIR believes in 3 C's (Create-Construct-Compensate) which is to create skilled, eligible and employable students. Providing counselling training and support service to develop individual career plan, so the students perform better during the placement drives.",
+        text: "NCPIR bridges the gap between academic learning and professional opportunities, strengthening NCERC's position among the best private engineering colleges in Kerala through industry engagement and career development. We are guided by the 3 C's, (Create. Construct. Compensate), which aim at developing skilled, competent and employable graduates through career counselling, training and personalised placement support",
     },
     {
         icon: Briefcase,
-        text: "Equipping the students for the right kind of jobs where the Market demands.",
+        text: "Prepare students with the knowledge, skills and competencies to respond to the industry's changing demands and a wide variety of exciting career options.",
     },
     {
         icon: Users,
-        text: "NCPIR establish an interface between the industry and institution with the primary objective of nurturing long lasting and mutually beneficial relationship between institute and industry.",
+        text: "Forge a genuine connection between academia and industry, benefiting both students and organisations for the long haul.",
     },
     {
         icon: Target,
-        text: "NCPIR is vibrant, supportive and a collaborative workspace with a great team that works hard and has fun doing meaningful work. The team immensely enjoys their part in contributing to student's career of their choice.",
+        text: "NCPIR provides a dedicated placement team which supports students by helping them to find career opportunities, improve their career prospects and find positions that suit their ambitions.",
     },
 ];
 
@@ -427,7 +427,7 @@ export default function NcpirSection({
                                 <br />
                                 Industry Relations{" "}
                                 <span className="text-gold-500">
-                                    (NCPIR)
+                                    (NCP&amp;IR)
                                 </span>
                             </h2>
 

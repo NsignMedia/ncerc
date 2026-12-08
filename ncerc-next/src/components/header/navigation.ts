@@ -15,40 +15,40 @@ export const primaryNavigation: NavItem[] = [
   {
     label: "About Us",
     children: [
-      { label: "About NCERC", href: "/about" },
-      { label: "Autonomous", href: "/about/autonomous" },
-      { label: "Principal", href: "/about/principal" },
-      {label: "Management", href: "/about/management"},
-      { label: "Directors & Executive Members", href: "/about/directors-executive" },
-      { label: "Mandatory Disclosure", href: "/about/disclosure" },
+      { label: "About NCERC", href: "/about-ncerc" },
+      { label: "Autonomous", href: "/about-ncerc/autonomous" },
+      { label: "Principal", href: "/about-ncerc/principal" },
+      { label: "Management", href: "/about-ncerc/management" },
+      { label: "Directors & Executive Members", href: "/about-ncerc/directors-executive" },
+      { label: "Mandatory Disclosure", href: "/about-ncerc/disclosure" },
       {
         label: "NGI-Appstore",
         href: "https://ncerc.ac.in/appstore/",
         external: true,
       },
-      { label: "Approvals & Affiliations", href: "/about/disclosure/approvals" },
-      { label: "Accreditations", href: "/about/accreditation"},
+      { label: "Approvals & Affiliations", href: "/about-ncerc/disclosure/approvals" },
+      { label: "Accreditations", href: "/about-ncerc/accreditation" },
       {
         label: "Policy",
-        href: "/about/policy",
+        href: "/about-ncerc/policy",
       },
-      { label:"Infrastructure", href: "/about/infrastructure"},
-      {label:"Facilities", href: "/about/facilities"},
-      {label:"Feedback", href: "/about/feedback"},
-      {label: "Holistic Model", href: "/about/holistic"},
-      {label: "Governance", href: "/about/governance"},
+      { label: "Infrastructure", href: "/about-ncerc/infrastructure" },
+      { label: "Facilities", href: "/about-ncerc/facilities" },
+      { label: "Feedback", href: "/about-ncerc/feedback" },
+      { label: "Holistic Model", href: "/about-ncerc/holistic" },
+      { label: "Governance", href: "/about-ncerc/governance" },
     ],
   },
   {
     label: "Admission",
     children: [
-      { label: "Apply Online", href: "https://admissions.nehrucolleges.com/application-form",external: true, },
+      { label: "Apply Online", href: "https://admissions.nehrucolleges.com/application-form", external: true, },
       { label: "Admission Procedure", href: "/admission/admission-procedure" },
       { label: "Admission Center", href: "/admission/admission-center" },
       { label: "Pay Fees", href: "/admission/pay-fees" },
       {
-        label: " 360 Degree Campus View",
-        href: "https://ncerc.ac.in/360/",
+        label: "360 Degree Campus View",
+        href: "https://newdemo.ncerc.ac.in/360/",
         external: true,
       },
       {
@@ -59,6 +59,10 @@ export const primaryNavigation: NavItem[] = [
       {
         label: "Scholarship",
         href: "/admission/scholarship",
+      },
+      {
+        label: "Study In India",
+        href: "/study-in-india",
       },
     ],
   },
@@ -82,7 +86,7 @@ export const primaryNavigation: NavItem[] = [
       { label: "AICTE VAANI", href: "/academics/aicte-vaani" },
       { label: "Media & Publication Division", href: "/academics/mpd" },
       { label: "Reputation & Ranking", href: "/academics/reputation-ranking" },
-      { label: "NGI Smart", href: "https://ncerc.ac.in/ngi-smart/",external:true,target: "_blank", },
+      { label: "NGI Smart", href: "https://ncerc.ac.in/ngi-smart/", external: true, target: "_blank", },
       {
         label: "Antiragging",
         href: "/documents/antiragging/antiragging.pdf",
@@ -101,11 +105,11 @@ export const primaryNavigation: NavItem[] = [
         children: [
           {
             label: "Mechanical Engineering",
-            href: "/department/mechanical-engineering",
+            href: "/mechanical-engineering-industry-integrated",
           },
           {
-            label: "Electrical & Electronics Engineering",
-            href: "/department/electrical-and-electronics-engineering",
+            label: "Electrical & Computer Engineering",
+            href: "/electrical-and-computer-engineering",
           },
           {
             label: "Electronics & Communication Engineering",
@@ -113,7 +117,7 @@ export const primaryNavigation: NavItem[] = [
           },
           {
             label: "Computer Science and Engineering",
-            href: "/department/computer-science-and-engineering",
+            href: "/computer-science-and-engineering",
           },
           {
             label: "CSE (Artificial Intelligence & Machine Learning)",

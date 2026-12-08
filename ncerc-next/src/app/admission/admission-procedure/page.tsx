@@ -166,25 +166,25 @@ const steps: {
   text: string;
   target: StepTarget;
 }[] = [
-  {
-    icon: GraduationCap,
-    title: "Choose your programme",
-    text: "Check the eligibility criteria for B.Tech, M.Tech, MCA or MBA.",
-    target: "eligibility",
-  },
-  {
-    icon: ClipboardList,
-    title: "Apply with documents",
-    text: "Submit the application form with attested copies of your certificates.",
-    target: "documents",
-  },
-  {
-    icon: BadgeCheck,
-    title: "Verify & confirm",
-    text: "Admission is confirmed after verification of originals and payment of fees.",
-    target: "notes",
-  },
-];
+    {
+      icon: GraduationCap,
+      title: "Choose your programme",
+      text: "Check the eligibility criteria for B.Tech, M.Tech, MCA or MBA.",
+      target: "eligibility",
+    },
+    {
+      icon: ClipboardList,
+      title: "Apply with documents",
+      text: "Submit the application form with attested copies of your certificates.",
+      target: "documents",
+    },
+    {
+      icon: BadgeCheck,
+      title: "Verify & confirm",
+      text: "Admission is confirmed after verification of originals and payment of fees.",
+      target: "notes",
+    },
+  ];
 
 const requiredDocuments = [
   "S.S.L.C Certificate and Mark List",
@@ -211,25 +211,25 @@ const guideTabs: {
   hint: string;
   icon: ElementType;
 }[] = [
-  {
-    key: "procedure",
-    label: "Admission Procedure",
-    hint: "How to apply",
-    icon: FileText,
-  },
-  {
-    key: "documents",
-    label: "Documents Required",
-    hint: `${requiredDocuments.length} documents checklist`,
-    icon: CheckCircle2,
-  },
-  {
-    key: "notes",
-    label: "Important Notes",
-    hint: "Please read before applying",
-    icon: ShieldAlert,
-  },
-];
+    {
+      key: "procedure",
+      label: "Admission Procedure",
+      hint: "How to apply",
+      icon: FileText,
+    },
+    {
+      key: "documents",
+      label: "Documents Required",
+      hint: `${requiredDocuments.length} documents checklist`,
+      icon: CheckCircle2,
+    },
+    {
+      key: "notes",
+      label: "Important Notes",
+      hint: "Please read before applying",
+      icon: ShieldAlert,
+    },
+  ];
 
 const applySteps = [
   {
@@ -259,33 +259,33 @@ const notes: {
   text: string;
   highlight?: boolean;
 }[] = [
-  {
-    icon: BadgeCheck,
-    title: "Confirmation of admission",
-    text: "Admission will be confirmed after verification of original certificates and the payment of prescribed fees.",
-  },
-  {
-    icon: ShieldAlert,
-    title: "Right to cancel",
-    text: "The College Authorities have the right to cancel the admission, if any of the certificates submitted is found false or tampered with, or the eligibility of the candidate is not approved by the University.",
-  },
-  {
-    icon: Building2,
-    title: "Visit us for guidance",
-    text: "For information regarding admission procedures you can visit our office / college, and our staff will happily guide you to select the suitable course as per your interest (for address, visit our Contact page).",
-    highlight: true,
-  },
-  {
-    icon: Globe,
-    title: "Online admission portal",
-    text: "The online admission portal is open throughout the official admission window.",
-  },
-  {
-    icon: Users,
-    title: "Admission Information Centers",
-    text: "NGI officials are available at your nearest region. Nehru Group of Institutions has setup Admission Information Centers for the benefit of admission seekers to provide comprehensive guidance regarding course selection and enrollment.",
-  },
-];
+    {
+      icon: BadgeCheck,
+      title: "Confirmation of admission",
+      text: "Admission will be confirmed after verification of original certificates and the payment of prescribed fees.",
+    },
+    {
+      icon: ShieldAlert,
+      title: "Right to cancel",
+      text: "The College Authorities have the right to cancel the admission, if any of the certificates submitted is found false or tampered with, or the eligibility of the candidate is not approved by the University.",
+    },
+    {
+      icon: Building2,
+      title: "Visit us for guidance",
+      text: "For information regarding admission procedures you can visit our office / college, and our staff will happily guide you to select the suitable course as per your interest (for address, visit our Contact page).",
+      highlight: true,
+    },
+    {
+      icon: Globe,
+      title: "Online admission portal",
+      text: "The online admission portal is open throughout the official admission window.",
+    },
+    {
+      icon: Users,
+      title: "Admission Information Centers",
+      text: "NGI officials are available at your nearest region. Nehru Group of Institutions has setup Admission Information Centers for the benefit of admission seekers to provide comprehensive guidance regarding course selection and enrollment.",
+    },
+  ];
 
 const policies: {
   icon: ElementType;
@@ -293,33 +293,33 @@ const policies: {
   accent: string;
   items: string[];
 }[] = [
-  {
-    icon: CreditCard,
-    title: "Terms and",
-    accent: "Conditions",
-    items: [
-      "If the payment is successful, you will get a payment confirmation email and the student has to keep the same for reference.",
-      "If the transaction has failed for some reasons, you are requested to wait for three working days before trying for payment again. Please contact the accounts department for any discrepancy of online fee faced by you with reference to any of your transaction.",
-      "Please make a note of Reference/Transaction Details in case of Net banking or Card payment.",
-    ],
-  },
-  {
-    icon: Lock,
-    title: "Privacy",
-    accent: "Policy",
-    items: [
-      "All data shall be kept secure, and shall not be revealed to anyone or utilized for any other purpose. The data provided shall be used in connection with online payments.",
-    ],
-  },
-  {
-    icon: RotateCcw,
-    title: "Cancellation &",
-    accent: "Refund Policy",
-    items: [
-      "There is no cancellation option for the students / parents. In case of duplicate payment, the end user can approach the accounts department in the college for clarification or refund with proof of the transaction. Based on submission of proof of transaction, it shall be verified and refunded.",
-    ],
-  },
-];
+    {
+      icon: CreditCard,
+      title: "Terms and",
+      accent: "Conditions",
+      items: [
+        "If the payment is successful, you will get a payment confirmation email and the student has to keep the same for reference.",
+        "If the transaction has failed for some reasons, you are requested to wait for three working days before trying for payment again. Please contact the accounts department for any discrepancy of online fee faced by you with reference to any of your transaction.",
+        "Please make a note of Reference/Transaction Details in case of Net banking or Card payment.",
+      ],
+    },
+    {
+      icon: Lock,
+      title: "Privacy",
+      accent: "Policy",
+      items: [
+        "All data shall be kept secure, and shall not be revealed to anyone or utilized for any other purpose. The data provided shall be used in connection with online payments.",
+      ],
+    },
+    {
+      icon: RotateCcw,
+      title: "Cancellation &",
+      accent: "Refund Policy",
+      items: [
+        "There is no cancellation option for the students / parents. In case of duplicate payment, the end user can approach the accounts department in the college for clarification or refund with proof of the transaction. Based on submission of proof of transaction, it shall be verified and refunded.",
+      ],
+    },
+  ];
 
 /* ============================================================
    HELPERS
@@ -351,9 +351,8 @@ function SectionHeading({
   return (
     <div className={centered ? "text-center" : ""}>
       <div
-        className={`flex items-center gap-3 ${
-          centered ? "justify-center" : ""
-        }`}
+        className={`flex items-center gap-3 ${centered ? "justify-center" : ""
+          }`}
       >
         <span aria-hidden="true" className="h-px w-8 bg-[#D2B87C]" />
         <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
@@ -370,9 +369,8 @@ function SectionHeading({
 
       <div
         aria-hidden="true"
-        className={`mt-4 h-0.5 w-12 bg-[#D2B87C] ${
-          centered ? "mx-auto" : ""
-        }`}
+        className={`mt-4 h-0.5 w-12 bg-[#D2B87C] ${centered ? "mx-auto" : ""
+          }`}
       />
     </div>
   );
@@ -387,16 +385,14 @@ function PointList({
 }) {
   return (
     <ul
-      className={`m-0 flex list-none flex-col gap-3 p-0 ${
-        fill ? "flex-1" : ""
-      }`}
+      className={`m-0 flex list-none flex-col gap-3 p-0 ${fill ? "flex-1" : ""
+        }`}
     >
       {items.map((item, index) => (
         <li
           key={index}
-          className={`flex gap-3 rounded-xl border border-[#E9DFC6] bg-[#FAF7F2] p-4 transition-colors hover:border-[#D2B87C] hover:bg-white ${
-            fill ? "flex-1 items-center" : "items-start"
-          }`}
+          className={`flex gap-3 rounded-xl border border-[#E9DFC6] bg-[#FAF7F2] p-4 transition-colors hover:border-[#D2B87C] hover:bg-white ${fill ? "flex-1 items-center" : "items-start"
+            }`}
         >
           <ChevronRight
             size={18}
@@ -667,19 +663,17 @@ export default function AdmissionProcedurePage() {
                     aria-selected={isActive}
                     aria-controls="eligibility-panel"
                     onClick={() => setActiveTab(programme.key)}
-                    className={`relative overflow-hidden rounded-2xl border p-4 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] sm:p-5 ${
-                      isActive
+                    className={`relative overflow-hidden rounded-2xl border p-4 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] sm:p-5 ${isActive
                         ? "border-[#D2B87C] bg-[#20235A] text-white shadow-lg"
                         : "border-[#E9DFC6] bg-white text-[#20235A] hover:-translate-y-0.5 hover:border-[#D2B87C] hover:shadow-md"
-                    }`}
+                      }`}
                   >
                     <span className="flex items-center gap-3">
                       <span
-                        className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border ${
-                          isActive
+                        className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border ${isActive
                             ? "border-[#D2B87C]/70 text-[#D2B87C]"
                             : "border-[#D2B87C]/60 bg-[#FAF7F2] text-[#8F7746]"
-                        }`}
+                          }`}
                       >
                         <Icon size={22} strokeWidth={1.5} />
                       </span>
@@ -689,9 +683,8 @@ export default function AdmissionProcedurePage() {
                           {programme.label}
                         </span>
                         <span
-                          className={`mt-0.5 block text-xs leading-snug ${
-                            isActive ? "text-white/70" : "text-slate-500"
-                          }`}
+                          className={`mt-0.5 block text-xs leading-snug ${isActive ? "text-white/70" : "text-slate-500"
+                            }`}
                         >
                           {programme.fullName}
                         </span>
@@ -699,18 +692,16 @@ export default function AdmissionProcedurePage() {
                     </span>
 
                     <span
-                      className={`mt-3 block text-xs font-semibold uppercase tracking-[0.14em] ${
-                        isActive ? "text-[#D2B87C]" : "text-[#8F7746]"
-                      }`}
+                      className={`mt-3 block text-xs font-semibold uppercase tracking-[0.14em] ${isActive ? "text-[#D2B87C]" : "text-[#8F7746]"
+                        }`}
                     >
                       {programme.tagline}
                     </span>
 
                     <span
                       aria-hidden="true"
-                      className={`absolute inset-x-0 bottom-0 h-1 bg-[#D2B87C] transition-opacity duration-200 ${
-                        isActive ? "opacity-100" : "opacity-0"
-                      }`}
+                      className={`absolute inset-x-0 bottom-0 h-1 bg-[#D2B87C] transition-opacity duration-200 ${isActive ? "opacity-100" : "opacity-0"
+                        }`}
                     />
                   </button>
                 );
@@ -863,18 +854,16 @@ export default function AdmissionProcedurePage() {
                     aria-selected={isActive}
                     aria-controls="guide-panel"
                     onClick={() => setGuideTab(tab.key)}
-                    className={`flex items-center gap-4 rounded-xl border px-5 py-4 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] ${
-                      isActive
+                    className={`flex items-center gap-4 rounded-xl border px-5 py-4 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] ${isActive
                         ? "border-[#D2B87C] bg-[#20235A] text-white shadow-md"
                         : "border-[#E9DFC6] bg-[#FAF7F2] text-[#20235A] hover:border-[#D2B87C] hover:bg-white"
-                    }`}
+                      }`}
                   >
                     <span
-                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border ${
-                        isActive
+                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border ${isActive
                           ? "border-[#D2B87C]/70 text-[#D2B87C]"
                           : "border-[#D2B87C]/60 bg-white text-[#8F7746]"
-                      }`}
+                        }`}
                     >
                       <Icon size={19} />
                     </span>
@@ -884,9 +873,8 @@ export default function AdmissionProcedurePage() {
                         {tab.label}
                       </span>
                       <span
-                        className={`mt-0.5 block text-xs ${
-                          isActive ? "text-white/70" : "text-slate-500"
-                        }`}
+                        className={`mt-0.5 block text-xs ${isActive ? "text-white/70" : "text-slate-500"
+                          }`}
                       >
                         {tab.hint}
                       </span>
@@ -1051,28 +1039,25 @@ export default function AdmissionProcedurePage() {
                             role="checkbox"
                             aria-checked={checked}
                             onClick={() => toggleDoc(index)}
-                            className={`flex h-full w-full items-start gap-3 rounded-xl border bg-white p-3.5 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] ${
-                              checked
+                            className={`flex h-full w-full items-start gap-3 rounded-xl border bg-white p-3.5 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] ${checked
                                 ? "border-[#D2B87C] shadow-sm"
                                 : "border-[#E9DFC6] hover:border-[#D2B87C]/70"
-                            }`}
+                              }`}
                           >
                             <span
-                              className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition-colors duration-200 ${
-                                checked
+                              className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition-colors duration-200 ${checked
                                   ? "border-[#20235A] bg-[#20235A] text-[#D2B87C]"
                                   : "border-[#D2B87C]/70 bg-white text-transparent"
-                              }`}
+                                }`}
                             >
                               <Check size={13} strokeWidth={3} />
                             </span>
 
                             <span
-                              className={`text-sm leading-snug ${
-                                checked
+                              className={`text-sm leading-snug ${checked
                                   ? "text-[#20235A]"
                                   : "text-slate-700"
-                              }`}
+                                }`}
                             >
                               {document}
                             </span>
@@ -1105,34 +1090,30 @@ export default function AdmissionProcedurePage() {
                     return (
                       <article
                         key={title}
-                        className={`flex items-start gap-4 rounded-xl border p-5 sm:p-6 ${
-                          highlight
+                        className={`flex items-start gap-4 rounded-xl border p-5 sm:p-6 ${highlight
                             ? "border-[#D2B87C] bg-[#20235A] text-white"
                             : "border-[#E9DFC6] bg-white text-slate-700"
-                        } ${spansFull ? "md:col-span-2" : ""}`}
+                          } ${spansFull ? "md:col-span-2" : ""}`}
                       >
                         <span
-                          className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border ${
-                            highlight
+                          className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border ${highlight
                               ? "border-[#D2B87C]/70 text-[#D2B87C]"
                               : "border-[#D2B87C]/60 bg-[#FAF7F2] text-[#8F7746]"
-                          }`}
+                            }`}
                         >
                           <Icon size={20} strokeWidth={1.6} />
                         </span>
 
                         <div>
                           <h3
-                            className={`m-0 font-serif text-lg font-normal leading-tight ${
-                              highlight ? "text-white" : "text-[#20235A]"
-                            }`}
+                            className={`m-0 font-serif text-lg font-normal leading-tight ${highlight ? "text-white" : "text-[#20235A]"
+                              }`}
                           >
                             {title}
                           </h3>
                           <p
-                            className={`m-0 mt-2 text-[15px] leading-relaxed ${
-                              highlight ? "text-white/75" : "text-slate-600"
-                            }`}
+                            className={`m-0 mt-2 text-[15px] leading-relaxed ${highlight ? "text-white/75" : "text-slate-600"
+                              }`}
                           >
                             {text}
                           </p>
@@ -1224,9 +1205,8 @@ export default function AdmissionProcedurePage() {
               {policies.map(({ icon: Icon, title, accent, items }, index) => (
                 <article
                   key={title}
-                  className={`grid md:grid-cols-[260px_minmax(0,1fr)] ${
-                    index > 0 ? "border-t border-[#E9DFC6]" : ""
-                  }`}
+                  className={`grid md:grid-cols-[260px_minmax(0,1fr)] ${index > 0 ? "border-t border-[#E9DFC6]" : ""
+                    }`}
                 >
                   <div className="flex items-center gap-3 bg-[#20235A] px-5 py-5 sm:px-6">
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#D2B87C]/60 text-[#D2B87C]">
