@@ -12,13 +12,18 @@ interface Props {
     className?: string;
 }
 
-/** Fills its parent (the parent must be `relative` with a size). Shows the fallback image when there is no image or it fails to load. */
-export default function RemoteImage({ src, alt, width = 800, eager = false, className = "" }: Props) {
+/** Fills its parent (the parent must be relative with a size). Shows the fallback image when there is no image or it fails to load. */
+export default function RemoteImage({
+    src,
+    alt,
+    width = 800,
+    eager = false,
+    className = "",
+}: Props) {
     const [failedSrc, setFailedSrc] = useState<string | null>(null);
     const useFallback = !src || failedSrc === src;
 
     return (
-        // eslint-disable-next-line @next/next/no-img-element
         <img
             src={useFallback ? FALLBACK_IMAGE : optimizeImage(src!, width)}
             alt={alt}

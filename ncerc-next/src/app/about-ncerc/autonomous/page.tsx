@@ -17,6 +17,7 @@ import {
 import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import Link from "next/link";
 
 const highlights = [
     {
@@ -178,7 +179,7 @@ export default function AutonomousPage() {
                                 </p>
 
                                 <div className="mt-10 flex flex-wrap items-center gap-7 max-[640px]:flex-col max-[640px]:items-start">
-                                    <a
+                                    <Link
                                         href="#about-autonomy"
                                         className="group inline-flex items-center gap-4 bg-[#d2b87c] px-7 py-4 font-[family-name:var(--font-sans)] text-[10px] font-semibold tracking-[0.18em] text-[#20235a] uppercase transition-all duration-300 hover:bg-white"
                                     >
@@ -187,7 +188,7 @@ export default function AutonomousPage() {
                                             size={16}
                                             className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                                         />
-                                    </a>
+                                    </Link>
 
                                     <div className="flex items-center gap-3 font-[family-name:var(--font-sans)] text-[9px] font-semibold tracking-[0.2em] text-white/55 uppercase">
                                         <span className="h-2 w-2 rounded-full bg-[#d2b87c]" />
@@ -698,7 +699,7 @@ export default function AutonomousPage() {
                                 and grow.
                             </p>
 
-                            <a
+                            <Link
                                 href="/"
                                 className="group mt-9 inline-flex items-center gap-3 border border-[#20235a] bg-[#20235a] px-7 py-4 font-[family-name:var(--font-sans)] text-[10px] font-semibold tracking-[0.18em] text-white uppercase transition-all duration-300 hover:bg-transparent hover:text-[#20235a]"
                             >
@@ -707,7 +708,7 @@ export default function AutonomousPage() {
                                     size={16}
                                     className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                                 />
-                            </a>
+                            </Link>
                         </div>
                     </div>
                 </section>
