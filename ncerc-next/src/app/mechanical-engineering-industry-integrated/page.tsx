@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 import Link from "next/link";
 import Image from "next/image";
-
+import type { Metadata } from "next";
 import {
   ArrowRight,
   BookOpen,
@@ -17,6 +17,69 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "./DepartmentNav/DepartmentNav";
+
+
+export const metadata: Metadata = {
+  title:
+    "Best  Mechanical Engineering Colleges in Kerala | Mechanical Engineering Industry Integreted",
+
+  description:
+    " B.Tech Mechanical Engineering at NCERC, an AICTE-approved  best autonomous engineering college in Kerala offering an Industry Integrated programme",
+
+  keywords: [
+    "Best Mechanical Engineering Colleges in Kerala",
+    "Mechanical Engineering Colleges in Kerala",
+    "Top Mechanical Engineering Colleges in Kerala",
+    "Mechanical Engineering College in Palakkad",
+    "B.Tech Mechanical Engineering Colleges in Kerala",
+    "Mechanical Engineering Industry Integrated Colleges in Kerala",
+    "B.Tech Mechanical Engineering Industry Integrated Colleges in Kerala"
+  ],
+
+  alternates: {
+    canonical:
+      "https://ncerc.ac.in/mechanical-engineering-industry-integrated",
+  },
+
+  openGraph: {
+    title:
+      "Best Mechanical Engineering Colleges in Kerala | NCERC",
+    description:
+      "Explore the B.Tech Mechanical Engineering Industry Integrated programme at NCERC, Kerala, offering practical learning and industry-oriented engineering education.",
+    url: "https://ncerc.ac.in/mechanical-engineering-industry-integrated",
+    siteName: "Nehru College of Engineering and Research Centre",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "https://ncerc.ac.in/images/department/Dr%20Benny%20Paul-hod.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Mechanical Engineering Department at NCERC",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "Best Mechanical Engineering Colleges in Kerala | NCERC",
+    description:
+      "Discover the B.Tech Mechanical Engineering Industry Integrated programme at NCERC, Kerala.",
+    images: [
+      "https://ncerc.ac.in/images/department/Dr%20Benny%20Paul-hod.jpeg",
+    ],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
+};
 
 const HOD_IMAGE =
   "/images/department/Dr Benny Paul-hod.jpeg";

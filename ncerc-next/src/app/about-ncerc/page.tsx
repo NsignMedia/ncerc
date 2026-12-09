@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import type { Metadata } from "next";
 import {
@@ -23,16 +22,16 @@ import FooterSection from "@/components/home/FooterSection";
 import collegeImage from "../../../public/images/explore_college.webp";
 
 export const metadata: Metadata = {
-    title: "Autonomous Engineering Colleges in Kerala | Private Engineering Colleges in Kerala",
+    title: "Autonomous Engineering Colleges in Kerala |  Private Engineering Colleges in Kerala",
     description:
-        "NCERC is an NAAC-accredited autonomous engineering college among Kerala's top private engineering colleges, offering industry-focused B.Tech programmes.",
+        "NCERC is an NAAC-accredited autonomous engineering college among Kerala’s top 10 private engineering colleges, offering industry-focused B.Tech programs.",
     keywords: [
-        "Private engineering colleges in Kerala",
         "Best engineering colleges in Thrissur",
-        "NAAC Accredited Colleges in Kerala",
+        "Autonomous Engineering Colleges in Kerala",
+        "Naac Accredited Colleges in Kerala",
         "Engineering Colleges in Kerala",
         "Top Engineering Colleges in Kerala",
-        "Engineering Colleges in Thrissur",
+        "Engineering Colleges in thrissur",
         "Autonomous Engineering Colleges in Kerala",
         "NAAC Accredited Engineering Colleges in Kerala",
     ],
@@ -43,25 +42,25 @@ const accreditations = [
         icon: Star,
         title: "NBA Accredited",
         description:
-            "Recognised for maintaining high quality standards in engineering education.",
+            "Recognised among institutions maintaining high standards in engineering education.",
     },
     {
         icon: Award,
         title: "UGC Approved",
         description:
-            "Recognised by the University Grants Commission for higher education.",
+            "A recognised institution among the Autonomous Engineering Colleges in Kerala.",
     },
     {
         icon: BadgeCheck,
-        title: "NAAC 'A' Accredited",
+        title: "NAAC ‘A’ Accredited",
         description:
-            "Reflecting our commitment to academic excellence and continuous improvement.",
+            "Recognised among NAAC Accredited Engineering Colleges in Kerala, reflecting our commitment to quality education.",
     },
     {
         icon: Settings2,
         title: "AICTE Approved",
         description:
-            "Our technical programmes meet the applicable standards and guidelines set by AICTE.",
+            "Ensures our programmes meet the academic standards set by AICTE, supporting our place among the Top Engineering Colleges in Kerala.",
     },
 ];
 
@@ -83,23 +82,23 @@ const affiliations = [
     {
         icon: ShieldCheck,
         number: "01",
-        title: "Autonomous Institution Affiliated to APJAKTU",
+        title: "Autonomous Institution Affiliated to APJ Abdul Kalam Technological University",
         description:
-            "Our autonomy grants us the freedom to design innovative programmes and adapt to evolving industry needs, while our affiliation ensures academic standards and quality assurance.",
+            "NCERC's autonomous status allows us to develop industry-linked programmes and keep ourselves updated with upcoming changes in the education landscape. Our affiliation with APJ Abdul Kalam Technological University ensures academic standards and quality assurance, strengthening our position among the recognised Engineering Colleges in Thrissur.",
     },
     {
         icon: Settings2,
         number: "02",
         title: "AICTE Approval",
         description:
-            "Our technical education programmes follow the applicable standards and guidelines established by AICTE, supporting quality education and competent engineering graduates.",
+            "Our AICTE approval reflects compliance with the prescribed standards and guidelines for technical education.It reinforces our commitment to quality learning, practical knowledge and developing competent engineers, contributing to our reputation among the Best Engineering Colleges in Thrissur.",
     },
     {
         icon: BadgeCheck,
         number: "03",
         title: "NBA Accreditation",
         description:
-            "NBA accreditation recognises engineering programmes that demonstrate quality, academic rigour and a commitment to continuous improvement.",
+            "NBA accreditation recognises the quality and standards of our engineering programmes through a comprehensive evaluation process. Along with our NAAC accreditation, it reflects our commitment to academic quality and continuous improvement, aligning NCERC with recognised NAAC Accredited Colleges in Kerala.",
     },
 ];
 
@@ -132,38 +131,33 @@ export default function About() {
                     <div className="relative z-10">
 
                         <SectionEyebrow>
-                            Discover NCERC
+                            ABOUT US
                         </SectionEyebrow>
 
                         <h1 className="max-w-2xl font-display text-[40px] font-medium leading-[1.1] text-white sm:text-5xl lg:text-[58px] xl:text-[64px]">
-                            Engineering
+                            Nehru College of Engineering
                             <span className="block italic text-[#D2B87C]">
-                                Excellence.
+                                &amp; Research Centre
                             </span>
-                            Shaping Futures.
                         </h1>
 
                         <p className="mt-7 max-w-xl font-sans text-sm leading-7 text-white/70 sm:text-base sm:leading-8">
                             Nehru College of Engineering &amp; Research Centre
-                            is a leading autonomous engineering institution
-                            in Kerala, recognised for academic excellence,
-                            industry-focused education and a commitment to
+                            (NCERC) is among the recognised Engineering
+                            Colleges in Kerala, known for high academic
+                            standards and career-oriented learning. Affiliated
+                            with APJ Abdul Kalam Technological University,
+                            NCERC is one of the top Engineering Colleges in
+                            Kerala, committed to high-quality education and
                             student success.
                         </p>
 
-                        <p className="mt-4 max-w-xl font-sans text-sm leading-7 text-white/60 sm:text-[15px]">
-                            Affiliated with Kerala State APJ Abdul Kalam
-                            Technological University and conferred autonomous
-                            status by the UGC, NCERC continues to create
-                            opportunities for future-ready graduates.
-                        </p>
-
                         <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3 font-sans text-[10px] font-semibold uppercase tracking-[0.17em] text-white/80 sm:text-xs">
-                            <span>Learn</span>
-                            <span className="text-[#D2B87C]">/</span>
-                            <span>Innovate</span>
-                            <span className="text-[#D2B87C]">/</span>
-                            <span>Build Your Future</span>
+                            <span>LEARN</span>
+                            <span className="text-[#D2B87C]">|</span>
+                            <span>INNOVATE</span>
+                            <span className="text-[#D2B87C]">|</span>
+                            <span>BUILD YOUR FUTURE</span>
                         </div>
                     </div>
 
@@ -215,25 +209,21 @@ export default function About() {
                         </SectionEyebrow>
 
                         <h2 className="font-display text-3xl font-medium leading-tight text-[#20235A] sm:text-4xl lg:text-[48px]">
-                            Academic Excellence
+                            Academic Growth
                             <span className="block italic text-[#A1844D]">
-                                and a Brighter Future.
+                                and a Future of Possibilities
                             </span>
                         </h2>
 
                         <p className="mt-6 font-sans text-sm leading-7 text-slate-600 sm:text-[15px] sm:leading-8">
-                            At NCERC, we take pride in an academic curriculum
-                            carefully crafted to meet high educational
-                            standards and continuously updated to keep pace
-                            with developments in engineering and technology.
-                        </p>
-
-                        <p className="mt-4 font-sans text-sm leading-7 text-slate-600 sm:text-[15px] sm:leading-8">
-                            Our institution is committed to excellent
-                            teaching pedagogy and innovative evaluation
-                            methods, preparing students with the knowledge,
-                            practical skills and confidence needed for
-                            successful careers.
+                            At NCERC, we strive to offer education of the
+                            highest quality with a curriculum that reflects
+                            current industry standards and the latest
+                            engineering advancements. As one of the recognised
+                            Engineering Colleges in Kerala, we promote
+                            effective teaching methodologies and assessment
+                            practices to support students in their pursuit of
+                            engineering careers.
                         </p>
 
                         <div className="mt-8 flex items-center gap-4 border-t border-[#20235A]/10 pt-6">
@@ -372,24 +362,26 @@ export default function About() {
                         </SectionEyebrow>
 
                         <h2 className="font-display text-3xl font-medium leading-tight text-[#20235A] sm:text-4xl lg:text-[46px]">
-                            A Mark of Quality
+                            A Commitment to
                             <span className="block italic text-[#A1844D]">
-                                and Excellence.
+                                Quality Education
                             </span>
                         </h2>
 
                         <p className="mt-6 font-sans text-sm leading-7 text-slate-600 sm:text-[15px] sm:leading-8">
                             The National Assessment and Accreditation Council
-                            (NAAC) is an autonomous body established by the
-                            University Grants Commission (UGC) to assess and
-                            accredit higher education institutions in India.
-                            NCERC's NAAC 'A' accreditation reflects our
-                            dedication to academic excellence, student
-                            support and continuous improvement.
+                            (NAAC), an autonomous body established by the
+                            University Grants Commission (UGC), assesses and
+                            accredits higher education institutions across
+                            India. NCERC’s NAAC ‘A’ accreditation reflects our
+                            commitment to quality education, student
+                            development and continuous improvement,
+                            strengthening its standing among NAAC Accredited
+                            Engineering Colleges in Kerala.
                         </p>
 
                         <h3 className="mt-8 font-display text-xl font-semibold text-[#20235A]">
-                            Key Areas of Evaluation
+                            Key areas of evaluation include:
                         </h3>
 
                         <div className="mt-5 grid grid-cols-1 gap-x-7 gap-y-4 sm:grid-cols-2">
@@ -426,9 +418,9 @@ export default function About() {
                         </div>
 
                         <h2 className="font-display text-3xl font-medium leading-tight text-[#20235A] sm:text-4xl lg:text-5xl">
-                            A Strong Foundation
+                            A Legacy of Quality
                             <span className="block italic text-[#A1844D]">
-                                for Your Future.
+                                and Recognition
                             </span>
                         </h2>
 

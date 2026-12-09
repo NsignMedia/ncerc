@@ -147,7 +147,7 @@ const relatedLinks = [
   },
   {
     label: "Courses Offered",
-    href: "/academics/courses",
+    href: "/courses",
   },
   {
     label: "Downloads & Forms",
@@ -243,14 +243,14 @@ export default function AdmissionCentrePage() {
         <section className="py-14 sm:py-16 lg:py-20">
           <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-10">
-              
+
               {/* Main Column */}
               <div className="lg:col-span-9">
-                
+
                 {/* Hotline Banner */}
                 <div className="relative overflow-hidden rounded-2xl bg-[#20235A] p-6 sm:p-8 text-white shadow-md border-l-4 border-l-[#D2B87C]">
                   <div className="pointer-events-none absolute -right-12 -bottom-12 h-40 w-40 rounded-full border border-[#D2B87C]/20" />
-                  
+
                   <div className="flex items-center gap-3">
                     <PhoneCall size={20} className="text-[#D2B87C]" />
                     <p className="text-xs font-semibold uppercase tracking-widest text-[#D2B87C]">
@@ -293,9 +293,8 @@ export default function AdmissionCentrePage() {
                       {centers.map((c, index) => (
                         <tr
                           key={`${c.name}-${index}`}
-                          className={`transition-colors ${
-                            index % 2 === 0 ? "bg-white" : "bg-slate-50/50"
-                          } hover:bg-amber-50/30`}
+                          className={`transition-colors ${index % 2 === 0 ? "bg-white" : "bg-slate-50/50"
+                            } hover:bg-amber-50/30`}
                         >
                           <td className="px-5 py-4 align-top font-semibold text-[#20235A]">
                             {c.name}

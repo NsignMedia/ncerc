@@ -69,7 +69,7 @@ export const primaryNavigation: NavItem[] = [
   {
     label: "Academics",
     children: [
-      { label: "Courses", href: "/academics/courses" },
+      { label: "Courses", href: "/courses" },
       { label: "Regulations & Curriculum", href: "/academics/regulations-and-curriculum" },
       { label: "Autonomous Examination Cell", href: "/academics/autonomous-examination-cell" },
       {
@@ -113,7 +113,7 @@ export const primaryNavigation: NavItem[] = [
           },
           {
             label: "Electronics & Communication Engineering",
-            href: "/department/electronics-and-communication-engineering",
+            href: "/electronics-and-communication-engineering",
           },
           {
             label: "Computer Science and Engineering",
@@ -121,15 +121,15 @@ export const primaryNavigation: NavItem[] = [
           },
           {
             label: "CSE (Artificial Intelligence & Machine Learning)",
-            href: "/department/cse_ai_and_ml",
+            href: "/cse-aiml",
           },
           {
             label: "Mechatronics Engineering",
-            href: "/department/mechatronics_engineering",
+            href: "/mechatronics-engineering",
           },
           {
             label: "Applied Science & Humanities",
-            href: "/department/appliedScience/about",
+            href: "/applied-science-and-humanities",
           },
         ],
       },
@@ -139,29 +139,29 @@ export const primaryNavigation: NavItem[] = [
         children: [
           {
             label: "Computer Science and Engineering",
-            href: "/department/MTechCSE",
+            href: "/m-tech-computer-science-and-engineering",
           },
           {
             label: "Energy Systems",
-            href: "/department/energy-system",
+            href: "/energy-system",
           },
           {
             label: "VLSI Design",
-            href: "/department/visi-design",
+            href: "/visi-design",
           },
           {
             label: "Artificial Intelligence & Data Science",
-            href: "/department/MTechAIML",
+            href: "/ai-and-data-science",
           },
         ],
       },
       {
         label: "MCA",
-        href: "/department/mca",
+        href: "/mca",
       },
       {
         label: "MBA",
-        href: "/department/mba",
+        href: "/mba",
       },
     ],
   },

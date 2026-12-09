@@ -23,7 +23,7 @@ const courses = [
         subtitle: "Bachelor of Technology",
         description:
             "Designed to develop industry-ready engineering professionals equipped for tomorrow's challenges through career-focused undergraduate programmes at one of the best B.Tech colleges in Kerala.",
-        href: "/academics/courses",
+        href: "/courses",
         panel: "bg-navy-950",
     },
     {
@@ -34,7 +34,7 @@ const courses = [
         subtitle: "Master of Technology",
         description:
             "Strengthen your technical expertise through specialised postgraduate programmes, advanced research and innovation-driven learning at one of the top engineering colleges in Kerala.",
-        href: "/academics/courses",
+        href: "/courses",
         panel: "bg-emerald-900",
     },
     {
@@ -45,7 +45,7 @@ const courses = [
         subtitle: "Master of Computer Applications",
         description:
             "Build advanced computing skills and technological proficiency through a career-oriented MCA programme that prepares you for rising opportunities in software development, IT systems and digital innovation.",
-        href: "/department/mca",
+        href: "/mca",
         panel: "bg-blue-900",
     },
     {
@@ -56,7 +56,7 @@ const courses = [
         subtitle: "Master of Business Administration",
         description:
             "Develop essential leadership, strategic management and entrepreneurial skills through a career-oriented MBA programme engineered to prepare future business leaders for dynamic industry demands.",
-        href: "/department/mba",
+        href: "/mba",
         panel: "bg-navy-950",
     },
 ];

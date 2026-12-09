@@ -153,7 +153,7 @@ export default function NewsEventsPage() {
 
               <div className="mt-10 flex flex-wrap items-center gap-3 text-xs text-white/50">
                 <Link
-                  href="/department/mba"
+                  href="/mba"
                   className="transition-colors hover:text-white"
                 >
                   MBA
@@ -441,7 +441,7 @@ export default function NewsEventsPage() {
             </div>
 
             <Link
-              href="/department/mba"
+              href="/mba"
               className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 border border-[#D2B87C]/60 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:bg-[#D2B87C] hover:text-[#20235A]"
             >
               Explore MBA

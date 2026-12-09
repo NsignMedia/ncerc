@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 import {
   ArrowRight,
@@ -14,6 +12,65 @@ import DepartmentNavigation from "./DepartmentNav/DepartmentNav";
 const HERO_IMAGE =
   "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1800&q=90";
 
+import type { Metadata } from "next";
+export const metadata: Metadata = {
+  title:
+    "Best ECE Colleges in Kerala | Electrical and Computer Engineering",
+
+  description:
+    "NCERC is renowned as the best B. Tech Electrical and Computer Engineering college in Kerala, a leading autonomous engineering college  offering undergraduate engineering education",
+
+  keywords: [
+    "Electrical and Computer Engineering",
+    "Top ECE colleges in Kerala",
+    "Best Electrical and Computer Engineering College in Kerala",
+    "Electrical and Computer Engineering College in Thrissur",
+    "Best ECE College in Kerala"
+  ],
+
+  alternates: {
+    canonical:
+      "https://ncerc.ac.in/electrical-and-computer-engineering",
+  },
+
+  openGraph: {
+    title:
+      "Best ECE Colleges in Kerala | Electrical and Computer Engineering",
+    description:
+      "NCERC is renowned as the best B. Tech Electrical and Computer Engineering college in Kerala, a leading autonomous engineering college  offering undergraduate engineering education",
+    url: "https://ncerc.ac.in/electrical-and-computer-engineering",
+    siteName: "Nehru College of Engineering and Research Centre",
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1800&q=90",
+        width: 1200,
+        height: 630,
+        alt: "Electrical and Computer Engineering at NCERC",
+      },
+    ],
+    locale: "en_IN",
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Best ECE Colleges in Kerala | NCERC",
+    description:
+      "Discover B.Tech Electrical and Computer Engineering at NCERC, a leading autonomous engineering college in Kerala.",
+    images: [
+      "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1800&q=90",
+    ],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
+};
 const Page = () => {
   return (
     <>

@@ -1,5 +1,5 @@
 import Image from "next/image";
-
+import type { Metadata } from "next";
 import {
   ArrowRight,
   BadgeCheck,
@@ -26,6 +26,63 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "./DepartmentNav/DepartmentNavigation";
+
+
+export const metadata: Metadata = {
+  title: "Best CSE Colleges in Kerala |B.Tech CSE Colleges in thrissur",
+
+  description:
+    "NCERC is one of the best CSE engineering colleges in Kerala, with (NBA Accredited)providing industry-focused education in AI, data science, and cybersecurity",
+
+  keywords: [
+    "Best computer science engineering colleges in Kerala",
+    "Best CSE college in Kerala",
+    "computer science engineering college in thrissur",
+    "B.Tech CSE Colleges in Thrissur",
+    "Best CSE Colleges in Thrissur"
+  ],
+
+  alternates: {
+    canonical: "https://ncerc.ac.in/computer-science-and-engineering",
+  },
+
+  openGraph: {
+    title: "Best CSE Colleges in Kerala | NCERC",
+    description:
+      "Explore B.Tech Computer Science and Engineering at NCERC, Kerala. NBA-accredited education with industry-focused learning in AI, Data Science, and Cybersecurity.",
+    url: "https://ncerc.ac.in/computer-science-and-engineering",
+    siteName: "Nehru College of Engineering and Research Centre",
+    images: [
+      {
+        url: "https://ncerc.ac.in/images/dpt/computer-science-and-engineering/hero.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Computer Science and Engineering Department at NCERC",
+      },
+    ],
+    locale: "en_IN",
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Best CSE Colleges in Kerala | NCERC",
+    description:
+      "Discover NBA-accredited B.Tech Computer Science and Engineering education at NCERC, Kerala.",
+    images: [
+      "https://ncerc.ac.in/images/dpt/computer-science-and-engineering/hero.jpg",
+    ],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
+};
 
 const hero = { image: "/images/dpt/computer-science-and-engineering/hero.jpg" }
 
