@@ -12,9 +12,9 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
-import Pkdas from "../../../../public/images/management/pkdas.jpg";
-import Krishnadas from "../../../../public/images/management/krishnadas.png";
-import Krishnakumar from "../../../../public/images/management/krishnakumar.png";
+import Pkdas from "../../../../public/images/aboutus/management/pkdas.webp";
+import Krishnadas from "../../../../public/images/aboutus/management/Adv-Dr-P-Krishnadas.webp";
+import Krishnakumar from "../../../../public/images/aboutus/management/krishnakumar.webp";
 
 export const metadata = {
   title: "Management | NCERC",
@@ -115,9 +115,8 @@ function Eyebrow({
     <div className="flex items-center gap-3">
       <span aria-hidden="true" className="h-px w-10 bg-[#D2B87C]" />
       <span
-        className={`text-xs font-semibold uppercase tracking-[0.24em] ${
-          light ? "text-[#D2B87C]" : "text-[#8F7746]"
-        }`}
+        className={`text-xs font-semibold uppercase tracking-[0.24em] ${light ? "text-[#D2B87C]" : "text-[#8F7746]"
+          }`}
       >
         {children}
       </span>
@@ -154,23 +153,20 @@ function MemberSection({ member, index }: { member: Member; index: number }) {
 
   return (
     <section
-      className={`py-14 sm:py-16 lg:py-20 ${
-        index % 2 === 0 ? "bg-[#FAF7F2]" : "bg-white"
-      }`}
+      className={`py-14 sm:py-16 lg:py-20 ${index % 2 === 0 ? "bg-[#FAF7F2]" : "bg-white"
+        }`}
     >
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div
-          className={`grid items-center gap-10 lg:gap-16 ${
-            isReversed
+          className={`grid items-center gap-10 lg:gap-16 ${isReversed
               ? "lg:grid-cols-[minmax(0,1fr)_400px]"
               : "lg:grid-cols-[400px_minmax(0,1fr)]"
-          }`}
+            }`}
         >
           {/* Portrait + profile card */}
           <div
-            className={`mx-auto w-full max-w-[400px] ${
-              isReversed ? "lg:order-2" : ""
-            }`}
+            className={`mx-auto w-full max-w-[400px] ${isReversed ? "lg:order-2" : ""
+              }`}
           >
             <div className="overflow-hidden border border-[#D8D1C7] bg-white shadow-lg">
               <div className="relative aspect-[4/5] w-full bg-[#F2EFE8]">
@@ -298,14 +294,14 @@ export default function ManagementPage() {
       ========================================================= */}
       <section className="relative isolate overflow-hidden bg-[#20235A]">
         <div className="absolute inset-0 -z-20">
-          <Image
+          {/* <Image
             src="/images/management/pkdas.jpg"
             alt=""
             fill
             priority
             sizes="100vw"
             className="object-cover object-center opacity-[0.13] grayscale"
-          />
+          /> */}
         </div>
 
         <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
@@ -471,7 +467,7 @@ export default function ManagementPage() {
             </div>
 
             <Link
-              href="/about"
+              href="/"
               className="group inline-flex shrink-0 items-center gap-3 border border-[#20235A] px-5 py-3 text-sm font-semibold text-[#20235A] transition-colors duration-300 hover:bg-[#20235A] hover:text-white"
             >
               <span>Explore About NCERC</span>

@@ -33,21 +33,21 @@ const directors: Director[] = [
     name: "Dr. H. N. Nagaraja",
     role: "Executive Director, NGI",
     image:
-      "https://ncerc.ac.in/images/Directors-Executive-Members/Dr_H_N_Nagaraja.png",
+      "/images/aboutus/directors-executive/Dr_H_N_Nagaraja.webp",
     description:
       "Dr. H. N. Nagaraja, the Executive Director of NGI, is an academician with 37 years of experience as a teacher by choice, administrator and researcher. With his commitment and dedication, he has contributed to institutions achieving NAAC and NBA accreditation. He was also instrumental in helping institutions participate and achieve strong positions in NIRF and QS-I-Gauge at local and global levels. He has published 95+ research papers in reputed national and international journals.",
     profile:
-      "https://ncerc.ac.in/documents/Directors-Executive-Members-profile/Prof.%20Dr.%20H.%20N.%20Nagaraja%20Profile.pdf",
+      "/documents/about-us/directors_executive/Prof_Dr_H_N_Nagaraja_Profile.pdf",
   },
   {
     name: "Dr. R. Gowri",
     role: "Director – Research, Accreditation & Ranking",
     image:
-      "https://ncerc.ac.in/images/Directors-Executive-Members/dr_Gowri_R.png",
+      "/images/aboutus/directors-executive/dr_Gowri_R.webp",
     description:
       "Dr. R. Gowri, Director – Research, Accreditation & Ranking at Nehru Group of Institutions, is a seasoned academician with over 27 years of experience in teaching, research and academic administration. A Ph.D. holder in Microwave Electronics, she has served in senior leadership roles including Pro-Vice Chancellor, Dean Academics, Dean Research and Founder Director at reputed universities. Her expertise includes OBE, NEP implementation, NAAC accreditation and NIRF rankings. She has also led and contributed to multiple AICTE, DRDO, ISRO and DST-funded research projects, including securing a ₹1.3 crore DST-FIST grant for advanced 5G microwave research infrastructure.",
     profile:
-      "https://ncerc.ac.in/documents/Directors-Executive-Members-profile/Dr.%20R%20Gowri%20Profile%20for%20Website.pdf",
+      "/documents/about-us/directors_executive/Prof_Dr_H_N_Nagaraja_Profile.pdf",
   },
 ];
 
@@ -56,19 +56,19 @@ const executiveOfficers: ExecutiveOfficer[] = [
     name: "Mr. M Srinivasan",
     role: "Manager (Administration)",
     image:
-      "https://ncerc.ac.in/images/Directors-Executive-Members/M.SRINIVAS.png",
+      "/images/aboutus/directors-executive/M-SRINIVAS.webp",
   },
   {
     name: "Mr. R Unnikrishnan",
     role: "Manager Finance & Accounts",
     image:
-      "https://ncerc.ac.in/images/Directors-Executive-Members/Unnikrishnan_R.png",
+      "/images/aboutus/directors-executive/Unnikrishnan_R.webp",
   },
   {
     name: "Mr. Sreekumar Nair",
     role: "HR Manager",
     image:
-      "https://ncerc.ac.in/images/Directors-Executive-Members/shrikumar.png",
+      "/images/aboutus/directors-executive/Shrikumar.webp",
   },
 ];
 
@@ -85,15 +85,13 @@ function DirectorProfile({
     <article className="border-b border-[#E0D9CF] bg-white py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div
-          className={`grid items-center gap-10 lg:grid-cols-[400px_minmax(0,1fr)] lg:gap-16 xl:grid-cols-[430px_minmax(0,1fr)] ${
-            isReversed ? "lg:[&>div:first-child]:order-2" : ""
-          }`}
+          className={`grid items-center gap-10 lg:grid-cols-[400px_minmax(0,1fr)] lg:gap-16 xl:grid-cols-[430px_minmax(0,1fr)] ${isReversed ? "lg:[&>div:first-child]:order-2" : ""
+            }`}
         >
           {/* Director Image */}
           <div
-            className={`relative ${
-              isReversed ? "lg:[&>div]:ml-auto" : ""
-            }`}
+            className={`relative ${isReversed ? "lg:[&>div]:ml-auto" : ""
+              }`}
           >
             <div className="relative mx-auto aspect-[4/5] max-w-[430px] overflow-hidden border border-[#D8D1C7] bg-[#F2EFE8]">
               <Image
@@ -172,13 +170,13 @@ function ExecutiveOfficerCard({
   return (
     <article className="group border border-[#D8D1C7] bg-white transition-colors duration-300 hover:border-[#20235A]">
       {/* Image */}
-      <div className="relative aspect-[4/3] overflow-hidden bg-[#F2EFE8]">
+      <div className="relative aspect-[4/3]  overflow-hidden bg-[#F2EFE8]">
         <Image
           src={officer.image}
           alt={officer.name}
           fill
           sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
-          className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.025]"
+          className="object-contain object-top "
         />
 
         {/* Image overlay */}
@@ -495,7 +493,7 @@ export default function Page() {
           </div>
 
           {/* Officers */}
-          <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-14 grid  grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {executiveOfficers.map((officer, index) => (
               <ExecutiveOfficerCard
                 key={officer.name}

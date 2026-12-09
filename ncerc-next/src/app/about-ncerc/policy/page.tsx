@@ -1,8 +1,10 @@
+
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowDownToLine,
   ArrowRight,
+  ArrowUpRight,
   BookOpen,
   FileCheck2,
   FileText,
@@ -81,43 +83,90 @@ export default function PolicyPage() {
       <main>
         {/* Hero Section */}
         <section className="relative isolate overflow-hidden bg-[#20235A]">
-          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A] via-[#20235A] to-[#15183F]" />
+          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-          <div className="pointer-events-none absolute -right-24 -top-28 h-96 w-96 rounded-full border border-[#D2B87C]/15" />
-          <div className="pointer-events-none absolute -right-4 -top-8 h-64 w-64 rounded-full border border-[#D2B87C]/20" />
-          <div className="pointer-events-none absolute -bottom-40 left-[38%] h-80 w-80 rounded-full border border-white/5" />
+          {/* Decorative Elements */}
+          <div className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15 sm:h-96 sm:w-96" />
+          <div className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/15 sm:h-64 sm:w-64" />
+          <div className="pointer-events-none absolute -bottom-36 left-[28%] h-72 w-72 rounded-full border border-white/5 sm:h-96 sm:w-96" />
 
-          <div className="relative mx-auto max-w-[1280px] px-6 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
-            <div className="flex items-center gap-3">
-              <span className="h-px w-10 bg-[#D2B87C]" />
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#D2B87C] sm:text-sm">
-                About Us / Institutional Governance
-              </p>
-            </div>
+          <div
+            className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-25 lg:block"
+            style={{
+              backgroundImage:
+                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+              backgroundSize: "14px 14px",
+            }}
+          />
 
-            <h1 className="mt-5 max-w-4xl font-display text-4xl font-semibold leading-[1.08] tracking-[-0.025em] text-white sm:text-5xl lg:text-7xl">
-              Institutional
-              <span className="block text-[#D2B87C]">Policies.</span>
-            </h1>
+          <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+            <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+              {/* Hero Content */}
+              <div className="max-w-3xl">
+                <div className="flex items-center gap-3">
+                  <span className="h-px w-10 bg-[#D2B87C]" />
+                  <p className="text-xs font-semibold uppercase text-left tracking-[0.24em] text-[#D2B87C] sm:text-sm">
+                    About Us / Institutional Governance
+                  </p>
+                </div>
 
-            <div className="mt-7 h-px w-20 bg-[#D2B87C]" />
+                <h1 className="mt-6 font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]">
+                  Institutional
+                  <span className="block text-[#D2B87C]">Policies.</span>
+                </h1>
 
-            <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
-              Access the published policies of Nehru College of Engineering
-              and Research Centre. Explore the available documents relating
-              to institutional practices, human resources, and research
-              promotion.
-            </p>
+                <div className="mt-7 h-px w-20 bg-[#D2B87C]" />
 
-            <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-white/60">
-              <span className="flex items-center gap-2">
-                <FileText size={16} className="text-[#D2B87C]" />
-                Official policy documents
-              </span>
-              <span className="flex items-center gap-2">
-                <ShieldCheck size={16} className="text-[#D2B87C]" />
-                Institutional guidelines
-              </span>
+                <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg hyphens-auto">
+                  Access the published policies of Nehru College of
+                  Engineering and Research Centre. Explore the available
+                  documents relating to institutional practices, human
+                  resources, and research promotion.
+                </p>
+
+                <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-white/65">
+                  <span className="flex items-center gap-2">
+                    <FileText
+                      size={16}
+                      className="text-[#D2B87C]"
+                      aria-hidden="true"
+                    />
+                    Official policy documents
+                  </span>
+
+                  <span className="flex items-center gap-2">
+                    <ShieldCheck
+                      size={16}
+                      className="text-[#D2B87C]"
+                      aria-hidden="true"
+                    />
+                    Institutional guidelines
+                  </span>
+                </div>
+              </div>
+
+              {/* Hero Statement */}
+              <div className="relative max-w-[300px] border-l border-[#D2B87C]/60 py-2 pl-6 lg:mb-3">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
+                  Institutional Framework
+                </p>
+
+                <p className="mt-5 font-display text-3xl font-normal leading-[1.2] text-white sm:text-[34px]">
+                  Guided by
+                  <span className="block italic text-[#D2B87C]">
+                    principles.
+                  </span>
+                  Governed by
+                  <span className="block italic text-[#D2B87C]">
+                    policies.
+                  </span>
+                </p>
+
+                <p className="mt-5 text-sm leading-7 text-white/50 hyphens-auto">
+                  Documented guidelines supporting institutional
+                  responsibilities and practices.
+                </p>
+              </div>
             </div>
           </div>
 
@@ -126,7 +175,7 @@ export default function PolicyPage() {
 
         {/* Introduction */}
         <section className="bg-[#FAF7F2]">
-          <div className="mx-auto grid max-w-[1280px] gap-10 px-6 py-14 sm:px-8 sm:py-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-12 lg:py-20">
+          <div className="mx-auto grid max-w-[1280px] gap-10 px-6 py-14 sm:px-8 sm:py-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20 lg:px-12 lg:py-20">
             <div>
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-[#8F7746]" />
@@ -141,6 +190,13 @@ export default function PolicyPage() {
                   Shared responsibility.
                 </span>
               </h2>
+
+              <div className="mt-8 flex items-center gap-4">
+                <span className="h-px w-12 bg-[#D2B87C]" />
+                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
+                  Nehru College of Engineering and Research Centre
+                </span>
+              </div>
             </div>
 
             <div className="space-y-5 text-base leading-8 text-[#5F5A55]">
@@ -154,8 +210,8 @@ export default function PolicyPage() {
 
               <p>
                 This page brings together the currently listed policy
-                documents for convenient access. The collection includes the
-                Human Resources Policy and amendments to the Research
+                documents for convenient access. The collection includes
+                the Human Resources Policy and amendments to the Research
                 Promotion Policy.
               </p>
 
@@ -172,58 +228,66 @@ export default function PolicyPage() {
         {/* Policy Principles */}
         <section className="border-y border-[#E0D9CF] bg-white">
           <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
-            <div className="max-w-3xl">
-              <div className="flex items-center gap-3">
-                <span className="h-px w-8 bg-[#8F7746]" />
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
-                  Guiding Principles
+            <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+              <div className="max-w-3xl">
+                <div className="flex items-center gap-3">
+                  <span className="h-px w-8 bg-[#8F7746]" />
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
+                    Guiding Principles
+                  </p>
+                </div>
+
+                <h2 className="mt-5 font-display text-3xl font-semibold tracking-tight text-[#20235A] sm:text-4xl">
+                  The role of institutional policies
+                </h2>
+
+                <p className="mt-5 max-w-2xl text-base leading-8 text-[#6A645D]">
+                  Accessible policy documents help stakeholders refer to
+                  institutional guidelines and understand the documented
+                  frameworks relevant to college operations and research.
                 </p>
               </div>
 
-              <h2 className="mt-5 font-display text-3xl font-semibold tracking-tight text-[#20235A] sm:text-4xl">
-                The role of institutional policies
-              </h2>
-
-              <p className="mt-5 max-w-2xl text-base leading-8 text-[#6A645D]">
-                Accessible policy documents help stakeholders refer to
-                institutional guidelines and understand the documented
-                frameworks relevant to college operations and research.
+              <p className="hidden text-xs font-semibold uppercase tracking-[0.2em] text-[#A39A8D] lg:block">
+                Our Framework / 01—03
               </p>
             </div>
 
-            <div className="mt-10 grid grid-cols-1 gap-0 border-y border-[#D8D1C7] md:grid-cols-3">
+            <div className="mt-12 grid grid-cols-1 border-y border-[#D8D1C7] md:grid-cols-3">
               {policyPrinciples.map((principle, index) => {
                 const Icon = principle.icon;
 
                 return (
                   <article
                     key={principle.number}
-                    className={`group px-6 py-8 transition-colors duration-300 hover:bg-[#FAF7F2] sm:px-8 sm:py-9 ${
-                      index !== 0
+                    className={`group relative px-6 py-8 transition-colors duration-300 hover:bg-[#FAF7F2] sm:px-8 sm:py-10 ${index !== 0
                         ? "border-t border-[#D8D1C7] md:border-l md:border-t-0"
                         : ""
-                    }`}
+                      }`}
                   >
                     <div className="flex items-center justify-between">
-                      <span className="font-display text-3xl text-[#D2B87C]">
+                      <span className="font-display text-4xl font-normal text-[#D2B87C]">
                         {principle.number}
                       </span>
 
-                      <Icon
-                        size={23}
-                        strokeWidth={1.5}
-                        className="text-[#8F7746] transition-transform duration-300 group-hover:translate-x-1"
-                        aria-hidden="true"
-                      />
+                      <div className="flex h-11 w-11 items-center justify-center border border-[#E0D9CF] text-[#8F7746] transition-all duration-300 group-hover:border-[#20235A] group-hover:bg-[#20235A] group-hover:text-[#D2B87C]">
+                        <Icon
+                          size={21}
+                          strokeWidth={1.5}
+                          aria-hidden="true"
+                        />
+                      </div>
                     </div>
 
-                    <h3 className="mt-7 font-display text-xl font-semibold text-[#20235A]">
+                    <h3 className="mt-8 font-display text-xl font-semibold text-[#20235A]">
                       {principle.title}
                     </h3>
 
                     <p className="mt-4 text-sm leading-7 text-[#6A645D]">
                       {principle.description}
                     </p>
+
+                    <div className="mt-7 h-px w-10 bg-[#D2B87C] transition-all duration-300 group-hover:w-16" />
                   </article>
                 );
               })}
@@ -234,7 +298,8 @@ export default function PolicyPage() {
         {/* Policy Documents */}
         <section id="policy-documents" className="bg-[#FAF7F2]">
           <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
-            <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
+            <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+              {/* Document Library Introduction */}
               <div>
                 <div className="flex items-center gap-3">
                   <span className="h-px w-8 bg-[#8F7746]" />
@@ -249,112 +314,129 @@ export default function PolicyPage() {
                     documents.
                   </span>
                 </h2>
+
                 <p className="mt-5 max-w-md text-base leading-8 text-[#6A645D]">
                   Select a document to open the published PDF in a new tab.
-                  You can review the contents and use your browser&apos;s PDF
-                  viewer to download or print a copy.
+                  You can review the contents and use your browser&apos;s
+                  PDF viewer to download or print a copy.
                 </p>
-                <div className="mt-8 flex items-start gap-3 border-l-2 border-[#D2B87C] bg-white px-5 py-4">
+
+                <div className="mt-8 flex items-start gap-3 border-l-2 border-[#D2B87C] bg-white px-5 py-5">
                   <FileCheck2
                     size={20}
                     className="mt-0.5 shrink-0 text-[#8F7746]"
                     aria-hidden="true"
                   />
+
                   <p className="text-sm leading-6 text-[#6A645D]">
-                    Please refer to the original PDF for the complete policy
-                    wording, applicable provisions, and any amendments.
+                    Please refer to the original PDF for the complete
+                    policy wording, applicable provisions, and any
+                    amendments.
+                  </p>
+                </div>
+
+                <div className="mt-8 flex items-center gap-4 border-t border-[#D8D1C7] pt-6">
+                  <span className="font-display text-5xl text-[#20235A]">
+                    {String(policyDocs.length).padStart(2, "0")}
+                  </span>
+
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
+                      Available Resources
+                    </p>
+                    <p className="mt-1 text-sm text-[#77716A]">
+                      Published policy documents
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Documents */}
+              <div>
+                <div className="mb-5 flex items-center justify-between border-b border-[#D8D1C7] pb-4">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
+                    Published Documents
+                  </p>
+
+                  <span className="text-xs text-[#A39A8D]">
+                    PDF / Document Access
+                  </span>
+                </div>
+
+                <div className="space-y-4">
+                  {policyDocs.map((doc, index) => (
+                    <a
+                      key={doc.href}
+                      href={doc.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open ${doc.label} PDF in a new tab`}
+                      className="group relative block overflow-hidden border border-[#D8D1C7] bg-white transition-all duration-300 hover:border-[#8F7746] hover:shadow-[0_12px_35px_rgba(32,35,90,0.06)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8F7746] focus-visible:ring-offset-2"
+                    >
+                      <div className="absolute inset-y-0 left-0 w-1 bg-[#D2B87C] transition-all duration-300 group-hover:w-1.5" />
+
+                      <div className="flex flex-col gap-5 p-5 pl-6 sm:flex-row sm:items-center sm:justify-between sm:p-7 sm:pl-8">
+                        <div className="flex min-w-0 items-start gap-4">
+                          <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#E0D9CF] bg-[#FAF7F2] text-[#20235A] transition-colors duration-300 group-hover:border-[#D2B87C] group-hover:bg-[#F2EFE8]">
+                            <FileText
+                              size={22}
+                              strokeWidth={1.6}
+                              aria-hidden="true"
+                            />
+                          </div>
+
+                          <div className="min-w-0">
+                            <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
+                              {doc.reference}
+                            </p>
+
+                            <h3 className="mt-2 font-display text-lg font-semibold leading-6 text-[#20235A] transition-colors duration-300 group-hover:text-[#8F7746] sm:text-xl">
+                              {doc.label}
+                            </h3>
+
+                            <p className="mt-2 max-w-lg text-sm leading-6 text-[#77716A]">
+                              {doc.description}
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="flex shrink-0 items-center justify-between gap-4 border-t border-[#E0D9CF] pt-4 sm:flex-col sm:items-end sm:justify-center sm:border-0 sm:pt-0">
+                          <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#20235A]">
+                            View PDF
+                          </span>
+
+                          <span className="flex h-10 w-10 items-center justify-center border border-[#D8D1C7] text-[#20235A] transition-all duration-300 group-hover:border-[#20235A] group-hover:bg-[#20235A] group-hover:text-white">
+                            <ArrowDownToLine
+                              size={18}
+                              strokeWidth={1.7}
+                              aria-hidden="true"
+                            />
+                          </span>
+                        </div>
+                      </div>
+                    </a>
+                  ))}
+                </div>
+
+                <div className="mt-5 flex items-start gap-3">
+                  <ShieldCheck
+                    size={16}
+                    className="mt-0.5 shrink-0 text-[#8F7746]"
+                    aria-hidden="true"
+                  />
+                  <p className="text-xs leading-6 text-[#77716A]">
+                    PDF documents open in a separate browser tab.
+                    Availability depends on the files published on this
+                    website.
                   </p>
                 </div>
               </div>
-              <div className="space-y-4">
-                {policyDocs.map((doc) => (
-                  <a
-                    key={doc.href}
-                    href={doc.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Open ${doc.label} PDF in a new tab`}
-                    className="group block border border-[#D8D1C7] bg-white transition-colors duration-300 hover:border-[#8F7746] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8F7746] focus-visible:ring-offset-2"
-                  >
-                    <div className="flex flex-col gap-5 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
-                      <div className="flex min-w-0 items-start gap-4">
-                        <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#E0D9CF] bg-[#FAF7F2] text-[#20235A] transition-colors duration-300 group-hover:border-[#D2B87C] group-hover:bg-[#F2EFE8]">
-                          <FileText
-                            size={22}
-                            strokeWidth={1.6}
-                            aria-hidden="true"
-                          />
-                        </div>
-
-                        <div className="min-w-0">
-                          <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
-                            {doc.reference}
-                          </p>
-
-                          <h3 className="mt-1.5 text-base font-semibold leading-6 text-[#20235A] transition-colors duration-300 group-hover:text-[#8F7746] sm:text-lg">
-                            {doc.label}
-                          </h3>
-
-                          <p className="mt-2 max-w-lg text-sm leading-6 text-[#77716A]">
-                            {doc.description}
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="flex shrink-0 items-center justify-between gap-3 border-t border-[#E0D9CF] pt-4 text-sm font-semibold text-[#20235A] sm:justify-end sm:border-0 sm:pt-0">
-                        <span>View PDF</span>
-
-                        <span className="flex h-10 w-10 items-center justify-center border border-[#D8D1C7] transition-all duration-300 group-hover:border-[#20235A] group-hover:bg-[#20235A] group-hover:text-white">
-                          <ArrowDownToLine
-                            size={18}
-                            strokeWidth={1.7}
-                            aria-hidden="true"
-                          />
-                        </span>
-                      </div>
-                    </div>
-                  </a>
-                ))}
-
-                <p className="pt-2 text-xs leading-6 text-[#77716A]">
-                  PDF documents open in a separate browser tab. Availability
-                  depends on the files published on this website.
-                </p>
-              </div>
             </div>
           </div>
         </section>
 
-        {/* Closing Section */}
-        <section className="bg-[#20235A]">
-          <div className="mx-auto flex max-w-[1280px] flex-col gap-7 px-6 py-12 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-12 lg:py-14">
-            <div className="max-w-2xl">
-              <div className="flex items-center gap-3">
-                <span className="h-px w-8 bg-[#D2B87C]" />
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                  Further Information
-                </p>
-              </div>
-
-              <h2 className="mt-4 font-display text-2xl font-semibold text-white sm:text-3xl">
-                Explore institutional disclosures
-              </h2>
-
-              <p className="mt-3 text-sm leading-7 text-white/65 sm:text-base">
-                Visit the approvals and disclosures section to access other
-                published institutional documents.
-              </p>
-            </div>
-
-            <Link
-              href="/about/disclosure/approvals"
-              className="inline-flex min-h-12 shrink-0 items-center justify-center gap-3 border border-[#D2B87C]/60 px-6 py-3 text-sm font-semibold text-[#D2B87C] transition-colors duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2 focus-visible:ring-offset-[#20235A]"
-            >
-              View Approvals & Disclosures
-              <ArrowRight size={17} aria-hidden="true" />
-            </Link>
-          </div>
-        </section>
+       
+      
       </main>
 
       <FooterSection />

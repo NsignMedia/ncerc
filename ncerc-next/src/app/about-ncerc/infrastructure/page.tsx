@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useMemo, useState, type ReactNode } from "react";
@@ -27,12 +28,13 @@ import {
   Wrench,
   X,
   ZoomIn,
+  FileImage,
   type LucideIcon,
 } from "lucide-react";
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
-import NCERC from "@/../public/images/aboutus/infra/nehru-full.png";
+import NCERC from "@/../public/images/aboutus/infra/nehru-full.webp";
 
 const INFRA_BASE = "/images/aboutus/infra";
 
@@ -44,7 +46,6 @@ type Building = {
   icon: LucideIcon;
   name: string;
   description: string;
-  /** Folder name of a matching photo gallery inside INFRA_BASE */
   gallery?: string;
 };
 
@@ -151,7 +152,14 @@ const bhaskaraGallery = [
   "304i.jpg", "305i.jpg", "307i.jpg", "308i.jpg", "311i.jpg", "312i.png",
 ];
 
-const kapilaGallery = ["LH1i.jpg", "LH2i.jpg", "LH4i.jpg", "LH5i.jpg", "SH1i.jpg", "SH2I.jpg"];
+const kapilaGallery = [
+  "LH1i.jpg",
+  "LH2i.jpg",
+  "LH4i.jpg",
+  "LH5i.jpg",
+  "SH1i.jpg",
+  "SH2I.jpg",
+];
 
 const timeTableGallery = ["time-table-ODD.PNG", "time-table-EVEN.PNG"];
 
@@ -164,12 +172,43 @@ type GalleryTab = {
 };
 
 const galleryTabs: GalleryTab[] = [
-  { id: "academic", title: "Academic Facilities", folder: "Academic-facilities", images: academicFacilities },
-  { id: "supporting", title: "Supporting Facilities", folder: "Supporting-Facilities", images: supportingFacilities },
-  { id: "aryabhatta", title: "Aryabhatta", folder: "Aryabhatta", images: aryabhattaGallery },
-  { id: "bhaskara", title: "Bhaskara", folder: "Bhaskara", images: bhaskaraGallery },
-  { id: "kapila", title: "Kapila", folder: "Kapila", images: kapilaGallery },
-  { id: "timetable", title: "Time Table", folder: "Time-Table", images: timeTableGallery, portrait: true },
+  {
+    id: "academic",
+    title: "Academic Facilities",
+    folder: "Academic-facilities",
+    images: academicFacilities,
+  },
+  {
+    id: "supporting",
+    title: "Supporting Facilities",
+    folder: "Supporting-Facilities",
+    images: supportingFacilities,
+  },
+  {
+    id: "aryabhatta",
+    title: "Aryabhatta",
+    folder: "Aryabhatta",
+    images: aryabhattaGallery,
+  },
+  {
+    id: "bhaskara",
+    title: "Bhaskara",
+    folder: "Bhaskara",
+    images: bhaskaraGallery,
+  },
+  {
+    id: "kapila",
+    title: "Kapila",
+    folder: "Kapila",
+    images: kapilaGallery,
+  },
+  {
+    id: "timetable",
+    title: "Time Table",
+    folder: "Time-Table",
+    images: timeTableGallery,
+    portrait: true,
+  },
 ];
 
 const galleryByFolder: Record<string, string[]> = {
@@ -225,7 +264,10 @@ const campusTags = [
 
 const GALLERY_PREVIEW_COUNT = 8;
 
-type PhotoItem = { src: string; alt: string };
+type PhotoItem = {
+  src: string;
+  alt: string;
+};
 
 function toPhotos(folder: string, images: string[], title: string): PhotoItem[] {
   return images.map((file, index) => ({
@@ -235,7 +277,7 @@ function toPhotos(folder: string, images: string[], title: string): PhotoItem[] 
 }
 
 /* ============================================================
-   SMALL PIECES
+   REUSABLE DESIGN ELEMENTS
 ============================================================ */
 
 function Eyebrow({
@@ -247,12 +289,14 @@ function Eyebrow({
 }) {
   return (
     <div className="mb-5 flex items-center gap-3">
-      <span className={`h-px w-9 ${light ? "bg-[#D2B87C]" : "bg-[#8F7746]"}`} />
+      <span
+        className={`h-px w-9 ${light ? "bg-[#D2B87C]" : "bg-[#8F7746]"
+          }`}
+      />
 
       <p
-        className={`text-[10px] font-semibold uppercase tracking-[0.25em] sm:text-xs ${
-          light ? "text-[#D2B87C]" : "text-[#8F7746]"
-        }`}
+        className={`text-[10px] font-semibold uppercase tracking-[0.25em] sm:text-xs ${light ? "text-[#D2B87C]" : "text-[#8F7746]"
+          }`}
       >
         {children}
       </p>
@@ -281,10 +325,10 @@ export default function InfrastructurePage() {
     () =>
       building.gallery
         ? toPhotos(
-            building.gallery,
-            galleryByFolder[building.gallery] ?? [],
-            building.name,
-          )
+          building.gallery,
+          galleryByFolder[building.gallery] ?? [],
+          building.name,
+        )
         : [],
     [building],
   );
@@ -320,7 +364,6 @@ export default function InfrastructurePage() {
 
   const isLightboxOpen = lightbox !== null;
 
-  // Keyboard navigation + scroll lock while the lightbox is open
   useEffect(() => {
     if (!isLightboxOpen) return;
 
@@ -330,16 +373,20 @@ export default function InfrastructurePage() {
       } else if (event.key === "ArrowRight") {
         setLightbox((prev) =>
           prev
-            ? { ...prev, index: (prev.index + 1) % prev.images.length }
+            ? {
+              ...prev,
+              index: (prev.index + 1) % prev.images.length,
+            }
             : prev,
         );
       } else if (event.key === "ArrowLeft") {
         setLightbox((prev) =>
           prev
             ? {
-                ...prev,
-                index: (prev.index - 1 + prev.images.length) % prev.images.length,
-              }
+              ...prev,
+              index:
+                (prev.index - 1 + prev.images.length) % prev.images.length,
+            }
             : prev,
         );
       }
@@ -365,36 +412,88 @@ export default function InfrastructurePage() {
         {/* ======================================================
             HERO
         ====================================================== */}
-        <section className="relative isolate overflow-hidden bg-[#20235A] py-16 sm:py-20 lg:py-24">
-          <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/95 to-[#15183f]/90" />
+        <section className="relative isolate overflow-hidden bg-[#20235A]">
+          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-          {/* Decorative circles */}
-          <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border border-[#D2B87C]/15" />
-          <div className="pointer-events-none absolute -right-8 -top-8 h-56 w-56 rounded-full border border-[#D2B87C]/20" />
-          <div className="pointer-events-none absolute bottom-[-180px] left-[-140px] h-[400px] w-[400px] rounded-full border border-white/5" />
+          <div className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15 sm:h-96 sm:w-96" />
+          <div className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/15 sm:h-64 sm:w-64" />
+          <div className="pointer-events-none absolute -bottom-36 left-[28%] h-72 w-72 rounded-full border border-white/5 sm:h-96 sm:w-96" />
 
-          <div className="relative mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
-            <div className="flex items-center gap-3">
-              <span className="h-px w-10 bg-[#D2B87C]" />
-              <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#D2B87C] sm:text-sm">
-                About NCERC
-              </p>
+          <div
+            className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-25 lg:block"
+            style={{
+              backgroundImage:
+                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+              backgroundSize: "14px 14px",
+            }}
+          />
+
+          <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+            <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+              <div className="max-w-3xl">
+                <div className="flex items-center gap-3">
+                  <span className="h-px w-10 bg-[#D2B87C]" />
+                  <p className="text-xs font-semibold uppercase text-left tracking-[0.24em] text-[#D2B87C] sm:text-sm">
+                    About NCERC / Campus Facilities
+                  </p>
+                </div>
+
+                <h1 className="mt-6 font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]">
+                  Campus
+                  <span className="block text-[#D2B87C]">
+                    Infrastructure.
+                  </span>
+                </h1>
+
+                <div className="mt-7 h-px w-20 bg-[#D2B87C]" />
+
+                <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg hyphens-auto">
+                  Discover an eco-friendly campus designed to support
+                  academic excellence, research, student life, and
+                  holistic development through thoughtfully developed
+                  infrastructure and facilities.
+                </p>
+
+                <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-white/65">
+                  <span className="flex items-center gap-2">
+                    <Building2 size={16} className="text-[#D2B87C]" />
+                    Academic infrastructure
+                  </span>
+
+                  <span className="flex items-center gap-2">
+                    <Leaf size={16} className="text-[#D2B87C]" />
+                    Green campus environment
+                  </span>
+                </div>
+              </div>
+
+              <div className="relative max-w-[290px] border-l border-[#D2B87C]/60 py-2 pl-6 lg:mb-3">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
+                  The NCERC Campus
+                </p>
+
+                <p className="mt-5 font-display text-3xl font-normal leading-[1.2] text-white sm:text-[34px]">
+                  Spaces that
+                  <span className="block italic text-[#D2B87C]">
+                    inspire.
+                  </span>
+                  Facilities that
+                  <span className="block italic text-[#D2B87C]">
+                    empower.
+                  </span>
+                </p>
+
+                <p className="mt-5 text-sm leading-7 text-white/50">
+                  An integrated environment for learning, discovery,
+                  collaboration, and growth.
+                </p>
+              </div>
             </div>
 
-            <h1 className="mt-4 font-serif text-3xl font-normal leading-tight tracking-[-0.025em] text-white sm:text-4xl lg:text-5xl">
-              Campus{" "}
-              <span className="italic text-[#D2B87C]">Infrastructure</span>
-            </h1>
-
-            <p className="mt-5 max-w-2xl text-sm leading-7 text-white/70 sm:text-base sm:leading-8">
-              An eco-friendly, green and serene campus with academic blocks,
-              hostels, a digital library, sports and fitness facilities.
-            </p>
-
-            <div className="mt-8 flex flex-wrap gap-4">
+            <div className="mt-10 flex w-full flex-wrap gap-3">
               <a
                 href="#buildings"
-                className="group inline-flex min-h-12 items-center gap-3 bg-[#D2B87C] px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#20235A] transition-colors duration-300 hover:bg-white"
+                className="group inline-flex min-h-12 w-full items-center justify-center gap-3 bg-[#D2B87C] px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#20235A] transition-colors duration-300 hover:bg-white sm:w-auto"
               >
                 Explore Campus
                 <ArrowRight
@@ -405,9 +504,10 @@ export default function InfrastructurePage() {
 
               <a
                 href="#gallery"
-                className="inline-flex min-h-12 items-center gap-3 border border-white/25 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:border-[#D2B87C] hover:text-[#D2B87C]"
+                className="inline-flex min-h-12 w-full items-center justify-center gap-3 border border-white/25 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:border-[#D2B87C] hover:text-[#D2B87C] sm:w-auto"
               >
-                Photo Gallery
+                <Images size={15} />
+                View Gallery
               </a>
             </div>
           </div>
@@ -416,31 +516,34 @@ export default function InfrastructurePage() {
         </section>
 
         {/* ======================================================
-            CAMPUS STATS
+            CAMPUS STATISTICS
         ====================================================== */}
         <section className="border-b border-[#20235A]/10 bg-white">
-          <div className="mx-auto grid max-w-7xl grid-cols-2 px-6 sm:px-8 lg:grid-cols-4 lg:px-12">
+          <div className="mx-auto grid max-w-[1280px] grid-cols-2 px-6 sm:px-8 lg:grid-cols-4 lg:px-12">
             {campusStats.map(({ value, label, icon: Icon }, index) => (
               <div
                 key={label}
-                className={`flex items-center gap-4 py-6 sm:py-7 ${
-                  index % 2 === 0
-                    ? "border-r border-[#20235A]/10 pr-4"
-                    : "pl-4 sm:pl-6"
-                } ${index < 2 ? "border-b border-[#20235A]/10 lg:border-b-0" : ""} ${
-                  index === 1 ? "lg:border-r lg:border-[#20235A]/10 lg:pr-6" : ""
-                } ${index === 2 ? "lg:pl-6" : ""}`}
+                className={`flex items-center gap-3 py-6 sm:gap-4 sm:py-7 ${index % 2 === 0
+                    ? "border-r border-[#20235A]/10 pr-3 sm:pr-5"
+                    : "pl-3 sm:pl-6"
+                  } ${index < 2
+                    ? "border-b border-[#20235A]/10 lg:border-b-0"
+                    : ""
+                  } ${index === 1
+                    ? "lg:border-r lg:border-[#20235A]/10 lg:pr-6"
+                    : ""
+                  } ${index === 2 ? "lg:pl-6" : ""}`}
               >
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#F2EFE8] text-[#8F7746]">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#F2EFE8] text-[#8F7746] sm:h-12 sm:w-12">
                   <Icon size={21} strokeWidth={1.5} />
                 </div>
 
-                <div>
-                  <p className="font-serif text-2xl leading-none text-[#20235A]">
+                <div className="min-w-0">
+                  <p className="font-display text-2xl leading-none text-[#20235A] sm:text-3xl">
                     {value}
                   </p>
 
-                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#1E1917]/50">
+                  <p className="mt-2 text-[9px] font-semibold uppercase tracking-[0.13em] text-[#6A645D] sm:text-[10px] sm:tracking-[0.18em]">
                     {label}
                   </p>
                 </div>
@@ -452,8 +555,8 @@ export default function InfrastructurePage() {
         {/* ======================================================
             CAMPUS OVERVIEW
         ====================================================== */}
-        <section className="bg-[#FAF7F2] px-6 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
-          <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
+        <section className="bg-[#FAF7F2]">
+          <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-center gap-12 px-6 py-14 sm:px-8 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20 lg:px-12 lg:py-20">
             <div className="relative">
               <div className="absolute -bottom-4 -left-4 right-4 top-4 border border-[#D2B87C]/70 sm:-bottom-5 sm:-left-5 sm:right-5 sm:top-5" />
 
@@ -472,34 +575,41 @@ export default function InfrastructurePage() {
                   </p>
                 </div>
               </div>
+
+              <div className="absolute -right-2 -top-3 flex h-14 w-14 items-center justify-center border border-[#D2B87C] bg-[#FAF7F2] text-[#8F7746] sm:-right-4 sm:-top-4 sm:h-16 sm:w-16">
+                <Landmark size={25} strokeWidth={1.3} />
+              </div>
             </div>
 
             <div>
               <Eyebrow>Campus Overview</Eyebrow>
 
-              <h2 className="font-serif text-4xl font-normal leading-[1.12] tracking-[-0.025em] text-[#20235A] sm:text-5xl">
+              <h2 className="font-display text-3xl font-semibold leading-tight tracking-tight text-[#20235A] sm:text-4xl">
                 A campus built
-                <br />
-                <span className="italic">for learning.</span>
+                <span className="block italic font-normal text-[#8F7746]">
+                  for learning.
+                </span>
               </h2>
 
-              <p className="mt-6 text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base">
+              <div className="mt-6 h-px w-14 bg-[#D2B87C]" />
+
+              <p className="mt-6 text-justify text-[15px] leading-[1.95] text-[#6A645D] sm:text-base sm:leading-8">
                 NCERC is located in an eco friendly, green and serene
-                environment with excellent infrastructure, well equipped labs,
-                a computer library, a well stacked modern digital library, 64
-                Mbps Wi-Fi, advanced sports, games and fitness facilities, a
-                health club, gym, volleyball, football and basketball courts,
-                separate hostels for girls and boys, a canteen, and more than
-                40 buses for commuting students from Thrissur, Palakkad and
-                Malappuram Districts. There is also an ATM facility, and
-                active NSS and NCC units.
+                environment with excellent infrastructure, well equipped
+                labs, a computer library, a well stacked modern digital
+                library, 64 Mbps Wi-Fi, advanced sports, games and fitness
+                facilities, a health club, gym, volleyball, football and
+                basketball courts, separate hostels for girls and boys, a
+                canteen, and more than 40 buses for commuting students from
+                Thrissur, Palakkad and Malappuram Districts. There is also
+                an ATM facility, and active NSS and NCC units.
               </p>
 
               <div className="mt-7 flex flex-wrap gap-2">
                 {campusTags.map((tag) => (
                   <span
                     key={tag}
-                    className="border border-[#20235A]/15 bg-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#20235A]"
+                    className="border border-[#20235A]/10 bg-white px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-[#20235A]"
                   >
                     {tag}
                   </span>
@@ -510,33 +620,35 @@ export default function InfrastructurePage() {
         </section>
 
         {/* ======================================================
-            BUILDINGS & FACILITIES (interactive explorer)
+            BUILDINGS AND FACILITIES
         ====================================================== */}
         <section
           id="buildings"
-          className="scroll-mt-24 bg-[#F2EFE8] px-6 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24"
+          className="scroll-mt-24 border-y border-[#E0D9CF] bg-white"
         >
-          <div className="mx-auto max-w-7xl">
-            <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+            <div className="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <Eyebrow>Our Campus</Eyebrow>
+                <Eyebrow>Explore Our Campus</Eyebrow>
 
-                <h2 className="font-serif text-4xl font-normal leading-[1.12] tracking-[-0.025em] text-[#20235A] sm:text-5xl">
-                  Buildings &amp;
-                  <br />
-                  <span className="italic">facilities.</span>
+                <h2 className="font-display text-3xl font-semibold leading-tight tracking-tight text-[#20235A] sm:text-4xl">
+                  Buildings &amp; Facilities
+                  <span className="block italic font-normal text-[#8F7746]">
+                    Designed for every dimension of campus life.
+                  </span>
                 </h2>
               </div>
 
-              <p className="max-w-sm text-sm leading-7 text-[#1E1917]/60">
-                Select a building or facility to read about it and see its
-                photos.
+              <p className="max-w-sm text-sm leading-7 text-[#6A645D]">
+                Explore the academic blocks, learning spaces, residential
+                facilities, and essential services available across the
+                NCERC campus.
               </p>
             </div>
 
-            <div className="grid gap-6 lg:grid-cols-[340px_1fr] lg:gap-8">
-              {/* Selector */}
-              <div className="-mx-6 flex gap-2 overflow-x-auto px-6 pb-2 sm:-mx-8 sm:px-8 lg:mx-0 lg:max-h-[640px] lg:flex-col lg:gap-1.5 lg:overflow-y-auto lg:overflow-x-hidden lg:px-0 lg:pb-0 lg:pr-1">
+            <div className="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:gap-8">
+              {/* Building Selector */}
+              <div className="-mx-6 flex gap-2 overflow-x-auto px-6 pb-3 sm:-mx-8 sm:px-8 lg:mx-0 lg:max-h-[660px] lg:flex-col lg:gap-1.5 lg:overflow-y-auto lg:overflow-x-hidden lg:px-0 lg:pb-0 lg:pr-2">
                 {buildings.map((item, index) => {
                   const Icon = item.icon;
                   const isActive = index === activeBuilding;
@@ -547,34 +659,30 @@ export default function InfrastructurePage() {
                       type="button"
                       onClick={() => setActiveBuilding(index)}
                       aria-pressed={isActive}
-                      className={`group flex shrink-0 items-center gap-3 border px-4 py-3 text-left transition-all duration-300 lg:w-full ${
-                        isActive
+                      className={`group flex shrink-0 items-center gap-3 border px-4 py-3 text-left transition-all duration-300 lg:w-full ${isActive
                           ? "border-[#20235A] bg-[#20235A]"
-                          : "border-[#20235A]/10 bg-white hover:border-[#D2B87C]"
-                      }`}
+                          : "border-[#E0D9CF] bg-[#FAF7F2] hover:border-[#8F7746] hover:bg-white"
+                        }`}
                     >
                       <span
-                        className={`flex h-9 w-9 shrink-0 items-center justify-center transition-colors ${
-                          isActive
+                        className={`flex h-9 w-9 shrink-0 items-center justify-center transition-colors ${isActive
                             ? "bg-white/10 text-[#D2B87C]"
-                            : "bg-[#F2EFE8] text-[#8F7746]"
-                        }`}
+                            : "bg-white text-[#8F7746]"
+                          }`}
                       >
                         <Icon size={18} strokeWidth={1.6} />
                       </span>
 
                       <span
-                        className={`max-w-[200px] text-sm leading-snug lg:max-w-none lg:flex-1 ${
-                          isActive ? "text-white" : "text-[#20235A]"
-                        }`}
+                        className={`max-w-[200px] text-sm leading-snug lg:max-w-none lg:flex-1 ${isActive ? "text-white" : "text-[#20235A]"
+                          }`}
                       >
                         {item.name}
                       </span>
 
                       <span
-                        className={`hidden font-serif text-xs lg:block ${
-                          isActive ? "text-[#D2B87C]" : "text-[#8F7746]"
-                        }`}
+                        className={`hidden font-display text-xs lg:block ${isActive ? "text-[#D2B87C]" : "text-[#8F7746]/70"
+                          }`}
                       >
                         {String(index + 1).padStart(2, "0")}
                       </span>
@@ -583,40 +691,40 @@ export default function InfrastructurePage() {
                 })}
               </div>
 
-              {/* Detail panel */}
-              <article className="flex flex-col border border-[#20235A]/10 bg-white lg:sticky lg:top-24 lg:self-start">
-                <div className="relative overflow-hidden bg-[#20235A] px-6 py-8 text-white sm:px-8 sm:py-10">
+              {/* Selected Building */}
+              <article className="flex min-w-0 flex-col border border-[#D8D1C7] bg-[#FAF7F2]">
+                <div className="relative overflow-hidden bg-[#20235A] px-6 py-8 text-white sm:px-8 sm:py-9">
                   <div className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full border border-[#D2B87C]/15" />
                   <div className="pointer-events-none absolute -right-4 -top-8 h-40 w-40 rounded-full border border-[#D2B87C]/20" />
 
                   <div className="relative flex items-start gap-5">
-                    <div className="flex h-16 w-16 shrink-0 items-center justify-center border border-[#D2B87C]/50 text-[#D2B87C]">
-                      <BuildingIcon size={30} strokeWidth={1.4} />
+                    <div className="flex h-14 w-14 shrink-0 items-center justify-center border border-[#D2B87C]/50 text-[#D2B87C] sm:h-16 sm:w-16">
+                      <BuildingIcon size={29} strokeWidth={1.4} />
                     </div>
 
                     <div className="min-w-0">
                       <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C]">
-                        {String(activeBuilding + 1).padStart(2, "0")} /{" "}
-                        {String(buildings.length).padStart(2, "0")}
+                        Campus Facility /{" "}
+                        {String(activeBuilding + 1).padStart(2, "0")}
                       </p>
 
-                      <h3 className="mt-2 font-serif text-2xl leading-tight sm:text-3xl">
+                      <h3 className="mt-2 font-display text-2xl font-semibold leading-tight sm:text-3xl">
                         {building.name}
                       </h3>
                     </div>
                   </div>
 
-                  <div className="absolute inset-x-0 bottom-0 h-0.5 bg-[#D2B87C]" />
+                  <div className="absolute inset-x-0 bottom-0 h-1 bg-[#D2B87C]" />
                 </div>
 
-                <div className="px-6 py-7 sm:px-8 sm:py-8">
-                  <p className="text-justify text-[15px] leading-[1.95] text-[#1E1917]/75 sm:text-base">
+                <div className="flex-1 px-6 py-7 sm:px-8 sm:py-8">
+                  <p className="text-justify text-[14px] leading-[1.95] text-[#6A645D] sm:text-[15px] sm:leading-8">
                     {building.description}
                   </p>
 
                   {buildingPhotos.length > 0 && (
                     <div className="mt-8">
-                      <div className="mb-3 flex items-center justify-between gap-3">
+                      <div className="mb-4 flex flex-wrap items-center justify-between gap-3 border-b border-[#D8D1C7] pb-3">
                         <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
                           Inside {building.name}
                         </p>
@@ -624,7 +732,7 @@ export default function InfrastructurePage() {
                         <button
                           type="button"
                           onClick={() => openLightbox(buildingPhotos, 0)}
-                          className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#20235A] transition-colors hover:text-[#8F7746]"
+                          className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#20235A] transition-colors hover:text-[#8F7746]"
                         >
                           View all {buildingPhotos.length}
                           <ArrowUpRight size={13} />
@@ -636,9 +744,11 @@ export default function InfrastructurePage() {
                           <button
                             key={photo.src}
                             type="button"
-                            onClick={() => openLightbox(buildingPhotos, index)}
+                            onClick={() =>
+                              openLightbox(buildingPhotos, index)
+                            }
                             aria-label={`View ${photo.alt}`}
-                            className="group relative aspect-[4/3] overflow-hidden bg-[#F2EFE8]"
+                            className="group relative aspect-[4/3] overflow-hidden bg-[#E8E2D8]"
                           >
                             <Image
                               src={photo.src}
@@ -656,16 +766,28 @@ export default function InfrastructurePage() {
                       </div>
                     </div>
                   )}
+
+                  {buildingPhotos.length === 0 && (
+                    <div className="mt-8 flex items-center gap-3 border-t border-[#D8D1C7] pt-5">
+                      <FileImage
+                        size={18}
+                        className="text-[#8F7746]"
+                      />
+                      <p className="text-xs leading-6 text-[#77716A]">
+                        Explore the campus gallery below for additional
+                        infrastructure photographs.
+                      </p>
+                    </div>
+                  )}
                 </div>
 
-                {/* Previous / Next */}
-                <div className="flex items-center justify-between border-t border-[#20235A]/10 bg-[#FAF7F2] px-4 py-3 sm:px-6">
+                <div className="flex items-center justify-between border-t border-[#D8D1C7] bg-white px-4 py-3 sm:px-6">
                   <button
                     type="button"
                     onClick={() =>
                       setActiveBuilding(
                         (activeBuilding - 1 + buildings.length) %
-                          buildings.length,
+                        buildings.length,
                       )
                     }
                     className="inline-flex items-center gap-2 px-2 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#20235A] transition-colors hover:text-[#8F7746]"
@@ -673,6 +795,11 @@ export default function InfrastructurePage() {
                     <ArrowLeft size={14} />
                     Previous
                   </button>
+
+                  <span className="text-[10px] font-semibold tracking-[0.16em] text-[#8F7746]">
+                    {String(activeBuilding + 1).padStart(2, "0")} /{" "}
+                    {String(buildings.length).padStart(2, "0")}
+                  </span>
 
                   <button
                     type="button"
@@ -691,28 +818,36 @@ export default function InfrastructurePage() {
         </section>
 
         {/* ======================================================
-            PHOTO GALLERY (tabbed)
+            CAMPUS PHOTO GALLERY
         ====================================================== */}
         <section
           id="gallery"
-          className="relative scroll-mt-24 overflow-hidden bg-[#20235A] px-6 py-16 text-white sm:px-8 sm:py-20 lg:px-12 lg:py-24"
+          className="relative isolate scroll-mt-24 overflow-hidden bg-[#20235A] text-white"
         >
           <div className="pointer-events-none absolute -right-32 -top-36 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/10" />
           <div className="pointer-events-none absolute bottom-[-180px] left-[-140px] h-[400px] w-[400px] rounded-full border border-white/5" />
 
-          <div className="relative mx-auto max-w-7xl">
-            <div className="mb-10">
-              <Eyebrow light>Gallery</Eyebrow>
+          <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+            <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+              <div>
+                <Eyebrow light>Campus Gallery</Eyebrow>
 
-              <h2 className="font-serif text-4xl font-normal leading-[1.12] tracking-[-0.025em] sm:text-5xl">
-                Infrastructure
-                <br />
-                <span className="italic text-[#D2B87C]">in pictures.</span>
-              </h2>
+                <h2 className="font-display text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl">
+                  Infrastructure
+                  <span className="block italic font-normal text-[#D2B87C]">
+                    in pictures.
+                  </span>
+                </h2>
+              </div>
+
+              <p className="max-w-sm text-sm leading-7 text-white/60">
+                Take a closer look at the campus, academic spaces, and
+                facilities through our photo collection.
+              </p>
             </div>
 
-            {/* Tabs */}
-            <div className="-mx-6 flex gap-2 overflow-x-auto px-6 pb-2 sm:-mx-8 sm:px-8 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">
+            {/* Gallery Tabs */}
+            <div className="-mx-6 mt-10 flex gap-2 overflow-x-auto px-6 pb-2 sm:-mx-8 sm:px-8 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">
               {galleryTabs.map((tab) => {
                 const isActive = tab.id === activeTabId;
 
@@ -722,18 +857,16 @@ export default function InfrastructurePage() {
                     type="button"
                     onClick={() => selectTab(tab.id)}
                     aria-pressed={isActive}
-                    className={`flex shrink-0 items-center gap-2 border px-4 py-2.5 text-[10px] font-semibold uppercase tracking-[0.16em] transition-colors duration-300 ${
-                      isActive
+                    className={`flex shrink-0 items-center gap-2 border px-4 py-3 text-[10px] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 ${isActive
                         ? "border-[#D2B87C] bg-[#D2B87C] text-[#20235A]"
                         : "border-white/20 text-white/80 hover:border-[#D2B87C] hover:text-[#D2B87C]"
-                    }`}
+                      }`}
                   >
                     {tab.title}
 
                     <span
-                      className={`font-serif text-xs normal-case tracking-normal ${
-                        isActive ? "text-[#20235A]/70" : "text-white/40"
-                      }`}
+                      className={`font-display text-xs normal-case tracking-normal ${isActive ? "text-[#20235A]/70" : "text-white/40"
+                        }`}
                     >
                       {tab.images.length}
                     </span>
@@ -742,13 +875,12 @@ export default function InfrastructurePage() {
               })}
             </div>
 
-            {/* Photos */}
+            {/* Gallery Images */}
             <div
-              className={`mt-8 grid gap-3 sm:gap-4 ${
-                activeTab.portrait
+              className={`mt-8 grid gap-3 sm:gap-4 ${activeTab.portrait
                   ? "grid-cols-1 sm:grid-cols-2 lg:max-w-4xl"
                   : "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4"
-              }`}
+                }`}
             >
               {visiblePhotos.map((photo, index) => (
                 <button
@@ -756,21 +888,21 @@ export default function InfrastructurePage() {
                   type="button"
                   onClick={() => openLightbox(tabPhotos, index)}
                   aria-label={`View ${photo.alt} full size`}
-                  className={`group relative overflow-hidden border border-white/10 bg-[#30336B] transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] ${
-                    activeTab.portrait ? "h-80 sm:h-[26rem]" : "aspect-[4/3]"
-                  }`}
+                  className={`group relative overflow-hidden border border-white/10 bg-[#30336B] transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] ${activeTab.portrait ? "h-80 sm:h-[26rem]" : "aspect-[4/3]"
+                    }`}
                 >
                   <Image
                     src={photo.src}
                     alt={photo.alt}
                     fill
                     sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                    className={`transition-transform duration-700 group-hover:scale-105 ${
-                      activeTab.portrait ? "object-contain p-2" : "object-cover"
-                    }`}
+                    className={`transition-transform duration-700 group-hover:scale-105 ${activeTab.portrait
+                        ? "object-contain p-2"
+                        : "object-cover"
+                      }`}
                   />
 
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#151638]/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#151638]/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
                   <div className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center bg-[#D2B87C] text-[#20235A] opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                     <ZoomIn size={16} />
@@ -780,11 +912,11 @@ export default function InfrastructurePage() {
             </div>
 
             {tabPhotos.length > GALLERY_PREVIEW_COUNT && (
-              <div className="mt-8 flex justify-center">
+              <div className="mt-9 flex justify-center">
                 <button
                   type="button"
                   onClick={() => setShowAllPhotos((value) => !value)}
-                  className="inline-flex min-h-12 items-center gap-3 border border-[#D2B87C]/60 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:bg-[#D2B87C] hover:text-[#20235A]"
+                  className="inline-flex min-h-12 items-center gap-3 border border-[#D2B87C]/60 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A]"
                 >
                   <Images size={16} />
                   {showAllPhotos
@@ -794,33 +926,39 @@ export default function InfrastructurePage() {
               </div>
             )}
           </div>
+
+          <div className="absolute inset-x-0 bottom-0 h-1 bg-[#D2B87C]" />
         </section>
 
         {/* ======================================================
-            E-JOURNALS & E-BOOKS (searchable)
+            E-JOURNALS AND E-BOOKS
         ====================================================== */}
-        <section className="bg-[#FAF7F2] px-6 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
-          <div className="mx-auto max-w-7xl">
-            <div className="mb-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <section className="bg-[#FAF7F2]">
+          <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+            <div className="mb-10 flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
               <div>
                 <Eyebrow>Library Resources</Eyebrow>
 
-                <h2 className="font-serif text-4xl font-normal leading-[1.12] tracking-[-0.025em] text-[#20235A] sm:text-5xl">
+                <h2 className="font-display text-3xl font-semibold leading-tight tracking-tight text-[#20235A] sm:text-4xl">
                   E-Journals
-                  <br />
-                  <span className="italic">&amp; E-Books.</span>
+                  <span className="block italic font-normal text-[#8F7746]">
+                    &amp; E-Books.
+                  </span>
                 </h2>
+
+                <p className="mt-5 max-w-xl text-sm leading-7 text-[#6A645D] sm:text-base">
+                  Explore a collection of digital libraries, open-access
+                  journals, research repositories, and online learning
+                  resources.
+                </p>
               </div>
 
               <div className="w-full lg:max-w-sm">
-                <label
-                  htmlFor="resource-search"
-                  className="sr-only"
-                >
+                <label htmlFor="resource-search" className="sr-only">
                   Search e-resources
                 </label>
 
-                <div className="flex items-center gap-3 border border-[#20235A]/15 bg-white px-4 transition-colors focus-within:border-[#D2B87C]">
+                <div className="flex items-center gap-3 border border-[#D8D1C7] bg-white px-4 transition-colors focus-within:border-[#8F7746]">
                   <Search size={18} className="shrink-0 text-[#8F7746]" />
 
                   <input
@@ -844,7 +982,7 @@ export default function InfrastructurePage() {
                   )}
                 </div>
 
-                <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#1E1917]/45">
+                <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
                   {filteredJournals.length} of {eJournals.length} resources
                 </p>
               </div>
@@ -852,17 +990,23 @@ export default function InfrastructurePage() {
 
             {filteredJournals.length > 0 ? (
               <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {filteredJournals.map(({ label, href }) => (
+                {filteredJournals.map(({ label, href }, index) => (
                   <li key={label}>
                     <a
                       href={href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group flex h-full items-start justify-between gap-4 border border-[#20235A]/10 bg-white p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#D2B87C]"
+                      className="group flex h-full items-start justify-between gap-4 border border-[#D8D1C7] bg-white p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#8F7746] hover:shadow-[0_10px_30px_rgba(32,35,90,0.05)]"
                     >
-                      <span className="text-sm leading-6 text-[#20235A]">
-                        {label}
-                      </span>
+                      <div className="flex min-w-0 items-start gap-3">
+                        <span className="mt-0.5 font-display text-xs text-[#B49A66]">
+                          {String(index + 1).padStart(2, "0")}
+                        </span>
+
+                        <span className="text-sm leading-6 text-[#20235A] transition-colors group-hover:text-[#8F7746]">
+                          {label}
+                        </span>
+                      </div>
 
                       <span className="flex h-8 w-8 shrink-0 items-center justify-center bg-[#F2EFE8] text-[#8F7746] transition-colors duration-300 group-hover:bg-[#20235A] group-hover:text-[#D2B87C]">
                         <ArrowUpRight size={15} />
@@ -873,25 +1017,33 @@ export default function InfrastructurePage() {
               </ul>
             ) : (
               <div className="border border-dashed border-[#20235A]/25 bg-white px-6 py-12 text-center">
-                <p className="font-serif text-xl text-[#20235A]">
+                <Search
+                  size={24}
+                  className="mx-auto text-[#8F7746]"
+                />
+
+                <p className="mt-4 font-display text-xl text-[#20235A]">
                   No resources found
                 </p>
 
-                <p className="mt-2 text-sm text-[#1E1917]/55">
+                <p className="mt-2 text-sm text-[#6A645D]">
                   Try a different search term.
                 </p>
               </div>
             )}
           </div>
         </section>
+
+
+
       </main>
 
       {/* ======================================================
-          LIGHTBOX
+          IMAGE LIGHTBOX
       ====================================================== */}
       {lightbox && currentImage && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#151638]/95 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-[#151638]/95 p-4 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
           aria-label="Photo viewer"
@@ -915,14 +1067,15 @@ export default function InfrastructurePage() {
               type="button"
               onClick={(event) => {
                 event.stopPropagation();
+
                 setLightbox((prev) =>
                   prev
                     ? {
-                        ...prev,
-                        index:
-                          (prev.index - 1 + prev.images.length) %
-                          prev.images.length,
-                      }
+                      ...prev,
+                      index:
+                        (prev.index - 1 + prev.images.length) %
+                        prev.images.length,
+                    }
                     : prev,
                 );
               }}
@@ -934,13 +1087,14 @@ export default function InfrastructurePage() {
           )}
 
           <div
-            className="relative h-[85vh] w-[85vw]"
+            className="relative h-[80vh] w-[85vw] sm:h-[85vh]"
             onClick={(event) => event.stopPropagation()}
           >
             <Image
               src={currentImage.src}
               alt={currentImage.alt}
               fill
+              sizes="85vw"
               className="object-contain"
               priority
             />
@@ -951,9 +1105,13 @@ export default function InfrastructurePage() {
               type="button"
               onClick={(event) => {
                 event.stopPropagation();
+
                 setLightbox((prev) =>
                   prev
-                    ? { ...prev, index: (prev.index + 1) % prev.images.length }
+                    ? {
+                      ...prev,
+                      index: (prev.index + 1) % prev.images.length,
+                    }
                     : prev,
                 );
               }}

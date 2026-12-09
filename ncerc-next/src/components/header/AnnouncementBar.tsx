@@ -11,8 +11,8 @@ type Announcement = {
 const announcements: Announcement[] = [
   {
     text: "Study in India",
-    href: "https://ncerc.ac.in/study-in-india.php",
-    external: true,
+    href: "/study-in-india",
+    external: false,
     label: "Important",
   },
   {

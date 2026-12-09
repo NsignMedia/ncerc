@@ -117,7 +117,7 @@ export default function AboutSection({
                     </div>
 
                     <Link
-                        href="/about"
+                        href="/about-ncerc"
                         className="mt-10 inline-flex items-center gap-2 border-b-2 border-gold-500 pb-1 text-sm font-semibold uppercase tracking-wide text-gold-500 transition hover:text-gold-400"
                     >
                         Discover NCERC

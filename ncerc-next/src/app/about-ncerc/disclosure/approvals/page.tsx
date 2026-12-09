@@ -1,6 +1,14 @@
+
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Download, FileText } from "lucide-react";
+import {
+  ArrowRight,
+  Download,
+  FileText,
+  ShieldCheck,
+  Award,
+  ExternalLink,
+} from "lucide-react";
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
@@ -12,6 +20,7 @@ type ApprovalDocument = {
   label: string;
   href: string;
   moreHref?: string;
+  category: string;
 };
 
 const approvalDocs: ApprovalDocument[] = [
@@ -20,440 +29,400 @@ const approvalDocs: ApprovalDocument[] = [
       "All India Council for Technical Educational Approval (AICTE) 2026 - 27",
     href: "/images/aboutus/EOAReport2026-2027NCERC.pdf",
     moreHref: "/about/disclosure/approvals/approval-details",
+    category: "AICTE Approval",
   },
   {
     label: "Provisional Affiliation Order (KTU) 2026 - 2027",
     href: "/images/aboutus/Provisionalorder_2026_27_ncerc.pdf",
     moreHref: "/about/disclosure/approvals/ktu-details",
+    category: "University Affiliation",
   },
   {
     label: "UGC 2F Status",
     href: "/images/aboutus/NCERC2(F)Status.pdf",
+    category: "UGC Recognition",
   },
   {
     label: "UGC Autonomous",
     href: "/images/aboutus/NCERC-AUTONOMOUS.pdf",
+    category: "Autonomous Status",
   },
   {
     label: "Autonomous",
     href: "/images/aboutus/Autonmous-Nehrumodified.pdf",
+    category: "Institutional Recognition",
   },
 ];
 
-// Scoped styles keep this page independent of the site's primary colour.
-// The serif stack matches Tailwind's font-serif used in your reference.
-const pageStyles = `
-  .ncerc-approvals {
-    --approval-primary: oklch(from #20235A l c h);
-    --approval-gold: oklch(from #D2B87C l c h);
-    --approval-accent: oklch(from #8F7746 l c h);
-    --approval-background: oklch(from #FAF7F2 l c h);
-    --approval-surface: oklch(from #F2EFE8 l c h);
-    --approval-paper: oklch(1 0 0);
-    --approval-ink: oklch(from #1E1917 l c h);
-    --approval-muted: color-mix(in oklab, var(--approval-ink) 70%, transparent);
-    --approval-border: color-mix(in oklab, var(--approval-primary) 14%, transparent);
-    --approval-on-primary: var(--approval-paper);
-    --approval-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
-    --approval-sans: ui-sans-serif, system-ui, sans-serif;
-    background: var(--approval-background);
-    color: var(--approval-ink);
-    font-family: var(--approval-sans);
-    letter-spacing: 0;
-  }
-
-  .ncerc-approvals .approval-container {
-    width: 100%;
-    max-width: 1200px;
-    margin-inline: auto;
-    padding-inline: 20px;
-  }
-
-  .ncerc-approvals .approval-banner {
-    background: var(--approval-primary);
-    color: var(--approval-on-primary);
-    border-bottom: 4px solid var(--approval-gold);
-    padding-block: 48px;
-  }
-
-  .ncerc-approvals .approval-eyebrow {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 0 0 20px;
-    color: var(--approval-accent);
-    font-size: 12px;
-    font-weight: 600;
-    text-transform: uppercase;
-    line-height: 1.6;
-  }
-
-  .ncerc-approvals .approval-eyebrow::before {
-    content: "";
-    width: 36px;
-    height: 1px;
-    flex-shrink: 0;
-    background: currentColor;
-  }
-
-  .ncerc-approvals .approval-banner .approval-eyebrow {
-    color: var(--approval-gold);
-  }
-
-  .ncerc-approvals .approval-title,
-  .ncerc-approvals .approval-heading,
-  .ncerc-approvals .approval-card-title {
-    margin: 0;
-    font-family: var(--approval-serif);
-    font-weight: 400;
-    letter-spacing: 0;
-    overflow-wrap: anywhere;
-  }
-
-  .ncerc-approvals .approval-title {
-    max-width: 900px;
-    font-size: 40px;
-    line-height: 1.12;
-    color: var(--approval-on-primary);
-  }
-
-  .ncerc-approvals .approval-title span {
-    color: var(--approval-gold);
-    font-style: italic;
-  }
-
-  .ncerc-approvals .approval-intro {
-    display: grid;
-    gap: 32px;
-    align-items: center;
-    padding-block: 48px;
-  }
-
-  .ncerc-approvals .approval-heading {
-    color: var(--approval-primary);
-    font-size: 32px;
-    line-height: 1.18;
-  }
-
-  .ncerc-approvals .approval-description {
-    margin: 20px 0 0;
-    max-width: 740px;
-    color: var(--approval-muted);
-    font-size: 15px;
-    line-height: 2;
-  }
-
-  .ncerc-approvals .approval-logos {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 24px;
-  }
-
-  .ncerc-approvals .approval-logo {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-    width: 112px;
-    margin: 0;
-  }
-
-  .ncerc-approvals .approval-logo-image {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 112px;
-    height: 112px;
-    padding: 12px;
-    background: var(--approval-paper);
-    border: 1px solid var(--approval-border);
-    border-radius: 4px;
-  }
-
-  .ncerc-approvals .approval-logo-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-  }
-
-  .ncerc-approvals .approval-logo figcaption {
-    color: var(--approval-primary);
-    font-size: 12px;
-    font-weight: 600;
-  }
-
-  .ncerc-approvals .approval-documents {
-    padding-block: 48px 64px;
-    background: var(--approval-surface);
-    border-top: 1px solid var(--approval-border);
-  }
-
-  .ncerc-approvals .approval-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-    margin: 28px 0 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .ncerc-approvals .approval-card {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    padding: 24px;
-    background: var(--approval-background);
-    border: 1px solid var(--approval-border);
-    border-top: 3px solid var(--approval-gold);
-    border-radius: 6px;
-    transition: border-color 200ms ease;
-  }
-
-  .ncerc-approvals .approval-card:hover {
-    border-color: var(--approval-gold);
-  }
-
-  .ncerc-approvals .approval-card-header {
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    margin-bottom: 28px;
-  }
-
-  .ncerc-approvals .approval-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 44px;
-    height: 44px;
-    background: var(--approval-primary);
-    color: var(--approval-gold);
-    border-radius: 4px;
-  }
-
-  .ncerc-approvals .approval-card-title {
-    min-width: 0;
-    color: var(--approval-primary);
-    font-size: 22px;
-    line-height: 1.4;
-  }
-
-  .ncerc-approvals .approval-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-    margin-top: auto;
-    padding-top: 20px;
-    border-top: 1px solid var(--approval-border);
-  }
-
-  .ncerc-approvals .approval-details,
-  .ncerc-approvals .approval-download {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    min-height: 48px;
-    padding: 12px 18px;
-    border: 1px solid transparent;
-    border-radius: 4px;
-    font-family: var(--approval-sans);
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 1.5;
-    text-decoration: none;
-    cursor: pointer;
-    transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
-  }
-
-  .ncerc-approvals .approval-details {
-    background: var(--approval-primary);
-    color: var(--approval-on-primary);
-    border-color: var(--approval-primary);
-  }
-
-  .ncerc-approvals .approval-details:hover {
-    background: var(--approval-gold);
-    color: var(--approval-primary);
-    border-color: var(--approval-gold);
-  }
-
-  .ncerc-approvals .approval-download {
-    color: var(--approval-primary);
-    background: transparent;
-    border-color: var(--approval-border);
-  }
-
-  .ncerc-approvals .approval-download:hover {
-    background: var(--approval-paper);
-    border-color: var(--approval-accent);
-  }
-
-  .ncerc-approvals a:focus-visible {
-    outline: 2px solid var(--approval-accent);
-    outline-offset: 4px;
-  }
-
-  @media (min-width: 640px) {
-    .ncerc-approvals .approval-container { padding-inline: 32px; }
-    .ncerc-approvals .approval-banner { padding-block: 64px; }
-    .ncerc-approvals .approval-title { font-size: 56px; }
-    .ncerc-approvals .approval-heading { font-size: 40px; }
-    .ncerc-approvals .approval-card { padding: 28px; }
-  }
-
-  @media (min-width: 768px) {
-    .ncerc-approvals .approval-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-
-  @media (min-width: 1024px) {
-    .ncerc-approvals .approval-intro {
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 48px;
-      padding-block: 64px;
-    }
-  }
-
-  @media (max-width: 479px) {
-    .ncerc-approvals .approval-actions { flex-direction: column; align-items: stretch; }
-    .ncerc-approvals .approval-details,
-    .ncerc-approvals .approval-download { width: 100%; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .ncerc-approvals .approval-card,
-    .ncerc-approvals .approval-details,
-    .ncerc-approvals .approval-download { transition: none; }
-  }
-`;
+const recognitionItems = [
+  "AICTE Approved Institution",
+  "Affiliated to APJ Abdul Kalam Technological University",
+  "NAAC Accredited Institution",
+  "ISO 9001:2015 Certified",
+];
 
 export default function ApprovalsPage() {
   return (
     <>
       <SiteHeader />
 
-      <main className="ncerc-approvals">
-        <style>{pageStyles}</style>
+      <main className="overflow-hidden bg-[#FAF7F2] text-[#1E1917]">
 
-        <section className="approval-banner" aria-labelledby="page-title">
-          <div className="approval-container">
-            <p className="approval-eyebrow">About Us</p>
-            <h1 id="page-title" className="approval-title">
-              Approvals &amp; <span>Affiliations</span>
-            </h1>
+        {/* HERO SECTION */}
+        <section className="relative isolate overflow-hidden bg-[#20235A]">
+          {/* Background gradient */}
+          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
+
+          {/* Decorative circles */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15"
+          />
+
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/10"
+          />
+
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full border border-[#D2B87C]/10"
+          />
+
+          {/* Decorative dots */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-30 lg:block"
+            style={{
+              backgroundImage:
+                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+              backgroundSize: "14px 14px",
+            }}
+          />
+
+          {/* Hero content */}
+          <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+            <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+
+              {/* Main heading */}
+              <div>
+                <div className="flex items-center gap-3">
+                  <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
+
+                  <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                    About Us
+                  </span>
+                </div>
+
+                <h1
+                  id="page-title"
+                  className="m-0 mt-5 max-w-4xl font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]"
+                >
+                  Approvals &
+                  <span className="block text-[#D2B87C]">
+                    Affiliations.
+                  </span>
+                </h1>
+
+                <div
+                  aria-hidden="true"
+                  className="mt-6 h-px w-20 bg-[#D2B87C]"
+                />
+
+                <p className="m-0 mt-6 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                  Explore the statutory approvals, academic affiliations
+                  and recognitions that establish our commitment to
+                  quality education and institutional excellence.
+                </p>
+              </div>
+
+              {/* Hero statement */}
+              <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6">
+                <p className="m-0 text-xs font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                  Institutional Recognition
+                </p>
+
+                <h2 className="m-0 mt-4 font-serif text-[30px] font-normal leading-tight text-white">
+                  Standards. Quality.
+                  <br />
+                  <span className="italic text-[#D2B87C]">
+                    Excellence.
+                  </span>
+                </h2>
+
+                <p className="m-0 mt-4 max-w-[260px] text-sm leading-[1.9] text-white/70">
+                  Building trust through recognised standards,
+                  regulatory compliance and academic excellence.
+                </p>
+              </div>
+            </div>
           </div>
         </section>
 
-        <section
-          className="approval-container approval-intro"
-          aria-labelledby="approvals-introduction"
-        >
-          <div>
-            <p className="approval-eyebrow">Recognition &amp; Accreditation</p>
-            <h2 id="approvals-introduction" className="approval-heading">
-              Our Approvals &amp; Affiliations
-            </h2>
-            <p className="approval-description">
-              Nehru College of Engineering and Research Centre (NCERC) is
-              an ISO 9001:2015 certified institution, approved by the All
-              India Council for Technical Education (AICTE) and accredited
-              by the National Assessment and Accreditation Council (NAAC)
-              with an &apos;A&apos; Grade. It is affiliated to APJ Abdul Kalam
-              Technological University. The institution has been recognized
-              with Advanced Infosys Campus Connect status since 2014.
-            </p>
-          </div>
+        {/* RECOGNITION INTRODUCTION */}
+        <section className="relative bg-[#FAF7F2]">
+          <div className="mx-auto max-w-[1280px] px-6 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
+            <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
 
-          <div className="approval-logos">
-            <figure className="approval-logo">
-              <div className="approval-logo-image">
-                <Image
-                  src={AICTEImage}
-                  alt="All India Council for Technical Education logo"
-                  width={88}
-                  height={88}
-                  sizes="88px"
-                />
-              </div>
-              <figcaption>AICTE</figcaption>
-            </figure>
+              {/* Introduction */}
+              <div>
+                <div className="mb-5 flex items-center gap-3">
+                  <span className="h-px w-9 bg-[#A88B50]" />
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
+                    Recognition &amp; Accreditation
+                  </span>
+                </div>
 
-            <figure className="approval-logo">
-              <div className="approval-logo-image">
-                <Image
-                  src={KTUImage}
-                  alt="APJ Abdul Kalam Technological University logo"
-                  width={88}
-                  height={88}
-                  sizes="88px"
-                />
-              </div>
-              <figcaption>KTU</figcaption>
-            </figure>
-          </div>
-        </section>
+                <h2 className="max-w-2xl font-display text-[32px] font-semibold leading-[1.15] tracking-[-0.025em] text-[#20235A] sm:text-[40px] lg:text-[46px]">
+                  A Foundation Built on
+                  <span className="block text-[#A88B50]">
+                    Trust &amp; Recognition.
+                  </span>
+                </h2>
 
-        <section
-          className="approval-documents"
-          aria-labelledby="approval-documents-heading"
-        >
-          <div className="approval-container">
-            <p className="approval-eyebrow">Official Documents</p>
-            <h2 id="approval-documents-heading" className="approval-heading">
-              Approval Documents
-            </h2>
+                <div className="mt-6 h-px w-16 bg-[#D2B87C]" />
 
-            <ul className="approval-grid">
-              {approvalDocs.map((doc) => (
-                <li key={doc.href} className="approval-card">
-                  <div className="approval-card-header">
-                    <div className="approval-icon">
-                      <FileText size={20} aria-hidden="true" />
+                <p className="mt-7 max-w-3xl text-[14px] leading-8 text-[#625F5A] sm:text-[15px] sm:leading-[2]">
+                  Nehru College of Engineering and Research Centre
+                  (NCERC) is an ISO 9001:2015 certified institution,
+                  approved by the All India Council for Technical
+                  Education (AICTE) and accredited by the National
+                  Assessment and Accreditation Council (NAAC) with an
+                  &apos;A&apos; Grade. It is affiliated to APJ Abdul
+                  Kalam Technological University. The institution has
+                  been recognized with Advanced Infosys Campus Connect
+                  status since 2014.
+                </p>
+
+                {/* Recognition points */}
+                <div className="mt-8 grid gap-4 sm:grid-cols-2">
+                  {recognitionItems.map((item) => (
+                    <div key={item} className="flex items-start gap-3">
+                      <div className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#20235A]/[0.07]">
+                        <ShieldCheck
+                          size={14}
+                          className="text-[#A88B50]"
+                        />
+                      </div>
+
+                      <p className="m-0 text-[13px] font-medium leading-6 text-[#45413B]">
+                        {item}
+                      </p>
                     </div>
-                    <h3 className="approval-card-title">{doc.label}</h3>
+                  ))}
+                </div>
+              </div>
+
+              {/* Accreditation logos */}
+              <div className="relative">
+                <div
+                  aria-hidden="true"
+                  className="absolute -right-5 -top-5 h-24 w-24 border-r border-t border-[#D2B87C]/60"
+                />
+
+                <div className="relative grid grid-cols-2 gap-4 sm:gap-6">
+                  {/* AICTE */}
+                  <div className="group flex min-w-0 flex-col items-center justify-center border border-[#20235A]/10 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:shadow-xl sm:p-8">
+                    <div className="flex h-28 w-full items-center justify-center sm:h-36">
+                      <Image
+                        src={AICTEImage}
+                        alt="All India Council for Technical Education logo"
+                        width={130}
+                        height={130}
+                        sizes="(max-width: 640px) 100px, 130px"
+                        className="h-full w-full object-contain"
+                      />
+                    </div>
+
+                    <div className="mt-5 h-px w-10 bg-[#D2B87C] transition-all duration-300 group-hover:w-16" />
+
+                    <p className="mt-4 text-center text-xs font-semibold uppercase tracking-[0.15em] text-[#20235A]">
+                      AICTE
+                    </p>
                   </div>
 
-                  <div className="approval-actions">
+                  {/* KTU */}
+                  <div className="group flex min-w-0 flex-col items-center justify-center border border-[#20235A]/10 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:shadow-xl sm:p-8">
+                    <div className="flex h-28 w-full items-center justify-center sm:h-36">
+                      <Image
+                        src={KTUImage}
+                        alt="APJ Abdul Kalam Technological University logo"
+                        width={130}
+                        height={130}
+                        sizes="(max-width: 640px) 100px, 130px"
+                        className="h-full w-full object-contain"
+                      />
+                    </div>
+
+                    <div className="mt-5 h-px w-10 bg-[#D2B87C] transition-all duration-300 group-hover:w-16" />
+
+                    <p className="mt-4 text-center text-xs font-semibold uppercase tracking-[0.15em] text-[#20235A]">
+                      KTU
+                    </p>
+                  </div>
+                </div>
+
+                <div className="relative mt-5 flex items-center gap-3 bg-[#20235A] px-5 py-4 text-white">
+                  <Award
+                    size={22}
+                    className="shrink-0 text-[#D2B87C]"
+                  />
+
+                  <p className="m-0 text-xs leading-6 text-white/80 sm:text-sm">
+                    Committed to recognised academic standards and
+                    institutional excellence.
+                  </p>
+                </div>
+
+                <div
+                  aria-hidden="true"
+                  className="absolute -bottom-5 -left-5 h-20 w-20 border-b border-l border-[#D2B87C]/60"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* DOCUMENTS SECTION */}
+        <section
+          className="relative overflow-hidden border-t border-[#20235A]/10 bg-[#F1EEE7]"
+          aria-labelledby="approval-documents-heading"
+        >
+          {/* Background decoration */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-40 top-20 h-96 w-96 rounded-full border border-[#20235A]/[0.05]"
+          />
+
+          <div className="relative mx-auto max-w-[1280px] px-6 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
+
+            {/* Section heading */}
+            <div className="mb-10 flex flex-col justify-between gap-6 sm:mb-12 lg:flex-row lg:items-end">
+              <div>
+                <div className="mb-5 flex items-center gap-3">
+                  <span className="h-px w-9 bg-[#A88B50]" />
+
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
+                    Official Documents
+                  </span>
+                </div>
+
+                <h2
+                  id="approval-documents-heading"
+                  className="font-display text-[32px] font-semibold leading-tight tracking-[-0.025em] text-[#20235A] sm:text-[40px] lg:text-[46px]"
+                >
+                  Approval Documents
+                </h2>
+
+                <p className="mt-4 max-w-2xl text-sm leading-7 text-[#6B6862] sm:text-[15px]">
+                  Access and download the official institutional
+                  approvals, affiliation orders and recognition
+                  documents.
+                </p>
+              </div>
+
+              {/* Document count */}
+              <div className="flex w-fit items-center gap-4 border border-[#20235A]/10 bg-[#FAF7F2] px-5 py-3">
+                <div className="flex h-10 w-10 items-center justify-center bg-[#20235A] text-[#D2B87C]">
+                  <FileText size={19} />
+                </div>
+
+                <div>
+                  <p className="text-[22px] font-semibold leading-none text-[#20235A]">
+                    {approvalDocs.length.toString().padStart(2, "0")}
+                  </p>
+                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.13em] text-[#8B857A]">
+                    Documents
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Document cards */}
+            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+              {approvalDocs.map((doc, index) => (
+                <article
+                  key={doc.href}
+                  className="group flex min-w-0 flex-col border border-[#20235A]/10 bg-[#FAF7F2] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:shadow-[0_18px_45px_rgba(32,35,90,0.08)] sm:p-7"
+                >
+                  {/* Card header */}
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#20235A] text-[#D2B87C] transition-colors duration-300 group-hover:bg-[#D2B87C] group-hover:text-[#20235A]">
+                      <FileText size={21} strokeWidth={1.6} />
+                    </div>
+
+                    <span className="font-serif text-[26px] leading-none text-[#20235A]/15">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+
+                  {/* Card content */}
+                  <div className="mt-7 flex-1">
+                    <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#A88B50]">
+                      {doc.category}
+                    </p>
+
+                    <h3 className="font-display text-[20px] font-semibold leading-[1.4] text-[#20235A] sm:text-[22px]">
+                      {doc.label}
+                    </h3>
+
+                    <div className="mt-6 h-px w-10 bg-[#D2B87C] transition-all duration-300 group-hover:w-16" />
+                  </div>
+
+                  {/* Card actions */}
+                  <div className="mt-7 flex flex-wrap items-center gap-3 border-t border-[#20235A]/10 pt-5">
                     {doc.moreHref ? (
                       <Link
-                        href={doc.moreHref}
-                        className="approval-details"
-                        aria-label={`View details: ${doc.label}`}
+                        href={doc.href}
+                        target="_blank"
+                        className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 bg-[#20235A] px-4 py-3 text-[11px] font-semibold uppercase tracking-[0.08em] text-white transition-colors duration-300 hover:bg-[#343879]"
                       >
-                        View Details
-                        <ArrowRight size={16} aria-hidden="true" />
+                        View Pdf
+                        <ArrowRight size={15} />
                       </Link>
                     ) : (
                       <a
                         href={doc.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="approval-details"
-                        aria-label={`View details: ${doc.label} (PDF, opens in a new tab)`}
+                        className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 bg-[#20235A] px-4 py-3 text-[11px] font-semibold uppercase tracking-[0.08em] text-white transition-colors duration-300 hover:bg-[#343879]"
                       >
-                        View Details
-                        <ArrowRight size={16} aria-hidden="true" />
+                        View PDF
+                        <ExternalLink size={14} />
                       </a>
                     )}
 
                     <a
                       href={doc.href}
                       download
-                      className="approval-download"
-                      aria-label={`Download PDF: ${doc.label}`}
+                      className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 border border-[#20235A]/15 px-4 py-3 text-[11px] font-semibold uppercase tracking-[0.08em] text-[#20235A] transition-all duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C]/15"
                     >
-                      <Download size={16} aria-hidden="true" />
-                      Download PDF
+                      <Download size={15} />
+                      Download
                     </a>
                   </div>
-                </li>
+                </article>
               ))}
-            </ul>
+            </div>
+
+            {/* Bottom note */}
+            <div className="mt-10 flex flex-col gap-4 border-l-2 border-[#D2B87C] bg-[#FAF7F2] px-5 py-5 sm:flex-row sm:items-center sm:px-7">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#20235A]/[0.06] text-[#A88B50]">
+                <ShieldCheck size={21} />
+              </div>
+
+              <div>
+                <h3 className="text-sm font-semibold text-[#20235A]">
+                  Institutional Transparency
+                </h3>
+
+                <p className="mt-1 text-xs leading-6 text-[#777168] sm:text-sm">
+                  These documents are provided for public reference
+                  and institutional information. Please refer to the
+                  respective documents for official details.
+                </p>
+              </div>
+            </div>
           </div>
         </section>
       </main>

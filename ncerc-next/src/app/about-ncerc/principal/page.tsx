@@ -74,7 +74,7 @@ export default function Principal() {
                                     The Principal
                                 </h1>
 
-                                <p className="mt-7 max-w-2xl font-display text-2xl leading-relaxed text-[#45485b] sm:text-3xl">
+                                <p className="mt-7 max-w-2xl font-display  text-left text-2xl leading-relaxed hyphens-auto text-[#45485b] sm:text-3xl">
                                     “Education is the manifestation of the perfection already in
                                     man.”
                                 </p>
@@ -141,8 +141,8 @@ export default function Principal() {
                                         strokeWidth={1}
                                     />
 
-                                    <div className="relative space-y-7 font-sans text-[17px] leading-8 text-slate-600 text-justify">
-                                        <p className="text-xl leading-8 text-slate-700 sm:text-2xl sm:leading-9 ">
+                                    <div className="relative space-y-7 font-sans text-[17px] leading-8 text-slate-600 text-justify hyphens-auto">
+                                        <p className="text-xl leading-8 text-slate-700 sm:text-2xl sm:leading-9  ">
                                             Welcome to Nehru College of Engineering and Research
                                             Centre (NCERC), Pambady, established in the year 2002 by
                                             the founder chairman Late Shri P.K. Das, under the
@@ -234,25 +234,27 @@ export default function Principal() {
                                     </span>
                                 </div>
 
-                                <h2 className="font-display text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">
+                                <h2 className="font-display text-3xl leading-tight text-white sm:text-4xl    mt-2 max-w-3xl     ">
                                     Moulding true citizens who become millennium leaders and
                                     catalysts of change.
                                 </h2>
                             </div>
 
-                            <Link
-                                href="/about"
-                                className="group inline-flex w-fit items-center gap-3 border border-white/20 px-6 py-3.5 font-sans text-sm font-semibold text-white transition-colors hover:border-[#c99a2e] hover:text-[#d8b45a]"
-                            >
-                                Discover NCERC
-                                <ArrowRight
-                                    className="h-4 w-4 transition-transform group-hover:translate-x-1"
-                                    strokeWidth={1.7}
-                                />
-                            </Link>
+                            <div className="w-full">
+                                <Link
+                                    href="/about-ncerc"
+                                    className="group flex w-full items-center justify-center gap-3 border border-white/20 px-6 py-3.5 font-sans text-sm font-semibold text-white transition-colors hover:border-[#c99a2e] hover:text-[#d8b45a]"
+                                >
+                                    Discover NCERC
+                                    <ArrowRight
+                                        className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                                        strokeWidth={1.7}
+                                    />
+                                </Link>
+                            </div>
                         </div>
                     </div>
-                </section>
+                </section> <br /><br /><br />
             </main>
 
             <FooterSection />

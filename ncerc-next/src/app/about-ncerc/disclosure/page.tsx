@@ -31,7 +31,7 @@ const disclosures: DisclosureItem[] = [
     description:
       "List of programmes submitted for accreditation by the National Board of Accreditation (NBA).",
     type: "PDF Document",
-    href: "https://ncerc.ac.in/downloads/mandatory-disclosure/Mandatory-disclosure-nba.pdf",
+    href: "/documents/about-us/mandatory_disclosure/Mandatory_Disclosure_NBA.pdf",
     icon: FileText,
     internal: false,
   },
@@ -50,7 +50,7 @@ const disclosures: DisclosureItem[] = [
     description:
       "Approvals and statutory information that the institution is required to publish.",
     type: "Approvals",
-    href: "/about/disclosure/approvals",
+    href: "#",
     icon: ClipboardCheck,
     internal: false,
   },
@@ -144,56 +144,97 @@ export default function DisclosurePage() {
     <main className="w-full max-w-[100vw] overflow-x-clip bg-white">
       <SiteHeader />
       {/* Hero */}
-      <section className="relative overflow-hidden bg-[#20235A] py-20">
+      <section className="relative isolate overflow-hidden bg-[#20235A]">
+        {/* Background */}
+        <div className="absolute inset-0 -z-20">
+          {/* Optional background image */}
+          {/* <Image
+      src="/images/management/pkdas.jpg"
+      alt=""
+      fill
+      priority
+      sizes="100vw"
+      className="object-cover object-center opacity-[0.13] grayscale"
+    /> */}
+        </div>
+
+        {/* Background gradient */}
+        <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
+
+        {/* Decorative elements */}
         <div
-          aria-hidden
-          className="pointer-events-none absolute right-0 top-10 hidden h-32 w-32 lg:block"
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/10"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full border border-[#D2B87C]/10"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-30 lg:block"
           style={{
             backgroundImage:
-              "radial-gradient(currentColor 1.5px, transparent 1.5px)",
+              "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
             backgroundSize: "14px 14px",
-            color: "#D2B87C",
-            opacity: 0.3,
           }}
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/95 to-[#15183F]/90" />
+        {/* Hero content */}
+        <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+          <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+            {/* Main heading */}
+            <div>
+              <div className="flex items-center gap-3">
+                <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                  Transparency &amp; Compliance
+                </span>
+              </div>
 
-        <div className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15" />
+              <h1 className="m-0 mt-5 max-w-4xl font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]">
+                Mandatory
+                <span className="block text-[#D2B87C]">Disclosure.</span>
+              </h1>
 
-        <div className="relative mx-auto flex w-full max-w-8xl flex-col gap-8 px-6 lg:flex-row lg:items-end lg:justify-between">
-          <div className="min-w-0 flex-1">
-            <div className="flex items-center gap-3">
-              <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
+              <div
+                aria-hidden="true"
+                className="mt-6 h-px w-20 bg-[#D2B87C]"
+              />
 
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                Transparency &amp; Compliance
-              </span>
+              <p className="m-0 mt-6 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                Access the official documents and information that NCERC
+                publishes for students, parents, regulators and the public.
+              </p>
             </div>
 
-            <h1 className="mt-4 font-display text-4xl font-semibold leading-tight text-white sm:text-5xl">
-              Mandatory
-              <br />
-              <span className="text-[#D2B87C]">Disclosure</span>
-            </h1>
+            {/* Hero statement */}
+            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6">
+              <p className="m-0 text-xs font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                Institutional Transparency
+              </p>
 
-            <p className="mt-5 max-w-xl text-sm leading-relaxed text-white/70 sm:text-base">
-              Access the official documents and information that NCERC
-              publishes for students, parents, regulators and the public.
-            </p>
-          </div>
+              <h2 className="m-0 mt-4 font-serif text-[30px] font-normal leading-tight text-white">
+                Openness. Trust.
+                <br />
+                <span className="italic text-[#D2B87C]">
+                  Accountability.
+                </span>
+              </h2>
 
-          <div className="flex shrink-0 flex-wrap items-center gap-3">
-            <span className="rounded-full border border-white/20 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-white/60">
-              NCERC
-            </span>
-
-            <span className="rounded-full border border-white/20 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-white/60">
-              Public Documents
-            </span>
+              <p className="m-0 mt-4 max-w-[260px] text-sm leading-[1.9] text-white/70">
+                Promoting transparency through accessible information,
+                institutional disclosures and public documents.
+              </p>
+            </div>
           </div>
         </div>
       </section>
+
       {/* Disclosure links */}
       <section className="w-full overflow-hidden bg-[#faf7f2] py-20">
         <div className="mx-auto w-full max-w-8xl px-6">
@@ -226,34 +267,8 @@ export default function DisclosurePage() {
         </div>
       </section>
 
-      {/* Closing statement */}
-      <section className="relative w-full overflow-hidden bg-[#20235A] py-16 sm:py-20">
-        {/* Subtle decorative circles from reference layout */}
-        <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full border border-[#D2B87C]/15" />
-        <div className="pointer-events-none absolute -left-20 -bottom-20 h-64 w-64 rounded-full border border-white/5" />
-        <div className="relative mx-auto w-full max-w-7xl px-6 text-center sm:px-8">
-          <div className="mx-auto max-w-3xl">
-            {/* Shield Icon Badge */}
-            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-[#D2B87C]/30 bg-[#15183f]/60 text-[#D2B87C]">
-              <ShieldCheck size={28} strokeWidth={1.5} />
-            </div>
-            <h2 className="mt-6 font-serif text-3xl font-normal leading-tight tracking-[-0.02em] text-white sm:text-4xl lg:text-5xl">
-              Open, accountable and
-              <br />
-              <span className="italic text-[#D2B87C]">committed to quality.</span>
-            </h2>
-            <div className="mx-auto mt-6 h-px w-16 bg-[#D2B87C]" />
-            <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-white/75 sm:text-base">
-              NCERC is an ISO 9001:2015 certified institution, approved by
-              AICTE and Re-Accredited by NAAC with an &lsquo;A&rsquo; Grade.
-              Publishing this information reflects our commitment to
-              transparency.
-            </p>
-          </div>
-        </div>
-        {/* Bottom Accent Line */}
-        <div className="absolute bottom-0 inset-x-0 h-1 bg-[#D2B87C]" />
-      </section>
+
+
       <FooterSection />
     </main>
   );

@@ -23,7 +23,7 @@ export const primaryNavigation: NavItem[] = [
       { label: "Mandatory Disclosure", href: "/about-ncerc/disclosure" },
       {
         label: "NGI-Appstore",
-        href: "https://ncerc.ac.in/appstore/",
+        href: "https://newdemo.ncerc.ac.in/appstore/",
         external: true,
       },
       { label: "Approvals & Affiliations", href: "/about-ncerc/disclosure/approvals" },
