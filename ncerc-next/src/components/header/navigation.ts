@@ -355,10 +355,6 @@ export const socialLinks = [
     label: "Facebook",
     href: "https://www.facebook.com/nehrucollege.pampady/",
   },
-  // {
-  //   label: "LinkedIn",
-  //   href: "https://www.linkedin.com/school/ncerc/",
-  // },
   {
     label: "Instagram",
     href: "https://www.instagram.com/nehrugroup_kerala",
