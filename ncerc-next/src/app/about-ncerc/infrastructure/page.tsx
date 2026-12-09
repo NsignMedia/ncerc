@@ -34,7 +34,7 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
-import NCERC from "@/../public/images/aboutus/infra/nehru-full.webp";
+
 
 const INFRA_BASE = "/images/aboutus/infra";
 
@@ -562,7 +562,7 @@ export default function InfrastructurePage() {
 
               <div className="relative h-64 w-full overflow-hidden bg-[#30336B] sm:h-80 lg:h-[26rem]">
                 <Image
-                  src={NCERC}
+                  src="/images/aboutus/infra/nehru-full.webp"
                   alt="NCERC campus overview"
                   fill
                   sizes="(min-width: 1024px) 50vw, 100vw"

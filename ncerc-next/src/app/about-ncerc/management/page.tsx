@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -12,9 +12,6 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
-import Pkdas from "../../../../public/images/aboutus/management/pkdas.webp";
-import Krishnadas from "../../../../public/images/aboutus/management/Adv-Dr-P-Krishnadas.webp";
-import Krishnakumar from "../../../../public/images/aboutus/management/krishnakumar.webp";
 
 export const metadata = {
   title: "Management | NCERC",
@@ -29,7 +26,7 @@ export const metadata = {
 type Member = {
   name: string;
   role: string;
-  image: typeof Pkdas;
+  image: string | StaticImageData;
   alt: string;
   /** Optional profile lines shown in a card under the portrait */
   profile?: string[];
@@ -50,7 +47,7 @@ const members: Member[] = [
   {
     name: "Late. P.K. Das",
     role: "Founder Chairman",
-    image: Pkdas,
+    image: "/images/aboutus/management/pkdas.webp",
     alt: "Late P.K. Das - Founder Chairman",
     paragraphs: [
       "Late. P.K. Das, founder chairman of the ‘Nehru College of Education and Charitable Trust’, established in 1968, was a man of great vision, commitment, perseverance, dedication and devotion who pioneered revolutionary and innovative thoughts to revamp technical and professional education in the private sector.",
@@ -61,7 +58,7 @@ const members: Member[] = [
   {
     name: "Adv. Dr. P. Krishnadas",
     role: "Chairman & Managing Trustee",
-    image: Krishnadas,
+    image: "/images/aboutus/management/Adv-Dr-P-Krishnadas.webp",
     alt: "Adv. Dr. P. Krishnadas - Chairman and Managing Trustee",
     profile: [
       "Chancellor, P K Das Deemed-to-be University, Tamilnadu",
@@ -79,7 +76,7 @@ const members: Member[] = [
   {
     name: "Dr. P. Krishnakumar",
     role: "CEO & Secretary",
-    image: Krishnakumar,
+    image: "/images/aboutus/management/krishnakumar.webp",
     alt: "Dr. P. Krishnakumar - CEO and Secretary",
     profile: [
       "Pro-Chancellor, P K Das Deemed to be University",
@@ -159,8 +156,8 @@ function MemberSection({ member, index }: { member: Member; index: number }) {
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div
           className={`grid items-center gap-10 lg:gap-16 ${isReversed
-              ? "lg:grid-cols-[minmax(0,1fr)_400px]"
-              : "lg:grid-cols-[400px_minmax(0,1fr)]"
+            ? "lg:grid-cols-[minmax(0,1fr)_400px]"
+            : "lg:grid-cols-[400px_minmax(0,1fr)]"
             }`}
         >
           {/* Portrait + profile card */}
