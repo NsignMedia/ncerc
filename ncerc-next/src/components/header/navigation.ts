@@ -355,10 +355,10 @@ export const socialLinks = [
     label: "Facebook",
     href: "https://www.facebook.com/nehrucollege.pampady/",
   },
-  {
-    label: "LinkedIn",
-    href: "https://www.linkedin.com/school/ncerc/",
-  },
+  // {
+  //   label: "LinkedIn",
+  //   href: "https://www.linkedin.com/school/ncerc/",
+  // },
   {
     label: "Instagram",
     href: "https://www.instagram.com/nehrugroup_kerala",
@@ -370,8 +370,8 @@ export const socialLinks = [
 ];
 
 export const contactDetails = {
-  phone: "+91 4884 284000",
-  phoneHref: "tel:+914884284000",
-  email: "info@ncerc.ac.in",
-  emailHref: "mailto:info@ncerc.ac.in",
+  phone: "  +91 9656000005",
+  phoneHref: "tel:+919656000005",
+  email: "admissions@ncerc.ac.in",
+  emailHref: "mailto:admissions@ncerc.ac.in",
 };
