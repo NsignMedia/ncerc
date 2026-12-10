@@ -16,6 +16,13 @@ import collegeImage from "../../../public/images/footerlogo.webp";
 const quickLinks = [
     { label: "Home", href: "/" },
     { label: "About Us", href: "/about" },
+    {
+        label: "NGI-Appstore",
+        href: "https://newdemo.ncerc.ac.in/appstore/",
+        external: true,
+        target: "_blank",
+        rel: "noopener noreferrer",
+    },
     { label: "Admission", href: "/admission-procedure" },
     { label: "Placements", href: "/placement-status" },
     { label: "Alumni", href: "/alumni" },
@@ -93,7 +100,9 @@ export default function FooterSection() {
                     </div>
 
                     <Link
-                        href="/contact"
+                        href="https://admissions.nehrucolleges.com/application-form"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="group inline-flex w-fit items-center gap-2 border border-[#20235A] bg-[#20235A] px-6 py-3 text-xs font-bold uppercase tracking-[0.12em] text-white transition-all duration-300 hover:bg-transparent hover:text-[#20235A]"
                     >
                         Apply Now

@@ -7,7 +7,7 @@ import {
     GraduationCap,
     ShieldCheck,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 
 const regulations = [
     {
@@ -15,56 +15,56 @@ const regulations = [
         programme: "B.Tech",
         title: "B.Tech Regulations 2024",
         year: "2024",
-        href: "https://ncerc.ac.in/documents/regulations-and-curriculam/B-Tech-Regulations-2024.pdf",
+        href: asset("/documents/regulations-and-curriculam/B-Tech-Regulations-2024.pdf"),
     },
     {
         id: "mtech-2024",
         programme: "M.Tech",
         title: "M.Tech Regulations 2024",
         year: "2024",
-        href: "https://ncerc.ac.in/documents/regulations-and-curriculam/M-Tech-Regulations-2024.pdf",
+        href: asset("/documents/regulations-and-curriculam/M-Tech-Regulations-2024.pdf"),
     },
     {
         id: "mba-2024",
         programme: "MBA",
         title: "MBA Regulations 2024",
         year: "2024",
-        href: "https://ncerc.ac.in/documents/regulations-and-curriculam/MBA-Regulations-2024.pdf",
+        href: asset("/documents/regulations-and-curriculam/MBA-Regulations-2024.pdf"),
     },
     {
         id: "mca-2024",
         programme: "MCA",
         title: "MCA Regulations 2024",
         year: "2024",
-        href: "https://ncerc.ac.in/documents/regulations-and-curriculam/MCA-Regulations-2024.pdf",
+        href: asset("/documents/regulations-and-curriculam/MCA-Regulations-2024.pdf"),
     },
     {
         id: "mtech-2022",
         programme: "M.Tech",
         title: "M.Tech Regulations 2022",
         year: "2022",
-        href: "https://ncerc.ac.in/documents/regulations-and-curriculam/MTechRegulation-2022%20scheme.pdf",
+        href: asset("/documents/regulations-and-curriculam/MTechRegulation-2022%20scheme.pdf"),
     },
     {
         id: "mca-2020",
         programme: "MCA",
         title: "MCA Regulations 2020",
         year: "2020",
-        href: "https://ncerc.ac.in/documents/regulations-and-curriculam/MCARegulations2020.pdf",
+        href: asset("/documents/regulations-and-curriculam/MCARegulations2020.pdf"),
     },
     {
         id: "mba-2020",
         programme: "MBA",
         title: "MBA Regulations 2020",
         year: "2020",
-        href: "https://ncerc.ac.in/documents/regulations-and-curriculam/MBARegulations2020.pdf",
+        href: asset("/documents/regulations-and-curriculam/MBARegulations2020.pdf"),
     },
     {
         id: "btech-2019",
         programme: "B.Tech",
         title: "B.Tech Regulations 2019",
         year: "2019",
-        href: "https://ncerc.ac.in/documents/regulations-and-curriculam/B.Techregulation-2019%20scheme.pdf",
+        href: asset("/documents/regulations-and-curriculam/B.Techregulation-2019%20scheme.pdf"),
     },
 ];
 
@@ -264,12 +264,11 @@ const page = () => {
 
                                 <a
                                     key={year}
-                                    href={`#year - ${ year } `}
-                                    className={`border px - 5 py - 2.5 text - xs font - bold uppercase tracking - [0.12em] transition ${
-    index === 0
-        ? "border-[#20235A] bg-[#20235A] text-white"
-        : "border-[#20235A]/10 bg-white text-[#1E1917]/60 hover:border-[#D2B87C] hover:text-[#20235A]"
-} `}
+                                    href={`#year - ${year} `}
+                                    className={`border px - 5 py - 2.5 text - xs font - bold uppercase tracking - [0.12em] transition ${index === 0
+                                        ? "border-[#20235A] bg-[#20235A] text-white"
+                                        : "border-[#20235A]/10 bg-white text-[#1E1917]/60 hover:border-[#D2B87C] hover:text-[#20235A]"
+                                        } `}
                                 >
                                     {year}
                                 </a>
@@ -292,7 +291,7 @@ const page = () => {
 
                                     <div
                                         key={year}
-                                        id={`year - ${ year } `}
+                                        id={`year - ${year} `}
                                         className="scroll-mt-28"
                                     >
 

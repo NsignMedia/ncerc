@@ -20,11 +20,6 @@ export const primaryNavigation: NavItem[] = [
       { label: "Management", href: "/about-ncerc/management" },
       { label: "Directors & Executive Members", href: "/about-ncerc/directors-executive" },
       { label: "Mandatory Disclosure", href: "/about-ncerc/disclosure" },
-      {
-        label: "NGI-Appstore",
-        href: "https://newdemo.ncerc.ac.in/appstore/",
-        external: true,
-      },
       { label: "Approvals & Affiliations", href: "/about-ncerc/disclosure/approvals" },
       { label: "Accreditations", href: "/about-ncerc/accreditation" },
       {
@@ -52,8 +47,9 @@ export const primaryNavigation: NavItem[] = [
       },
       {
         label: "Personality & Career Profiling Assessment",
-        href: "https://ncerc.ac.in/admission/",
+        href: "https://newdemo.ncerc.ac.in/admission/",
         external: true,
+        target: "_blank",
       },
       {
         label: "Scholarship",

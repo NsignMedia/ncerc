@@ -92,7 +92,7 @@ const pgCourses = [
     },
     {
         name: "M.Tech Artificial Intelligence & Data Science",
-        href: "https://ncerc.ac.in/ai-and-data-science.php",
+        href: "https://ncerc.ac.in/ai-and-data-science",
     },
     {
         name: "M.Tech Energy Systems",
@@ -110,7 +110,7 @@ const additionalCourses = [
         type: "MCA",
         number: "03",
         title: "Master of Computer Applications",
-        href: "https://ncerc.ac.in/mca/",
+        href: "/mca/",
         accredited: true,
         description:
             "A professional postgraduate programme designed to provide strong theoretical foundations and practical exposure in applied computer science and information technology.",
@@ -123,7 +123,7 @@ const additionalCourses = [
         type: "MBA",
         number: "04",
         title: "Master of Business Administration",
-        href: "http://nehrusgroups.com/nsm.php",
+        href: "/mba",
         accredited: true,
         description:
             "A postgraduate management programme that develops strong foundations in business concepts while building leadership, communication, motivation and negotiation skills.",
@@ -779,7 +779,7 @@ const page = () => {
                             </div>
 
                             <a
-                                href="/admissions"
+                                href="/admission/admission-center"
                                 className="inline-flex w-fit shrink-0 items-center gap-3 bg-[#20235A] px-6 py-4 text-xs font-bold uppercase tracking-[0.12em] text-white transition hover:bg-[#D2B87C] hover:text-[#20235A]"
                             >
 

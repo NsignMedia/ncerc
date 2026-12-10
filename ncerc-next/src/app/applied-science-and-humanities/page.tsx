@@ -1,7 +1,7 @@
-"use client";
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import type { Metadata } from "next";
 import {
     ArrowDown,
     ArrowRight,
@@ -21,6 +21,21 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "./departmentnavigation/DepartmentNavigation";
+export const metadata: Metadata = {
+    title: "Best colleges for applied science and humanities in Kerala | NCERC",
+    description:
+        "NCERC's Applied Science and Humanities Department builds engineering fundamentals through Mathematics, Physics, Chemistry, practical laboratories and communication skills.",
+    keywords: [
+        "Applied Science Department in Thrissur",
+        "Engineering Colleges in Thrissur",
+        "B.Tech Colleges in Kerala",
+        "Applied Science and Humanities Department",
+        "Applied Science Department in Engineering College",
+        "Applied Science and Humanities in Kerala",
+        "Engineering Science Department",
+        "Basic Science Department in Engineering Colleges",
+    ],
+};
 
 const BASE_PATH = "/applied-science-and-humanities";
 
