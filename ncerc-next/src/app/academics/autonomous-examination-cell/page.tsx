@@ -69,7 +69,7 @@ const page = () => {
                         <div className="mt-10 flex flex-col gap-4 sm:mt-14 sm:flex-row sm:flex-wrap sm:items-center">
 
                             <a
-                                href="https://ncerc.ac.in/controller-of-examination.php"
+                                href="https://ncerc.ac.in/controller-of-examination"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex w-fit items-center gap-3 bg-[#D2B87C] px-6 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-[#20235A] transition hover:bg-[#D2B87C]/90"

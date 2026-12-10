@@ -10,7 +10,7 @@ import {
     Leaf,
     ShieldCheck, ClipboardCheck
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
@@ -22,7 +22,7 @@ const auditDocuments = [
             "A comprehensive report documenting the institution's green initiatives, energy conservation measures and environmental management practices.",
         category: "Audit Report",
         format: "PDF DOCUMENT",
-        href: "/documents/iqac/audit/Report_Green_Energy_Environment_Audit_.pdf",
+        href: asset("/documents/iqac/audit/Report_Green_Energy_Environment_Audit_.pdf"),
         icon: Leaf,
     },
     {
@@ -32,7 +32,7 @@ const auditDocuments = [
             "The official certificate recognising the completion of the Green, Energy and Environment Audit at NCERC.",
         category: "Audit Certificate",
         format: "PDF DOCUMENT",
-        href: "/documents/iqac/audit/Certificate_of_Audit.pdf",
+        href: asset("/documents/iqac/audit/Certificate_of_Audit.pdf"),
         icon: FileCheck2,
     },
     {
@@ -42,7 +42,7 @@ const auditDocuments = [
             "Official documentation of the IQAC External Audit for the academic year 2026-2027, supporting institutional quality assurance and continuous improvement.",
         category: "Audit Certificate",
         format: "PDF DOCUMENT",
-        href: "/documents/iqac/audit/IQAC_External_Audit_2026_REPORT.pdf",
+        href: asset("/documents/iqac/audit/IQAC_External_Audit_2026_REPORT.pdf"),
         icon: ClipboardCheck,
     },
 ];
