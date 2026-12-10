@@ -91,7 +91,7 @@ const documents = [
         title: "Autonomous Status Document",
         description:
             "Official autonomous status document issued for NCERC.",
-        href: asset("/documents/about-us/Autonmous-Nehru-modified-ktu.pdf"),
+        href: asset("/documents/about-us/autonomous/Autonmous-Nehru-modified-ktu.pdf"),
     },
 ];
 
