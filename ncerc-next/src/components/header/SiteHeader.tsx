@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-
+import { asset } from "@/lib/asset";
 import {
   Facebook,
   Instagram,
@@ -342,7 +342,7 @@ export default function SiteHeader() {
           "
         >
           <Image
-            src="/images/ncercwht.webp"
+            src={asset("/images/ncercwht.webp")}
             alt="NCERC crest"
             width={600}
             height={400}
