@@ -11,7 +11,7 @@ import {
     Microscope,
     Users,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
@@ -91,7 +91,7 @@ const documents = [
         title: "Autonomous Status Document",
         description:
             "Official autonomous status document issued for NCERC.",
-        href: "/documents/about-us/autonomous/Autonmous-Nehru-modified-ktu.pdf",
+        href: asset("/documents/about-us/Autonmous-Nehru-modified-ktu.pdf"),
     },
 ];
 

@@ -6,7 +6,6 @@ export type NavItem = {
   children?: NavItem[];
   target?: "_blank" | "_self";
 };
-
 export const primaryNavigation: NavItem[] = [
   {
     label: "Home",
