@@ -12,6 +12,7 @@ import type { LucideIcon } from "lucide-react";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import OrganizationalChart from "../../../../public/images/NCERC-OC-chart.jpg";
+import { asset } from "@/lib/asset";
 
 type DisclosureItem = {
   title: string;
@@ -31,7 +32,7 @@ const disclosures: DisclosureItem[] = [
     description:
       "List of programmes submitted for accreditation by the National Board of Accreditation (NBA).",
     type: "PDF Document",
-    href: "/documents/about-us/mandatory_disclosure/Mandatory_Disclosure_NBA.pdf",
+    href: asset("/documents/about-us/mandatory_disclosure/Mandatory_Disclosure_NBA.pdf"),
     icon: FileText,
     internal: false,
   },

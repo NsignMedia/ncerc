@@ -7,6 +7,7 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
 export const metadata = {
   title: "Directors & Executive Members | NCERC",
@@ -33,22 +34,13 @@ const directors: Director[] = [
     name: "Dr. H. N. Nagaraja",
     role: "Executive Director, NGI",
     image:
-      "/images/aboutus/directors-executive/Dr_H_N_Nagaraja.webp",
+      asset("/images/aboutus/directors-executive/Dr_H_N_Nagaraja.webp"),
     description:
       "Dr. H. N. Nagaraja, the Executive Director of NGI, is an academician with 37 years of experience as a teacher by choice, administrator and researcher. With his commitment and dedication, he has contributed to institutions achieving NAAC and NBA accreditation. He was also instrumental in helping institutions participate and achieve strong positions in NIRF and QS-I-Gauge at local and global levels. He has published 95+ research papers in reputed national and international journals.",
     profile:
-      "/documents/about-us/directors_executive/Prof_Dr_H_N_Nagaraja_Profile.pdf",
+      asset("/documents/about-us/directors_executive/Prof_Dr_H_N_Nagaraja_Profile.pdf"),
   },
-  {
-    name: "Dr. R. Gowri",
-    role: "Director – Research, Accreditation & Ranking",
-    image:
-      "/images/aboutus/directors-executive/dr_Gowri_R.webp",
-    description:
-      "Dr. R. Gowri, Director – Research, Accreditation & Ranking at Nehru Group of Institutions, is a seasoned academician with over 27 years of experience in teaching, research and academic administration. A Ph.D. holder in Microwave Electronics, she has served in senior leadership roles including Pro-Vice Chancellor, Dean Academics, Dean Research and Founder Director at reputed universities. Her expertise includes OBE, NEP implementation, NAAC accreditation and NIRF rankings. She has also led and contributed to multiple AICTE, DRDO, ISRO and DST-funded research projects, including securing a ₹1.3 crore DST-FIST grant for advanced 5G microwave research infrastructure.",
-    profile:
-      "/documents/about-us/directors_executive/Prof_Dr_H_N_Nagaraja_Profile.pdf",
-  },
+ 
 ];
 
 const executiveOfficers: ExecutiveOfficer[] = [
@@ -56,19 +48,19 @@ const executiveOfficers: ExecutiveOfficer[] = [
     name: "Mr. M Srinivasan",
     role: "Manager (Administration)",
     image:
-      "/images/aboutus/directors-executive/M-SRINIVAS.webp",
+      asset("/images/aboutus/directors-executive/M-SRINIVAS.webp"),
   },
   {
     name: "Mr. R Unnikrishnan",
     role: "Manager Finance & Accounts",
     image:
-      "/images/aboutus/directors-executive/Unnikrishnan_R.webp",
+      asset("/images/aboutus/directors-executive/Unnikrishnan_R.webp"),
   },
   {
     name: "Mr. Sreekumar Nair",
     role: "HR Manager",
     image:
-      "/images/aboutus/directors-executive/Shrikumar.webp",
+      asset("/images/aboutus/directors-executive/shrikumar.webp"),
   },
 ];
 
@@ -286,7 +278,7 @@ export default function Page() {
             {/* Hero stat */}
             <div className="border-l border-white/15 pl-6 lg:min-w-[230px]">
               <p className="font-display text-5xl font-semibold text-[#D2B87C] sm:text-6xl">
-                05
+                04
               </p>
 
               <p className="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
@@ -505,93 +497,7 @@ export default function Page() {
         </div>
       </section>
 
-      {/* =========================================================
-          SUMMARY / STATEMENT
-      ========================================================= */}
-      <section className="bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
-          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:gap-20">
-            <div>
-              <div className="flex items-center gap-3">
-                <span className="h-px w-10 bg-[#D2B87C]" />
-
-                <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
-                  Leadership Directory
-                </span>
-              </div>
-
-              <h2 className="mt-5 max-w-xl font-display text-3xl font-semibold leading-tight text-[#20235A] sm:text-4xl">
-                People shaping the
-                <span className="block text-[#8F7746]">
-                  future of NCERC.
-                </span>
-              </h2>
-            </div>
-
-            <div>
-              <div className="grid border border-[#D8D1C7] sm:grid-cols-3">
-                <div className="border-b border-[#D8D1C7] p-6 sm:border-b-0 sm:border-r">
-                  <p className="font-display text-3xl font-semibold text-[#20235A]">
-                    02
-                  </p>
-
-                  <p className="mt-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#77716A]">
-                    Directors
-                  </p>
-                </div>
-
-                <div className="border-b border-[#D8D1C7] p-6 sm:border-b-0 sm:border-r">
-                  <p className="font-display text-3xl font-semibold text-[#20235A]">
-                    03
-                  </p>
-
-                  <p className="mt-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#77716A]">
-                    Executive Officers
-                  </p>
-                </div>
-
-                <div className="p-6">
-                  <p className="font-display text-3xl font-semibold text-[#20235A]">
-                    05
-                  </p>
-
-                  <p className="mt-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#77716A]">
-                    Leadership Profiles
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-12 border-t border-[#D8D1C7] pt-8">
-            <div className="flex flex-col gap-7 sm:flex-row sm:items-end sm:justify-between">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
-                  Nehru College of Engineering &amp; Research Centre
-                </p>
-
-                <p className="mt-3 max-w-2xl font-display text-xl font-semibold leading-relaxed text-[#20235A] sm:text-2xl">
-                  Leadership with experience, administration with purpose and
-                  a continued commitment to institutional excellence.
-                </p>
-              </div>
-
-              <a
-                href="/about"
-                className="group inline-flex shrink-0 items-center gap-3 border border-[#20235A] px-5 py-3 text-sm font-semibold text-[#20235A] transition-colors duration-300 hover:bg-[#20235A] hover:text-white"
-              >
-                <span>Explore About NCERC</span>
-
-                <ArrowUpRight
-                  size={17}
-                  strokeWidth={1.8}
-                  className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                />
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+     
 
       <FooterSection />
     </main>

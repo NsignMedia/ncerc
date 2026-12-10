@@ -138,14 +138,14 @@ export default function AutonomousPage() {
 
                 <section className="relative overflow-hidden bg-[#20235a] text-white">
                     <div className="absolute inset-0">
-                        <Image
+                        {/* <Image
                             src="\images\aboutus\autonomous\college.webp"
                             alt="NCERC campus"
                             fill
                             priority
                             sizes="100vw"
                             className="object-cover object-center opacity-25"
-                        />
+                        /> */}
 
                         <div className="absolute inset-0 bg-gradient-to-r from-[#171a48] via-[#20235a]/95 to-[#20235a]/70" />
 
@@ -200,7 +200,7 @@ export default function AutonomousPage() {
 
                                 <div className="relative aspect-[4/5] overflow-hidden bg-[#161943]">
                                     <Image
-                                        src="\images\aboutus\autonomous\college.webp"
+                                        src={asset("/images/aboutus/autonomous/college.webp")}
                                         alt="Nehru College campus"
                                         fill
                                         sizes="(min-width: 900px) 470px, 100vw"
@@ -322,7 +322,7 @@ export default function AutonomousPage() {
                             <div className="relative">
                                 <div className="relative aspect-[4/4.3] overflow-hidden bg-[#20235a]">
                                     <Image
-                                        src="\images\aboutus\autonomous\campus_two.webp"
+                                       src={asset("/images/aboutus/autonomous/campus_two.webp")}
                                         alt="NCERC campus building"
                                         fill
                                         sizes="(min-width: 900px) 550px, 100vw"
@@ -548,7 +548,7 @@ export default function AutonomousPage() {
                                 <div className="group relative mt-9 overflow-hidden border border-[#d2b87c]/40">
                                     <div className="relative h-[320px] overflow-hidden">
                                         <Image
-                                            src="\images\aboutus\autonomous\autonomous_img_1.webp"
+                                            src={asset("/images/aboutus/autonomous/autonomous_img_1.webp")}
                                             alt="Students collaborating in a university campus environment"
                                             fill
                                             sizes="(min-width: 900px) 450px, 100vw"

@@ -14,7 +14,7 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
 import FAQ from "../FAQ.tsx/page";
-
+import { asset } from "@/lib/asset";
 
 export default function MBAFacultyPage() {
   const FACULTY_BASE =
@@ -22,62 +22,72 @@ export default function MBAFacultyPage() {
 
   const facultyMembers = [
     {
+      id: 3,
+      name: "Krishna Kumar TP",
+      designation: "HOD & Professor",
+      image: asset("/images/dpt/mba/faculty_images/Dr_Krishnakumar.webp"),
+      href: `${FACULTY_BASE}/krishna_kumar_tp`,
+    },
+    {
+      id: 9,
+      name: "J E A Anand",
+      designation: "Professor",
+      image: asset("/images/dpt/mba/faculty_images/J_E_A_Anand.webp"),
+      href:`${FACULTY_BASE}/j_e_a_anand`,
+    },
+    {
+      id: 7,
+      name: "Sreejamol K S",
+      designation: "Assistant Professor",
+      image: asset("/images/dpt/mba/faculty_images/ks_Sreejamol.webp"),
+      href: `${FACULTY_BASE}/sreejamol_ks`,
+    },
+    {
       id: 1,
       name: "Alex K",
       designation: "Assistant Professor",
       image:
-        "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        asset("/images/dpt/mba/faculty_images/Alex.webp"),
       href: `${FACULTY_BASE}/alex_k`,
     },
     {
       id: 2,
       name: "Dhanya Nair",
       designation: "Assistant Professor",
-      image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+      image: asset("/images/dpt/mba/faculty_images/Dhanya.webp"),
       href: `${FACULTY_BASE}/dhanya_nair`,
-    },
-    {
-      id: 3,
-      name: "Krishna Kumar TP",
-      designation: "Assistant Professor",
-      image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-      href: `${FACULTY_BASE}/krishna_kumar_tp`,
-    },
-    {
-      id: 4,
-      name: "Malavika L",
-      designation: "Assistant Professor",
-      image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-      href: `${FACULTY_BASE}/malavika_l`,
     },
     {
       id: 5,
       name: "Reshma C K",
       designation: "Assistant Professor",
-      image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+      image: asset("/images/dpt/mba/faculty_images/Reshma_CK.webp"),
       href: `${FACULTY_BASE}/reshma_ck`,
-    },
-    {
-      id: 6,
-      name: "Shankar N",
-      designation: "Assistant Professor",
-      image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-      href: `${FACULTY_BASE}/shankar_n`,
-    },
-    {
-      id: 7,
-      name: "Sreejamol K S",
-      designation: "Assistant Professor",
-      image: "/images/dpt/mba/faculty_images/ks_Sreejamol.webp",
-      href: `${FACULTY_BASE}/sreejamol_ks`,
     },
     {
       id: 8,
       name: "Vijishma Vidyadharan T",
       designation: "Assistant Professor",
-      image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+      image: asset("/images/dpt/mba/faculty_images/Vijishma_Vidyadharan.webp"),
       href: `${FACULTY_BASE}/vijishma_vidhyadharan_t`,
     },
+    {
+      id: 4,
+      name: "Malavika L",
+      designation: "Assistant Professor",
+      image: asset("/images/dpt/mba/faculty_images/Malavika.webp"),
+      href: `${FACULTY_BASE}/malavika_l`,
+    },
+
+    {
+      id: 6,
+      name: "Boopathy C",
+      designation: "Assistant Professor",
+      image: asset("/images/dpt/mba/faculty_images/Mr_Boopathy_C.webp"),
+      href: "#",
+    },
+
+
   ];
 
 

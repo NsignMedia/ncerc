@@ -10,7 +10,7 @@ import {
   FileText,
   ShieldCheck,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
@@ -39,14 +39,14 @@ const policyDocs = [
     label: "Human Resources Policy",
     description:
       "Review the institutional HR policy document for information relating to human resource practices and workplace guidelines.",
-    href: "/images/aboutus/HR_POLICY.pdf",
+    href: asset("/images/aboutus/HR_POLICY.pdf"),
     reference: "POLICY DOCUMENT 01",
   },
   {
     label: "Amendments to Research Promotion Policy",
     description:
       "Refer to the published amendments concerning the institution's Research Promotion Policy.",
-    href: "/images/aboutus/Amendments-Research-Promotion0-Policy.pdf",
+    href: asset("/images/aboutus/Amendments-Research-Promotion0-Policy.pdf"),
     reference: "POLICY DOCUMENT 02",
   },
 ];
@@ -261,8 +261,8 @@ export default function PolicyPage() {
                   <article
                     key={principle.number}
                     className={`group relative px-6 py-8 transition-colors duration-300 hover:bg-[#FAF7F2] sm:px-8 sm:py-10 ${index !== 0
-                        ? "border-t border-[#D8D1C7] md:border-l md:border-t-0"
-                        : ""
+                      ? "border-t border-[#D8D1C7] md:border-l md:border-t-0"
+                      : ""
                       }`}
                   >
                     <div className="flex items-center justify-between">
@@ -435,8 +435,8 @@ export default function PolicyPage() {
           </div>
         </section>
 
-       
-      
+
+
       </main>
 
       <FooterSection />

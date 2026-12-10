@@ -10,6 +10,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 const principalImage = "/images/principal/ncercprinci.webp";
+import { asset } from "@/lib/asset";
 
 export default function Principal() {
     return (
@@ -32,7 +33,7 @@ export default function Principal() {
                                 <div className="relative overflow-hidden bg-slate-200 shadow-[0_20px_60px_rgba(15,23,42,0.12)]">
                                     <div className="relative aspect-[4/5]">
                                         <Image
-                                            src={principalImage}
+                                             src={asset("/images/principal/ncercprinci.webp")}
                                             alt="Dr. Anoop K J, Principal of Nehru College of Engineering and Research Centre"
                                             fill
                                             priority

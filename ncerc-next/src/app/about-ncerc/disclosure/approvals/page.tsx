@@ -12,7 +12,7 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
-
+import { asset } from "@/lib/asset";
 import AICTEImage from "@/../public/images/aboutus/aicte.png";
 import KTUImage from "@/../public/images/aboutus/ktu.png";
 
@@ -27,29 +27,29 @@ const approvalDocs: ApprovalDocument[] = [
   {
     label:
       "All India Council for Technical Educational Approval (AICTE) 2026 - 27",
-    href: "/images/aboutus/EOAReport2026-2027NCERC.pdf",
+    href: asset("/images/aboutus/EOAReport2026-2027NCERC.pdf"),
     moreHref: "/about/disclosure/approvals/approval-details",
     category: "AICTE Approval",
   },
   {
     label: "Provisional Affiliation Order (KTU) 2026 - 2027",
-    href: "/images/aboutus/Provisionalorder_2026_27_ncerc.pdf",
+    href: asset("/images/aboutus/Provisionalorder_2026_27_ncerc.pdf"),
     moreHref: "/about/disclosure/approvals/ktu-details",
     category: "University Affiliation",
   },
   {
     label: "UGC 2F Status",
-    href: "/images/aboutus/NCERC2(F)Status.pdf",
+    href: asset("/images/aboutus/NCERC2(F)Status.pdf"),
     category: "UGC Recognition",
   },
   {
     label: "UGC Autonomous",
-    href: "/images/aboutus/NCERC-AUTONOMOUS.pdf",
+    href: asset("/images/aboutus/NCERC-AUTONOMOUS.pdf"),
     category: "Autonomous Status",
   },
   {
     label: "Autonomous",
-    href: "/images/aboutus/Autonmous-Nehrumodified.pdf",
+    href: asset("/images/aboutus/Autonmous-Nehrumodified.pdf"),
     category: "Institutional Recognition",
   },
 ];
@@ -227,8 +227,8 @@ export default function ApprovalsPage() {
                       <Image
                         src={AICTEImage}
                         alt="All India Council for Technical Education logo"
-                        width={130}
-                        height={130}
+                        width={150}
+                        height={150}
                         sizes="(max-width: 640px) 100px, 130px"
                         className="h-full w-full object-contain"
                       />

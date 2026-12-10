@@ -34,9 +34,9 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
-
-const INFRA_BASE = "/images/aboutus/infra";
+const INFRA_BASE = asset("/images/aboutus/infra");
 
 /* ============================================================
    DATA
@@ -74,7 +74,7 @@ const buildings: Building[] = [
     icon: Landmark,
     name: "Brahmagupta",
     description:
-      "This block, named after the ancient Indian astronomer Brahmagupta, has a total area of 30,000 sq. ft. and the block houses the main Auditorium on the second floor with a seating capacity of 800 people. The Library with a seating capacity of 300 students and a modern automobile workshop of 7000 sq. ft. and a newly established Electronics Laboratory.",
+      "This block, named after the ancient Indian astronomer Brahmagupta, has a total area of 30,000 sq. ft. and the block houses the main Auditorium on the second floor with a seating capacity of 800 people. The Library with a seating capacity of 300 students and a modern S.T.E.M workshop of 7000 sq. ft. and a newly established Electronics Laboratory.",
   },
   {
     icon: GraduationCap,
@@ -119,12 +119,7 @@ const buildings: Building[] = [
     description:
       "This Relaxation Area is designed to help students improve their emotional, mental and physical health. The terrain of the campus is designed to collect rain water in three ponds/water bodies maintained inside the campus, used for agriculture and gardening. Plantations include rubber, plantains, coconut, jackfruit and mango trees. Oxygen zones, fresh air zones and a mini forest are developed and maintained on campus, alongside a vegetation area and green house that promote organic farming, and pisciculture in our water bodies.",
   },
-  {
-    icon: CreditCard,
-    name: "24×7 ATM",
-    description:
-      "An ATM counter of Dhanlaxmi Bank Ltd. functions at the main entrance of NCERC. Staff and students use the ATM frequently for transactions, and it is open to the public as well.",
-  },
+ 
   {
     icon: Bus,
     name: "Transportation",
@@ -247,9 +242,9 @@ const eJournals = [
 
 const campusStats = [
   { value: "40+", label: "College buses", icon: Bus },
-  { value: "64 Mbps", label: "Campus Wi-Fi", icon: Wifi },
-  { value: "800", label: "Auditorium seats", icon: Users },
-  { value: "300", label: "Library seats", icon: BookOpen },
+  { value: "1 Gbps", label: "Campus Wi-Fi", icon: Wifi },
+  { value: "800+", label: "Auditorium seats", icon: Users },
+  { value: "300+", label: "Library seats", icon: BookOpen },
 ];
 
 const campusTags = [
@@ -524,8 +519,8 @@ export default function InfrastructurePage() {
               <div
                 key={label}
                 className={`flex items-center gap-3 py-6 sm:gap-4 sm:py-7 ${index % 2 === 0
-                    ? "border-r border-[#20235A]/10 pr-3 sm:pr-5"
-                    : "pl-3 sm:pl-6"
+                  ? "border-r border-[#20235A]/10 pr-3 sm:pr-5"
+                  : "pl-3 sm:pl-6"
                   } ${index < 2
                     ? "border-b border-[#20235A]/10 lg:border-b-0"
                     : ""
@@ -562,7 +557,7 @@ export default function InfrastructurePage() {
 
               <div className="relative h-64 w-full overflow-hidden bg-[#30336B] sm:h-80 lg:h-[26rem]">
                 <Image
-                  src="/images/aboutus/infra/nehru-full.webp"
+                  src={asset("/images/aboutus/infra/nehru-full.webp")}
                   alt="NCERC campus overview"
                   fill
                   sizes="(min-width: 1024px) 50vw, 100vw"
@@ -660,14 +655,14 @@ export default function InfrastructurePage() {
                       onClick={() => setActiveBuilding(index)}
                       aria-pressed={isActive}
                       className={`group flex shrink-0 items-center gap-3 border px-4 py-3 text-left transition-all duration-300 lg:w-full ${isActive
-                          ? "border-[#20235A] bg-[#20235A]"
-                          : "border-[#E0D9CF] bg-[#FAF7F2] hover:border-[#8F7746] hover:bg-white"
+                        ? "border-[#20235A] bg-[#20235A]"
+                        : "border-[#E0D9CF] bg-[#FAF7F2] hover:border-[#8F7746] hover:bg-white"
                         }`}
                     >
                       <span
                         className={`flex h-9 w-9 shrink-0 items-center justify-center transition-colors ${isActive
-                            ? "bg-white/10 text-[#D2B87C]"
-                            : "bg-white text-[#8F7746]"
+                          ? "bg-white/10 text-[#D2B87C]"
+                          : "bg-white text-[#8F7746]"
                           }`}
                       >
                         <Icon size={18} strokeWidth={1.6} />
@@ -858,8 +853,8 @@ export default function InfrastructurePage() {
                     onClick={() => selectTab(tab.id)}
                     aria-pressed={isActive}
                     className={`flex shrink-0 items-center gap-2 border px-4 py-3 text-[10px] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 ${isActive
-                        ? "border-[#D2B87C] bg-[#D2B87C] text-[#20235A]"
-                        : "border-white/20 text-white/80 hover:border-[#D2B87C] hover:text-[#D2B87C]"
+                      ? "border-[#D2B87C] bg-[#D2B87C] text-[#20235A]"
+                      : "border-white/20 text-white/80 hover:border-[#D2B87C] hover:text-[#D2B87C]"
                       }`}
                   >
                     {tab.title}
@@ -878,8 +873,8 @@ export default function InfrastructurePage() {
             {/* Gallery Images */}
             <div
               className={`mt-8 grid gap-3 sm:gap-4 ${activeTab.portrait
-                  ? "grid-cols-1 sm:grid-cols-2 lg:max-w-4xl"
-                  : "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4"
+                ? "grid-cols-1 sm:grid-cols-2 lg:max-w-4xl"
+                : "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4"
                 }`}
             >
               {visiblePhotos.map((photo, index) => (
@@ -897,8 +892,8 @@ export default function InfrastructurePage() {
                     fill
                     sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
                     className={`transition-transform duration-700 group-hover:scale-105 ${activeTab.portrait
-                        ? "object-contain p-2"
-                        : "object-cover"
+                      ? "object-contain p-2"
+                      : "object-cover"
                       }`}
                   />
 

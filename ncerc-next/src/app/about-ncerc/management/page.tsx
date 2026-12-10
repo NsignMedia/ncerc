@@ -11,7 +11,7 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
-
+import { asset } from "@/lib/asset";
 
 export const metadata = {
   title: "Management | NCERC",
@@ -47,7 +47,7 @@ const members: Member[] = [
   {
     name: "Late. P.K. Das",
     role: "Founder Chairman",
-    image: "/images/aboutus/management/pkdas.webp",
+    image: asset("/images/aboutus/management/pkdas.webp"),
     alt: "Late P.K. Das - Founder Chairman",
     paragraphs: [
       "Late. P.K. Das, founder chairman of the ‘Nehru College of Education and Charitable Trust’, established in 1968, was a man of great vision, commitment, perseverance, dedication and devotion who pioneered revolutionary and innovative thoughts to revamp technical and professional education in the private sector.",
@@ -58,7 +58,7 @@ const members: Member[] = [
   {
     name: "Adv. Dr. P. Krishnadas",
     role: "Chairman & Managing Trustee",
-    image: "/images/aboutus/management/Adv-Dr-P-Krishnadas.webp",
+    image: asset("/images/aboutus/management/Adv-Dr-P-Krishnadas.webp"),
     alt: "Adv. Dr. P. Krishnadas - Chairman and Managing Trustee",
     profile: [
       "Chancellor, P K Das Deemed-to-be University, Tamilnadu",
@@ -76,7 +76,7 @@ const members: Member[] = [
   {
     name: "Dr. P. Krishnakumar",
     role: "CEO & Secretary",
-    image: "/images/aboutus/management/krishnakumar.webp",
+    image: asset("/images/aboutus/management/krishnakumar.webp"),
     alt: "Dr. P. Krishnakumar - CEO and Secretary",
     profile: [
       "Pro-Chancellor, P K Das Deemed to be University",

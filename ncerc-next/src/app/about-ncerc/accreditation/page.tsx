@@ -10,7 +10,7 @@ import {
   GraduationCap,
   ShieldCheck,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
@@ -20,21 +20,21 @@ const accreditationDocs = [
     category: "Institutional Accreditation",
     description:
       "View the available National Assessment and Accreditation Council certificate for the institution.",
-    href: "/images/aboutus/CERTIFICATE_NAAC_A.pdf",
+    href: asset("/images/aboutus/CERTIFICATE_NAAC_A.pdf"),
   },
   {
     label: "NBA Certificate of CSE and MTR",
     category: "Programme Accreditation",
     description:
       "Access the available NBA certificate relating to the Computer Science and Engineering and MTR programmes, as identified by the document title.",
-    href: "/images/aboutus/NBACertificateofCSEandMTR.pdf",
+    href: asset("/images/aboutus/NBACertificateofCSEandMTR.pdf"),
   },
   {
     label: "NBA Accreditations",
     category: "Accreditation Status",
     description:
       "Review the published NBA accreditation status information available in the institutional document.",
-    href: "/images/aboutus/NBA_ACCREDITATIONSTATUS.pdf",
+    href: asset("/images/aboutus/NBA_ACCREDITATIONSTATUS.pdf"),
   },
 ];
 
