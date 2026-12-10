@@ -318,7 +318,7 @@ const page = () => {
 
 
                                     <a
-                                        href="https://ncerc.ac.in/controller-of-examination.php"
+                                        href="/academics/controller-of-examination"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="inline-flex shrink-0 items-center justify-center gap-2 border border-[#20235A] px-5 py-3 text-xs font-bold uppercase tracking-[0.12em] text-[#20235A] transition hover:bg-[#20235A] hover:text-white"
@@ -376,7 +376,7 @@ const page = () => {
 
 
                             <a
-                                href="https://ncerc.ac.in/controller-of-examination.php"
+                                href="/academics/controller-of-examination"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex w-fit shrink-0 items-center gap-3 border border-[#D2B87C] px-6 py-4 text-xs font-bold uppercase tracking-[0.12em] text-[#D2B87C] transition hover:bg-[#D2B87C] hover:text-[#20235A]"
