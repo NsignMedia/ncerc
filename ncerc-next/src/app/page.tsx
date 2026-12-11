@@ -83,7 +83,7 @@ export default function Home() {
               </a>
 
               <a
-                href="/department/mechanical-engineering"
+                href="/courses"
                 className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-sm border border-white/65 bg-black/10 px-6 py-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white transition duration-300 hover:border-white hover:bg-white hover:text-[#20235A]"
               >
                 Explore Programs

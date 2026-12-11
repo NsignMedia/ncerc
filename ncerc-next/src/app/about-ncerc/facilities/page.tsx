@@ -14,8 +14,9 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
-const FACILITIES_BASE = "/images/aboutus/facilities";
+const FACILITIES_BASE = asset("/images/aboutus/facilities");
 
 type Facility = {
   title: string;
@@ -456,10 +457,10 @@ export default function FacilitiesPage() {
                         {facility.description}
                       </p>
 
-                      <div className="mt-7 flex flex-wrap items-center gap-5">
+                      <div className="mt-7 flex flex-col gap-4">
                         <Link
                           href={facility.href}
-                          className="group/link inline-flex min-h-12 items-center gap-3 bg-[#20235A] px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:bg-[#D2B87C] hover:text-[#20235A]"
+                          className="group/link flex min-h-12 w-full items-center justify-center gap-3 bg-[#20235A] px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:bg-[#D2B87C] hover:text-[#20235A]"
                         >
                           Explore Facility
                           <ArrowUpRight
@@ -471,7 +472,7 @@ export default function FacilitiesPage() {
                         <button
                           type="button"
                           onClick={() => handleOpenImage(index)}
-                          className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746] transition-colors hover:text-[#20235A]"
+                          className="inline-flex items-center justify-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746] transition-colors hover:text-[#20235A]"
                         >
                           View Image
                           <ZoomIn size={14} strokeWidth={1.8} />
@@ -488,7 +489,7 @@ export default function FacilitiesPage() {
         {/* =========================================================
             CLOSING STATEMENT + CTA
         ========================================================= */}
-       
+
       </main>
 
       {/* =========================================================

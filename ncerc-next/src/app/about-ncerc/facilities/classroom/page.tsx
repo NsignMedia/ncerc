@@ -10,11 +10,11 @@ import {
   Eye,
   X,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
-const FACILITIES_BASE = "/images/aboutus/facilities/08-03-2025";
+const FACILITIES_BASE = asset("/images/aboutus/facilities/08-03-2025");
 
 const classroomGallery = [
   { file: "6J1A9702.JPG", label: "Classroom" },
@@ -67,8 +67,8 @@ export default function ClassroomPage() {
     <>
       <SiteHeader />
 
-{/* Page Title Banner */}
-<section className="relative isolate overflow-hidden bg-[#20235A] py-16 sm:py-20 lg:py-24">
+      {/* Page Title Banner */}
+      <section className="relative isolate overflow-hidden bg-[#20235A] py-16 sm:py-20 lg:py-24">
         {/* Background gradient overlay */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/95 to-[#15183f]/90" />
 
@@ -100,7 +100,7 @@ export default function ClassroomPage() {
         <section className="py-14 sm:py-16 lg:py-20">
           <div className="mx-auto max-w-7xl px-6">
             <Link
-              href="/about/facilities"
+              href="/about-ncerc/facilities"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950 transition hover:text-gold-600"
             >
               <ArrowLeft size={14} />

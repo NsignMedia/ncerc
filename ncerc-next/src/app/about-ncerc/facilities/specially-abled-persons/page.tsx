@@ -13,8 +13,9 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
-const FACILITIES_BASE = "/images/aboutus/facilities/specially-abled-persons";
+const FACILITIES_BASE = asset("/images/aboutus/facilities/specially-abled-persons");
 
 const speciallyAbledGallery = [
   "specially-abled.jpeg",
@@ -75,8 +76,8 @@ export default function SpeciallyAbledPersonsPage() {
     <>
       <SiteHeader />
 
-{/* Page Title Banner */}
-<section className="relative isolate overflow-hidden bg-[#20235A] py-16 sm:py-20">
+      {/* Page Title Banner */}
+      <section className="relative isolate overflow-hidden bg-[#20235A] py-16 sm:py-20">
         <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/95 to-[#20235A]/80" />
         <div className="relative mx-auto max-w-7xl px-6">
           <p className="text-sm font-semibold uppercase tracking-widest text-[#D2B87C]">

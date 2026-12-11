@@ -297,55 +297,117 @@ export default function HolisticPage() {
         {/* ======================================================
             HERO
         ====================================================== */}
-        <section className="relative isolate overflow-hidden bg-[#20235A] py-16 sm:py-20 lg:py-24">
-          <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/95 to-[#15183f]/90" />
+
+        <section className="relative isolate overflow-hidden bg-[#20235A]">
+          {/* Background gradient */}
+          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
           {/* Decorative circles */}
-          <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border border-[#D2B87C]/15" />
-          <div className="pointer-events-none absolute -right-8 -top-8 h-56 w-56 rounded-full border border-[#D2B87C]/20" />
-          <div className="pointer-events-none absolute bottom-[-180px] left-[-140px] h-[400px] w-[400px] rounded-full border border-white/5" />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15"
+          />
 
-          <div className="relative mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
-            <div className="flex items-center gap-3">
-              <span className="h-px w-10 bg-[#D2B87C]" />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/10"
+          />
 
-              <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#D2B87C] sm:text-sm">
-                About Us
-              </p>
-            </div>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full border border-[#D2B87C]/10"
+          />
 
-            <h1 className="mt-4 font-serif text-3xl font-normal leading-tight tracking-[-0.025em] text-white sm:text-4xl lg:text-5xl">
-              Holistic <span className="italic text-[#D2B87C]">Model</span>
-            </h1>
+          {/* Decorative dots */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-30 lg:block"
+            style={{
+              backgroundImage:
+                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+              backgroundSize: "14px 14px",
+            }}
+          />
 
-            <p className="mt-5 max-w-2xl text-sm leading-7 text-white/70 sm:text-base sm:leading-8">
-              Not just certified professionals, but complete citizens, built
-              through five pillars of student development.
-            </p>
+          {/* Hero content */}
+          <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+            <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-            <div className="mt-8 flex flex-wrap gap-4">
-              <a
-                href="#pillars"
-                className="group inline-flex min-h-12 items-center gap-3 bg-[#D2B87C] px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#20235A] transition-colors duration-300 hover:bg-white"
-              >
-                Explore the Pillars
-                <ArrowRight
-                  size={15}
-                  className="transition-transform duration-300 group-hover:translate-x-1"
+              {/* Main heading */}
+              <div>
+                <div className="flex items-center gap-3">
+                  <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
+
+                  <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                    About Us / Student Development
+                  </span>
+                </div>
+
+                <h1
+                  id="page-title"
+                  className="m-0 mt-5 max-w-4xl font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]"
+                >
+                  Holistic
+                  <span className="block text-[#D2B87C]">
+                    Model.
+                  </span>
+                </h1>
+
+                <div
+                  aria-hidden="true"
+                  className="mt-6 h-px w-20 bg-[#D2B87C]"
                 />
-              </a>
 
-              <a
-                href="#programmes"
-                className="inline-flex min-h-12 items-center gap-3 border border-white/25 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:border-[#D2B87C] hover:text-[#D2B87C]"
-              >
-                All Programmes
-              </a>
+                <p className="m-0 mt-6 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                  Not just certified professionals, but complete citizens,
+                  built through five pillars of student development.
+                </p>
+
+                {/* Hero buttons */}
+                <div className="mt-8 flex w-full flex-col gap-4 sm:flex-row">
+                  <a
+                    href="#pillars"
+                    className="group flex min-h-12 w-full items-center justify-center gap-3 bg-[#D2B87C] px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#20235A] transition-colors duration-300 hover:bg-white sm:w-auto"
+                  >
+                    Explore the Pillars
+                    <ArrowRight
+                      size={15}
+                      className="transition-transform duration-300 group-hover:translate-x-1"
+                    />
+                  </a>
+
+                  <a
+                    href="#programmes"
+                    className="flex min-h-12 w-full items-center justify-center gap-3 border border-white/25 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:border-[#D2B87C] hover:text-[#D2B87C] sm:w-auto"
+                  >
+                    All Programmes
+                  </a>
+                </div>
+              </div>
+
+              {/* Hero statement */}
+              <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6">
+                <p className="m-0 text-xs font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                  Student Development
+                </p>
+
+                <h2 className="m-0 mt-4 font-serif text-[30px] font-normal leading-tight text-white">
+                  Beyond Academics.
+                  <br />
+                  <span className="italic text-[#D2B87C]">
+                    Towards Excellence.
+                  </span>
+                </h2>
+
+                <p className="m-0 mt-4 max-w-[260px] text-sm leading-[1.9] text-white/70">
+                  Nurturing knowledge, character, leadership and life
+                  skills through a comprehensive approach to education.
+                </p>
+              </div>
             </div>
           </div>
-
-          <div className="absolute inset-x-0 bottom-0 h-1 bg-[#D2B87C]" />
         </section>
+
 
         {/* ======================================================
             PILLAR STRIP
@@ -360,13 +422,11 @@ export default function HolisticPage() {
                   key={item.pillar}
                   href="#pillars"
                   onClick={() => selectPillar(index)}
-                  className={`group flex items-center gap-3 py-5 transition-colors sm:py-6 ${
-                    index !== pillars.length - 1
-                      ? "md:border-r md:border-[#20235A]/10"
-                      : ""
-                  } ${index > 0 ? "md:pl-5" : ""} ${
-                    index % 2 === 0 ? "pr-3" : "pl-3 md:pl-5"
-                  }`}
+                  className={`group flex items-center gap-3 py-5 transition-colors sm:py-6 ${index !== pillars.length - 1
+                    ? "md:border-r md:border-[#20235A]/10"
+                    : ""
+                    } ${index > 0 ? "md:pl-5" : ""} ${index % 2 === 0 ? "pr-3" : "pl-3 md:pl-5"
+                    }`}
                 >
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#F2EFE8] text-[#8F7746] transition-colors duration-300 group-hover:bg-[#20235A] group-hover:text-[#D2B87C]">
                     <Icon size={19} strokeWidth={1.5} />
@@ -553,11 +613,10 @@ export default function HolisticPage() {
                     type="button"
                     onClick={() => selectPillar(index)}
                     aria-pressed={isActive}
-                    className={`group flex flex-col items-start border p-4 text-left transition-all duration-300 hover:-translate-y-0.5 sm:p-5 ${
-                      isActive
-                        ? "border-[#D2B87C] bg-[#D2B87C] text-[#20235A]"
-                        : "border-white/15 bg-white/[0.04] text-white hover:border-[#D2B87C]/70"
-                    } ${index === 4 ? "col-span-2 md:col-span-1" : ""}`}
+                    className={`group flex flex-col items-start border p-4 text-left transition-all duration-300 hover:-translate-y-0.5 sm:p-5 ${isActive
+                      ? "border-[#D2B87C] bg-[#D2B87C] text-[#20235A]"
+                      : "border-white/15 bg-white/[0.04] text-white hover:border-[#D2B87C]/70"
+                      } ${index === 4 ? "col-span-2 md:col-span-1" : ""}`}
                   >
                     <span className="flex w-full items-center justify-between">
                       <Icon
@@ -567,9 +626,8 @@ export default function HolisticPage() {
                       />
 
                       <span
-                        className={`font-serif text-sm ${
-                          isActive ? "text-[#20235A]/70" : "text-white/40"
-                        }`}
+                        className={`font-serif text-sm ${isActive ? "text-[#20235A]/70" : "text-white/40"
+                          }`}
                       >
                         {String(index + 1).padStart(2, "0")}
                       </span>
@@ -580,9 +638,8 @@ export default function HolisticPage() {
                     </span>
 
                     <span
-                      className={`mt-1 text-[10px] font-semibold uppercase tracking-[0.18em] ${
-                        isActive ? "text-[#20235A]/70" : "text-white/45"
-                      }`}
+                      className={`mt-1 text-[10px] font-semibold uppercase tracking-[0.18em] ${isActive ? "text-[#20235A]/70" : "text-white/45"
+                        }`}
                     >
                       {item.activities.length} programmes
                     </span>
@@ -645,11 +702,10 @@ export default function HolisticPage() {
                         type="button"
                         onClick={() => setActiveActivityId(activityId)}
                         aria-pressed={isActive}
-                        className={`border px-3.5 py-2 text-[11px] font-semibold uppercase tracking-[0.12em] transition-colors duration-300 ${
-                          isActive
-                            ? "border-[#20235A] bg-[#20235A] text-[#D2B87C]"
-                            : "border-[#20235A]/20 bg-white text-[#20235A] hover:border-[#D2B87C]"
-                        }`}
+                        className={`border px-3.5 py-2 text-[11px] font-semibold uppercase tracking-[0.12em] transition-colors duration-300 ${isActive
+                          ? "border-[#20235A] bg-[#20235A] text-[#D2B87C]"
+                          : "border-[#20235A]/20 bg-white text-[#20235A] hover:border-[#D2B87C]"
+                          }`}
                       >
                         {activityId}
                       </button>
@@ -771,35 +827,8 @@ export default function HolisticPage() {
           </div>
         </section>
 
-        {/* ======================================================
-            CLOSING CTA
-        ====================================================== */}
-        <section className="relative overflow-hidden bg-[#20235A] px-6 py-14 text-white sm:px-8 sm:py-16 lg:px-12">
-          <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border border-[#D2B87C]/15" />
 
-          <div className="relative mx-auto flex max-w-7xl flex-col justify-between gap-7 md:flex-row md:items-center">
-            <div>
-              <p className="mb-4 text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
-                Molding True Citizens
-              </p>
 
-              <h2 className="max-w-2xl font-serif text-3xl leading-tight sm:text-4xl lg:text-5xl">
-                Discover more about life and learning at NCERC.
-              </h2>
-            </div>
-
-            <Link
-              href="/about"
-              className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 border border-[#D2B87C]/60 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:bg-[#D2B87C] hover:text-[#20235A]"
-            >
-              About NCERC
-              <ArrowRight
-                size={16}
-                className="transition-transform duration-300 group-hover:translate-x-1"
-              />
-            </Link>
-          </div>
-        </section>
       </main>
 
       <FooterSection />

@@ -16,7 +16,9 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
+const RECRUITERS_BASE = asset("/images/placements/placement-status");
 const placementStats = [
     {
         value: "435+",
@@ -67,115 +69,115 @@ const philosophy = [
 const recruiters = [
     {
         name: "Prime",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/PRIME.png",
+        image: `${RECRUITERS_BASE}/PRIME.webp `,
     },
     {
         name: "Renex",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/RENEX.png",
+        image: `${RECRUITERS_BASE}/RENEX.webp  `,
     },
     {
         name: "Rialto",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/RIALTO.jpg",
+        image: `${RECRUITERS_BASE}/RIALTO.webp  `,
     },
     {
         name: "We Guide",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/WE%20GUIDE%20copy.png",
+        image: `${RECRUITERS_BASE}/WE-GUIDE-copy.webp  `,
     },
     {
         name: "Wipro",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/WIPRO.png",
+        image: `${RECRUITERS_BASE}/WIPRO.webp  `,
     },
     {
         name: "Acutro",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Acutro.png",
+        image: `${RECRUITERS_BASE}/Acutro.webp  `,
     },
     {
         name: "Atos",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Atos.png",
+        image: `${RECRUITERS_BASE}/Atos.webp `,
     },
     {
         name: "Averixis Solution",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/AVERIXIS%20SOLUTION-01.png",
+        image: `${RECRUITERS_BASE}/AVERIXIS SOLUTION-01.webp  `,
     },
     {
         name: "Bonfiglioli",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Bonfiglioli.png",
+        image: `${RECRUITERS_BASE}/Bonfiglioli.webp  `,
     },
     {
         name: "Codeyoung",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/CODEYOUNG.png",
+        image: `${RECRUITERS_BASE}/CODEYOUNG.webp  `,
     },
     {
         name: "Corizo",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Corizo.jpg",
+        image: `${RECRUITERS_BASE}/Corizo.webp  `,
     },
     {
         name: "Genz Educate Wing",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Genz%20educate%20wing.png",
+        image: `${RECRUITERS_BASE}/Genz-educate-wing.webp  `,
     },
     {
         name: "Glowlogics",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/glowlogics.png",
+        image: `${RECRUITERS_BASE}/glowlogics.webp  `,
     },
     {
         name: "Gurit",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Gurit.png",
+        image: `${RECRUITERS_BASE}/Gurit.webp  `,
     },
     {
         name: "Hykon",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Hykon.png",
+        image: `${RECRUITERS_BASE}/Hykon.webp  `,
     },
     {
         name: "John Deere",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/John%20deere.jpg",
+        image: `${RECRUITERS_BASE}/John-deere.webp  `,
     },
     {
         name: "Pentagon",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/PentagonLogo.CLFPXG1l.png",
+        image: `${RECRUITERS_BASE}/PentagonLogo.webp`,
     },
     {
         name: "Qspider",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Qspider.jpg",
+        image: `${RECRUITERS_BASE}/Qspider.webp `,
     },
     {
         name: "SFO",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/SFO.png",
+        image: `${RECRUITERS_BASE}/SFO.webp  `,
     },
     {
         name: "Speridians",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Speridians.png",
+        image: `${RECRUITERS_BASE}/Speridians.webp `,
     },
     {
         name: "TCS",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/TCS.jpg",
+        image: `${RECRUITERS_BASE}/TCS.webp  `,
     },
     {
         name: "Unlox",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Unlox.png",
+        image: `${RECRUITERS_BASE}/Unlox.webp `,
     },
     {
         name: "Valeo",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Valeo.png",
+        image: `${RECRUITERS_BASE}/Valeo.webp `,
     },
     {
         name: "Victory Ads",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Victory%20Ads.jpg",
+        image: `${RECRUITERS_BASE}/Victory-Ads.webp `,
     },
     {
         name: "VIVNOVATIONS",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/VIVNOVATIONS.jpg",
+        image: `${RECRUITERS_BASE}/VIVNOVATIONS.webp  `,
     },
     {
         name: "Wogletech",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/wogletech.png",
+        image: `${RECRUITERS_BASE}/wogletech.webp `,
     },
     {
         name: "Zone",
-        image: "https://ncerc.ac.in/images/placement-logo/2026/Zone.jpg",
+        image: `${RECRUITERS_BASE}/Zone.webp  `,
     },
 ];
 
-const Page = () => {
+export default function PlacementStatusPage() {
     return (
         <>
             <SiteHeader />
@@ -185,17 +187,44 @@ const Page = () => {
                 {/* =====================================================
                     HERO
                 ===================================================== */}
-                <section className="relative overflow-hidden bg-[#20235A]">
 
-                    <div className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full border border-[#D2B87C]/10" />
 
-                    <div className="pointer-events-none absolute -bottom-40 -left-40 h-[420px] w-[420px] rounded-full border border-white/5" />
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
+                    {/* Background gradient */}
+                    <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                    <div className="mx-auto max-w-[1400px] px-6 pb-16 pt-10 sm:px-10 lg:px-14 lg:pb-24 lg:pt-14">
+                    {/* Decorative circles */}
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15"
+                    />
+
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/10"
+                    />
+
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full border border-[#D2B87C]/10"
+                    />
+
+                    {/* Decorative dots */}
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-30 lg:block"
+                        style={{
+                            backgroundImage:
+                                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+                            backgroundSize: "14px 14px",
+                        }}
+                    />
+
+                    {/* Hero content */}
+                    <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
 
                         {/* Breadcrumb */}
-                        <div className="mb-14 flex items-center gap-2 text-xs">
-
+                        <div className="mb-10 flex items-center gap-2 text-xs sm:mb-12">
                             <Link
                                 href="/"
                                 className="text-white/40 transition-colors hover:text-[#D2B87C]"
@@ -203,66 +232,67 @@ const Page = () => {
                                 Home
                             </Link>
 
-                            <ChevronRight
-                                size={13}
-                                className="text-white/20"
-                            />
+                            <ChevronRight size={13} className="text-white/20" />
 
                             <span className="text-[#D2B87C]">
                                 Placements
                             </span>
-
                         </div>
 
+                        <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                        <div className="grid gap-12 lg:grid-cols-[1fr_360px] lg:items-end">
-
+                            {/* Main heading */}
                             <div>
+                                <div className="flex items-center gap-3">
+                                    <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
 
-                                <div className="mb-6 flex items-center gap-3">
-
-                                    <span className="h-px w-10 bg-[#D2B87C]" />
-
-                                    <span className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                                        NCP & IR
+                                    <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                                        NCP &amp; IR
                                     </span>
-
                                 </div>
 
-
-                                <h1 className="max-w-4xl font-serif text-5xl leading-[1.06] tracking-tight text-white sm:text-6xl lg:text-7xl">
-
-                                    From campus
-
+                                <h1
+                                    id="page-title"
+                                    className="m-0 mt-5 max-w-4xl font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]"
+                                >
+                                    From Campus
                                     <span className="block text-[#D2B87C]">
-                                        to corporate.
+                                        to Corporate.
                                     </span>
-
                                 </h1>
 
+                                <div
+                                    aria-hidden="true"
+                                    className="mt-6 h-px w-20 bg-[#D2B87C]"
+                                />
 
-                                <p className="mt-7 max-w-2xl text-sm leading-8 text-white/55 sm:text-base">
-                                    Building industry-ready professionals
-                                    through training, mentorship, industry
-                                    engagement and meaningful career
+                                <p className="m-0 mt-6 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                                    Building industry-ready professionals through training,
+                                    mentorship, industry engagement and meaningful career
                                     opportunities.
                                 </p>
-
                             </div>
 
+                            {/* Hero statement */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6">
 
-                            {/* Hero side information */}
-                            <div className="border-l border-white/10 pl-7">
-
-                                <span className="text-[9px] font-semibold uppercase tracking-[0.24em] text-white/35">
+                                <p className="m-0 text-xs font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
                                     Placement Status
-                                </span>
+                                </p>
 
-                                <p className="mt-5 text-sm leading-7 text-white/50">
+                                <h2 className="m-0 mt-4 font-serif text-[30px] font-normal leading-tight text-white">
+                                    Careers Begin.
+                                    <br />
+                                    <span className="italic text-[#D2B87C]">
+                                        Futures Take Shape.
+                                    </span>
+                                </h2>
+
+                                <p className="m-0 mt-4 max-w-[260px] text-sm leading-[1.9] text-white/70">
                                     2025–26 Academic Year
                                 </p>
 
-
+                                {/* Placement statistics */}
                                 <div className="mt-7 flex items-center gap-6">
 
                                     <div>
@@ -270,34 +300,30 @@ const Page = () => {
                                             435+
                                         </span>
 
-                                        <span className="mt-1 block text-[9px] uppercase tracking-[0.18em] text-white/35">
+                                        <span className="mt-1 block text-[9px] uppercase tracking-[0.18em] text-white/45">
                                             Offers
                                         </span>
                                     </div>
 
-
-                                    <div className="h-10 w-px bg-white/10" />
-
+                                    <div className="h-10 w-px bg-white/15" />
 
                                     <div>
                                         <span className="block font-serif text-3xl text-[#D2B87C]">
                                             18L
                                         </span>
 
-                                        <span className="mt-1 block text-[9px] uppercase tracking-[0.18em] text-white/35">
+                                        <span className="mt-1 block text-[9px] uppercase tracking-[0.18em] text-white/45">
                                             Highest
                                         </span>
                                     </div>
 
                                 </div>
-
                             </div>
-
                         </div>
-
                     </div>
-
                 </section>
+
+
 
 
                 {/* =====================================================
@@ -316,11 +342,10 @@ const Page = () => {
                                 return (
                                     <div
                                         key={stat.label}
-                                        className={`group px - 5 py - 8 sm: px - 7 lg: py - 10 ${
-    index !== placementStats.length - 1
-        ? "border-b border-[#20235A]/10 lg:border-b-0 lg:border-r"
-        : ""
-} `}
+                                        className={`group px - 5 py - 8 sm: px - 7 lg: py - 10 ${index !== placementStats.length - 1
+                                            ? "border-b border-[#20235A]/10 lg:border-b-0 lg:border-r"
+                                            : ""
+                                            } `}
                                     >
 
                                         <div className="flex items-start justify-between">
@@ -576,7 +601,7 @@ const Page = () => {
 
                                         <Image
                                             src={recruiter.image}
-                                            alt={`${ recruiter.name } recruiter`}
+                                            alt={`${recruiter.name} recruiter`}
                                             fill
                                             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 20vw"
                                             className="object-contain grayscale opacity-65 transition-all duration-300 group-hover:grayscale-0 group-hover:opacity-100"
@@ -642,47 +667,8 @@ const Page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    CTA
-                ===================================================== */}
-                <section className="bg-[#20235A]">
-
-                    <div className="mx-auto max-w-[1400px] px-6 py-12 sm:px-10 lg:px-14 lg:py-16">
-
-                        <div className="flex flex-col gap-7 sm:flex-row sm:items-center sm:justify-between">
-
-                            <div>
-
-                                <span className="text-[9px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
-                                    NCP & IR
-                                </span>
-
-                                <h2 className="mt-3 font-serif text-2xl text-white sm:text-3xl">
-                                    Building careers through industry
-                                    connection.
-                                </h2>
-
-                            </div>
 
 
-                            <Link
-                                href="/"
-                                className="group flex w-fit items-center gap-3 border border-white/15 px-5 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-all duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A]"
-                            >
-                                Back to NCERC
-
-                                <ArrowUpRight
-                                    size={15}
-                                    className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                                />
-
-                            </Link>
-
-                        </div>
-
-                    </div>
-
-                </section>
 
             </main>
 
@@ -691,4 +677,4 @@ const Page = () => {
     );
 };
 
-export default Page;
+

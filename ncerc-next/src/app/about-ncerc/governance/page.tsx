@@ -11,6 +11,7 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Institutional Governance | Nehru College of Engineering and Research Centre",
@@ -61,45 +62,112 @@ export default function GovernancePage() {
 
       <main>
         {/* Hero Section */}
+
         <section className="relative isolate overflow-hidden bg-[#20235A]">
-          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A] via-[#20235A] to-[#15183F]" />
+          {/* Background gradient */}
+          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-          <div className="pointer-events-none absolute -right-24 -top-28 h-96 w-96 rounded-full border border-[#D2B87C]/15" />
-          <div className="pointer-events-none absolute -right-4 -top-8 h-64 w-64 rounded-full border border-[#D2B87C]/20" />
-          <div className="pointer-events-none absolute -bottom-40 left-[38%] h-80 w-80 rounded-full border border-white/5" />
+          {/* Decorative circles */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15"
+          />
 
-          <div className="relative mx-auto max-w-[1280px] px-6 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
-            <div className="flex items-center gap-3">
-              <span className="h-px w-10 bg-[#D2B87C]" />
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#D2B87C] sm:text-sm">
-                About Us / Institutional Framework
-              </p>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/10"
+          />
+
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full border border-[#D2B87C]/10"
+          />
+
+          {/* Decorative dots */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-30 lg:block"
+            style={{
+              backgroundImage:
+                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+              backgroundSize: "14px 14px",
+            }}
+          />
+
+          {/* Hero content */}
+          <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+            <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+
+              {/* Main heading */}
+              <div>
+                <div className="flex items-center gap-3">
+                  <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
+
+                  <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                    About Us / Institutional Framework
+                  </span>
+                </div>
+
+                <h1
+                  id="page-title"
+                  className="m-0 mt-5 max-w-4xl font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]"
+                >
+                  Institutional
+                  <span className="block text-[#D2B87C]">
+                    Governance.
+                  </span>
+                </h1>
+
+                <div
+                  aria-hidden="true"
+                  className="mt-6 h-px w-20 bg-[#D2B87C]"
+                />
+
+                <p className="m-0 mt-6 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                  Explore the governance framework of Nehru College of Engineering
+                  and Research Centre and access the published document relating
+                  to the composition of its governing council.
+                </p>
+
+                {/* CTA */}
+                <a
+                  href="#governance-document"
+                  className="group mt-8 flex min-h-12 w-full items-center justify-center gap-3 border border-[#D2B87C]/50 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#D2B87C] transition-all duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2 focus-visible:ring-offset-[#20235A] sm:w-fit"
+                >
+                  Explore Governance
+                  <ArrowDownToLine
+                    size={17}
+                    aria-hidden="true"
+                    className="transition-transform duration-300 group-hover:translate-y-1"
+                  />
+                </a>
+              </div>
+
+              {/* Hero statement */}
+              <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6">
+                <p className="m-0 text-xs font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                  Institutional Excellence
+                </p>
+
+                <h2 className="m-0 mt-4 font-serif text-[30px] font-normal leading-tight text-white">
+                  Leadership.
+                  <br />
+                  <span className="italic text-[#D2B87C]">
+                    Accountability.
+                  </span>
+                  <br />
+                  Transparency.
+                </h2>
+
+                <p className="m-0 mt-4 max-w-[260px] text-sm leading-[1.9] text-white/70">
+                  A structured governance framework supporting institutional
+                  leadership, responsible administration and academic excellence.
+                </p>
+              </div>
             </div>
-
-            <h1 className="mt-5 max-w-4xl font-display text-4xl font-semibold leading-[1.08] tracking-[-0.025em] text-white sm:text-5xl lg:text-7xl">
-              Institutional
-              <span className="block text-[#D2B87C]">Governance.</span>
-            </h1>
-
-            <div className="mt-7 h-px w-20 bg-[#D2B87C]" />
-
-            <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
-              Explore the governance framework of Nehru College of Engineering
-              and Research Centre and access the published document relating
-              to the composition of its governing council.
-            </p>
-
-            <a
-              href="#governance-document"
-              className="mt-8 inline-flex items-center gap-3 border border-[#D2B87C]/50 px-5 py-3 text-sm font-semibold text-[#D2B87C] transition-colors duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2 focus-visible:ring-offset-[#20235A]"
-            >
-              Explore Governance
-              <ArrowDownToLine size={17} aria-hidden="true" />
-            </a>
           </div>
-
-          <div className="absolute inset-x-0 bottom-0 h-1 bg-[#D2B87C]" />
         </section>
+
 
         {/* Governance Areas */}
         <section className="border-y border-[#E0D9CF] bg-white">
@@ -130,11 +198,10 @@ export default function GovernancePage() {
                 return (
                   <article
                     key={area.number}
-                    className={`group px-6 py-8 transition-colors duration-300 hover:bg-[#FAF7F2] sm:px-8 sm:py-9 ${
-                      index !== 0
-                        ? "border-t border-[#D8D1C7] md:border-l md:border-t-0"
-                        : ""
-                    }`}
+                    className={`group px-6 py-8 transition-colors duration-300 hover:bg-[#FAF7F2] sm:px-8 sm:py-9 ${index !== 0
+                      ? "border-t border-[#D8D1C7] md:border-l md:border-t-0"
+                      : ""
+                      }`}
                   >
                     <div className="flex items-center justify-between">
                       <span className="font-display text-3xl text-[#D2B87C]">
@@ -203,7 +270,7 @@ export default function GovernancePage() {
 
               <div>
                 <a
-                  href="/images/aboutus/governingcouncilcomposition.docx"
+                  href={asset("/images/aboutus/governingcouncilcomposition.docx")}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Open Governing Council Composition document in a new tab"
@@ -264,36 +331,8 @@ export default function GovernancePage() {
           </div>
         </section>
 
-        {/* Closing Section */}
-        <section className="bg-[#20235A]">
-          <div className="mx-auto flex max-w-[1280px] flex-col gap-5 px-6 py-12 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-12 lg:py-14">
-            <div className="max-w-2xl">
-              <div className="flex items-center gap-3">
-                <span className="h-px w-8 bg-[#D2B87C]" />
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                  Institutional Information
-                </p>
-              </div>
 
-              <h2 className="mt-4 font-display text-2xl font-semibold text-white sm:text-3xl">
-                Explore NCERC&apos;s institutional disclosures
-              </h2>
 
-              <p className="mt-3 text-sm leading-7 text-white/65 sm:text-base">
-                Access the available institutional documents and disclosures
-                for further information.
-              </p>
-            </div>
-
-            <a
-              href="/about/disclosure/approvals"
-              className="inline-flex min-h-12 shrink-0 items-center justify-center gap-3 border border-[#D2B87C]/60 px-6 py-3 text-sm font-semibold text-[#D2B87C] transition-colors duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2 focus-visible:ring-offset-[#20235A]"
-            >
-              View Approvals &amp; Disclosures
-              <ArrowRight size={17} aria-hidden="true" />
-            </a>
-          </div>
-        </section>
       </main>
 
       <FooterSection />
