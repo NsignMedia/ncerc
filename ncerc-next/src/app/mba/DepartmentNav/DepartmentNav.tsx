@@ -26,19 +26,19 @@ const BASE_PATH = "/mba";
 
 const navigationItems: NavigationItem[] = [
   { label: "About", href: BASE_PATH, active: true },
-  { label: "HOD Desk", href: `#` },
-  { label: "Vision & Mission", href: `#` },
-  { label: "Why MBA?", href: `#` },
+  { label: "HOD Desk", href: `${BASE_PATH}/hod-desk` },
+  { label: "Vision & Mission", href: `${BASE_PATH}/vision-mission` },
+  { label: "Why MBA?", href: `${BASE_PATH}/why-mba` },
   { label: "Faculty", href: `${BASE_PATH}/faculty` },
-  { label: "PEO&PSO", href: `#` },
-  { label: "Activities@NSM", href: `#` },
-  { label: "Facilities", href: `#` },
-  { label: "News & Events", href: `#` },
-  { label: "Achievements", href: `#` },
-  { label: "Association", href: `#` },
-  { label: "Downloads", href: `#` },
-  { label: "Placement", href: `#` },
-  { label: "Journal", href: "#", external: true },
+  { label: "PEO&PSO", href: `${BASE_PATH}/peo-pso` },
+  { label: "Activities NSM", href: `${BASE_PATH}/activities-nsm` },
+  { label: "Facilities", href: `${BASE_PATH}/facilities` },
+  { label: "News & Events", href: `${BASE_PATH}/news-events` },
+  { label: "Achievements", href: `${BASE_PATH}/achievements` },
+  { label: "Association", href: `${BASE_PATH}/associations` },
+  { label: "Downloads", href: `${BASE_PATH}/downloads` },
+  { label: "Placement", href: `${BASE_PATH}/placement` },
+  { label: "Journal", href: "https://nsmj.in/", external: true },
 ];
 
 export default function InnerHeader({

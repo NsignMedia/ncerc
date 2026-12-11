@@ -91,7 +91,7 @@ export default function LibraryPage() {
                                 <span className="h-px w-10 bg-[#D2B87C]" />
 
                                 <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                                    Electrical &amp; Electronics Engineering
+                                    Electrical &amp; Computer Engineering
                                 </p>
                             </div>
 
@@ -356,7 +356,7 @@ export default function LibraryPage() {
 
                                     <div className="mt-10 flex flex-wrap items-center justify-between gap-5 border-t border-[#20235A]/10 pt-6">
                                         <span className="text-xs text-[#1E1917]/55">
-                                            Electrical &amp; Electronics Engineering
+                                            Electrical &amp; Computer Engineering
                                         </span>
 
                                         <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-[#20235A]">
@@ -580,7 +580,7 @@ export default function LibraryPage() {
                         <div className="grid items-end gap-10 lg:grid-cols-[1fr_auto]">
                             <div>
                                 <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                                    Electrical &amp; Electronics Engineering
+                                    Electrical &amp; Computer Engineering
                                 </p>
 
                                 <h2 className="mt-4 max-w-3xl font-serif text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">

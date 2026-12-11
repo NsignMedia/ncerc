@@ -207,7 +207,7 @@ export default function AcademicExcellencePage() {
               <span className="h-px w-10 bg-[#D2B87C]" />
 
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -221,7 +221,7 @@ export default function AcademicExcellencePage() {
             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
               Explore the academic achievements, student accomplishments and
               career outcomes that reflect the pursuit of excellence within
-              the Electrical and Electronics Engineering department at NCERC.
+              the Electrical and Computer Engineering department at NCERC.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -322,7 +322,7 @@ export default function AcademicExcellencePage() {
               <SectionHeading
                 eyebrow="Recognition & Outcomes"
                 title="Explore our areas of excellence."
-                description="Discover the achievements and outcomes that showcase the academic and professional journey of Electrical and Electronics Engineering students."
+                description="Discover the achievements and outcomes that showcase the academic and professional journey of Electrical and Computer Engineering students."
               />
 
               <div className="hidden shrink-0 lg:block">
@@ -382,7 +382,7 @@ export default function AcademicExcellencePage() {
                   <span className="h-px w-10 bg-[#D2B87C]" />
 
                   <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </p>
                 </div>
 

@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import {
   ArrowDown,
@@ -9,6 +8,7 @@ import {
   Newspaper,
 } from "lucide-react";
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
@@ -45,7 +45,7 @@ const newsItems: NewsItem[] = [
     title: "Proud Moment for NCERC!",
     description:
       "NCERCs MBA program has been accredited by the National Board of Accreditation (NBA) for the period 2026–2028, marking another significant milestone in its pursuit of academic excellence. This achievement reflects the institutions commitment to delivering quality management education, fostering innovation, and preparing future leaders through industry-oriented learning.",
-    image: `https://ncerc.ac.in/mba/img/news-events/Proud-moment.webp`,
+    image: asset("/images/dpt/mba/img/news-events/Proud-moment.webp"),
     imageAlt: "Proud Moment NCERC",
   },
 ];
@@ -209,13 +209,12 @@ export default function MBANewsEventsPage() {
                     <Image
                       src={item.image}
                       alt={item.imageAlt}
-                      loading="lazy"
                       fill
-                      sizes="(min-width: 1024px) 330px, 100vw"
-                      className="block h-auto max-h-[220px] w-full max-w-full object-contain transition-transform duration-500 group-hover:scale-[1.02] sm:max-h-[320px] lg:max-h-[430px]"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 510px"
+                      className="object-contain p-4 transition-transform duration-500 group-hover:scale-[1.02] sm:p-6"
                     />
 
-                    <div className="absolute left-5 top-5 inline-flex items-center gap-2 border border-white/30 bg-[#20235A]/90 px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-white backdrop-blur-sm sm:left-7 sm:top-7">
+                    <div className="absolute left-5 top-5 z-10 inline-flex items-center gap-2 border border-white/30 bg-[#20235A]/90 px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-white backdrop-blur-sm sm:left-7 sm:top-7">
                       <Award size={15} className="text-[#D2B87C]" />
                       Institutional milestone
                     </div>

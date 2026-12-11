@@ -58,7 +58,7 @@ export default function DepartmentCircularPage() {
                             <span className="h-px w-10 bg-[#D2B87C]" />
 
                             <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                                Electrical &amp; Electronics Engineering
+                                Electrical &amp; Computer Engineering
                             </p>
                         </div>
 
@@ -72,7 +72,7 @@ export default function DepartmentCircularPage() {
                         <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
                             Stay informed with important departmental circulars,
                             notifications and official announcements from the Electrical and
-                            Electronics Engineering department at NCERC.
+                            Computer Engineering department at NCERC.
                         </p>
 
                         <div className="mt-8 flex flex-wrap items-center gap-3">

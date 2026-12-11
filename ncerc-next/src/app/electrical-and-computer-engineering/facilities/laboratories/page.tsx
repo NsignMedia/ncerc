@@ -91,7 +91,7 @@ export default function LaboratoriesPage() {
                                 <span className="h-px w-10 bg-[#D2B87C]" />
 
                                 <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                                    Electrical &amp; Electronics Engineering
+                                    Electrical &amp; Computer Engineering
                                 </p>
                             </div>
 
@@ -105,7 +105,7 @@ export default function LaboratoriesPage() {
                             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
                                 Explore the specialized laboratories that provide students
                                 with practical exposure, experimentation and hands-on
-                                experience in Electrical and Electronics Engineering.
+                                experience in Electrical and Computer Engineering.
                             </p>
 
                             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -240,21 +240,21 @@ export default function LaboratoriesPage() {
                                     <article
                                         key={laboratory.number}
                                         className={`group min-w-0 ${index === 0
-                                                ? "sm:col-span-2"
-                                                : ""
+                                            ? "sm:col-span-2"
+                                            : ""
                                             }`}
                                     >
                                         <div
                                             className={`grid h-full overflow-hidden border border-[#20235A]/10 bg-white ${index === 0
-                                                    ? "lg:grid-cols-[1.2fr_0.8fr]"
-                                                    : ""
+                                                ? "lg:grid-cols-[1.2fr_0.8fr]"
+                                                : ""
                                                 }`}
                                         >
                                             {/* IMAGE */}
                                             <div
                                                 className={`relative overflow-hidden bg-[#20235A] ${index === 0
-                                                        ? "aspect-[16/10] lg:aspect-auto lg:min-h-[390px]"
-                                                        : "aspect-[16/10]"
+                                                    ? "aspect-[16/10] lg:aspect-auto lg:min-h-[390px]"
+                                                    : "aspect-[16/10]"
                                                     }`}
                                             >
                                                 <Image
@@ -284,8 +284,8 @@ export default function LaboratoriesPage() {
                                             {/* CARD CONTENT */}
                                             <div
                                                 className={`flex flex-col p-6 sm:p-7 lg:p-8 ${index === 0
-                                                        ? "lg:justify-center lg:p-10"
-                                                        : ""
+                                                    ? "lg:justify-center lg:p-10"
+                                                    : ""
                                                     }`}
                                             >
                                                 <div className="flex items-center justify-between gap-4">
@@ -301,8 +301,8 @@ export default function LaboratoriesPage() {
 
                                                 <h3
                                                     className={`mt-5 font-serif leading-tight text-[#20235A] transition-colors duration-300 group-hover:text-[#8F7746] ${index === 0
-                                                            ? "text-3xl sm:text-4xl lg:text-5xl"
-                                                            : "text-2xl sm:text-3xl"
+                                                        ? "text-3xl sm:text-4xl lg:text-5xl"
+                                                        : "text-2xl sm:text-3xl"
                                                         }`}
                                                 >
                                                     {laboratory.name}

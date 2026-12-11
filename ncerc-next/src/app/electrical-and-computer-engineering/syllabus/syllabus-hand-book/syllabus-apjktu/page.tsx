@@ -58,7 +58,7 @@ export default function SyllabusApjktuPage() {
               <span className="h-px w-10 bg-[#D2B87C]" />
 
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -157,7 +157,7 @@ export default function SyllabusApjktuPage() {
             <div className="lg:pt-8">
               <p className="text-sm leading-7 text-[#1E1917]/65 sm:text-base">
                 This section provides access to APJKTU syllabus resources
-                associated with the Electrical and Electronics Engineering
+                associated with the Electrical and Computer Engineering
                 department. Use the available documents for academic
                 reference, curriculum planning and course outcome review.
               </p>

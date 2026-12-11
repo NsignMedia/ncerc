@@ -374,37 +374,6 @@ export default function SiteHeader() {
               lg:ml-1
             "
           >
-            {/* Search */}
-            <button
-              type="button"
-              aria-label={
-                searchOpen
-                  ? "Close search"
-                  : "Open search"
-              }
-              aria-expanded={searchOpen}
-              onClick={toggleSearch}
-              className="
-                group flex
-                h-9 w-9
-                items-center justify-center
-                rounded-full
-                border border-transparent
-                text-white
-                transition-all duration-200
-                hover:border-white/15
-                hover:bg-white/10
-                hover:text-[#D2B87C]
-                sm:h-10
-                sm:w-10
-              "
-            >
-              {searchOpen ? (
-                <X size={20} strokeWidth={1.8} />
-              ) : (
-                <Search size={20} strokeWidth={1.8} />
-              )}
-            </button>
 
             {/* Mobile menu */}
             <button

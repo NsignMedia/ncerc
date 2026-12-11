@@ -377,7 +377,7 @@ export default function OtherAchievementsPage() {
                                     <span className="h-px w-10 bg-[#D2B87C]" />
 
                                     <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                                        Electrical &amp; Electronics Engineering
+                                        Electrical &amp; Computer Engineering
                                     </p>
                                 </div>
 
@@ -388,7 +388,7 @@ export default function OtherAchievementsPage() {
 
                                 <p className="mt-5 max-w-2xl text-sm leading-7 text-white/60 sm:text-base">
                                     Explore the wider academic excellence portfolio of the
-                                    Electrical and Electronics Engineering department.
+                                    Electrical and Computer Engineering department.
                                 </p>
                             </div>
 

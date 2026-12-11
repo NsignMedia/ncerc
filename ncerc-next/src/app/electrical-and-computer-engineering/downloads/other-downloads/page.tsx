@@ -59,7 +59,7 @@ export default function OtherDownloadsPage() {
               <span className="h-px w-10 bg-[#D2B87C]" />
 
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -72,7 +72,7 @@ export default function OtherDownloadsPage() {
 
             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
               Explore additional academic resources and question paper
-              collections provided by the Electrical and Electronics Engineering
+              collections provided by the Electrical and Computer Engineering
               department at NCERC.
             </p>
 
@@ -162,7 +162,7 @@ export default function OtherDownloadsPage() {
               <div className="max-w-2xl lg:ml-auto">
                 <p className="text-sm leading-7 text-[#1E1917]/70 sm:text-base">
                   This section provides access to additional academic resources
-                  made available by the Electrical and Electronics Engineering
+                  made available by the Electrical and Computer Engineering
                   department. Download the relevant question paper collection
                   for your programme and use it as part of your academic
                   preparation.
@@ -344,7 +344,7 @@ export default function OtherDownloadsPage() {
                   <span className="h-px w-8 bg-[#D2B87C]" />
 
                   <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </p>
                 </div>
 

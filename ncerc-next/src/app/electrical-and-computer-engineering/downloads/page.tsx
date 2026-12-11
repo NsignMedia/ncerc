@@ -57,7 +57,7 @@ export default function DownloadsPage() {
               <span className="h-px w-10 bg-[#D2B87C]" />
 
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -378,7 +378,7 @@ export default function DownloadsPage() {
                   <span className="h-px w-10 bg-[#D2B87C]" />
 
                   <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </p>
                 </div>
 

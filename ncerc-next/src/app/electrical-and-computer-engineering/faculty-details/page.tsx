@@ -30,7 +30,7 @@ export default function FacultyDetailsPage() {
     {
       label: "Undergraduate Qualification",
       degree: "B.E.",
-      specialization: "Electrical and Electronics Engineering",
+      specialization: "Electrical and Computer Engineering",
     },
   ];
 
@@ -101,7 +101,7 @@ export default function FacultyDetailsPage() {
     },
     {
       title: "Soft Switched Flyback Microinverter for Photovoltaic Applications with Artificial Intelligence Control",
-      journal: "International Journal of Advanced Research in Electrical and Electronics Engineering",
+      journal: "International Journal of Advanced Research in Electrical and Computer Engineering",
       details: "ISSN: 2321-4775 · Volume 2, Issue 2 · June 2016",
     },
     {
@@ -522,7 +522,7 @@ export default function FacultyDetailsPage() {
               <span className="h-px w-10 bg-[#D2B87C]" />
 
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -536,7 +536,7 @@ export default function FacultyDetailsPage() {
             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
               Meet the teaching and laboratory faculty who support academic
               learning, practical education and the overall development of
-              students in the Electrical and Electronics Engineering
+              students in the Electrical and Computer Engineering
               department at NCERC.
             </p>
 
@@ -633,7 +633,7 @@ export default function FacultyDetailsPage() {
                   </p>
 
                   <p className="mt-2 max-w-2xl text-sm leading-7 text-white/70">
-                    Department of Electrical and Electronics Engineering
+                    Department of Electrical and Computer Engineering
                   </p>
 
                   <p className="mt-6 max-w-3xl text-sm leading-7 text-white/75 sm:text-base">
@@ -691,7 +691,7 @@ export default function FacultyDetailsPage() {
                     B.E.
                   </p>
                   <p className="mt-1 text-xs leading-5 text-white/60">
-                    Electrical and Electronics Engineering
+                    Electrical and Computer Engineering
                   </p>
                 </div>
               </div>
@@ -712,7 +712,7 @@ export default function FacultyDetailsPage() {
                 </h2>
 
                 <p className="mt-5 text-sm leading-7 text-[#1e1917]/75">
-                  10 years Experienced Assistant Professor in Electrical and Electronics Engineering with expertise in teaching core subjects, simulation tools, and AI-integrated engineering education. Passionate about student-centric learning, research in electric vehicles, power systems and renewable energy, and academic excellence.
+                  10 years Experienced Assistant Professor in Electrical and Computer Engineering with expertise in teaching core subjects, simulation tools, and AI-integrated engineering education. Passionate about student-centric learning, research in electric vehicles, power systems and renewable energy, and academic excellence.
                 </p>
 
                 <div className="mt-7 border-l-2 border-[#D2B87C] bg-[#F2EFE8] p-5">
@@ -1091,7 +1091,7 @@ export default function FacultyDetailsPage() {
                     </p>
 
                     <p className="mt-2 max-w-2xl text-sm leading-7 text-white/70">
-                      Department of Electrical and Electronics Engineering
+                      Department of Electrical and Computer Engineering
                     </p>
 
                     <p className="mt-6 max-w-3xl text-sm leading-7 text-white/75 sm:text-base">
@@ -1137,7 +1137,7 @@ export default function FacultyDetailsPage() {
                       B.Tech
                     </p>
                     <p className="mt-1 text-xs leading-5 text-white/60">
-                      Electrical and Electronics Engineering
+                      Electrical and Computer Engineering
                     </p>
                   </div>
                 </div>
@@ -1159,8 +1159,8 @@ export default function FacultyDetailsPage() {
 
                   <p className="mt-5 text-sm leading-7 text-[#1e1917]/70">
                     Mr. Ajish U is an Assistant Professor in the Department of
-                    Electrical and Electronics Engineering. His qualifications are
-                    in Electrical and Electronics Engineering and Power Electronics
+                    Electrical and Computer Engineering. His qualifications are
+                    in Electrical and Computer Engineering and Power Electronics
                     and Drives.
                   </p>
 
@@ -1172,7 +1172,7 @@ export default function FacultyDetailsPage() {
                       Assistant Professor
                     </p>
                     <p className="mt-1 text-xs leading-5 text-[#1e1917]/60">
-                      Electrical and Electronics Engineering
+                      Electrical and Computer Engineering
                     </p>
                   </div>
                 </div>
@@ -1522,7 +1522,7 @@ export default function FacultyDetailsPage() {
                     </p>
 
                     <p className="mt-2 max-w-2xl text-sm leading-7 text-white/70">
-                      Department of Electrical and Electronics Engineering
+                      Department of Electrical and Computer Engineering
                     </p>
 
                     <p className="mt-6 max-w-3xl text-sm leading-7 text-white/75 sm:text-base">
@@ -1608,7 +1608,7 @@ export default function FacultyDetailsPage() {
                   </h2>
 
                   <p className="mt-5 text-sm leading-7 text-[#1e1917]/70">
-                    Teacher in Electrical Engineering with research passion in control systems studies. Received Postdoctoral Fellowship in Technology Management from the University of Kerala, India. Received PhD from the University of Kerala in 2019 in Electrical and Electronics Engineering (control system with electrical and aerospace applications). More than 22 years of experience in teaching, research, industry and administration levels. Hold various positions in government and private engineering colleges as Professor/Associate/Assistant/Lecturer with assigned duties of department head/PG coordinator; in public and private industrial sectors as engineer and in government department as system administrator. Recipient of the prestigious Aerospace Engineering Division Prize international award in 2014 from the Institution of Engineers (India). With two patent application publications, more than 20 research articles are published in various international journals and conference proceedings. Worked as resource person and speaker in many conferences and webinars, attended in more than 100 workshops/seminars. Received many funded projects from Govt of India and Kerala. Member of many professional organizations like IE(I), KAS, ECS etc.
+                    Teacher in Electrical Engineering with research passion in control systems studies. Received Postdoctoral Fellowship in Technology Management from the University of Kerala, India. Received PhD from the University of Kerala in 2019 in Electrical and Computer Engineering (control system with electrical and aerospace applications). More than 22 years of experience in teaching, research, industry and administration levels. Hold various positions in government and private engineering colleges as Professor/Associate/Assistant/Lecturer with assigned duties of department head/PG coordinator; in public and private industrial sectors as engineer and in government department as system administrator. Recipient of the prestigious Aerospace Engineering Division Prize international award in 2014 from the Institution of Engineers (India). With two patent application publications, more than 20 research articles are published in various international journals and conference proceedings. Worked as resource person and speaker in many conferences and webinars, attended in more than 100 workshops/seminars. Received many funded projects from Govt of India and Kerala. Member of many professional organizations like IE(I), KAS, ECS etc.
 
                   </p>
 
@@ -1620,7 +1620,7 @@ export default function FacultyDetailsPage() {
                       Professor
                     </p>
                     <p className="mt-1 text-xs leading-5 text-[#1e1917]/60">
-                      Electrical and Electronics Engineering
+                      Electrical and Computer Engineering
                     </p>
                   </div>
                 </div>
@@ -2054,7 +2054,7 @@ export default function FacultyDetailsPage() {
               {/* Footer Note */}
               <div className="mt-16 flex flex-col gap-3 border-t border-[#20235A]/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-xs text-[#1e1917]/55">
-                  Department of Electrical and Electronics Engineering
+                  Department of Electrical and Computer Engineering
                 </p>
                 <p className="text-xs text-[#1e1917]/55">
                   NCERC Unique ID: 4532
@@ -2100,7 +2100,7 @@ export default function FacultyDetailsPage() {
                     </p>
 
                     <p className="mt-2 max-w-2xl text-sm leading-7 text-white/70">
-                      Department of Electrical and Electronics Engineering
+                      Department of Electrical and Computer Engineering
                     </p>
 
                     <p className="mt-6 max-w-3xl text-sm leading-7 text-white/75 sm:text-base">
@@ -2157,7 +2157,7 @@ export default function FacultyDetailsPage() {
                     {
                       label: "Undergraduate Qualification",
                       degree: "B.Tech",
-                      specialization: "Electrical and Electronics Engineering",
+                      specialization: "Electrical and Computer Engineering",
                     },
                   ].map((qualification) => (
                     <div
@@ -2193,7 +2193,7 @@ export default function FacultyDetailsPage() {
                   </h2>
 
                   <p className="mt-5 text-sm leading-7 text-[#1e1917]/70">
-                    Dr. Mobi Mathew is a Chartered Engineer (India) and academic specializing in sustainable energy systems, with a focus on solar photovoltaics, floating solar technologies, microgrids, and energy policy. He currently serves as Assistant Professor in Electrical and Electronics Engineering and is the Co-Founder of the Hariterde International Council of Circular Economy Research (HICCER).
+                    Dr. Mobi Mathew is a Chartered Engineer (India) and academic specializing in sustainable energy systems, with a focus on solar photovoltaics, floating solar technologies, microgrids, and energy policy. He currently serves as Assistant Professor in Electrical and Computer Engineering and is the Co-Founder of the Hariterde International Council of Circular Economy Research (HICCER).
                   </p>
 
                   <p className="mt-4 text-sm leading-7 text-[#1e1917]/70">
@@ -2212,7 +2212,7 @@ export default function FacultyDetailsPage() {
                       Assistant Professor
                     </p>
                     <p className="mt-1 text-xs leading-5 text-[#1e1917]/60">
-                      Electrical and Electronics Engineering
+                      Electrical and Computer Engineering
                     </p>
                   </div>
 
@@ -2992,7 +2992,7 @@ export default function FacultyDetailsPage() {
               {/* Footer Note */}
               <div className="mt-16 flex flex-col gap-3 border-t border-[#20235A]/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-xs text-[#1e1917]/55">
-                  Department of Electrical and Electronics Engineering
+                  Department of Electrical and Computer Engineering
                 </p>
                 <p className="text-xs text-[#1e1917]/55">
                   NCERC Unique ID: 1951
@@ -3039,7 +3039,7 @@ export default function FacultyDetailsPage() {
                     </p>
 
                     <p className="mt-2 max-w-2xl text-sm leading-7 text-white/70">
-                      Department of Electrical and Electronics Engineering
+                      Department of Electrical and Computer Engineering
                     </p>
 
                     <p className="mt-6 max-w-3xl text-sm leading-7 text-white/75 sm:text-base">
@@ -3119,7 +3119,7 @@ export default function FacultyDetailsPage() {
                       Assistant Professor
                     </p>
                     <p className="mt-1 text-xs leading-5 text-[#1e1917]/60">
-                      Electrical and Electronics Engineering
+                      Electrical and Computer Engineering
                     </p>
                   </div>
                 </section>
@@ -3451,7 +3451,7 @@ export default function FacultyDetailsPage() {
               {/* Footer Note */}
               <div className="mt-16 flex flex-col gap-3 border-t border-[#20235A]/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-xs text-[#1e1917]/55">
-                  Department of Electrical and Electronics Engineering
+                  Department of Electrical and Computer Engineering
                 </p>
                 <p className="text-xs text-[#1e1917]/55">
                   NCERC Unique ID: E1952
@@ -3497,7 +3497,7 @@ export default function FacultyDetailsPage() {
                     </p>
 
                     <p className="!mb-0 !mt-2 max-w-2xl text-sm leading-7 text-white/70">
-                      Department of Electrical and Electronics Engineering
+                      Department of Electrical and Computer Engineering
                     </p>
 
                     <p className="!mb-0 !mt-6 max-w-3xl text-sm leading-7 text-white/75 sm:text-base">
@@ -3577,7 +3577,7 @@ export default function FacultyDetailsPage() {
                       Assistant Professor
                     </p>
                     <p className="!mb-0 !mt-1 text-xs leading-5 text-[#1e1917]/60">
-                      Electrical and Electronics Engineering
+                      Electrical and Computer Engineering
                     </p>
                   </div>
                 </div>
@@ -3939,7 +3939,7 @@ export default function FacultyDetailsPage() {
                     </p>
 
                     <p className="mt-2 max-w-2xl text-sm leading-7 text-white/70">
-                      Department of Electrical and Electronics Engineering
+                      Department of Electrical and Computer Engineering
                     </p>
 
                     <p className="mt-6 max-w-3xl text-sm leading-7 text-white/75 sm:text-base">
@@ -4018,7 +4018,7 @@ export default function FacultyDetailsPage() {
                     A biographical description was not included in the supplied
                     faculty details. The available information identifies Mr.
                     Rajesh P as an Assistant Professor in the Department of
-                    Electrical and Electronics Engineering, with qualifications
+                    Electrical and Computer Engineering, with qualifications
                     in Power Systems and Energy Management.
                   </p> */}
 
@@ -4032,7 +4032,7 @@ export default function FacultyDetailsPage() {
                     </p>
 
                     <p className="mt-1 text-xs leading-5 text-[#1e1917]/60">
-                      Electrical and Electronics Engineering
+                      Electrical and Computer Engineering
                     </p>
                   </div>
                 </div>
@@ -4427,7 +4427,7 @@ export default function FacultyDetailsPage() {
                     </p>
 
                     <p className="mt-2 max-w-2xl text-sm leading-7 text-white/70">
-                      Department of Electrical and Electronics Engineering
+                      Department of Electrical and Computer Engineering
                     </p>
 
                     {/* <p className="mt-6 max-w-3xl text-sm leading-7 text-white/75 sm:text-base">
@@ -4470,7 +4470,7 @@ export default function FacultyDetailsPage() {
                     </p>
                     <p className="mt-2 font-serif text-lg text-white">B.Tech</p>
                     <p className="mt-1 text-xs leading-5 text-white/60">
-                      Electrical and Electronics Engineering
+                      Electrical and Computer Engineering
                     </p>
                   </div>
                 </div>
@@ -4504,7 +4504,7 @@ export default function FacultyDetailsPage() {
                       Assistant Professor
                     </p>
                     <p className="mt-1 text-xs leading-5 text-[#1e1917]/60">
-                      Electrical and Electronics Engineering
+                      Electrical and Computer Engineering
                     </p>
                   </div>
                 </div>

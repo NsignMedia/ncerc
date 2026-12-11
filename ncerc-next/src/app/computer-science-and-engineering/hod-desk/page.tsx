@@ -220,7 +220,7 @@ export default function HodDeskPage() {
                             </h2>
 
                             <p className="mt-2 text-xs leading-6 text-white/65">
-                                Dean – CSE
+                                Prof & Dean – CSE
                             </p>
 
                             <a
@@ -493,7 +493,7 @@ export default function HodDeskPage() {
                                     </h3>
 
                                     <p className="mt-2 text-xs text-white/60">
-                                        Dean – CSE
+                                        Prof & Dean – CSE
                                     </p>
 
                                     <div className="mt-5 h-px w-10 bg-[#D2B87C]" />

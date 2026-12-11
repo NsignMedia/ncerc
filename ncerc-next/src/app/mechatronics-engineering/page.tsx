@@ -159,12 +159,16 @@ export default function MechatronicsPage() {
                                     <span className="h-px w-12 bg-[#D2B87C]" />
 
                                     <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                                        Department of Engineering
+                                        Department of Mechatronics Engineering
+                                    </span>
+                                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D2B87C]/50 bg-[#D2B87C]/10 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.16em] text-[#E7CD91] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D2B87C]/20 hover:shadow-md">
+                                        <ShieldCheck className="h-3 w-3" />
+                                        NBA Accredited
                                     </span>
                                 </div>
 
                                 <h1 className="max-w-4xl font-serif text-[46px] leading-[0.97] tracking-[-0.035em] text-white sm:text-[60px] lg:text-[70px] xl:text-[78px]">
-                                    Mechatronics
+                                    B.TECH Mechatronics
                                     <span className="block text-[#D2B87C]">Engineering</span>
                                 </h1>
 
@@ -862,30 +866,62 @@ export default function MechatronicsPage() {
                                 </div>
                             </div>
 
+
                             {/* RIGHT PANEL */}
                             <div className="border-l border-[#D2B87C]/50 pl-6 sm:pl-10">
                                 <div className="space-y-7 text-[15px] font-normal leading-[2] text-[#55515A] sm:text-base">
                                     <p>
-                                        Welcome to the Department of Mechatronics Engineering at Nehru College of Engineering and Research Centre, where innovation, interdisciplinary learning, and technological excellence converge to shape future-ready engineers. It is both an honour and a privilege to lead a vibrant community of passionate educators and aspiring engineers who are committed to pushing the boundaries of knowledge and creativity.
-
+                                        Mechatronics Engineering represents the seamless integration of
+                                        Mechanical Engineering, Electronics, Electrical Engineering,
+                                        Computer Science and Control Systems. As technology continues to
+                                        evolve, the demand for engineers capable of designing and developing
+                                        intelligent, automated and interconnected systems is growing
+                                        rapidly. Our department is committed to preparing students to meet
+                                        these emerging challenges through a strong foundation in engineering
+                                        principles, practical exposure and innovative thinking.
                                     </p>
 
                                     <p>
-                                        Mechatronics is an exciting and rapidly advancing multidisciplinary domain that harmoniously integrates Mechanical, Electronics, Electrical, Robotics, Instrumentation, and Computer Engineering to develop intelligent machines, automated systems, and smart products. At its heart, mechatronics is about synergy—bringing together diverse engineering principles to design efficient, adaptive, and intelligent solutions for real-world challenges. Our academic framework is carefully structured to balance strong theoretical foundations with immersive practical training, enabling students to gain both conceptual clarity and applied expertise.
-
+                                        We strive to create a stimulating academic environment that
+                                        encourages students to explore, experiment, innovate and transform
+                                        ideas into meaningful solutions. Through a balanced blend of
+                                        theoretical knowledge, hands-on laboratory experience, industry
+                                        interaction, research activities, technical projects and
+                                        collaborative learning, we aim to nurture competent, creative and
+                                        responsible engineers.
                                     </p>
 
                                     <p>
-                                        The department is driven by a learner-centric approach that encourages critical thinking, innovation, and problem-solving. Through project-based learning, research initiatives, technical workshops, internships, industry collaborations, and participation in national and international competitions, our students are empowered to explore emerging technologies such as robotics, automation, embedded systems, IoT, artificial intelligence, and smart manufacturing. We strive to cultivate not only technical proficiency but also leadership, teamwork, and ethical responsibility.
+                                        Our focus extends beyond academic excellence to developing
+                                        essential professional attributes such as critical thinking,
+                                        problem-solving, teamwork, communication, leadership and lifelong
+                                        learning. We also encourage our students to undertake socially
+                                        relevant projects and embrace emerging technologies in robotics,
+                                        industrial automation, artificial intelligence, smart
+                                        manufacturing, intelligent control systems and related fields.
                                     </p>
 
                                     <p>
-                                        Our accomplished faculty members bring a rich blend of scholarly insight and industry experience, mentoring students to achieve academic excellence and professional growth. Their dedication ensures that the curriculum remains aligned with the latest technological advancements and industry requirements. Complementing this academic strength are our state-of-the-art laboratories and modern infrastructure, designed to provide hands-on exposure in designing, analysing, and implementing advanced mechatronic systems.
-
+                                        We firmly believe that strong collaboration between academia,
+                                        industry and research institutions is essential for shaping
+                                        future-ready engineers. The department continuously endeavours to
+                                        strengthen these partnerships and provide students with
+                                        opportunities to gain practical insights, industry exposure and
+                                        global perspectives.
                                     </p>
 
                                     <p>
-                                        As we continue to evolve with the dynamic technological landscape, our department remains steadfast in its mission to nurture competent engineers who can contribute meaningfully to society and industry. We invite you to explore the opportunities within our department and join us in this forward-looking journey at the forefront of Mechatronics Engineering.
+                                        I acknowledge the dedicated efforts of our faculty members,
+                                        technical staff, students, alumni and industry partners in
+                                        contributing to the growth and achievements of our Department.
+                                    </p>
+
+                                    <p>
+                                        As we move forward, our vision is to establish the Department of
+                                        Mechatronics Engineering as a centre of excellence in
+                                        Interdisciplinary Engineering Education, Innovation and Research,
+                                        empowering our students to become not merely technology users but
+                                        technology creators and responsible contributors to society.
                                     </p>
                                 </div>
 
@@ -896,7 +932,7 @@ export default function MechatronicsPage() {
                                     </p>
 
                                     <h3 className="font-serif text-2xl font-medium text-[#20235A] sm:text-3xl">
-                                        Dr. Anto Francis Cherussery
+                                        Dr. Geetha Ramadas
                                     </h3>
 
                                     <p className="mt-2 text-sm font-medium text-[#927B4D]">

@@ -90,14 +90,14 @@ const Page = () => {
                   <span className="h-px w-12 bg-[#D2B87C]" />
 
                   <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                    Department of Engineering
+                    Department of Electrical & Computer Engineering
                   </span>
                 </div>
 
                 <h1 className="max-w-4xl font-serif text-[46px] leading-[0.97] tracking-[-0.035em] text-white sm:text-[60px] lg:text-[70px] xl:text-[78px]">
-                  Electrical &
+                  B.Tech Electrical &
                   <span className="block text-[#D2B87C]">
-                    Electronics Engineering
+                    Computer Engineering
                   </span>
                 </h1>
 
@@ -218,11 +218,11 @@ const Page = () => {
               {/* Main Content */}
               <div className="space-y-6">
                 <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                  Electrical Engineering is at the forefront of the newest technology. The discipline has moved beyond wires and circuits into cutting-edge technology. The Department of Electrical & Electronics Engineering was established in 2004. Department offers B.Tech. Electrical and Electronics Engineering with an intake of 60 plus and M.Tech in Power Electronics and M.Tech in Energy system with an intake of 18 each . The department head has a vast industrial and teaching experience and is ably supported by well qualified vibrant faculties and non-teaching staffs.
+                  Electrical Engineering is at the forefront of the newest technology. The discipline has moved beyond wires and circuits into cutting-edge technology. The Department of Electrical & Computer Engineering was established in 2004. Department offers B.Tech. Electrical and Computer Engineering with an intake of 60 plus and M.Tech in Power Electronics and M.Tech in Energy system with an intake of 18 each . The department head has a vast industrial and teaching experience and is ably supported by well qualified vibrant faculties and non-teaching staffs.
                 </p>
 
                 <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                  The academic offering is focused on the theoretical and practical aspects of Electrical Machines, Control Systems, Power Systems, Electrical and Electronic devices & circuits, Instrumentation etc. Electrical & Electronics Engineering Department conducts career developing, interpersonal and intrapersonal skills of students. It organizes Seminars, Quiz Programmes, Industrial Visits, Paper Contests, Group Discussions, Guest Lectures, Games etc under its auspices.
+                  The academic offering is focused on the theoretical and practical aspects of Electrical Machines, Control Systems, Power Systems, Electrical and Electronic devices & circuits, Instrumentation etc. Electrical & Computer Engineering Department conducts career developing, interpersonal and intrapersonal skills of students. It organizes Seminars, Quiz Programmes, Industrial Visits, Paper Contests, Group Discussions, Guest Lectures, Games etc under its auspices.
                 </p>
 
                 <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
@@ -314,7 +314,7 @@ const Page = () => {
 
                 <p className="max-w-md text-[14px] leading-7 text-[#1E1917]/65">
                   Explore the programmes listed by the Department of Electrical
-                  &amp; Electronics Engineering.
+                  &amp; Computer Engineering.
                 </p>
               </div>
 
@@ -322,7 +322,7 @@ const Page = () => {
                 {[
                   {
                     level: "Undergraduate Programme",
-                    title: "B.Tech. in Electrical and Electronics Engineering",
+                    title: "B.Tech. in Electrical and Computer Engineering",
                     number: "01",
                   },
                   {
@@ -376,7 +376,7 @@ const Page = () => {
                 <div className="relative mx-auto aspect-[4/5] w-full max-w-[360px] overflow-hidden border border-[#D2B87C]/30 bg-white/5">
                   <Image
                     src="\images\dpt\electrical-and-electronics-engineering\img\faculty\drjohnson.webp"
-                    alt="Dr. Johnson Y, Professor and Head of the Department of Electrical and Electronics Engineering"
+                    alt="Dr. Johnson Y, Professor and Head of the Department of Electrical and Computer Engineering"
                     fill
                     sizes="(min-width: 1024px) 30vw, (min-width: 640px) 60vw, 90vw"
                     className="object-cover object-top"
@@ -421,7 +421,7 @@ const Page = () => {
                 <div className="mt-8 flex items-center gap-3 border-t border-white/15 pt-6">
                   <span className="h-2 w-2 shrink-0 rounded-full bg-[#D2B87C]" />
                   <span className="text-[10px] font-medium uppercase tracking-[0.14em] text-white/50">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </span>
                 </div>
               </aside>
@@ -433,7 +433,7 @@ const Page = () => {
                 </span>
 
                 <h3 className="mt-5 max-w-3xl font-serif text-[32px] leading-[1.15] tracking-[-0.025em] text-[#20235A] sm:text-[42px] lg:text-[48px]">
-                  Welcome to the Department of Electrical and Electronics Engineering
+                  Welcome to the Department of Electrical and Computer Engineering
                   <span className="text-[#8F7746]">, NCERC.</span>
                 </h3>
 
@@ -445,7 +445,7 @@ const Page = () => {
                   </p>
 
                   <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                    I wish to appreciate the team of faculty members and the students for their brilliant and tireless efforts. Students in the Electrical and Electronics Engineering program are exposed to a wide range of areas such as Power Systems, Electrical Machines, Control Systems etc. We give special focus to the link between electrical technologies and the AI &amp; ML related technologies by conducting appropriate workshops, seminars etc so that the student can enter the modern industrial world with more confidence. Depending on their interests, students may pursue higher studies or explore career opportunities in research and development, software and hardware design, system development, automation, data-driven technologies, and advanced computing applications. We strongly encourage innovation in research and in teaching.
+                    I wish to appreciate the team of faculty members and the students for their brilliant and tireless efforts. Students in the Electrical and Computer Engineering program are exposed to a wide range of areas such as Power Systems, Electrical Machines, Control Systems etc. We give special focus to the link between electrical technologies and the AI &amp; ML related technologies by conducting appropriate workshops, seminars etc so that the student can enter the modern industrial world with more confidence. Depending on their interests, students may pursue higher studies or explore career opportunities in research and development, software and hardware design, system development, automation, data-driven technologies, and advanced computing applications. We strongly encourage innovation in research and in teaching.
 
                   </p>
 
@@ -504,7 +504,7 @@ const Page = () => {
 
                   <div className="mt-auto border-t border-white/15 pt-6 sm:mt-12">
                     <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-white/45">
-                      Electrical &amp; Electronics Engineering · NCERC
+                      Electrical &amp; Computer Engineering · NCERC
                     </p>
                   </div>
                 </div>
@@ -517,7 +517,7 @@ const Page = () => {
                     number: "01",
                     title: "Quality Education",
                     description:
-                      "To offer quality education in Electrical and Electronics Engineering and prepare the students for professional career and higher studies.",
+                      "To offer quality education in Electrical and Computer Engineering and prepare the students for professional career and higher studies.",
                   },
                   {
                     number: "02",
@@ -606,7 +606,7 @@ const Page = () => {
 
                   <p className="font-serif text-[24px] leading-[1.55] text-[#20235A] sm:text-[28px] lg:text-[32px]">
                     To excel in technical education and research in the field of
-                    Electrical &amp; Electronics Engineering by imparting innovative
+                    Electrical &amp; Computer Engineering by imparting innovative
                     engineering theories, concepts and practices to improve the
                     production and utilization of power and energy for the betterment
                     of the Nation.
@@ -615,7 +615,7 @@ const Page = () => {
                   <div className="mt-9 flex items-center gap-3">
                     <span className="h-px w-10 bg-[#D2B87C]" />
                     <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-[#8F7746]">
-                      Electrical &amp; Electronics Engineering · NCERC
+                      Electrical &amp; Computer Engineering · NCERC
                     </span>
                   </div>
                 </div>
@@ -651,7 +651,7 @@ const Page = () => {
                   Department
                 </p>
                 <p className="mt-2 text-[15px] font-medium leading-7 text-[#20235A]">
-                  Department of Electrical and Electronics Engineering
+                  Department of Electrical and Computer Engineering
                 </p>
                 <p className="mt-4 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
                   Programme
@@ -715,7 +715,7 @@ const Page = () => {
             <div className="mt-8 flex items-center gap-3">
               <span className="h-2 w-2 bg-[#D2B87C]" />
               <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-[#8F7746]">
-                Electrical &amp; Electronics Engineering · NCERC
+                Electrical &amp; Computer Engineering · NCERC
               </p>
             </div>
           </div>
@@ -758,7 +758,7 @@ const Page = () => {
 
                 <div className="relative mt-12 border-t border-white/15 pt-6">
                   <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-white/45">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </p>
                   <p className="mt-2 text-[12px] text-white/65">
                     NCERC · Academic Excellence
@@ -779,7 +779,7 @@ const Page = () => {
                     number: "02",
                     title: "Technological Adaptability",
                     description:
-                      "Graduates shall learn and adapt themselves to the latest technological developments in the field of Electrical & Electronics Engineering which will in turn motivate them to excel in their domains and shall pursue higher education and research.",
+                      "Graduates shall learn and adapt themselves to the latest technological developments in the field of Electrical & Computer Engineering which will in turn motivate them to excel in their domains and shall pursue higher education and research.",
                   },
                   {
                     number: "03",
@@ -968,7 +968,7 @@ const Page = () => {
             {/* Section Footer */}
             <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#20235A]/15 pt-6">
               <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-[#8F7746]">
-                Electrical &amp; Electronics Engineering · NCERC
+                Electrical &amp; Computer Engineering · NCERC
               </p>
               <p className="text-[11px] text-[#1E1917]/55">
                 Knowledge · Innovation · Professional Excellence
@@ -1004,7 +1004,7 @@ const Page = () => {
                   Department
                 </p>
                 <p className="mt-2 text-[14px] leading-7 text-[#20235A]">
-                  Department of Electrical and Electronics Engineering
+                  Department of Electrical and Computer Engineering
                 </p>
 
                 <p className="mt-4 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
@@ -1084,7 +1084,7 @@ const Page = () => {
             {/* Section Footer */}
             <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#20235A]/15 pt-6">
               <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-[#8F7746]">
-                Electrical &amp; Electronics Engineering · NCERC
+                Electrical &amp; Computer Engineering · NCERC
               </p>
 
               <p className="text-[11px] text-[#1E1917]/55">
@@ -1123,7 +1123,7 @@ const Page = () => {
                   Department
                 </p>
                 <p className="mt-2 text-[14px] leading-7 text-[#20235A]">
-                  Department of Electrical and Electronics Engineering
+                  Department of Electrical and Computer Engineering
                 </p>
 
                 <p className="mt-4 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
@@ -1203,7 +1203,7 @@ const Page = () => {
             {/* Section Footer */}
             <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#20235A]/15 pt-6">
               <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-[#8F7746]">
-                Electrical &amp; Electronics Engineering · NCERC
+                Electrical &amp; Computer Engineering · NCERC
               </p>
 
               <p className="text-[11px] text-[#1E1917]/55">

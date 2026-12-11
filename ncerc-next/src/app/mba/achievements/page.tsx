@@ -22,6 +22,7 @@ import DepartmentNavigation from "../DepartmentNav/DepartmentNav";
 import AchievementsGrid from "./AchievementsGrid/AchievementsGrid";
 import type { Achievement } from "./AchievementsGrid/AchievementsGrid";
 import FAQ from "../FAQ.tsx/page";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Achievements | Nehru School of Management - NCERC",
@@ -52,45 +53,45 @@ const achievements: Achievement[] = [
   {
     number: "01",
     text: "MBA program accredited by NBA for 2026–2028, adding another milestone to our journey of academic excellence. Shaping future leaders with quality education, innovation, and industry-focused learning.",
-    image: `https://ncerc.ac.in/mba/img/achievements/Proud-moment.webp`,
+    image: asset("/images/dpt/mba/img/achievements/Proud-moment.webp"),
     alt: "MBA program accredited by NBA for 2026–2028",
   },
   {
     number: "02",
     text: "Nehru School of Management has been recognized in the 2025 TOP B-Schools Survey by OPEN Magazine, securing 124th rank in the All-India category and 29th rank in the South Zone.",
-    image: `https://ncerc.ac.in/images/dpt/mba/achievements/b-school-servey.jpeg`,
+    image: asset("/images/dpt/mba/img/achievements/b-school-servey.jpeg"),
     alt: "OPEN Magazine Top B-Schools Survey 2025",
   },
   {
     number: "03",
     text: "Nehru School of Management@NCERC achieved a very prominent ranking in Fortune India Magazine 2025. | All India Ranking 142.",
-    image: `https://ncerc.ac.in/images/dpt/mba/achievements/Fortune.png`,
+    image: asset("/images/dpt/mba/img/achievements/Fortune.png"),
     alt: "Fortune India Magazine 2025 ranking",
   },
   {
     number: "04",
     text: "Nehru School of Management@NCERC achieved a very prominent ranking in The Week Survey 2024. | All India Ranking 73.",
-    image: `https://ncerc.ac.in/images/dpt/mba/achievements/Week-Survey-2024.png`,
+    image: asset("/images/dpt/mba/img/achievements/Week-Survey-2024.png"),
     alt: "The Week Survey 2024 ranking",
   },
   {
     number: "05",
     text: "Nehru School of Management@NCERC achieved a very prominent ranking in Business Today | All India Ranking 68.",
-    image: `https://ncerc.ac.in/images/dpt/mba/achievements/business.png`,
+    image: asset("/images/dpt/mba/img/achievements/business.png"),
     alt: "Business Today ranking",
   },
   {
     number: "06",
     title: "Fortune India - India’s best B-schools 2024",
     text: "Nehru School of Management@NCERC achieved a very prominent ranking in Fortune India - India’s best B-schools 2024. | All India Ranking 712.",
-    image: `https://ncerc.ac.in/images/dpt/mba/achievements/Fortune_india.png`,
+    image: asset("/images/dpt/mba/img/achievements/Fortune_india.png"),
     alt: "Fortune India - India's best B-schools 2024",
   },
   {
     number: "07",
     title: "Week- Hansa Research Survey 2024",
     text: "Nehru School of Management@NCERC achieved a very prominent ranking in The Week - Hansa Research Survey 2024 Best B-Schools | All India Ranking 214 | Private All India Ranking 192 | 78th in South Zone | 73rd in Private South Zone.",
-    image: `https://ncerc.ac.in/images/dpt/mba/achievements/WEEK-HANSA-RESEARCH-SURVEY-2024.jpg`,
+    image: asset("/images/dpt/mba/img/achievements/WEEK-HANSA-RESEARCH-SURVEY-2024.jpg"),
     alt: "The Week - Hansa Research Survey 2024",
   },
 ];

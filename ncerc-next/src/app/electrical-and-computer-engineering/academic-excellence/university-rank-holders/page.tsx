@@ -363,7 +363,7 @@ export default function UniversityRankHoldersPage() {
 
                   <div>
                     <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
-                      Electrical &amp; Electronics Engineering
+                      Electrical &amp; Computer Engineering
                     </p>
 
                     <p className="mt-4 font-serif text-2xl leading-snug text-[#20235A]">
@@ -419,7 +419,7 @@ export default function UniversityRankHoldersPage() {
               <SectionHeading
                 eyebrow="Rank Holder Records"
                 title="University rank holders by batch."
-                description="Explore the recorded university rank holders from the Electrical and Electronics Engineering department across different academic batches."
+                description="Explore the recorded university rank holders from the Electrical and Computer Engineering department across different academic batches."
               />
 
               <div className="hidden shrink-0 lg:block">
@@ -460,7 +460,7 @@ export default function UniversityRankHoldersPage() {
                 <p className="mt-5 max-w-2xl text-sm leading-7 text-white/65 sm:text-base">
                   University rank holders continue to represent the culture of
                   academic excellence fostered by the Electrical and
-                  Electronics Engineering department.
+                  Electronics Computer department.
                 </p>
               </div>
 

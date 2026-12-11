@@ -88,7 +88,7 @@ export default function ClassRoomsPage() {
                                 <span className="h-px w-10 bg-[#D2B87C]" />
 
                                 <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                                    Electrical &amp; Electronics Engineering
+                                    Electrical &amp; Computer Engineering
                                 </p>
                             </div>
 
@@ -102,7 +102,7 @@ export default function ClassRoomsPage() {
                             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
                                 Explore the academic spaces that support classroom teaching,
                                 interactive learning and collaborative activities within the
-                                Electrical and Electronics Engineering department.
+                                Electrical and Computer Engineering department.
                             </p>
 
                             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -219,7 +219,7 @@ export default function ClassRoomsPage() {
                                 </h2>
 
                                 <p className="mt-6 max-w-2xl text-sm leading-7 text-[#1E1917]/65 sm:text-base">
-                                    The classrooms of the Electrical and Electronics Engineering
+                                    The classrooms of the Electrical and Computer Engineering
                                     department are designed to provide a focused and comfortable
                                     environment for academic instruction. They support lectures,
                                     presentations, discussions and technology-assisted teaching.
@@ -352,7 +352,7 @@ export default function ClassRoomsPage() {
 
                                     <div className="mt-10 flex flex-wrap items-center justify-between gap-5 border-t border-[#20235A]/10 pt-6">
                                         <span className="text-xs text-[#1E1917]/55">
-                                            Electrical &amp; Electronics Engineering
+                                            Electrical &amp; Computer Engineering
                                         </span>
 
                                         <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-[#20235A]">
@@ -497,7 +497,7 @@ export default function ClassRoomsPage() {
                         <div className="grid items-end gap-10 lg:grid-cols-[1fr_auto]">
                             <div>
                                 <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                                    Electrical &amp; Electronics Engineering
+                                    Electrical &amp; Computer Engineering
                                 </p>
 
                                 <h2 className="mt-4 max-w-3xl font-serif text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">

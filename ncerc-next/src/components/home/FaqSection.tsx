@@ -88,7 +88,7 @@ const faqs = [
     {
         question: "What engineering courses are offered at NCERC?",
         answer:
-            "NCERC offers B.Tech, M.Tech, MBA, and MCA programs in core and emerging disciplines including Mechanical Engineering, Electrical & Electronics Engineering, Civil Engineering, Computer Science & Engineering, Artificial Intelligence & Data Science, Mechatronics Engineering, and more.",
+            "NCERC offers B.Tech, M.Tech, MBA, and MCA programs in core and emerging disciplines including Mechanical Engineering, Electrical & Computer Engineering, Civil Engineering, Computer Science & Engineering, Artificial Intelligence & Data Science, Mechatronics Engineering, and more.",
     },
     {
         question: "Why should students choose NCERC for engineering studies in Kerala?",

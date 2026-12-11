@@ -1,23 +1,26 @@
+
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, X, ZoomIn } from "lucide-react";
+import Image from "next/image";
+import { asset } from "@/lib/asset";
 
 type ShowcaseItem = {
   title: string;
   image: string;
   alt: string;
 };
-import Image from "next/image";
+
 const associations: ShowcaseItem[] = [
   {
     title: "NIPM",
-    image: `https://ncerc.ac.in/images/dpt/mba/associations/NIPM.jpeg`,
+    image: asset("/images/dpt/mba/img/associations/NIPM.jpeg"),
     alt: "NIPM association",
   },
   {
     title: "TMA",
-    image: `https://ncerc.ac.in/images/dpt/mba/associations/TMA.jpeg`,
+    image: asset("/images/dpt/mba/img/associations/TMA.jpeg"),
     alt: "TMA association",
   },
 ];
@@ -25,17 +28,23 @@ const associations: ShowcaseItem[] = [
 const mous: ShowcaseItem[] = [
   {
     title: "MOU of NSM with Universitas Muhammadiyah Purworejo, Indonesia",
-    image: `https://ncerc.ac.in/images/dpt/mba/associations/MOU-NSM-with-Universitas-Muhammadiyah-Purworejo-Indonesia.png`,
+    image: asset(
+      "/images/dpt/mba/img/associations/MOU-NSM-with-Universitas-Muhammadiyah-Purworejo-Indonesia.png"
+    ),
     alt: "MOU of NSM with Universitas Muhammadiyah Purworejo, Indonesia",
   },
   {
     title: "MOU signing with KVVES Kulapully Unit",
-    image: `https://ncerc.ac.in/images/dpt/mba/associations/MOU-signing-with-KVVES-Kulapully-Unit.png`,
+    image: asset(
+      "/images/dpt/mba/img/associations/MOU-signing-with-KVVES-Kulapully-Unit.png"
+    ),
     alt: "MOU signing with KVVES Kulapully Unit",
   },
   {
     title: "MOU signing with Peringottukurissi panchayat",
-    image: `https://ncerc.ac.in/images/dpt/mba/associations/MOU-signing-with-Peringottukurissi-panchayat.png`,
+    image: asset(
+      "/images/dpt/mba/img/associations/MOU-signing-with-Peringottukurissi-panchayat.png"
+    ),
     alt: "MOU signing with Peringottukurissi panchayat",
   },
 ];

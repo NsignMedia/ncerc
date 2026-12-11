@@ -74,7 +74,7 @@ const staffCoordinators = [
     {
         name: "Mr. Maheswaran K",
         designation: "Assistant Professor",
-        department: "Electrical and Electronics Engineering",
+        department: "Electrical and Computer Engineering",
     },
     {
         name: "Mr. Rajkumar P",

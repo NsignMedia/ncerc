@@ -15,54 +15,54 @@ import {
 const navigationItems = [
     {
         label: "About",
-        href: "#",
+        href: "/mca",
     },
-    {
-        label: "Career Scope",
-        href: "#",
-    },
-    {
-        label: "Facilities",
-        href: "#",
-    },
-    {
-        label: "Activities",
-        href: "#",
-    },
-    {
-        label: "Achievements",
-        href: "#",
-    },
-    {
-        label: "Academic Excellence",
-        href: "#",
-    },
-    {
-        label: "Association",
-        href: "#",
-    },
-    {
-        label: "E-bulletin",
-        href: "#",
-    },
+    // {
+    //     label: "Career Scope",
+    //     href: "#",
+    // },
+    // {
+    //     label: "Facilities",
+    //     href: "#",
+    // },
+    // {
+    //     label: "Activities",
+    //     href: "#",
+    // },
+    // {
+    //     label: "Achievements",
+    //     href: "#",
+    // },
+    // {
+    //     label: "Academic Excellence",
+    //     href: "#",
+    // },
+    // {
+    //     label: "Association",
+    //     href: "#",
+    // },
+    // {
+    //     label: "E-bulletin",
+    //     href: "#",
+    // },
     {
         label: "Faculty Profile",
         href: "/mca/faculty-profile",
     },
-    {
-        label: "E-resources",
-        href: "#",
-    },
+    // {
+    //     label: "E-resources",
+    //     href: "#",
+    // },
 
-    {
-        label: "Syllabus",
-        href: "#",
-    },
-    {
-        label: "Placement",
-        href: "#",
+    // {
+    //     label: "Syllabus",
+    //     href: "#",
+    // },
+    // {
+    //     label: "Placement",
+    //     href: "#",
 
-    },
+    // },
 ];
 
 const Page = () => {

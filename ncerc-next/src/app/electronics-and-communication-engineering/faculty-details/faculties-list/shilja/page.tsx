@@ -27,7 +27,7 @@ const courses = [
         "B.Tech.",
         "S2",
         "AI&ML",
-        "Basic of Electrical &Electronics Engineering",
+        "Basic of Electrical & Computer Engineering",
     ],
     [
         "8",
@@ -35,7 +35,7 @@ const courses = [
         "B.Tech.",
         "S2",
         "AI&ML",
-        "Basic of Electrical &Electronics Engineering workshop",
+        "Basic of Electrical & Computer Engineering workshop",
     ],
 ];
 

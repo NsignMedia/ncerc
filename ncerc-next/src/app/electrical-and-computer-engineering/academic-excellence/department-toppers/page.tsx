@@ -167,7 +167,7 @@ export default function DepartmentToppersPage() {
 
             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
               Celebrating the academic achievements of outstanding students
-              from the Electrical and Electronics Engineering department at
+              from the Electrical and Computer Engineering department at
               NCERC.
             </p>
 
@@ -246,7 +246,7 @@ export default function DepartmentToppersPage() {
 
                   <div>
                     <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
-                      Electrical &amp; Electronics Engineering
+                      Electrical &amp; Computer Engineering
                     </p>
 
                     <p className="mt-4 font-serif text-2xl leading-snug text-[#20235A]">
@@ -292,7 +292,7 @@ export default function DepartmentToppersPage() {
                   Department
                 </p>
                 <p className="mt-2 text-[14px] leading-7 text-[#20235A]">
-                  Department of Electrical and Electronics Engineering
+                  Department of Electrical and Computer Engineering
                 </p>
 
                 <p className="mt-4 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
@@ -419,7 +419,7 @@ export default function DepartmentToppersPage() {
             {/* Section Footer */}
             <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#20235A]/15 pt-6">
               <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-[#8F7746]">
-                Electrical &amp; Electronics Engineering · NCERC
+                Electrical &amp; Computer Engineering · NCERC
               </p>
 
               <p className="text-[11px] text-[#1E1917]/55">

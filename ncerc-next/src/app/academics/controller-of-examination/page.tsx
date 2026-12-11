@@ -8,7 +8,7 @@ import FooterSection from "@/components/home/FooterSection";
 export const metadata: Metadata = {
     title: "Engineering College Thrissur| Top Engineering Colleges in Palakkad- NCERC",
     description:
-        "NCERC is one of the Top Engineering Colleges in Thrissur, Palakkad. NCERC is a Best Self Financing College in Thrissur currently running the B.Tech courses with the branches of Mechatronics Engineering, Computer Science Engineering, Electronics & Communication Engineering, Electrical & Electronics Engineering, Mechanical Engineering and the M.Tech courses with the branches of Computer Science Engineering, Cyber Security, Energy Systems and VLSI Design",
+        "NCERC is one of the Top Engineering Colleges in Thrissur, Palakkad. NCERC is a Best Self Financing College in Thrissur currently running the B.Tech courses with the branches of Mechatronics Engineering, Computer Science Engineering, Electronics & Communication Engineering, Electrical & Computer Engineering, Mechanical Engineering and the M.Tech courses with the branches of Computer Science Engineering, Cyber Security, Energy Systems and VLSI Design",
     keywords: [
         "engineering colleges thrissur",
         "engineering colleges in thrissur",

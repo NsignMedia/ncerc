@@ -80,7 +80,7 @@ export default function PlacementPage() {
               <span className="h-px w-10 bg-[#D2B87C]" />
 
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -91,7 +91,7 @@ export default function PlacementPage() {
 
             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
               Celebrating the achievements and career milestones of our
-              Electrical and Electronics Engineering students as they begin
+              Electrical and Computer Engineering students as they begin
               their professional journeys.
             </p>
 
@@ -192,9 +192,8 @@ export default function PlacementPage() {
               {placedStudents.map((student, index) => (
                 <article
                   key={student.id}
-                  className={`group min-w-0 overflow-hidden border border-[#20235A]/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C]/70 hover:shadow-[0_20px_45px_rgba(32,35,90,0.10)] ${
-                    index < 3 ? "lg:col-span-2" : "lg:col-span-3"
-                  }`}
+                  className={`group min-w-0 overflow-hidden border border-[#20235A]/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C]/70 hover:shadow-[0_20px_45px_rgba(32,35,90,0.10)] ${index < 3 ? "lg:col-span-2" : "lg:col-span-3"
+                    }`}
                 >
                   {/* Image Container */}
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F2EFE8]">

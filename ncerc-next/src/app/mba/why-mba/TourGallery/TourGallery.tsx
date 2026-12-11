@@ -3,33 +3,36 @@
 import { useCallback, useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import Image from "next/image";
+import { asset } from "@/lib/asset";
+
 type TourImage = {
   src: string;
   caption: string;
 };
+
 const tourImages: TourImage[] = [
   {
-    src: `https://ncerc.ac.in/images/dpt/mba/iv-img/IV-NT-batch-2023-2025_img3.png`,
+    src: asset("/images/dpt/mba/iv-img/IV-NT-batch-2023-2025_img3.png"),
     caption: "Industrial Visit & National Tour (Batch:2024-2026)",
   },
   {
-    src: `https://ncerc.ac.in/images/dpt/mba/iv-img/IV-NT-batch-2023-2025_img4.png`,
+    src: asset("/images/dpt/mba/iv-img/IV-NT-batch-2023-2025_img4.png"),
     caption: "Industrial Visit & National Tour (Batch:2024-2026)",
   },
   {
-    src: `https://ncerc.ac.in/images/dpt/mba/iv-img/IV-NT-batch-2023-2025_img1.png`,
+    src: asset("/images/dpt/mba/iv-img/IV-NT-batch-2023-2025_img1.png"),
     caption: "Industrial Visit & National Tour (Batch:2023-2025)",
   },
   {
-    src: `https://ncerc.ac.in/images/dpt/mba/iv-img/IV-NT-batch-2023-2025_img2.png`,
+    src: asset("/images/dpt/mba/iv-img/IV-NT-batch-2023-2025_img2.png"),
     caption: "Industrial Visit & National Tour (Batch:2023-2025)",
   },
   {
-    src: `https://ncerc.ac.in/images/dpt/mba/iv-img/IV-NT-batch-2022-2024_img1.png`,
+    src: asset("/images/dpt/mba/iv-img/IV-NT-batch-2022-2024_img1.png"),
     caption: "Industrial Visit & National Tour (Batch:2022-2024)",
   },
   {
-    src: `https://ncerc.ac.in/images/dpt/mba/iv-img/IV-NT-batch-2022-2024_img2.png`,
+    src: asset("/images/dpt/mba/iv-img/IV-NT-batch-2022-2024_img2.png"),
     caption: "Industrial Visit & National Tour (Batch:2022-2024)",
   },
 ];
@@ -110,15 +113,20 @@ export default function TourGallery() {
           className="fixed inset-0 z-[100] flex items-center justify-center bg-navy-950/95 p-4 sm:p-8"
           onClick={close}
         >
+          {/* Close Button */}
           <button
             type="button"
-            onClick={close}
-            aria-label="Close"
-            className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center bg-white/10 text-white transition-colors hover:bg-gold-500 hover:text-navy-950"
+            onClick={(event) => {
+              event.stopPropagation();
+              close();
+            }}
+            aria-label="Close gallery"
+            className="absolute right-4 top-4 z-[120] flex h-11 w-11 items-center justify-center bg-white/15 text-white transition-colors hover:bg-gold-500 hover:text-navy-950"
           >
-            <X size={22} />
+            <X size={24} />
           </button>
 
+          {/* Previous Button */}
           <button
             type="button"
             onClick={(event) => {
@@ -126,30 +134,38 @@ export default function TourGallery() {
               showPrev();
             }}
             aria-label="Previous image"
-            className="absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center bg-white/10 text-white transition-colors hover:bg-gold-500 hover:text-navy-950 sm:left-6"
+            className="absolute left-3 top-1/2 z-[120] flex h-11 w-11 -translate-y-1/2 items-center justify-center bg-white/15 text-white transition-colors hover:bg-gold-500 hover:text-navy-950 sm:left-6"
           >
             <ChevronLeft size={26} />
           </button>
 
+          {/* Image and Caption */}
           <figure
-            className="flex max-h-full max-w-5xl flex-col items-center"
+            className="relative z-[110] flex max-h-[90vh] max-w-5xl flex-col items-center"
             onClick={(event) => event.stopPropagation()}
           >
-            <Image
-              src={activeItem.src}
-              alt={activeItem.caption}
-              fill
-              sizes="(min-width: 1024px) 330px, 100vw"
-              className="max-h-[80vh] w-auto max-w-full object-contain"
-            />
-            <figcaption className="mt-3 text-center text-sm text-slate-300">
+            <div className="relative flex h-[65vh] w-full items-center justify-center sm:h-[75vh]">
+              <Image
+                src={activeItem.src}
+                alt={activeItem.caption}
+                width={1600}
+                height={1200}
+                priority
+                sizes="(max-width: 768px) 100vw, 90vw"
+                className="h-full w-full object-contain"
+              />
+            </div>
+
+            <figcaption className="mt-4 text-center text-sm text-slate-300">
               {activeItem.caption}
-              <span className="ml-3 text-gold-400">
+
+              <span className="ml-3 font-semibold text-gold-400">
                 {(activeIndex ?? 0) + 1} / {tourImages.length}
               </span>
             </figcaption>
           </figure>
 
+          {/* Next Button */}
           <button
             type="button"
             onClick={(event) => {
@@ -157,12 +173,13 @@ export default function TourGallery() {
               showNext();
             }}
             aria-label="Next image"
-            className="absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center bg-white/10 text-white transition-colors hover:bg-gold-500 hover:text-navy-950 sm:right-6"
+            className="absolute right-3 top-1/2 z-[120] flex h-11 w-11 -translate-y-1/2 items-center justify-center bg-white/15 text-white transition-colors hover:bg-gold-500 hover:text-navy-950 sm:right-6"
           >
             <ChevronRight size={26} />
           </button>
         </div>
       )}
+
     </>
   );
 }

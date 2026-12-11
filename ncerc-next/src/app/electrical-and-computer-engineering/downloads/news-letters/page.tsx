@@ -56,7 +56,7 @@ export default function NewsLettersPage() {
                             <span className="h-px w-10 bg-[#D2B87C]" />
 
                             <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                                Electrical &amp; Electronics Engineering
+                                Electrical &amp; Computer Engineering
                             </p>
                         </div>
 
@@ -70,7 +70,7 @@ export default function NewsLettersPage() {
                         <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
                             Explore departmental publications that capture academic
                             activities, achievements, events and important developments from
-                            the Electrical and Electronics Engineering department.
+                            the Electrical and Computer Engineering department.
                         </p>
 
                         <div className="mt-8 flex flex-wrap items-center gap-3">

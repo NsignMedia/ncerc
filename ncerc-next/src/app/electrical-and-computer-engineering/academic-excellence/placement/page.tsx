@@ -29,15 +29,15 @@ interface PlacementImage {
 const placementImages: PlacementImage[] = [
   {
     src: "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/patents.jpg",
-    alt: "Electrical and Electronics Engineering placement activities",
+    alt: "Electrical and Computer Engineering placement activities",
   },
   {
     src: "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/placement1.jpg",
-    alt: "Electrical and Electronics Engineering placement activities",
+    alt: "Electrical and Computer Engineering placement activities",
   },
   {
     src: "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/placement2.jpg",
-    alt: "Electrical and Electronics Engineering placement activities",
+    alt: "Electrical and Computer Engineering placement activities",
   },
 ];
 
@@ -893,7 +893,7 @@ export default function PlacementPage() {
                   <span className="h-px w-10 bg-[#D2B87C]" />
 
                   <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </p>
                 </div>
 

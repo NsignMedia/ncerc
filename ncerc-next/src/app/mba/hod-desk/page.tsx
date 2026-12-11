@@ -4,7 +4,7 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
 import FAQ from "../FAQ.tsx/page";
-
+import { asset } from "@/lib/asset";
 export const metadata: Metadata = {
   title: "MBA HoD Desk | Nehru School of Management, NCERC",
   description:
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const hod = {
   name: "Dr Krishna Kumar T P",
   designation: "HoD & Professor",
-  photo: "https://ncerc.ac.in/images/dpt/mba/faculty/DR.KRISHNAKUMAR_NSM.jpg",
+  href: asset("/images/dpt/mba/img/faculty/DR.KRISHNAKUMAR_NSM.jpg"),
 };
 
 const messageParagraphs: string[] = [
@@ -244,18 +244,16 @@ export default function MBAHodDeskPage() {
             {/* Profile and message */}
             <div className="grid items-start gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
               {/* LEFT: HOD profile */}
-              <aside className="mx-auto w-full max-w-sm lg:mx-0 lg:max-w-none">
+              <aside className="mx-auto w-full max-w-[380px] lg:mx-0 lg:max-w-none">
                 <div className="group relative">
-                  {/* Portrait */}
-                  <div className="relative overflow-hidden bg-[#F2EFE8]">
-                    <Image
-                      src={hod.photo}
+                  <div className="relative aspect-[4/4.5] w-full overflow-hidden bg-[#F2EFE8]">
+                    <img
+                      src={asset("/images/dpt/mba/img/faculty/DR.KRISHNAKUMAR_NSM.jpg")}
                       alt={hod.name}
-                      fill
-                      sizes="(min-width: 1024px) 330px, 100vw"
-                      className="aspect-[4/4.5] w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]"
+                      loading="eager"
+                      decoding="async"
+                      className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]"
                     />
-
                     <div
                       aria-hidden="true"
                       className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#171A48]/30 via-transparent to-transparent"
@@ -300,12 +298,10 @@ export default function MBAHodDeskPage() {
                   </span>
 
                   <p className="font-serif text-sm italic leading-6 text-[#20235A]/80">
-                    Moulding true citizens through quality
-                    management education.
+                    Moulding true citizens through quality management education.
                   </p>
                 </div>
               </aside>
-
               {/* RIGHT: Message content */}
               <div className="min-w-0">
                 {/* Message header */}

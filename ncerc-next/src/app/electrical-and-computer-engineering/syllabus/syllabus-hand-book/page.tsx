@@ -50,7 +50,7 @@ const handbookCards: HandbookCard[] = [
     number: "03",
     title: "EEE Department",
     description:
-      "Open the Electrical and Electronics Engineering department syllabus hand book.",
+      "Open the Electrical and Computer Engineering department syllabus hand book.",
     kind: "external",
     href: encodeURI(EEE_PDF),
     icon: <BookOpen className="h-6 w-6" />,
@@ -76,7 +76,7 @@ export default function SyllabusHandBookPage() {
               <span className="h-px w-10 bg-[#D2B87C]" />
 
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -89,7 +89,7 @@ export default function SyllabusHandBookPage() {
 
             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
               Explore the available syllabus hand book resources for the
-              Electrical and Electronics Engineering department and access the
+              Electrical and Computer Engineering department and access the
               curriculum relevant to your programme.
             </p>
 
@@ -384,7 +384,7 @@ export default function SyllabusHandBookPage() {
                   <span className="h-px w-8 bg-[#D2B87C]" />
 
                   <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </p>
                 </div>
 

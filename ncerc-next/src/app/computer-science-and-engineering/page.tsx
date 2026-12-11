@@ -21,12 +21,13 @@ import {
   MessageSquare,
   GraduationCap,
   ArrowUpRight,
+  ClipboardList,
 } from "lucide-react";
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "./DepartmentNav/DepartmentNavigation";
-
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Best CSE Colleges in Kerala |B.Tech CSE Colleges in thrissur",
@@ -54,7 +55,7 @@ export const metadata: Metadata = {
     siteName: "Nehru College of Engineering and Research Centre",
     images: [
       {
-        url: "https://ncerc.ac.in/images/dpt/computer-science-and-engineering/hero.jpg",
+        url: asset("/images/dpt/computer-science-and-engineering/hero.jpg"),
         width: 1200,
         height: 630,
         alt: "Computer Science and Engineering Department at NCERC",
@@ -138,20 +139,21 @@ const deanMessage = [
   },
 ];
 
+// Source: Department of Computer Science and Engineering - Vision, Mission, POs, PEOs, PSOs (PDF)
 const peos = [
   {
     id: "PEO 01",
     icon: BookOpen,
     title: "Lifelong Learning",
     description:
-      "Graduates will be able to Work and Contribute in the domains of Computer Science  and Engineering through lifelong learning.",
+      "Graduates will be able to Work and Contribute in the domains of Computer Science and Engineering through lifelong learning.",
   },
   {
     id: "PEO 02",
     icon: Code2,
     title: "Software Development",
     description:
-      "Graduates will be able to analyze, design and development of novel Software Packages, Web Services, System Tools and Components as per needs and specifications.",
+      "Graduates will be able to Analyze, design and development of novel Software Packages, Web Services, System Tools and Components as per needs and specifications.",
   },
   {
     id: "PEO 03",
@@ -172,104 +174,142 @@ const peos = [
 const programmeOutcomes = [
   {
     number: "01",
-    title: "Engineering Knowledge",
+    title: "Engineering knowledge",
     description:
-      "Apply knowledge of mathematics, science, engineering fundamentals, and specialization.",
+      "Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.",
     icon: BrainCircuit,
   },
   {
     number: "02",
-    title: "Problem Analysis",
+    title: "Problem analysis",
     description:
-      "Identify, formulate, and analyze complex problems using first principles.",
+      "Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
     icon: Search,
   },
   {
     number: "03",
-    title: "Design / Development of Solutions",
+    title: "Design/development of solutions",
     description:
-      "Design solutions for complex engineering problems.",
+      "Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.",
     icon: Lightbulb,
   },
   {
     number: "04",
-    title: "Conduct Investigations of Complex Problems",
+    title: "Conduct investigations of complex problems",
     description:
-      "Use research-based methods to reach conclusions.",
+      "Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
     icon: FlaskConical,
   },
   {
     number: "05",
-    title: "Engineering Tool Usage",
+    title: "Modern tool usage",
     description:
-      "Apply modern tools, techniques, and IT tools.",
+      "Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.",
     icon: Wrench,
   },
   {
     number: "06",
-    title: "The Engineer and Society",
+    title: "The engineer and society",
     description:
-      "Apply reasoning to address societal, health, safety, legal, and cultural issues.",
+      "Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.",
     icon: Scale,
   },
   {
     number: "07",
-    title: "Environment and Sustainability",
+    title: "Environment and sustainability",
     description:
-      "Understand the impact of professional solutions on the environment.",
+      "Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.",
     icon: Leaf,
   },
   {
     number: "08",
     title: "Ethics",
     description:
-      "Apply ethical principles and commit to professional ethics.",
+      "Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.",
     icon: ShieldCheck,
   },
   {
     number: "09",
-    title: "Individual and Teamwork",
+    title: "Individual and team work",
     description:
-      "Function effectively as an individual or in teams.",
+      "Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.",
     icon: Users,
   },
   {
     number: "10",
     title: "Communication",
     description:
-      "Communicate effectively on complex activities.",
+      "Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.",
     icon: MessageSquare,
   },
   {
     number: "11",
-    title: "Life-long Learning",
+    title: "Project management and finance",
     description:
-      "Engage in independent and life-long learning in the context of technological change.",
+      "Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.",
+    icon: ClipboardList,
+  },
+  {
+    number: "12",
+    title: "Life-long learning",
+    description:
+      "Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.",
     icon: GraduationCap,
+  },
+];
+
+const programSpecificOutcomes = [
+  {
+    id: "PSO 1",
+    number: "01",
+    icon: Lightbulb,
+    description:
+      "Ability to Formulate and Simulate Innovative Ideas to provide software solutions for Real-time Problems and to investigate for its future scope.",
+  },
+  {
+    id: "PSO 2",
+    number: "02",
+    icon: Code2,
+    description:
+      "Ability to learn and apply various methodologies for facilitating development of high quality System Software Tools and Efficient Web Design Models with a focus on performance optimization.",
+  },
+  {
+    id: "PSO 3",
+    number: "03",
+    icon: BrainCircuit,
+    description:
+      "Ability to inculcate the Knowledge for developing Codes and integrating hardware/software products in the domains of Big Data Analytics, Web Applications and Mobile Apps to create innovative career path and for the socially relevant issues.",
   },
 ];
 
 const visionMissionItems = [
   {
     number: "01",
-    icon: Code2,
-    title: "Technical Excellence",
+    icon: BookOpen,
+    title: "MD 1",
     description:
-      "Developing competent professionals with strong foundations in Computer Science and Engineering.",
+      "To Impart Quality Education by creative Teaching Learning Process.",
   },
   {
     number: "02",
-    icon: Lightbulb,
-    title: "Innovation",
+    icon: FlaskConical,
+    title: "MD 2",
     description:
-      "Encouraging innovative thinking to contribute to continuous technological advancement.",
+      "To Promote cutting-edge Research and Development Process to solve real world problems with emerging technologies.",
   },
   {
     number: "03",
-    icon: Target,
-    title: "Ethical Responsibility",
+    icon: Lightbulb,
+    title: "MD 3",
     description:
-      "Promoting ethical values and professional responsibility in the computing domain.",
+      "To Inculcate Entrepreneurship Skills among Students.",
+  },
+  {
+    number: "04",
+    icon: ShieldCheck,
+    title: "MD 4",
+    description:
+      "To cultivate Moral and Ethical Values in their Profession.",
   },
 ];
 
@@ -477,7 +517,7 @@ export default function ComputerScienceAndEngineeringPage() {
 
                   <div className="relative aspect-[4/5] overflow-hidden bg-[#20235A]">
                     <Image
-                      src="\images\dpt\computer-science-and-engineering\img\Dr-Ramani.webp"
+                      src={asset("images/dpt/computer-science-and-engineering/img/Dr-Ramani.webp")}
                       alt="Dr. Ramani K, Dean of Computer Science and Engineering"
                       fill
                       priority
@@ -491,7 +531,7 @@ export default function ComputerScienceAndEngineeringPage() {
                   {/* Profile details */}
                   <div className="relative mt-7 border-l-2 border-[#D2B87C] pl-5">
                     <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#927B4D]">
-                      Dean – CSE
+                      Prof & Dean – CSE
                     </p>
 
                     <h3 className="mt-2 font-serif text-2xl text-[#20235A] sm:text-3xl">
@@ -514,7 +554,7 @@ export default function ComputerScienceAndEngineeringPage() {
                         Academic Foundation
                       </p>
                       <p className="mt-1 text-sm font-medium text-[#20235A]">
-                        Excellence Since 2002
+                        Excellence Since 1998
                       </p>
                     </div>
                   </div>
@@ -607,9 +647,8 @@ export default function ComputerScienceAndEngineeringPage() {
                       <p className="font-serif text-2xl text-[#20235A]">
                         Dr. Ramani K
                       </p>
-
                       <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#927B4D]">
-                        Dean – CSE
+                        Prof & Dean-CSE
                       </p>
                     </div>
                   </div>
@@ -795,7 +834,7 @@ export default function ComputerScienceAndEngineeringPage() {
                 </div>
 
                 <h2 className="max-w-xl font-serif text-[38px] leading-[1.08] tracking-[-0.03em] text-[#20235A] sm:text-[48px] lg:text-[56px]">
-                  Programme Educational
+                  Program Educational
                   <span className="block text-[#8F7746]">
                     Objectives
                   </span>
@@ -804,7 +843,7 @@ export default function ComputerScienceAndEngineeringPage() {
 
               <div className="lg:pb-2">
                 <p className="max-w-2xl text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                  The Programme Educational Objectives define the professional
+                  The Program Educational Objectives define the professional
                   capabilities, technical expertise and personal qualities that
                   the Department aims to develop in its graduates.
                 </p>
@@ -895,18 +934,18 @@ export default function ComputerScienceAndEngineeringPage() {
                 </div>
 
                 <h2 className="max-w-xl font-serif text-[38px] leading-[1.08] tracking-[-0.03em] text-[#20235A] sm:text-[48px] lg:text-[56px]">
-                  Programme
+                  Program
                   <span className="block text-[#8F7746]">
                     Outcomes
                   </span>
                 </h2>
               </div>
 
-              {/* <div className="lg:pb-2">
+              <div className="lg:pb-2">
                 <p className="max-w-2xl text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
                   Engineering Graduates will be able to:
                 </p>
-              </div> */}
+              </div>
             </div>
 
             {/* PO Cards */}
@@ -973,6 +1012,88 @@ export default function ComputerScienceAndEngineeringPage() {
           </div>
         </section>
 
+        {/* PROGRAM SPECIFIC OUTCOMES */}
+        <section
+          id="psos"
+          className="bg-[#FAF7F2] px-6 py-12 sm:px-10 sm:py-14 lg:px-16 lg:py-16"
+        >
+          <div className="mx-auto max-w-[1440px]">
+            {/* Section Heading */}
+            <div className="mb-8 lg:mb-10">
+              <div className="mb-5 flex items-center gap-3">
+                <span className="h-px w-10 bg-[#D2B87C]" />
+                <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
+                  Graduate Attributes
+                </span>
+              </div>
+
+              <h2 className="max-w-xl font-serif text-[38px] leading-[1.08] tracking-[-0.03em] text-[#20235A] sm:text-[48px] lg:text-[56px]">
+                Program Specific
+                <span className="block text-[#8F7746]">
+                  Outcomes
+                </span>
+              </h2>
+            </div>
+
+            {/* PSO Cards */}
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {programSpecificOutcomes.map((pso) => {
+                const Icon = pso.icon;
+
+                return (
+                  <article
+                    key={pso.id}
+                    className="group flex min-h-[220px] flex-col border border-[#20235A]/10 bg-white/60 p-5 text-left transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:bg-white hover:shadow-[0_16px_40px_rgba(32,35,90,0.06)] sm:p-6 [&_p]:text-justify"
+                  >
+                    {/* Card Header */}
+                    <div className="flex items-center justify-between">
+                      <span className="font-serif text-[32px] leading-none text-[#B6A47B] transition-colors duration-300 group-hover:text-[#20235A]">
+                        {pso.number}
+                      </span>
+
+                      <div className="flex h-10 w-10 items-center justify-center border border-[#D2B87C]/50 bg-[#F2EFE8] transition-colors duration-300 group-hover:border-[#20235A] group-hover:bg-[#20235A]">
+                        <Icon
+                          size={19}
+                          strokeWidth={1.5}
+                          className="text-[#8F7746] transition-colors duration-300 group-hover:text-[#D2B87C]"
+                        />
+                      </div>
+                    </div>
+
+                    {/* Card Content */}
+                    <div className="mt-5">
+                      <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
+                        {pso.id}
+                      </p>
+
+                      <p className="mt-3 text-[14px] leading-7 text-[#1E1917]/75 sm:text-[15px] sm:leading-8">
+                        {pso.description}
+                      </p>
+                    </div>
+
+                    {/* Bottom Accent */}
+                    <div className="mt-auto flex items-center justify-between pt-5">
+                      <span className="h-px w-10 bg-[#D2B87C] transition-all duration-300 group-hover:w-16" />
+
+                      <ArrowUpRight
+                        size={17}
+                        strokeWidth={1.5}
+                        className="text-[#8F7746] transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
+                      />
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+
+            {/* Bottom Information */}
+            <div className="mt-8 flex flex-col gap-3 border-t border-[#20235A]/15 pt-5 sm:mt-10 sm:flex-row sm:items-center sm:justify-between">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
+                Department of Computer Science & Engineering
+              </p>
+            </div>
+          </div>
+        </section>
 
       </main>
 

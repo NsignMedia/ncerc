@@ -23,16 +23,16 @@ import InnerHeader from "../DepartmentNav/DepartmentNav";
 
 export const metadata = {
   title:
-    "EEE Activities 2025–26 | Electrical and Electronics Engineering - NCERC",
+    "EEE Activities 2025–26 | Electrical and Computer Engineering - NCERC",
   description:
-    "Explore the academic sessions, technical talks, workshops, and industrial visits organized by the Electrical and Electronics Engineering Department at Nehru College of Engineering and Research Centre.",
+    "Explore the academic sessions, technical talks, workshops, and industrial visits organized by the Electrical and Computer Engineering Department at Nehru College of Engineering and Research Centre.",
   keywords: [
-    "Electrical and Electronics Engineering activities",
+    "Electrical and Computer Engineering activities",
     "EEE activities NCERC",
     "EEE workshops Kerala",
     "EEE industrial visits",
     "Electrical Engineering technical talks",
-    "NCERC Electrical and Electronics Engineering",
+    "NCERC Electrical and Computer Engineering",
   ],
   robots: { index: true, follow: true },
 };
@@ -253,7 +253,7 @@ function ActivityCard({ activity }: { activity: Activity }) {
 
             <div className="mt-7 flex items-center gap-2 text-[#20235A]">
               <span className="text-[9px] font-semibold uppercase tracking-[0.18em]">
-                Electrical & Electronics Engineering
+                Electrical & Computer Engineering
               </span>
               <ArrowUpRight className="h-3.5 w-3.5 opacity-50 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </div>
@@ -310,7 +310,7 @@ export default function ActivitiesPage() {
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-10 bg-[#D2B87C]" />
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -397,7 +397,7 @@ export default function ActivitiesPage() {
 
               <div>
                 <p className="max-w-2xl text-[14px] leading-7 text-[#1E1917]/70 sm:text-[15px]">
-                  The Electrical and Electronics Engineering Department
+                  The Electrical and Computer Engineering Department
                   encourages students to participate in research sessions,
                   technical workshops, expert talks, and industrial visits.
                   These experiences complement classroom learning and provide
@@ -447,7 +447,7 @@ export default function ActivitiesPage() {
               <div className="grid gap-6 sm:grid-cols-[1fr_auto] sm:items-center">
                 <div>
                   <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </p>
                   <h3 className="mt-3 max-w-2xl font-serif text-[27px] leading-tight text-white sm:text-[34px]">
                     Connecting engineering knowledge with practical

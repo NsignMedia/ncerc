@@ -12,6 +12,7 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../DepartmentNav/DepartmentNav";
 import FAQ from "../FAQ.tsx/page";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Downloads | Nehru School of Management - NCERC",
@@ -52,7 +53,7 @@ const downloads: DownloadItem[] = [
     description:
       "Explore the MBA programme, learning experience and opportunities for management students.",
     fileType: "PDF Document",
-    href: encodeURI("https://ncerc.ac.in/downloads/Brochure/MBA%20Brochure.pdf"),
+    href: asset("/documents/Brochure/MBA Brochure.pdf"),
     category: "Programme Guide",
     icon: BookOpen,
   },
@@ -62,7 +63,7 @@ const downloads: DownloadItem[] = [
     description:
       "Discover the institution, its academic environment and the wider opportunities available to students.",
     fileType: "PDF Document",
-    href: encodeURI("https://ncerc.ac.in/downloads/Brochure/BROCHURE-2026.pdf"),
+    href: asset("/documents/Brochure/BROCHURE-2026.pdf"),
     category: "Institution Profile",
     icon: FileText,
   },
@@ -72,11 +73,12 @@ const downloads: DownloadItem[] = [
     description:
       "Read school updates, activities and highlights from Nehru School of Management.",
     fileType: "PDF Document",
-    href: encodeURI("https://ncerc.ac.in/mba/downloads/nsm-newsletter/NSM-JULY-2026.pdf"),
+    href: asset("/documents/Brochure/NSM-JULY-2026.pdf"),
     category: "School Updates",
     icon: Newspaper,
   },
 ];
+
 export default function MBADownloadsPage() {
   return (
     <>

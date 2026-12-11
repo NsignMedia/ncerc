@@ -35,7 +35,7 @@ const syllabusCards: SyllabusCard[] = [
     number: "01",
     title: "Syllabus Hand Book",
     description:
-      "Access the syllabus hand book for the Electrical and Electronics Engineering programme and explore the academic structure and curriculum details.",
+      "Access the syllabus hand book for the Electrical and Computer Engineering programme and explore the academic structure and curriculum details.",
     href: `${BASE}/syllabus-hand-book`,
     icon: <FileText className="h-6 w-6" />,
   },
@@ -45,7 +45,7 @@ const academicCalender: AcademicCalender[] = [
   {
     number: "01",
     title: "Academic Calender",
-    description: "Access the Academic Calender for the Electrical and Electronics Engineering programme and explore the academic structure and curriculum details.",
+    description: "Access the Academic Calender for the Electrical and Computer Engineering programme and explore the academic structure and curriculum details.",
     href: "/documents/dept/EEE/syllabus/EEEAcademicCalender.pdf",
     icon: <CalendarDays className="h-6 w-6" />,
   }
@@ -70,7 +70,7 @@ export default function SyllabusPage() {
               <span className="h-px w-10 bg-[#D2B87C]" />
 
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -220,7 +220,7 @@ export default function SyllabusPage() {
 
               <p className="max-w-md text-sm leading-6 text-[#1E1917]/60 sm:text-base">
                 Access the available syllabus resource for the Electrical and
-                Electronics Engineering programme.
+                Computer Engineering programme.
               </p>
             </div>
 
@@ -301,7 +301,7 @@ export default function SyllabusPage() {
 
               <p className="max-w-md text-sm leading-6 text-[#1E1917]/60 sm:text-base">
                 Access the available Academic Calender for the Electrical and
-                Electronics Engineering programme.
+                Computer Engineering programme.
               </p>
             </div>
 
@@ -442,7 +442,7 @@ export default function SyllabusPage() {
                   <span className="h-px w-8 bg-[#D2B87C]" />
 
                   <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </p>
                 </div>
 

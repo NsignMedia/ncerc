@@ -113,7 +113,7 @@ export default function InnerHeader({
             </div>
 
             <h2 className="font-serif text-[23px] leading-tight tracking-[-0.02em] text-[#20235A] sm:text-[26px]">
-              Explore the Electrical &amp; Electronics Engineering Department
+              Explore the Electrical &amp; Computer Engineering Department
             </h2>
 
             <p className="mt-1 text-[11px] leading-5 text-[#1E1917]/55 sm:text-xs">
@@ -143,7 +143,7 @@ export default function InnerHeader({
           </div>
 
           <nav
-            aria-label="Electrical and Electronics Engineering department navigation"
+            aria-label="Electrical and Computer Engineering department navigation"
             className="min-w-0 flex-1 overflow-x-auto pb-1"
           >
             <div className="flex min-w-max items-center gap-1.5">
@@ -247,7 +247,7 @@ export default function InnerHeader({
 
                 {/* NAVIGATION LINKS */}
                 <nav
-                  aria-label="Electrical and Electronics Engineering mobile department navigation"
+                  aria-label="Electrical and Computer Engineering mobile department navigation"
                   className="grid grid-cols-1 gap-1 sm:grid-cols-2"
                 >
                   {navigationItems.map((item, index) => {

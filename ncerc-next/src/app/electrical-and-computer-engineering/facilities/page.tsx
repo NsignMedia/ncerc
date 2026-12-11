@@ -84,7 +84,7 @@ export default function FacilitiesPage() {
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-10 bg-[#D2B87C]" />
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -95,7 +95,7 @@ export default function FacilitiesPage() {
 
             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
               Explore the academic and learning facilities that support the
-              Electrical and Electronics Engineering department at NCERC.
+              Electrical and Computer Engineering department at NCERC.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -193,7 +193,7 @@ export default function FacilitiesPage() {
                 <div className="mt-8 flex items-center gap-3">
                   <div className="h-px w-12 bg-[#D2B87C]" />
                   <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
-                    Electrical &amp; Electronics Engineering
+                    Electrical &amp; Computer Engineering
                   </p>
                 </div>
               </div>
@@ -266,7 +266,7 @@ export default function FacilitiesPage() {
 
                   <div className="mt-10 flex flex-wrap items-center justify-between gap-5 border-t border-[#20235A]/10 pt-6">
                     <span className="text-xs text-[#1E1917]/55">
-                      Electrical &amp; Electronics Engineering
+                      Electrical &amp; Computer Engineering
                     </span>
 
                     <Link
@@ -388,7 +388,7 @@ export default function FacilitiesPage() {
             <div className="grid items-end gap-10 lg:grid-cols-[1fr_auto]">
               <div>
                 <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                  Electrical &amp; Electronics Engineering
+                  Electrical &amp; Computer Engineering
                 </p>
 
                 <h2 className="mt-4 max-w-3xl font-serif text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">

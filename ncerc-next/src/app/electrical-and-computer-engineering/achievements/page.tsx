@@ -90,7 +90,7 @@ export default function AchievementsPage() {
               <span className="h-px w-10 bg-[#D2B87C]" />
 
               <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                Electrical &amp; Electronics Engineering
+                Electrical &amp; Computer Engineering
               </p>
             </div>
 
@@ -104,7 +104,7 @@ export default function AchievementsPage() {
             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
               Discover the academic, technical and professional achievements
               of students and faculty associated with the Electrical and
-              Electronics Engineering department at NCERC.
+              Computer Engineering department at NCERC.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -224,7 +224,7 @@ export default function AchievementsPage() {
                 </p>
 
                 <p className="mt-2 text-[14px] leading-7 text-[#20235A]">
-                  Department of Electrical and Electronics Engineering
+                  Department of Electrical and Computer Engineering
                 </p>
 
                 <p className="mt-4 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
@@ -302,7 +302,7 @@ export default function AchievementsPage() {
                 <div className="my-7 h-px w-full bg-[#20235A]/10" />
 
                 <p className="text-[14px] leading-7 text-[#1E1917]/75 sm:text-[15px]">
-                  We are happy to Announce that our Nehru College of Engineering and Research Centre Faculty  Mr.Rajkumar G, Assistant Professor, Department  of Electrical and Electronics Engineering, have secured the Kalpa Award (Best Researcher Award) From Bharat Education Excellence Awards 2020-21
+                  We are happy to Announce that our Nehru College of Engineering and Research Centre Faculty  Mr.Rajkumar G, Assistant Professor, Department  of Electrical and Computer Engineering, have secured the Kalpa Award (Best Researcher Award) From Bharat Education Excellence Awards 2020-21
                 </p>
 
                 {/* Recipient Details */}
@@ -318,7 +318,7 @@ export default function AchievementsPage() {
                   <p className="mt-2 text-[13px] leading-6 text-[#1E1917]/70">
                     Assistant Professor
                     <br />
-                    Department of Electrical and Electronics Engineering
+                    Department of Electrical and Computer Engineering
                   </p>
                 </div>
 
@@ -441,7 +441,7 @@ export default function AchievementsPage() {
                   </div>
 
                   <p className="mt-4 text-[12px] leading-6 text-[#1E1917]/65">
-                    Department of Electrical and Electronics Engineering,
+                    Department of Electrical and Computer Engineering,
                     <br />
                     Nehru College of Engineering and Research Centre.
                   </p>
@@ -481,7 +481,7 @@ export default function AchievementsPage() {
             {/* Section Footer */}
             <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[#20235A]/15 pt-6 sm:mt-16">
               <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-[#8F7746]">
-                Electrical &amp; Electronics Engineering · NCERC
+                Electrical &amp; Computer Engineering · NCERC
               </p>
 
               <p className="text-[11px] text-[#1E1917]/55">

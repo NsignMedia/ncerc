@@ -52,7 +52,7 @@ const conferenceData: Record<string, ConferenceData> = {
         departments: [
             "Computer Science and Engineering",
             "Electronics and Communication Engineering",
-            "Electrical and Electronics Engineering",
+            "Electrical and Computer Engineering",
             "Mechanical Engineering",
             "Mechatronics Engineering",
             "Master of Business Administration",
@@ -145,7 +145,7 @@ const conferenceData: Record<string, ConferenceData> = {
         departments: [
             "Computer Science and Engineering",
             "Electronics and Communication Engineering",
-            "Electrical and Electronics Engineering",
+            "Electrical and Computer Engineering",
             "Mechanical Engineering",
             "Mechatronics Engineering",
             "Master of Computer Applications",
@@ -196,7 +196,7 @@ const conferenceData: Record<string, ConferenceData> = {
         departments: [
             "Computer Science and Engineering",
             "Electronics and Communication Engineering",
-            "Electrical and Electronics Engineering",
+            "Electrical and Computer Engineering",
             "Mechanical Engineering",
             "Mechatronics Engineering",
             "Master of Computer Applications",
@@ -243,7 +243,7 @@ const conferenceData: Record<string, ConferenceData> = {
         departments: [
             "Computer Science and Engineering",
             "Electronics and Communication Engineering",
-            "Electrical and Electronics Engineering",
+            "Electrical and Computer Engineering",
             "Mechanical Engineering",
             "Mechatronics Engineering",
             "Master of Computer Applications",

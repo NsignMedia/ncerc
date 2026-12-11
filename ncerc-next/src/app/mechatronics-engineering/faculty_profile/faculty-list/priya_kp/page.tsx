@@ -39,7 +39,7 @@ const qualifications = [
     },
     {
         degree: "B.E. / B.Tech.",
-        specialization: "Electrical and Electronics Engineering",
+        specialization: "Electrical and Computer Engineering",
         institution: "University of Calicut",
         year: "2009",
     },
@@ -357,7 +357,7 @@ export default function PriyaKpFacultyPage() {
                                 </span>
 
                                 <span className="border border-white/20 px-4 py-2 text-[10px] tracking-wide text-white/80">
-                                    B.E. – Electrical & Electronics Engineering
+                                    B.E. – Electrical & Computer Engineering
                                 </span>
                             </div>
 
@@ -582,7 +582,7 @@ export default function PriyaKpFacultyPage() {
                                 ],
                                 [
                                     "B.E. / B.Tech.",
-                                    "Electrical and Electronics Engineering",
+                                    "Electrical and Computer Engineering",
                                     "University of Calicut",
                                     "2009",
                                 ],
