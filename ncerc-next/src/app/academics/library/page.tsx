@@ -265,15 +265,15 @@ export default function LibraryPage() {
                                         key={item.title}
                                         href={item.href}
                                         className={`group flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-medium transition ${item.active
-                                                ? "bg-[#20235A] text-white"
-                                                : "text-[#1E1917]/60 hover:bg-[#F2EFE8] hover:text-[#20235A]"
+                                            ? "bg-[#20235A] text-white"
+                                            : "text-[#1E1917]/60 hover:bg-[#F2EFE8] hover:text-[#20235A]"
                                             }`}
                                     >
 
                                         <Icon
                                             className={`h-4 w-4 ${item.active
-                                                    ? "text-[#D2B87C]"
-                                                    : "text-[#1E1917]/35 group-hover:text-[#8F7746]"
+                                                ? "text-[#D2B87C]"
+                                                : "text-[#1E1917]/35 group-hover:text-[#8F7746]"
                                                 }`}
                                         />
 
@@ -660,7 +660,7 @@ export default function LibraryPage() {
 
 
                                 <Link
-                                    href="/pages/library/opac"
+                                    href="/academics/library/opac"
                                     className="inline-flex w-fit items-center gap-2 rounded-full bg-[#20235A] px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-[#D2B87C] hover:text-[#20235A]"
                                 >
                                     Open OPAC

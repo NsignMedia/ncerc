@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 export type NavItem = {
   label: string;
   href?: string;
@@ -69,7 +70,7 @@ export const primaryNavigation: NavItem[] = [
       { label: "Autonomous Examination Cell", href: "/academics/autonomous-examination-cell" },
       {
         label: "Exam Manuals",
-        href: "/documents/Exam Manual.pdf",
+        href: asset("/documents/Exam Manual.pdf"),
         external: true,
       },
       { label: "Library", href: "/academics/library" },
