@@ -3,24 +3,22 @@ import Link from "next/link";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
-
-const LIBRARY_BASE = "/images/dpt/mechanical-engineering/Library";
+import { asset } from "@/lib/asset";
 
 const libraryImages = [
   {
-    file: "Library1.jpg",
+    src: asset("/images/dpt/mechanical-engineering/Library/Library1.jpg"),
     alt: "Central library view 1",
   },
   {
-    file: "Library2.jpg",
+    src: asset("/images/dpt/mechanical-engineering/Library/Library2.jpg"),
     alt: "Central library view 2",
   },
   {
-    file: "Library3.jpg",
+    src: asset("/images/dpt/mechanical-engineering/Library/Library3.jpg"),
     alt: "Central library view 3",
   },
 ];
-
 const libraryStats = [
   {
     type: "Text Books",
@@ -250,11 +248,11 @@ export default function LibraryPage() {
 
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F2EFE8]">
                   <Image
-                    src={`${LIBRARY_BASE}/${libraryImages[0].file}`}
+                    src={libraryImages[0].src}
                     alt={libraryImages[0].alt}
                     fill
-                    sizes="(min-width: 1024px) 55vw, 100vw"
-                    className="object-cover transition duration-700 hover:scale-[1.02]"
+                    sizes="(min-width: 1024px) 58vw, 100vw"
+                    className="object-cover transition duration-700 group-hover:scale-[1.03]"
                   />
                 </div>
               </div>
@@ -496,12 +494,13 @@ export default function LibraryPage() {
               {/* Main image */}
               <div className="group relative min-h-[350px] overflow-hidden lg:col-span-7 lg:row-span-2 lg:min-h-0">
                 <Image
-                  src={`${LIBRARY_BASE}/${libraryImages[0].file}`}
+                  src={libraryImages[0].src}
                   alt={libraryImages[0].alt}
                   fill
                   sizes="(min-width: 1024px) 58vw, 100vw"
                   className="object-cover transition duration-700 group-hover:scale-[1.03]"
                 />
+
 
                 <div className="absolute inset-0 bg-gradient-to-t from-[#20235A]/45 via-transparent to-transparent" />
 
@@ -515,18 +514,19 @@ export default function LibraryPage() {
               {/* Image 2 */}
               <div className="group relative min-h-[280px] overflow-hidden lg:col-span-5 lg:min-h-0">
                 <Image
-                  src={`${LIBRARY_BASE}/${libraryImages[1].file}`}
+                  src={libraryImages[1].src}
                   alt={libraryImages[1].alt}
                   fill
                   sizes="(min-width: 1024px) 42vw, 100vw"
                   className="object-cover transition duration-700 group-hover:scale-[1.03]"
                 />
+
               </div>
 
               {/* Image 3 */}
               <div className="group relative min-h-[280px] overflow-hidden lg:col-span-5 lg:min-h-0">
                 <Image
-                  src={`${LIBRARY_BASE}/${libraryImages[2].file}`}
+                  src={libraryImages[2].src}
                   alt={libraryImages[2].alt}
                   fill
                   sizes="(min-width: 1024px) 42vw, 100vw"
