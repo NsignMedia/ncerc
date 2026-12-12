@@ -340,7 +340,7 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
                   </a>
 
                   <a
-                    href="#hod-message"
+                    href="/electronics-and-communication-engineering/hod-desk"
                     className="flex items-center gap-3 text-sm text-white/55 transition-colors duration-300 hover:text-[#D2B87C]"
                   >
                     <span className="h-2 w-2 rounded-full bg-[#D2B87C]" />
