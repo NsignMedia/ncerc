@@ -9,7 +9,7 @@ import {
   Monitor,
   Users,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
@@ -186,7 +186,7 @@ export default function FacilitiesPage() {
 
               <div className="relative aspect-[4/4.2] overflow-hidden bg-[#F2EFE8]">
                 <Image
-                  src="/images/dpt/mechanical-engineering/facilities/smartclassroom/smartclassroom.png"
+                  src={asset("/images/dpt/mechanical-engineering/facilities/smartclassroom/smartclassroom.png")}
                   alt="Mechanical Engineering facilities at NCERC"
                   fill
                   priority
