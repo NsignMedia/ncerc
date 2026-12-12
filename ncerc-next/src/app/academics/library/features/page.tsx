@@ -193,7 +193,7 @@ const page = () => {
                                 </Link>
 
                                 <Link
-                                    href="/pages/library/opac"
+                                    href="/academics/library/opac"
                                     className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-white transition hover:border-[#D2B87C]/50 hover:text-[#D2B87C]"
                                 >
                                     Search OPAC
@@ -591,7 +591,7 @@ const page = () => {
 
 
                                 <Link
-                                    href="/pages/library/opac"
+                                    href="/academics/library/opac"
                                     className="group relative inline-flex items-center justify-center gap-3 rounded-full bg-[#D2B87C] px-7 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
                                 >
                                     Open OPAC
@@ -885,7 +885,7 @@ const page = () => {
                             <div className="flex flex-wrap gap-3">
 
                                 <Link
-                                    href="/pages/library/digital-library"
+                                    href="/academics/library/digital-library"
                                     className="group inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[0.04] px-5 py-3 text-sm font-medium text-white transition hover:border-[#D2B87C]/30 hover:bg-white/[0.08]"
                                 >
                                     Digital Library
@@ -897,7 +897,7 @@ const page = () => {
                                 </Link>
 
                                 <Link
-                                    href="/pages/library/opac"
+                                    href="/academics/library/opac"
                                     className="group inline-flex items-center gap-3 rounded-full bg-[#D2B87C] px-5 py-3 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
                                 >
                                     OPAC

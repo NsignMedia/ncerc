@@ -22,25 +22,23 @@ interface InnerHeaderProps {
 }
 
 const BASE_PATH = "/electrical-and-computer-engineering";
-
 const navigationItems: NavigationItem[] = [
   { label: "About", href: BASE_PATH, active: true },
+  { label: "Hod's Desk", href: '#' },
+  { label: "Career Scope", href: '#' },
+  { label: "Faculty Profile", href: `${BASE_PATH}/faculty-details` },
   { label: "Academic Excellence", href: `${BASE_PATH}/academic-excellence` },
   { label: "Achievements", href: `${BASE_PATH}/achievements` },
   { label: "Activities", href: `${BASE_PATH}/activities` },
   { label: "Association", href: '#' },
-  { label: "Career Scope", href: '#' },
   { label: "E-Bulletin", href: '#' },
   { label: "E-Resources", href: `${BASE_PATH}/digital-library` },
   { label: "Facilities", href: `${BASE_PATH}/facilities` },
-  { label: "Faculty Profile", href: `${BASE_PATH}/faculty-details` },
+  { label: "Industry Connect", href: '#' },
   { label: "Placement", href: `${BASE_PATH}/placement` },
   { label: "Syllabus", href: `${BASE_PATH}/syllabus` },
   { label: "Teaching & Learning Process", href: `${BASE_PATH}/downloads` },
-
-
 ];
-
 export default function InnerHeader({
   activeTab = "About",
 }: InnerHeaderProps) {

@@ -23,6 +23,8 @@ interface InnerHeaderProps {
 
 const navigationItems: NavigationItem[] = [
     { label: "About", href: "/applied-science-and-humanities/about", active: true },
+    { label: "Hod's Desk", href: "/applied-science-and-humanities/hod_desk" },
+    { label: "Faculty Profile", href: "/applied-science-and-humanities/faculty_profile" },
     { label: "Academic Excellence", href: "#" },
     { label: "Achievements", href: "/applied-science-and-humanities/achievements" },
     { label: "Activities", href: "/applied-science-and-humanities/activities" },
@@ -30,11 +32,10 @@ const navigationItems: NavigationItem[] = [
     { label: "E-Bulletin", href: "#" },
     { label: "E-RESOURCES", href: "#" },
     { label: "Facilities", href: "/applied-science-and-humanities/facilities" },
-    { label: "Faculty Profile", href: "/applied-science-and-humanities/faculty_profile" },
-    { label: "Hod's Desk", href: "/applied-science-and-humanities/hod_desk" },
+    { label: "SYLLABUS", href: "/applied-science-and-humanities/syllabus" },
+    { label: "Teaching & Learning Process", href: "#" },
     // { label: "Industry Connect", href: "#" },
     // { label: "Placement", href: "#" },
-    { label: "SYLLABUS", href: "/applied-science-and-humanities/syllabus" },
 ];
 
 const normalizePath = (path: string) => path.replace(/\/+$/, "") || "/";

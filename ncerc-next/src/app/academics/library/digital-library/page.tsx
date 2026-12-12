@@ -207,7 +207,7 @@ const page = () => {
                                 </Link>
 
                                 <Link
-                                    href="/pages/library/opac"
+                                    href="/academics/library/opac"
                                     className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-white transition hover:border-[#D2B87C]/50 hover:text-[#D2B87C]"
                                 >
                                     Search OPAC

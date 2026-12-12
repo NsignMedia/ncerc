@@ -21,25 +21,24 @@ interface InnerHeaderProps {
 }
 
 const BASE = "/electronics-and-communication-engineering";
-
 const navigationItems: NavigationItem[] = [
     { label: "About", href: BASE },
+    { label: "HoD Desk", href: `${BASE}/hod-desk` },
+    { label: "Career Scope", href: `${BASE}/career-scope` },
+    { label: "Faculty Profile", href: `${BASE}/faculty-details` },
     { label: "Academic Excellence", href: `${BASE}/academic-excellence` },
     { label: "Achievements", href: `${BASE}/achievements` },
     { label: "Activities", href: `${BASE}/activities` },
     { label: "Association", href: `${BASE}/association` },
-    { label: "Career Scope", href: `${BASE}/career-scope` },
     { label: "E Bulletin", href: `${BASE}/activities` },
     { label: "E-Resources", href: `${BASE}/digital-library` },
     { label: "Facilities", href: `${BASE}/facilities` },
-    { label: "Faculty Profile", href: `${BASE}/faculty-details` },
-    { label: "HoD Desk", href: `${BASE}/hod-desk` },
+    { label: "INDUSTRY CONNECT", href: "#" },
     { label: "Placement", href: `${BASE}/faculty-details` },
     { label: "Syllabus", href: `${BASE}/syllabus` },
     // { label: "Downloads", href: `${BASE}/downloads` },
     { label: "Teaching Learning Process", href: `${BASE}/#` },
 ];
-
 export default function DepartmentNav({
     activeTab = "About",
 }: InnerHeaderProps) {
@@ -117,7 +116,7 @@ export default function DepartmentNav({
                         <div className="mb-2 flex items-center gap-2">
                             <span className="h-px w-7 bg-[#D2B87C]" />
                             <span className="text-[8px] font-medium uppercase tracking-[0.2em] text-[#8F7746]">
-                                Department Navigation
+                                Explore Department
                             </span>
                         </div>
 

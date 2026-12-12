@@ -192,23 +192,20 @@ const psoPoints: Point[] = [
 const quickHighlights = [
   {
     number: "01",
-    title: "Industry Integrated",
-    description:
-      "A learning environment designed around practical exposure, industry interaction and professional readiness.",
+    title: " Industry Integration",
+    description: "Industry-focused learning that prepares students for careers through practical exposure and industry interaction at one of the Top Mechanical Engineering Colleges in Kerala.",
     icon: Wrench,
   },
   {
     number: "02",
     title: "Innovation & Research",
-    description:
-      "Encouraging students to explore research, development, design and emerging engineering technologies.",
+    description: "Promoting research, design and emerging technologies at one of the Best Mechanical Engineering Colleges in Kerala.",
     icon: Lightbulb,
   },
   {
     number: "03",
     title: "Professional Growth",
-    description:
-      "Developing communication, leadership, teamwork and ethical values alongside technical competence.",
+    description: "Building communication, leadership, teamwork and ethical values among students pursuing B.Tech Mechanical Engineering in Kerala.",
     icon: Users,
   },
 ];
@@ -324,7 +321,7 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
                   <span className="h-px w-12 bg-[#D2B87C]" />
 
                   <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                    Department of Mechanical Engineering
+                    DEPARTMENT OF MECHANICAL ENGINEERING
                   </span>
                 </div>
 
@@ -336,14 +333,14 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
                 </h1>
 
                 <p className="mt-5 max-w-xl text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
-                  Industrial Design • Manufacturing • Engineering Innovation
+                  INDUSTRIAL DESIGN • MANUFACTURING • ENGINEERING INNOVATION
                 </p>
 
                 <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                  Developing technically proficient, innovative, and socially
-                  responsible mechanical engineers through industry-integrated
-                  education, advanced manufacturing, engineering research, and
-                  practical professional experience.
+                  Are you looking for a bright future in engineering? Meet NCERC, the institution aspiring to set
+                  benchmarks among the best Mechanical Engineering Colleges in Kerala. Relying on an industry
+                  integrated curriculum, advanced laboratory facilities and extensive industrial exposure,
+                  we train students to fulfil the evolving demands of the engineering world.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -351,8 +348,7 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
                     href="#about"
                     className="group inline-flex items-center gap-3 bg-[#D2B87C] px-6 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-white"
                   >
-                    Explore Department
-
+                    EXPLORE DEPARTMENT INDUSTRY-INTEGRATED EDUCATION
                     <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </a>
 
@@ -475,7 +471,7 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
                     <>
                       Engineering
                       <br />
-                      <span className="italic">with purpose.</span>
+                      <span className="italic">for a Changing World.</span>
                     </>
                   }
                 />
@@ -490,34 +486,22 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
                   />
 
                   <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
-                    Mechanical Engineering
+                    MECHANICAL ENGINEERING
                   </p>
                 </div>
 
                 <p className="text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">
-                  The department of Mechanical Engineering (Industry
-                  Integrated) is equipped with state-of-the-art workshops,
-                  laboratories and computing facilities. The department has
-                  highly qualified and experienced faculty members. Approved by
-                  AICTE- New Delhi and Accredited by NAAC, Affiliated to the
-                  University of A P J Abdul Kalam Technological University,
-                  Kerala. The faculty members actively engage in research and
-                  constantly publish papers in International and National
-                  Journals. Guest lectures and industrial visits are
-                  periodically arranged for the students to enhance their
-                  curriculum. It strives for all round excellence in students,
-                  encouraging them in all extra-curricular activities. In
-                  alignment with the vision of NCERC, the department also
-                  fosters creative thought process and provides opportunities
-                  to our students to think out of box in order to mould world
-                  class professionals, capable of contributing to the welfare
-                  of the society.
+                  The Department of Mechanical Engineering at Nehru College of Engineering and Research Centre (NCERC), Pampady, Thrissur, is devoted to offering quality technical
+                  education through practical learning, research and innovation. Aspiring to be recognised among the Top Mechanical Engineering Colleges in Kerala,
+                  we concentrate on developing technically skilled graduates qualified to meet the evolving demands of the engineering industry.
+                  With the introduction of the B.Tech Mechanical Engineering – Industry Integrated Programme in 2024 and NCERC's Autonomous Status in 2025,
+                  the department continues to boost its academic approach in line with growing industrial requirements.
+                  Our focus is to create technically competent, innovative and industry-ready graduates equipped to build successful careers in engineering and technology.
                 </p>
 
                 <div className="mt-9 border-l-2 border-[#D2B87C] bg-white px-5 py-5 sm:px-6">
                   <p className="font-serif text-xl leading-8 text-[#20235A] sm:text-2xl">
-                    A practical, research-oriented environment for the
-                    mechanical engineers of tomorrow.
+                    A dynamic environment for learning, experimentation and engineering innovation.
                   </p>
                 </div>
               </div>
@@ -704,8 +688,7 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
               </p>
 
               <h2 className="max-w-2xl font-serif text-3xl leading-tight sm:text-4xl lg:text-5xl">
-                Discover the people, facilities and opportunities behind our
-                department.
+                Explore the expertise, infrastructure and opportunities that shape our department.
               </h2>
             </div>
 

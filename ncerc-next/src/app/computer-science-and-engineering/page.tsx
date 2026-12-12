@@ -139,33 +139,40 @@ const deanMessage = [
   },
 ];
 
-// Source: Department of Computer Science and Engineering - Vision, Mission, POs, PEOs, PSOs (PDF)
+// Source: "Institution, Dept Vision, Mission, POs, PEOs, PSOs" PDF.
+// Every statement below is copied word for word from that document.
+
+// Institution vision and mission (PDF page 1)
+const institutionVision =
+  "To mould true citizens who are millennium leaders and catalysts of change through excellence in education.";
+
+const institutionMission = [
+  "NCERC is committed to transform itself into a center of excellence in Learning and Research in Engineering and Frontier Technology and to impart quality education to mould technically competent citizens with moral integrity, social commitment and ethical values.",
+  "We intend to facilitate our students to assimilate the latest technological know-how and to imbibe discipline, culture and spiritually, and to mould them in to technological giants, dedicated research scientists and intellectual leaders of the country who can spread the beams of light and happiness among the poor and the underprivileged.",
+];
+
 const peos = [
   {
-    id: "PEO 01",
+    id: "PEO1",
     icon: BookOpen,
-    title: "Lifelong Learning",
     description:
       "Graduates will be able to Work and Contribute in the domains of Computer Science and Engineering through lifelong learning.",
   },
   {
-    id: "PEO 02",
+    id: "PEO2",
     icon: Code2,
-    title: "Software Development",
     description:
       "Graduates will be able to Analyze, design and development of novel Software Packages, Web Services, System Tools and Components as per needs and specifications.",
   },
   {
-    id: "PEO 03",
+    id: "PEO3",
     icon: Lightbulb,
-    title: "Technological Adaptability",
     description:
       "Graduates will be able to demonstrate their ability to adapt to a rapidly changing environment by learning and applying new technologies.",
   },
   {
-    id: "PEO 04",
+    id: "PEO4",
     icon: Users,
-    title: "Professional & Ethical Values",
     description:
       "Graduates will be able to adopt ethical attitudes, exhibit effective communication skills, Team work and leadership qualities.",
   },
@@ -173,6 +180,7 @@ const peos = [
 
 const programmeOutcomes = [
   {
+    id: "PO 1",
     number: "01",
     title: "Engineering knowledge",
     description:
@@ -180,6 +188,7 @@ const programmeOutcomes = [
     icon: BrainCircuit,
   },
   {
+    id: "PO 2",
     number: "02",
     title: "Problem analysis",
     description:
@@ -187,6 +196,7 @@ const programmeOutcomes = [
     icon: Search,
   },
   {
+    id: "PO 3",
     number: "03",
     title: "Design/development of solutions",
     description:
@@ -194,6 +204,7 @@ const programmeOutcomes = [
     icon: Lightbulb,
   },
   {
+    id: "PO 4",
     number: "04",
     title: "Conduct investigations of complex problems",
     description:
@@ -201,6 +212,7 @@ const programmeOutcomes = [
     icon: FlaskConical,
   },
   {
+    id: "PO 5",
     number: "05",
     title: "Modern tool usage",
     description:
@@ -208,6 +220,7 @@ const programmeOutcomes = [
     icon: Wrench,
   },
   {
+    id: "PO 6",
     number: "06",
     title: "The engineer and society",
     description:
@@ -215,6 +228,7 @@ const programmeOutcomes = [
     icon: Scale,
   },
   {
+    id: "PO 7",
     number: "07",
     title: "Environment and sustainability",
     description:
@@ -222,6 +236,7 @@ const programmeOutcomes = [
     icon: Leaf,
   },
   {
+    id: "PO 8",
     number: "08",
     title: "Ethics",
     description:
@@ -229,6 +244,7 @@ const programmeOutcomes = [
     icon: ShieldCheck,
   },
   {
+    id: "PO 9",
     number: "09",
     title: "Individual and team work",
     description:
@@ -236,6 +252,7 @@ const programmeOutcomes = [
     icon: Users,
   },
   {
+    id: "PO 10",
     number: "10",
     title: "Communication",
     description:
@@ -243,6 +260,7 @@ const programmeOutcomes = [
     icon: MessageSquare,
   },
   {
+    id: "PO 11",
     number: "11",
     title: "Project management and finance",
     description:
@@ -250,6 +268,7 @@ const programmeOutcomes = [
     icon: ClipboardList,
   },
   {
+    id: "PO 12",
     number: "12",
     title: "Life-long learning",
     description:
@@ -260,21 +279,21 @@ const programmeOutcomes = [
 
 const programSpecificOutcomes = [
   {
-    id: "PSO 1",
+    id: "PSO1",
     number: "01",
     icon: Lightbulb,
     description:
       "Ability to Formulate and Simulate Innovative Ideas to provide software solutions for Real-time Problems and to investigate for its future scope.",
   },
   {
-    id: "PSO 2",
+    id: "PSO2",
     number: "02",
     icon: Code2,
     description:
       "Ability to learn and apply various methodologies for facilitating development of high quality System Software Tools and Efficient Web Design Models with a focus on performance optimization.",
   },
   {
-    id: "PSO 3",
+    id: "PSO3",
     number: "03",
     icon: BrainCircuit,
     description:
@@ -684,12 +703,66 @@ export default function ComputerScienceAndEngineeringPage() {
                 <span className="text-[#D2B87C]"> & </span>
                 Mission
               </h2>
+            </div>
 
-              <p className="mt-5 max-w-2xl text-[15px] leading-8 text-white/65 sm:text-[16px]">
-                Guided by a clear vision and a commitment to meaningful action,
-                the Department of Computer Science and Engineering strives to
-                shape responsible professionals and contribute to technological
-                progress.
+            {/* ---------- INSTITUTION VISION & MISSION ---------- */}
+            <div className="mb-12 lg:mb-14">
+              <div className="mb-5 flex items-center gap-3">
+                <span className="h-px w-10 bg-[#D2B87C]" />
+                <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
+                  Nehru College of Engineering and Research Centre
+                </p>
+              </div>
+
+              <div className="grid gap-4 lg:grid-cols-2">
+                {/* Institution Vision */}
+                <div className="border border-[#D2B87C]/25 bg-white/[0.035] p-6 sm:p-8 lg:p-10">
+                  <div className="flex items-center gap-4">
+                    <div className="flex h-12 w-12 items-center justify-center border border-[#D2B87C]/40 bg-[#D2B87C]/10">
+                      <Eye size={22} className="text-[#D2B87C]" />
+                    </div>
+
+                    <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#D2B87C]">
+                      Vision
+                    </p>
+                  </div>
+
+                  <p className="mt-7 font-serif text-2xl font-normal leading-[1.5] tracking-tight text-[#FAF7F2] sm:text-[28px] lg:text-[30px]">
+                    {institutionVision}
+                  </p>
+                </div>
+
+                {/* Institution Mission */}
+                <div className="border border-white/10 bg-[#FAF7F2] p-6 sm:p-8 lg:p-10">
+                  <div className="flex items-center gap-4">
+                    <div className="flex h-12 w-12 items-center justify-center border border-[#D2B87C]/60 bg-[#D2B87C]/15">
+                      <Target size={22} className="text-[#8F7746]" />
+                    </div>
+
+                    <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#8F7746]">
+                      Mission
+                    </p>
+                  </div>
+
+                  <div className="mt-7 space-y-5">
+                    {institutionMission.map((paragraph, index) => (
+                      <p
+                        key={index}
+                        className="text-[14px] leading-7 text-[#1E1917]/75 sm:text-[15px] sm:leading-8"
+                      >
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* ---------- DEPARTMENT VISION & MISSION ---------- */}
+            <div className="mb-5 flex items-center gap-3">
+              <span className="h-px w-10 bg-[#D2B87C]" />
+              <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
+                Department of Computer Science and Engineering
               </p>
             </div>
 
@@ -727,7 +800,7 @@ export default function ComputerScienceAndEngineeringPage() {
                   <div className="mt-9 flex items-center gap-3">
                     <span className="h-px w-12 bg-[#D2B87C]" />
                     <p className="text-[10px] font-medium uppercase tracking-[0.25em] text-white/50">
-                      Department of Computer Science & Engineering
+                      Department of Computer Science and Engineering
                     </p>
                   </div>
                 </div>
@@ -749,11 +822,6 @@ export default function ComputerScienceAndEngineeringPage() {
                 <h3 className="mt-3 font-serif text-[34px] leading-tight text-[#20235A] sm:text-[42px]">
                   Our Mission
                 </h3>
-
-                <p className="mt-5 max-w-sm text-[15px] leading-8 text-[#1E1917]/70 sm:text-[16px]">
-                  Our mission is to translate our vision into meaningful
-                  educational experiences and professional outcomes.
-                </p>
 
                 <div className="mt-auto hidden items-center gap-2 pt-10 text-[#8F7746] lg:flex">
                   <span className="text-[10px] font-semibold uppercase tracking-[0.2em]">
@@ -824,30 +892,20 @@ export default function ComputerScienceAndEngineeringPage() {
         >
           <div className="mx-auto max-w-[1440px]">
             {/* Section Heading */}
-            <div className="mb-8 grid gap-5 lg:mb-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end lg:gap-10">
-              <div>
-                <div className="mb-5 flex items-center gap-3">
-                  <span className="h-px w-10 bg-[#D2B87C]" />
-                  <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
-                    Academic Framework
-                  </span>
-                </div>
-
-                <h2 className="max-w-xl font-serif text-[38px] leading-[1.08] tracking-[-0.03em] text-[#20235A] sm:text-[48px] lg:text-[56px]">
-                  Program Educational
-                  <span className="block text-[#8F7746]">
-                    Objectives
-                  </span>
-                </h2>
+            <div className="mb-8 lg:mb-10">
+              <div className="mb-5 flex items-center gap-3">
+                <span className="h-px w-10 bg-[#D2B87C]" />
+                <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
+                  Academic Framework
+                </span>
               </div>
 
-              <div className="lg:pb-2">
-                <p className="max-w-2xl text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                  The Program Educational Objectives define the professional
-                  capabilities, technical expertise and personal qualities that
-                  the Department aims to develop in its graduates.
-                </p>
-              </div>
+              <h2 className="max-w-xl font-serif text-[38px] leading-[1.08] tracking-[-0.03em] text-[#20235A] sm:text-[48px] lg:text-[56px]">
+                Program Educational
+                <span className="block text-[#8F7746]">
+                  Objectives
+                </span>
+              </h2>
             </div>
 
             {/* PEO Cards */}
@@ -881,10 +939,6 @@ export default function ComputerScienceAndEngineeringPage() {
                         {peo.id}
                       </p>
 
-                      <h3 className="mt-3 font-serif text-[24px] leading-tight text-[#20235A] sm:text-[26px]">
-                        {peo.title}
-                      </h3>
-
                       <p className="mt-4 text-[14px] leading-7 text-[#1E1917]/75 sm:text-[15px] sm:leading-8 ">
                         {peo.description}
                       </p>
@@ -908,7 +962,7 @@ export default function ComputerScienceAndEngineeringPage() {
             {/* Bottom Information */}
             <div className="mt-8 flex flex-col gap-3 border-t border-[#20235A]/15 pt-5 sm:mt-10 sm:flex-row sm:items-center sm:justify-between">
               <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
-                Department of Computer Science & Engineering
+                Department of Computer Science and Engineering
               </p>
 
               <p className="text-[13px] leading-7 text-[#1E1917]/60">
@@ -975,7 +1029,11 @@ export default function ComputerScienceAndEngineeringPage() {
 
                     {/* Card Content */}
                     <div className="mt-5">
-                      <h3 className="font-serif text-[22px] leading-tight text-[#20235A] sm:text-[24px]">
+                      <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
+                        {po.id}
+                      </p>
+
+                      <h3 className="mt-2 font-serif text-[22px] leading-tight text-[#20235A] sm:text-[24px]">
                         {po.title}
                       </h3>
 
@@ -1002,7 +1060,7 @@ export default function ComputerScienceAndEngineeringPage() {
             {/* Bottom Information */}
             <div className="mt-8 flex flex-col gap-3 border-t border-[#20235A]/15 pt-5 sm:mt-10 sm:flex-row sm:items-center sm:justify-between">
               <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
-                Department of Computer Science & Engineering
+                Department of Computer Science and Engineering
               </p>
 
               <p className="text-[13px] leading-7 text-[#1E1917]/60">
@@ -1089,7 +1147,7 @@ export default function ComputerScienceAndEngineeringPage() {
             {/* Bottom Information */}
             <div className="mt-8 flex flex-col gap-3 border-t border-[#20235A]/15 pt-5 sm:mt-10 sm:flex-row sm:items-center sm:justify-between">
               <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
-                Department of Computer Science & Engineering
+                Department of Computer Science and Engineering
               </p>
             </div>
           </div>

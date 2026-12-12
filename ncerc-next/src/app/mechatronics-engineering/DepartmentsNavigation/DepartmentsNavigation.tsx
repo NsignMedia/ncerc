@@ -21,11 +21,22 @@ interface InnerHeaderProps {
 }
 
 const BASE_PATH = "/mechatronics-engineering";
-
 const navigationItems: NavigationItem[] = [
     {
         label: "About",
         href: `${BASE_PATH} `,
+    },
+    {
+        label: "HOD Desk",
+        href: `${BASE_PATH}/hod_desk`,
+    },
+    {
+        label: "Career Scope",
+        href: `${BASE_PATH}/career_scope`,
+    },
+    {
+        label: "Faculty Profile",
+        href: `${BASE_PATH}/faculty_profile`,
     },
     {
         label: "Academic Excellence",
@@ -44,28 +55,16 @@ const navigationItems: NavigationItem[] = [
         href: `#`,
     },
     {
-        label: "Career Scope",
-        href: `${BASE_PATH}/career_scope`,
+        label: "E-bulletin",
+        href: `#`,
     },
     {
         label: "E-Resources",
         href: `#`,
     },
     {
-        label: "E-bulletin",
-        href: `#`,
-    },
-    {
         label: "Facilities",
         href: `#`,
-    },
-    {
-        label: "Faculty Profile",
-        href: `${BASE_PATH}/faculty_profile`,
-    },
-    {
-        label: "HOD Desk",
-        href: `${BASE_PATH}/hod_desk`,
     },
     {
         label: "Industry Connect",
@@ -83,9 +82,6 @@ const navigationItems: NavigationItem[] = [
         label: "Teaching & Learning Process",
         href: `${BASE_PATH}/tlp`,
     },
-
-
-
 ];
 
 export default function InnerHeader({

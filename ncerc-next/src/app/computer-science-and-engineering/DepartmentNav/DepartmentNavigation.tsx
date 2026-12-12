@@ -22,12 +22,23 @@ interface InnerHeaderProps {
 }
 
 const BASE_PATH = "/computer-science-and-engineering";
-
 const navigationItems: NavigationItem[] = [
     {
         label: "About",
         href: BASE_PATH,
         active: true,
+    },
+    {
+        label: "HOD's Desk",
+        href: `${BASE_PATH}/hod-desk`,
+    },
+    {
+        label: "Career Scope",
+        href: `${BASE_PATH}`,
+    },
+    {
+        label: "Faculty Profile",
+        href: `${BASE_PATH}/faculty-details`,
     },
     {
         label: "Academic Excellence",
@@ -46,10 +57,6 @@ const navigationItems: NavigationItem[] = [
         href: `${BASE_PATH}/association-activities`,
     },
     {
-        label: "Career Scope",
-        href: `${BASE_PATH}`,
-    },
-    {
         label: "E-Bulletin",
         href: `${BASE_PATH}`,
     },
@@ -60,14 +67,6 @@ const navigationItems: NavigationItem[] = [
     {
         label: "Facilities",
         href: `${BASE_PATH}`,
-    },
-    {
-        label: "Faculty Profile",
-        href: `${BASE_PATH}/faculty-details`,
-    },
-    {
-        label: "HOD's Desk",
-        href: `${BASE_PATH}/hod-desk`,
     },
     {
         label: "Industry Connect",

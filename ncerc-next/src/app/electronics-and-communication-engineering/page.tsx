@@ -43,10 +43,9 @@ type Point = {
 const DEPARTMENT_PATH = "/electronics-and-communication-engineering";
 
 const aboutParagraphs: string[] = [
-  "The Department of ECE was established in 2002 with an intake of 60 students for undergraduate (B.Tech) programme and enhanced to an intake of 120 students from 2006. The ECE department formally inaugurated the ECHOS (The ECE Association) in 2009 and under this banner many extra-academic activities have been conducted such as paper presentation, quiz competition, workshops and seminars. Department is closely associated with INSTITUTE OF ELECTRONICS AND TELECOMMUNICATION ENGINEERS (IETE) Palakkad Centre to organize technical events like guest lecture, seminars and conferences",
-  "The department offers one Postgraduate (M.Tech) programme, namely, \u201cVLSI\u201d from 2012 with an intake of 18.",
-  "Department has well-equipped laboratories in the areas of Electronics, Communication, IoT & VLSI. The department is committed to educate students about professional and ethical responsibilities and train them to build life skills for their career development.",
-  "Further, the students of the department are encouraged to take up in-plant trainings, summer internships and project work at industries and the department ensures that all students who are eligible are placed on campus.",
+  "Established in 2002, the Department of Electronics and Communication Engineering at NCERC has grown from a B.Tech intake of 60 students to 120 in 2006. The department offers undergraduate education and an M.Tech programme in VLSI, introduced in 2012 with an intake of 18. Its academic environment combines classroom learning with practical exposure through well-equipped Electronics, Communication, IoT and VLSI laboratories.",
+  "ECHOS, the ECE Association, was inaugurated in 2009 and provides a platform for paper presentations, quizzes, workshops and seminars. The department organises guest lectures, seminars and conferences in association with IETE Palakkad Centre, giving students firsthand exposure to the latest developments in the field.",
+  "As an Electronics and Communication Engineering College in Thrissur, NCERC supports students through in-plant training, summer internships and industry-based project work. The curriculum develops technical knowledge alongside professional ethics and life skills. These opportunities help students prepare for diverse career paths and make NCERC a choice to explore among B.Tech Electronics and Communication Engineering Colleges in Kerala, Best ECE Colleges in Kerala and ECE Colleges in Thrissur.",
 ];
 
 const instituteVision =
@@ -174,22 +173,19 @@ const quickHighlights = [
   {
     number: "01",
     title: "Established 2002",
-    description:
-      "Over two decades of B.Tech education, with the M.Tech VLSI programme running since 2012.",
+    description: "Over two decades of B.Tech education at one of the Best ECE Colleges in Kerala, with M.Tech VLSI introduced in 2012.",
     icon: Radio,
   },
   {
     number: "02",
-    title: "Labs in Electronics, IoT & VLSI",
-    description:
-      "Well-equipped laboratories covering Electronics, Communication, IoT and VLSI.",
+    title: "Advanced Laboratories",
+    description: "Well-equipped Electronics, Communication, IoT and VLSI laboratories at a leading Electronics and Communication Engineering College in Thrissur.",
     icon: Cpu,
   },
   {
     number: "03",
     title: "Training & Placement",
-    description:
-      "In-plant training, summer internships and project work with a placement-focused approach.",
+    description: "In-plant training, summer internships and industry projects prepare students at one of the top ECE Colleges in Thrissur.",
     icon: Users,
   },
 ];
@@ -314,7 +310,7 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
                   <span className="h-px w-12 bg-[#D2B87C]" />
 
                   <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                    NBA Accredited Department
+                    Electronics and Communication Engineering (NBA Accredited)
                   </span>
                 </div>
 
@@ -330,9 +326,8 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
                 </p>
 
                 <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                  Producing technically strong, ethical and innovative electronics
-                  and communication engineers through quality education, research
-                  and industry-relevant training.
+                  Build your future in Electronics at one of the Best Electronics and Communication
+                  Engineering Colleges in Kerala, with practical training and modern laboratories.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -341,7 +336,6 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
                     className="group inline-flex items-center gap-3 bg-[#D2B87C] px-6 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-white"
                   >
                     Explore Department
-
                     <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </a>
 
@@ -472,7 +466,7 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
                     <>
                       Connecting
                       <br />
-                      <span className="italic">ideas to signals.</span>
+                      <span className="italic">Connecting Ideas Through Modern Communication</span>
                     </>
                   }
                 />

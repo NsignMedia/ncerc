@@ -82,7 +82,7 @@ export const primaryNavigation: NavItem[] = [
       { label: "AICTE VAANI", href: "/academics/aicte-vaani" },
       { label: "Media & Publication Division", href: "/academics/mpd" },
       { label: "Reputation & Ranking", href: "/academics/reputation-ranking" },
-      { label: "NGI Smart", href: "https://ncerc.ac.in/ngi-smart/", external: true, target: "_blank", },
+      // { label: "NGI Smart", href: "https://ncerc.ac.in/ngi-smart/", external: true, target: "_blank", },
       {
         label: "Antiragging",
         href: "/documents/antiragging/antiragging.pdf",

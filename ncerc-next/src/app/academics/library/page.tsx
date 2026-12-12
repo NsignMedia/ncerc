@@ -19,7 +19,7 @@ import FooterSection from "@/components/home/FooterSection";
 const libraryLinks = [
     {
         title: "About",
-        href: "/pages/library",
+        href: "/academics/library",
         icon: LibraryBig,
         active: true,
     },

@@ -18,7 +18,7 @@ import {
     SearchCheck,
     CalendarCheck,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import React from "react";
@@ -30,7 +30,7 @@ const committees = [
         description:
             "Academic planning, coordination and institutional academic development.",
         icon: GraduationCap,
-        href: "https://ncerc.ac.in/documents/committee/Academic%20Council.pdf",
+        href: asset("/documents/committee/Academic Council.pdf"),
     },
     {
         id: "02",
@@ -38,7 +38,7 @@ const committees = [
         description:
             "Coordinates admission-related activities and supports a transparent admission process.",
         icon: ClipboardCheck,
-        href: "https://ncerc.ac.in/documents/committee/Admission%20Committee.pdf",
+        href: asset("/documents/committee/Admission Committee.pdf"),
     },
     {
         id: "03",
@@ -46,7 +46,7 @@ const committees = [
         description:
             "Works towards maintaining a safe, respectful and ragging-free campus environment.",
         icon: ShieldCheck,
-        href: "https://ncerc.ac.in/documents/committee/Anti-ragging%20.pdf",
+        href: asset("/documents/committee/Anti-ragging.pdf"),
     },
     {
         id: "04",
@@ -54,7 +54,7 @@ const committees = [
         description:
             "Supports institutional coordination and important college-level activities.",
         icon: Landmark,
-        href: "https://ncerc.ac.in/documents/committee/College%20Council.pdf",
+        href: asset("/documents/committee/College Council.pdf"),
     },
     {
         id: "05",
@@ -62,7 +62,7 @@ const committees = [
         description:
             "Supports student welfare and institutional initiatives concerning SC/ST communities.",
         icon: Users,
-        href: "https://ncerc.ac.in/documents/committee/Committee%20for%20SCST.pdf",
+        href: asset("/documents/committee/Committee for SCST.pdf"),
     },
     {
         id: "06",
@@ -70,7 +70,7 @@ const committees = [
         description:
             "Coordinates examination-related activities and academic assessment processes.",
         icon: FileText,
-        href: "https://ncerc.ac.in/documents/committee/Examination%20Committee.pdf",
+        href: asset("/documents/committee/Examination Committee.pdf"),
     },
     {
         id: "07",
@@ -78,7 +78,9 @@ const committees = [
         description:
             "Facilitates alumni engagement, coordination and association activities.",
         icon: UserRoundCheck,
-        href: "https://ncerc.ac.in/documents/committee/Executive%20Committee%20of%20Alumni%20Association.pdf",
+        href: asset(
+            "/documents/committee/Executive Committee of Alumni Association.pdf"
+        ),
     },
     {
         id: "08",
@@ -86,7 +88,7 @@ const committees = [
         description:
             "Supports coordination between parents, teachers and the institution.",
         icon: HeartHandshake,
-        href: "https://ncerc.ac.in/documents/committee/Executive%20Committee%20of%20PTA.pdf",
+        href: asset("/documents/committee/Executive Committee of PTA.pdf"),
     },
     {
         id: "09",
@@ -94,7 +96,7 @@ const committees = [
         description:
             "Supports institutional financial planning, review and related activities.",
         icon: WalletCards,
-        href: "https://ncerc.ac.in/documents/committee/Finance%20Committee.pdf",
+        href: asset("/documents/committee/Finance Committee.pdf"),
     },
     {
         id: "10",
@@ -102,7 +104,7 @@ const committees = [
         description:
             "Provides institutional governance and strategic oversight.",
         icon: Building2,
-        href: "https://ncerc.ac.in/documents/committee/Governing%20Body.pdf",
+        href: asset("/documents/committee/Governing Body.pdf"),
     },
     {
         id: "11",
@@ -110,7 +112,9 @@ const committees = [
         description:
             "Provides a structured mechanism for addressing staff grievances.",
         icon: Scale,
-        href: "https://ncerc.ac.in/documents/committee/Grievance%20Redressal%20Committee%20for%20%20Staff.pdf",
+        href: asset(
+            "/documents/committee/Grievance Redressal Committee for  Staff.pdf"
+        ),
     },
     {
         id: "12",
@@ -118,7 +122,7 @@ const committees = [
         description:
             "Coordinates administration and welfare-related activities for men's hostels.",
         icon: Home,
-        href: "https://ncerc.ac.in/documents/committee/Hostel%20Committee%20Men.pdf",
+        href: asset("/documents/committee/Hostel Committee Men.pdf"),
     },
     {
         id: "13",
@@ -126,7 +130,7 @@ const committees = [
         description:
             "Coordinates administration and welfare-related activities for women's hostels.",
         icon: Home,
-        href: "https://ncerc.ac.in/documents/committee/Hostel%20Committee%20Women.pdf",
+        href: asset("/documents/committee/Hostel Committee Women.pdf"),
     },
     {
         id: "14",
@@ -134,7 +138,7 @@ const committees = [
         description:
             "Supports a safe campus environment and addresses complaints through the prescribed institutional mechanism.",
         icon: ShieldCheck,
-        href: "https://ncerc.ac.in/documents/committee/Internal%20Complaint%20Committee.pdf",
+        href: asset("/documents/committee/Internal Complaint Committee.pdf"),
     },
     {
         id: "15",
@@ -142,7 +146,7 @@ const committees = [
         description:
             "Supports quality assurance and continuous improvement initiatives across the institution.",
         icon: SearchCheck,
-        href: "https://ncerc.ac.in/documents/committee/IQAC%20%202025-26-.pdf",
+        href: asset("/documents/committee/IQAC  2025-26-.pdf"),
     },
     {
         id: "16",
@@ -150,7 +154,7 @@ const committees = [
         description:
             "Supports the development, coordination and effective functioning of library services.",
         icon: BookOpen,
-        href: "https://ncerc.ac.in/documents/committee/Library%20Committee.pdf",
+        href: asset("/documents/committee/Library Committee.pdf"),
     },
     {
         id: "17",
@@ -158,7 +162,9 @@ const committees = [
         description:
             "Supports institutional planning, implementation and monitoring of development activities.",
         icon: CalendarCheck,
-        href: "https://ncerc.ac.in/documents/committee/Planning%20and%20Monitoring%20Committee.pdf",
+        href: asset(
+            "/documents/committee/Planning and Monitoring Committee.pdf"
+        ),
     },
     {
         id: "18",
@@ -166,7 +172,9 @@ const committees = [
         description:
             "Provides an institutional mechanism for receiving and addressing student grievances.",
         icon: HeartHandshake,
-        href: "https://ncerc.ac.in/documents/committee/Student%20Grievance%20Redressal%20Committee.pdf",
+        href: asset(
+            "/documents/committee/Student Grievance Redressal Committee.pdf"
+        ),
     },
 ];
 

@@ -666,7 +666,7 @@ const page = () => {
                             <div className="flex flex-wrap gap-3">
 
                                 <Link
-                                    href="/pages/library/digital-library"
+                                    href="/academics/library/digital-library"
                                     className="inline-flex items-center gap-2 rounded-full bg-[#D2B87C] px-6 py-3 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
                                 >
                                     Digital Library
@@ -674,7 +674,7 @@ const page = () => {
                                 </Link>
 
                                 <Link
-                                    href="/pages/library/opac"
+                                    href="/academics/library/opac"
                                     className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white transition hover:border-[#D2B87C] hover:text-[#D2B87C]"
                                 >
                                     Search OPAC

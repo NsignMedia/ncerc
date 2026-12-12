@@ -311,7 +311,7 @@ const page = () => {
 
                         <div className="grid gap-12 lg:grid-cols-[.75fr_1.25fr] lg:items-end"> */}
 
-                            {/* <div>
+                {/* <div>
 
                                 <div className="mb-5 flex items-center gap-3">
                                     <span className="h-px w-10 bg-[#D2B87C]" />
@@ -330,7 +330,7 @@ const page = () => {
 
                             </div> */}
 
-                            {/* <div className="max-w-2xl lg:ml-auto">
+                {/* <div className="max-w-2xl lg:ml-auto">
 
                                 <p className="text-lg leading-8 text-[#6B6257]">
                                     Take a visual journey through the library
@@ -351,7 +351,7 @@ const page = () => {
 
                             </div> */}
 
-                        {/* </div>
+                {/* </div>
 
                     </div>
 
@@ -422,7 +422,7 @@ const page = () => {
                                             src={item.image}
                                             alt={item.title}
                                             width={1200}
-                                            height={800}                                         
+                                            height={800}
                                             sizes="(max-width: 1024px) 100vw, 50vw"
                                             className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-105"
                                         />
@@ -507,7 +507,7 @@ const page = () => {
                             </div>
 
                             <Link
-                                href="/pages/library/digital-library"
+                                href="/academics/library/digital-library"
                                 className="inline-flex w-fit items-center gap-3 rounded-full bg-[#D2B87C] px-7 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
                             >
                                 Explore Digital Library
@@ -545,7 +545,7 @@ const page = () => {
                         <div className="grid gap-5 md:grid-cols-2">
 
                             <Link
-                                href="/pages/library/digital-library"
+                                href="/academics/library/digital-library"
                                 className="group rounded-[1.75rem] bg-[#20235A] p-8 text-white transition duration-500 hover:-translate-y-1"
                             >
 
@@ -575,7 +575,7 @@ const page = () => {
 
 
                             <Link
-                                href="/pages/library/opac"
+                                href="/academics/library/opac"
                                 className="group rounded-[1.75rem] border border-[#E3DED4] bg-white p-8 transition duration-500 hover:-translate-y-1 hover:shadow-xl"
                             >
 

@@ -1,4 +1,6 @@
+
 "use client";
+
 import Image from "next/image";
 import React, { useEffect, useState } from "react";
 import {
@@ -17,88 +19,95 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+
 type GalleryImage = {
   src: string;
   alt: string;
   title: string;
 };
+
+// =========================================================
+// IMAGE PATHS
+// All images are served from the public directory.
+// public/images/aictevaani/ -> /images/aictevaani/
+// =========================================================
+
+const IMAGE_BASE = "/images/aictevaani";
+
 const inauguralImages: GalleryImage[] = [
   {
-    src: "https://ncerc.ac.in/images/aictevaani/Inaugural%20copy.webp",
+    src: `${IMAGE_BASE}/Inaugural copy.webp`,
     alt: "AICTE VAANI inaugural session at NCERC",
     title: "Inaugural Session",
   },
 ];
+
 const resourceImages: GalleryImage[] = [
   {
-    src: "https://ncerc.ac.in/images/aictevaani/S1.jpg",
+    src: `${IMAGE_BASE}/S1.jpg`,
     alt: "AICTE VAANI opening forum resource persons",
     title: "Opening Forum",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/S2.jpg",
+    src: `${IMAGE_BASE}/S2.jpg`,
     alt: "AICTE VAANI speakers and plenary session experts",
     title: "Resource Persons",
   },
 ];
+
 const expertImages: GalleryImage[] = [
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R1%20copy.webp",
+    src: `${IMAGE_BASE}/R1 copy.webp`,
     alt: "AICTE VAANI expert speaker",
     title: "Expert Talk",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R2%20copy.webp",
+    src: `${IMAGE_BASE}/R2 copy.webp`,
     alt: "AICTE VAANI seminar speaker",
     title: "Knowledge Session",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R3%20copy.webp",
+    src: `${IMAGE_BASE}/R3 copy.webp`,
     alt: "AICTE VAANI expert interaction",
     title: "Expert Interaction",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R4%20copy.webp",
+    src: `${IMAGE_BASE}/R4 copy.webp`,
     alt: "AICTE VAANI speaker session",
     title: "Illuminative Insights",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R5%20copy.webp",
+    src: `${IMAGE_BASE}/R5 copy.webp`,
     alt: "AICTE VAANI audience and speaker session",
     title: "Knowledge Exchange",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R6%20copy.webp",
+    src: `${IMAGE_BASE}/R6 copy.webp`,
     alt: "AICTE VAANI presentation session",
     title: "Presentation Session",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R7%20copy.webp",
+    src: `${IMAGE_BASE}/R7 copy.webp`,
     alt: "AICTE VAANI expert speaking",
     title: "Expert Address",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R8%20copy.webp",
-    alt: "AICTE VAANI speaker at podium",
-    title: "Technical Session",
-  },
-  {
-    src: "https://ncerc.ac.in/images/aictevaani/R9%20copy.webp",
+    src: `${IMAGE_BASE}/R9 copy.webp`,
     alt: "AICTE VAANI discussion",
     title: "Discussion",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R10%20copy.webp",
+    src: `${IMAGE_BASE}/R10 copy.webp`,
     alt: "AICTE VAANI keynote session",
     title: "Keynote Session",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R11%20copy.webp",
+    src: `${IMAGE_BASE}/R11 copy.webp`,
     alt: "AICTE VAANI knowledge session",
     title: "Knowledge Sharing",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/R12%20copy.webp",
+    src: `${IMAGE_BASE}/R12 copy.webp`,
     alt: "AICTE VAANI presentation",
     title: "Interactive Session",
   },
@@ -106,22 +115,22 @@ const expertImages: GalleryImage[] = [
 
 const audienceImages: GalleryImage[] = [
   {
-    src: "https://ncerc.ac.in/images/aictevaani/A1%20copy.webp",
+    src: `${IMAGE_BASE}/A1 copy.webp`,
     alt: "AICTE VAANI participants group photograph",
     title: "Vaani Community",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/A2%20copy.webp",
+    src: `${IMAGE_BASE}/A2 copy.webp`,
     alt: "AICTE VAANI group photograph",
     title: "Together at Vaani",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/A3%20copy.webp",
+    src: `${IMAGE_BASE}/A3 copy.webp`,
     alt: "AICTE VAANI audience interaction",
     title: "Active Audience",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/A4%20copy.webp",
+    src: `${IMAGE_BASE}/A4 copy.webp`,
     alt: "AICTE VAANI appreciation ceremony",
     title: "Moments of Appreciation",
   },
@@ -129,12 +138,12 @@ const audienceImages: GalleryImage[] = [
 
 const mediaImages: GalleryImage[] = [
   {
-    src: "https://ncerc.ac.in/images/aictevaani/1000723993%20copy.webp",
+    src: `${IMAGE_BASE}/1000723993 copy.webp`,
     alt: "AICTE VAANI media coverage",
     title: "Media Coverage",
   },
   {
-    src: "https://ncerc.ac.in/images/aictevaani/1000636082%20copy.webp",
+    src: `${IMAGE_BASE}/1000636082 copy.webp`,
     alt: "AICTE VAANI newspaper coverage",
     title: "Press Coverage",
   },
@@ -202,9 +211,11 @@ export default function Page() {
       <SiteHeader />
 
       <main className="overflow-hidden bg-[#FAF8F3] text-[#1E1917]">
+
         {/* =====================================================
             HERO
         ===================================================== */}
+
         <section className="relative overflow-hidden bg-[#20235A]">
           <div className="pointer-events-none absolute -right-40 -top-40 h-[420px] w-[420px] rounded-full border border-[#D2B87C]/15 sm:h-[560px] sm:w-[560px]" />
           <div className="pointer-events-none absolute -right-16 -top-16 h-[300px] w-[300px] rounded-full border border-white/[0.07] sm:h-[400px] sm:w-[400px]" />
@@ -333,29 +344,19 @@ export default function Page() {
         {/* =====================================================
             EVENT DETAILS
         ===================================================== */}
+
         <section className="border-b border-[#20235A]/10 bg-white">
           <div className="mx-auto grid max-w-[1400px] divide-y divide-[#20235A]/10 px-5 sm:px-8 md:grid-cols-3 md:divide-x md:divide-y-0 lg:px-10">
-            <InfoItem
-              icon={<CalendarDays size={18} />}
-              label="Event dates"
-              value="05 — 07 November 2025"
-            />
-            <InfoItem
-              icon={<MapPin size={18} />}
-              label="Venue"
-              value="Aryabhatta Seminar Hall"
-            />
-            <InfoItem
-              icon={<Sparkles size={18} />}
-              label="Focus area"
-              value="Advanced Computing"
-            />
+            <InfoItem icon={<CalendarDays size={18} />} label="Event dates" value="05 — 07 November 2025" />
+            <InfoItem icon={<MapPin size={18} />} label="Venue" value="Aryabhatta Seminar Hall" />
+            <InfoItem icon={<Sparkles size={18} />} label="Focus area" value="Advanced Computing" />
           </div>
         </section>
 
         {/* =====================================================
             INTRODUCTION
         ===================================================== */}
+
         <section
           id="about-event"
           className="scroll-mt-24 px-5 py-10 sm:px-8 sm:py-12 lg:px-10 lg:py-16"
@@ -366,10 +367,7 @@ export default function Page() {
             <div className="mt-6 grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">
               <h2 className="max-w-3xl font-serif text-3xl leading-[1.12] tracking-[-0.035em] text-[#20235A] sm:text-4xl lg:text-[2.8rem]">
                 A platform where
-                <span className="text-[#B89A55]">
-                  {" "}
-                  language meets innovation.
-                </span>
+                <span className="text-[#B89A55]"> language meets innovation.</span>
               </h2>
 
               <div>
@@ -423,6 +421,7 @@ export default function Page() {
         {/* =====================================================
             INAUGURAL SESSION
         ===================================================== */}
+
         <section className="border-y border-[#20235A]/[0.07] bg-white px-5 py-10 sm:px-8 sm:py-12 lg:px-10 lg:py-16">
           <div className="mx-auto max-w-[1400px]">
             <SectionHeading
@@ -454,9 +453,7 @@ export default function Page() {
 
                   <h3 className="mt-2 font-serif text-2xl leading-tight text-white sm:text-3xl">
                     Beginning the
-                    <span className="block text-[#D2B87C]">
-                      Vaani journey.
-                    </span>
+                    <span className="block text-[#D2B87C]">Vaani journey.</span>
                   </h3>
 
                   <p className="mt-4 text-sm leading-7 text-white/65">
@@ -482,6 +479,7 @@ export default function Page() {
         {/* =====================================================
             RESOURCE PERSONS
         ===================================================== */}
+
         <section className="px-5 py-10 sm:px-8 sm:py-12 lg:px-10 lg:py-16">
           <div className="mx-auto max-w-[1400px]">
             <SectionHeading
@@ -508,15 +506,12 @@ export default function Page() {
         {/* =====================================================
             EXPERT TALKS
         ===================================================== */}
+
         <section className="bg-[#20235A] px-5 py-10 sm:px-8 sm:py-12 lg:px-10 lg:py-16">
           <div className="mx-auto max-w-[1400px]">
             <div className="grid gap-7 lg:grid-cols-[0.7fr_1.3fr] lg:gap-10">
               <div className="lg:sticky lg:top-28 lg:self-start">
-                <SectionEyebrow
-                  number="04"
-                  label="Knowledge exchange"
-                  light
-                />
+                <SectionEyebrow number="04" label="Knowledge exchange" light />
 
                 <h2 className="mt-5 font-serif text-3xl leading-[1.1] tracking-[-0.035em] text-white sm:text-4xl lg:text-[2.8rem]">
                   Expert Talk
@@ -535,7 +530,7 @@ export default function Page() {
 
                   <div>
                     <p className="text-sm font-medium text-white">
-                      12 Knowledge Sessions
+                      11 Knowledge Sessions
                     </p>
                     <p className="mt-0.5 text-xs text-white/40">
                       Talks, presentations and discussions
@@ -567,6 +562,7 @@ export default function Page() {
         {/* =====================================================
             AUDIENCE GALLERY
         ===================================================== */}
+
         <section className="px-5 py-10 sm:px-8 sm:py-12 lg:px-10 lg:py-16">
           <div className="mx-auto max-w-[1400px]">
             <SectionHeading
@@ -614,6 +610,7 @@ export default function Page() {
         {/* =====================================================
             MEDIA COVERAGE
         ===================================================== */}
+
         <section className="border-y border-[#20235A]/[0.07] bg-white px-5 py-10 sm:px-8 sm:py-12 lg:px-10 lg:py-16">
           <div className="mx-auto max-w-[1400px]">
             <SectionHeading
@@ -676,6 +673,7 @@ export default function Page() {
       {/* =====================================================
           IMAGE LIGHTBOX
       ===================================================== */}
+
       {selectedImage !== null && (
         <div
           className="fixed inset-0 z-[999] flex items-center justify-center bg-[#11132F]/95 p-4 backdrop-blur-md sm:p-8"
@@ -807,23 +805,20 @@ function SectionEyebrow({
   return (
     <div className="flex items-center gap-3">
       <span
-        className={`font-serif text-3xl leading-none tracking-[-0.04em] sm:text-4xl ${
-          light ? "text-white/20" : "text-[#20235A]/20"
-        }`}
+        className={`font-serif text-3xl leading-none tracking-[-0.04em] sm:text-4xl ${light ? "text-white/20" : "text-[#20235A]/20"
+          }`}
       >
         {number}
       </span>
 
       <span
-        className={`h-px w-8 ${
-          light ? "bg-[#D2B87C]" : "bg-[#B89A55]"
-        }`}
+        className={`h-px w-8 ${light ? "bg-[#D2B87C]" : "bg-[#B89A55]"
+          }`}
       />
 
       <p
-        className={`text-[9px] font-semibold uppercase tracking-[0.16em] sm:text-[10px] sm:tracking-[0.2em] ${
-          light ? "text-white/50" : "text-[#20235A]/55"
-        }`}
+        className={`text-[9px] font-semibold uppercase tracking-[0.16em] sm:text-[10px] sm:tracking-[0.2em] ${light ? "text-white/50" : "text-[#20235A]/55"
+          }`}
       >
         {label}
       </p>
@@ -928,9 +923,8 @@ function ImageCard({
       type="button"
       onClick={() => onOpen(image)}
       aria-label={`View ${image.title}`}
-      className={`group relative block w-full overflow-hidden rounded-[1.2rem] text-left sm:rounded-[1.5rem] ${
-        dark ? "bg-white/[0.04] ring-1 ring-white/10" : "bg-[#E8E1D5]"
-      } ${className}`}
+      className={`group relative block w-full overflow-hidden rounded-[1.2rem] text-left sm:rounded-[1.5rem] ${dark ? "bg-white/[0.04] ring-1 ring-white/10" : "bg-[#E8E1D5]"
+        } ${className}`}
     >
       <Image
         src={image.src}
@@ -943,11 +937,10 @@ function ImageCard({
       />
 
       <div
-        className={`absolute inset-0 ${
-          dark
-            ? "bg-gradient-to-t from-[#171A43]/95 via-[#20235A]/10 to-transparent"
-            : "bg-gradient-to-t from-[#171A43]/90 via-[#20235A]/5 to-transparent"
-        }`}
+        className={`absolute inset-0 ${dark
+          ? "bg-gradient-to-t from-[#171A43]/95 via-[#20235A]/10 to-transparent"
+          : "bg-gradient-to-t from-[#171A43]/90 via-[#20235A]/5 to-transparent"
+          }`}
       />
 
       {!compact && (
@@ -957,9 +950,8 @@ function ImageCard({
       )}
 
       <div
-        className={`absolute bottom-0 left-0 right-0 ${
-          compact ? "p-3" : "p-4 sm:p-5"
-        }`}
+        className={`absolute bottom-0 left-0 right-0 ${compact ? "p-3" : "p-4 sm:p-5"
+          }`}
       >
         <div className="flex items-end justify-between gap-2.5">
           <div className="min-w-0">
@@ -970,24 +962,22 @@ function ImageCard({
             )}
 
             <h3
-              className={`font-serif leading-tight text-white ${
-                titleSize === "large"
-                  ? "text-xl sm:text-2xl lg:text-3xl"
-                  : compact
-                    ? "mt-1 text-sm sm:text-base"
-                    : "mt-1.5 text-lg sm:text-xl"
-              }`}
+              className={`font-serif leading-tight text-white ${titleSize === "large"
+                ? "text-xl sm:text-2xl lg:text-3xl"
+                : compact
+                  ? "mt-1 text-sm sm:text-base"
+                  : "mt-1.5 text-lg sm:text-xl"
+                }`}
             >
               {image.title}
             </h3>
           </div>
 
           <span
-            className={`flex shrink-0 items-center justify-center rounded-full transition duration-300 group-hover:rotate-45 ${
-              compact
-                ? "h-7 w-7 bg-white/15 text-white"
-                : "h-9 w-9 bg-white/15 text-white backdrop-blur-md group-hover:bg-[#D2B87C] group-hover:text-[#20235A] sm:h-10 sm:w-10"
-            }`}
+            className={`flex shrink-0 items-center justify-center rounded-full transition duration-300 group-hover:rotate-45 ${compact
+              ? "h-7 w-7 bg-white/15 text-white"
+              : "h-9 w-9 bg-white/15 text-white backdrop-blur-md group-hover:bg-[#D2B87C] group-hover:text-[#20235A] sm:h-10 sm:w-10"
+              }`}
           >
             <ArrowUpRight size={compact ? 14 : 17} />
           </span>

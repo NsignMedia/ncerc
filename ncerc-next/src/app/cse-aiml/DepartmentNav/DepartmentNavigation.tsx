@@ -20,19 +20,18 @@ type NavigationItem = {
 interface InnerHeaderProps {
   activeTab?: string;
 }
-
 const navigationItems: NavigationItem[] = [
   { label: "About", href: "/cse-aiml", active: true },
+  { label: "Hod's Desk", href: "/cse-aiml/hod_desk" },
+  { label: "Career Scope", href: "/cse-aiml/career-scope" },
+  { label: "Faculty Profile", href: "/cse-aiml/faculty_profile" },
   { label: "Academic Excellence", href: "/cse-aiml/academic-excellence" },
   { label: "Achievements", href: "/cse-aiml/achievements" },
   { label: "Activities", href: "/cse-aiml/activities" },
   { label: "Association", href: "/cse-aiml/association" },
-  { label: "Career Scope", href: "/cse-aiml/career-scope" },
   { label: "E-Bulletin", href: "#" },
   { label: "E-RESOURCES", href: "#" },
   { label: "Facilities", href: "#" },
-  { label: "Faculty Profile", href: "/cse-aiml/faculty_profile" },
-  { label: "Hod's Desk", href: "/cse-aiml/hod_desk" },
   { label: "Industry Connect", href: "#" },
   { label: "Placement", href: "#" },
   { label: "SYLLABUS", href: "/cse-aiml/syllabus" },
@@ -41,7 +40,6 @@ const navigationItems: NavigationItem[] = [
   // { label: "Downloads", href: "/cse-aiml/downloads" },
   // { label: "Committee", href: "/cse-aiml/committee" },
 ];
-
 const normalizePath = (path: string) => path.replace(/\/+$/, "") || "/";
 
 export default function InnerHeader({

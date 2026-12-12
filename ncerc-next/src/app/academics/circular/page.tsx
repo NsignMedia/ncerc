@@ -13,7 +13,7 @@ import {
 import SiteHeader from '@/components/header/SiteHeader';
 import FooterSection from '@/components/home/FooterSection';
 import React from 'react';
-
+import { asset } from "@/lib/asset";
 interface CircularItem {
     id: string;
     title: string;
@@ -22,14 +22,16 @@ interface CircularItem {
     type: "modal" | "pdf";
     icon: typeof CalendarDays;
 }
-
 const circulars: CircularItem[] = [
     {
         id: "aicte-calendar",
         title: "AICTE – Revised Academic Calendar 2026–27",
         description:
             "Revised Academic Calendar issued by AICTE for the Academic Year 2026–27.",
-        type: "modal",
+        href: asset(
+            "/documents/circular/Revised Academic Calendar 2026-27.pdf"
+        ),
+        type: "pdf",
         icon: CalendarDays,
     },
     {
@@ -37,7 +39,9 @@ const circulars: CircularItem[] = [
         title: "Special Circular NBA Accreditation",
         description:
             "Special circular regarding NBA accreditation and related academic information.",
-        href: "https://ncerc.ac.in/documents/circular/Special-circular-nba-accredited.pdf",
+        href: asset(
+            "/documents/circular/Special-circular-nba-accredited.pdf"
+        ),
         type: "pdf",
         icon: ShieldCheck,
     },

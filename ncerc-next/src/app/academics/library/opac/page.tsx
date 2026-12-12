@@ -600,7 +600,7 @@ const page = () => {
                             </div>
 
                             <Link
-                                href="/pages/library/digital-library"
+                                href="/academics/library/digital-library"
                                 className="inline-flex w-fit items-center gap-3 rounded-full bg-[#D2B87C] px-7 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
                             >
                                 Digital Library
@@ -636,7 +636,7 @@ const page = () => {
                         <div className="grid gap-5 md:grid-cols-2">
 
                             <Link
-                                href="/pages/library/features"
+                                href="/academics/library/features"
                                 className="group rounded-[1.75rem] border border-[#E3DED4] bg-white p-8 transition duration-500 hover:-translate-y-1 hover:shadow-xl"
                             >
 
@@ -665,7 +665,7 @@ const page = () => {
                             </Link>
 
                             <Link
-                                href="/pages/library/photo-gallery"
+                                href="/academics/library/photo-gallery"
                                 className="group rounded-[1.75rem] bg-[#20235A] p-8 text-white transition duration-500 hover:-translate-y-1"
                             >
 

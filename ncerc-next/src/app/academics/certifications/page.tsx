@@ -12,6 +12,7 @@ import {
 import SiteHeader from '@/components/header/SiteHeader';
 import FooterSection from '@/components/home/FooterSection';
 import React from 'react';
+import { asset } from "@/lib/asset";
 
 const certifications = [
     {
@@ -19,7 +20,7 @@ const certifications = [
         title: "Audit Certificate",
         description:
             "Official audit certification documenting institutional compliance and quality standards.",
-        href: "https://ncerc.ac.in/downloads/certification/Audit%20Certificate.pdf",
+        href: asset("/documents/certification/Audit Certificate.pdf"),
         icon: FileCheck2,
         category: "Institutional Certification",
     },
@@ -28,7 +29,7 @@ const certifications = [
         title: "Quality Profile",
         description:
             "Institutional quality profile highlighting academic standards, facilities and quality practices.",
-        href: "https://ncerc.ac.in/downloads/certification/QUALITY%20PROFILE-NAAC.pdf",
+        href: asset("/documents/certification/QUALITY PROFILE-NAAC.pdf"),
         icon: ShieldCheck,
         category: "Quality Assurance",
     },
@@ -37,7 +38,7 @@ const certifications = [
         title: "NAAC Certificate",
         description:
             "National Assessment and Accreditation Council certification recognising institutional quality standards.",
-        href: "https://ncerc.ac.in/downloads/certification/CERTIFICATE_NAAC%20'A'.pdf",
+        href: asset("/documents/certification/CERTIFICATE_NAAC 'A'.pdf"),
         icon: Award,
         category: "Accreditation",
     },
@@ -46,7 +47,7 @@ const certifications = [
         title: "NCERC-ISO 9001 2015 Certificate",
         description:
             "ISO 9001:2015 certification representing the institution's commitment to quality management systems.",
-        href: "https://ncerc.ac.in/downloads/certification/ISO%20CERTIFICATE_2025-NCERC.pdf",
+        href: asset("/documents/certification/ISO CERTIFICATE_2025-NCERC.pdf"),
         icon: BadgeCheck,
         category: "ISO Certification",
     },
@@ -55,7 +56,7 @@ const certifications = [
         title: "Eat Right Campus",
         description:
             "Certification recognising initiatives supporting a healthy, safe and responsible campus food environment.",
-        href: "https://ncerc.ac.in/downloads/certification/EAT%20RIGHT%20CAMPUS.pdf",
+        href: asset("/documents/certification/EAT RIGHT CAMPUS.pdf"),
         icon: Star,
         category: "Campus Recognition",
     },
@@ -64,7 +65,7 @@ const certifications = [
         title: "KIRF Ranking 2025",
         description:
             "Kerala Institutional Ranking Framework recognition and ranking documentation for 2025.",
-        href: "https://ncerc.ac.in/downloads/certification/KIRF%202025.pdf",
+        href: asset("/documents/certification/KIRF 2025.pdf"),
         icon: Trophy,
         category: "Ranking",
     },
@@ -73,7 +74,7 @@ const certifications = [
         title: "NBA Accreditation",
         description:
             "National Board of Accreditation documentation covering accredited academic programmes.",
-        href: "https://ncerc.ac.in/downloads/certification/NBA%20ACCREDITATION%20STATUS.pdf",
+        href: asset("/documents/certification/NBA ACCREDITATION STATUS.pdf"),
         icon: Award,
         category: "Accreditation",
     },
@@ -350,106 +351,103 @@ const page = () => {
                 {/* =====================================================
                     FEATURED ACCREDITATIONS
                 ===================================================== */}
-<section className="bg-white">
-    <div className="mx-auto max-w-7xl px-6 py-24 sm:px-8 lg:px-12 lg:py-28">
+                <section className="bg-white">
+                    <div className="mx-auto max-w-7xl px-6 py-24 sm:px-8 lg:px-12 lg:py-28">
 
-        {/* Section Heading */}
-        <div className="mb-12 max-w-3xl">
-            <div className="flex items-center gap-3">
-                <span className="h-px w-10 bg-[#D2B87C]" />
-                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#8F7746] sm:text-sm">
-                    Institutional Standards
-                </p>
-            </div>
+                        {/* Section Heading */}
+                        <div className="mb-12 max-w-3xl">
+                            <div className="flex items-center gap-3">
+                                <span className="h-px w-10 bg-[#D2B87C]" />
+                                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#8F7746] sm:text-sm">
+                                    Institutional Standards
+                                </p>
+                            </div>
 
-            <h2 className="mt-5 font-display text-4xl font-semibold leading-tight tracking-tight text-[#20235A] sm:text-5xl lg:text-6xl">
-                Accreditations &amp;{" "}
-                <span className="text-[#8F7746]">Certifications</span>
-            </h2>
+                            <h2 className="mt-5 font-display text-4xl font-semibold leading-tight tracking-tight text-[#20235A] sm:text-5xl lg:text-6xl">
+                                Accreditations &amp;{" "}
+                                <span className="text-[#8F7746]">Certifications</span>
+                            </h2>
 
-            <div className="mt-6 h-px w-20 bg-[#D2B87C]" />
+                            <div className="mt-6 h-px w-20 bg-[#D2B87C]" />
 
-            <p className="mt-6 max-w-2xl text-base leading-8 text-[#6B6257] sm:text-lg">
-                Explore NCERC&apos;s institutional accreditation and quality
-                management certifications. Access the official documents
-                below for details about their scope and validity.
-            </p>
-        </div>
+                            <p className="mt-6 max-w-2xl text-base leading-8 text-[#6B6257] sm:text-lg">
+                                Explore NCERC&apos;s institutional accreditation and quality
+                                management certifications. Access the official documents
+                                below for details about their scope and validity.
+                            </p>
+                        </div>
 
-        {/* Certificate Cards */}
-        <div className="grid gap-5 md:grid-cols-2">
+                        {/* Certificate Cards */}
+                        <div className="grid gap-5 md:grid-cols-2">
 
-            {/* NAAC */}
-            <div className="relative overflow-hidden rounded-3xl bg-[#20235A] p-8 sm:p-10">
-                <div className="absolute right-0 top-0 h-56 w-56 rounded-full bg-[#D2B87C]/10 blur-3xl" />
+                            {/* NAAC */}
+                            <div className="relative overflow-hidden rounded-3xl bg-[#20235A] p-8 sm:p-10">
+                                <div className="absolute right-0 top-0 h-56 w-56 rounded-full bg-[#D2B87C]/10 blur-3xl" />
 
-                <div className="relative">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D2B87C] text-[#20235A]">
-                        <Award className="h-6 w-6" />
+                                <div className="relative">
+                                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D2B87C] text-[#20235A]">
+                                        <Award className="h-6 w-6" />
+                                    </div>
+
+                                    <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                                        Accreditation
+                                    </p>
+
+                                    <h3 className="mt-3 font-display text-3xl font-semibold text-white sm:text-4xl">
+                                        NAAC Certificate
+                                    </h3>
+
+                                    <p className="mt-5 text-sm leading-7 text-white/70">
+                                        Access the official NAAC certificate as part of
+                                        NCERC&apos;s institutional accreditation documentation.
+                                        Refer to the certificate for the applicable details.
+                                    </p>
+
+                                    <Link
+                                        href={asset("/documents/certification/CERTIFICATE_NAAC 'A'.pdf")}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#D2B87C] px-5 py-3 text-sm font-semibold text-[#20235A] transition-colors duration-200 hover:bg-[#C4A96F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2 focus-visible:ring-offset-[#20235A]"
+                                    >
+                                        View Certificate
+                                        <ArrowUpRight className="h-4 w-4" />
+                                    </Link>
+                                </div>
+                            </div>
+
+                            {/* ISO */}
+                            <div className="rounded-3xl border border-[#E3DED4] bg-[#FAF7F2] p-8 sm:p-10">
+                                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#20235A] text-[#D2B87C]">
+                                    <BadgeCheck className="h-6 w-6" />
+                                </div>
+
+                                <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
+                                    Quality Management
+                                </p>
+
+                                <h3 className="mt-3 font-display text-3xl font-semibold text-[#20235A] sm:text-4xl">
+                                    ISO 9001:2015
+                                </h3>
+
+                                <p className="mt-5 text-sm leading-7 text-[#6B6257]">
+                                    Review the ISO 9001:2015 certificate for information about
+                                    NCERC&apos;s quality management certification, its scope,
+                                    and the validity stated in the official document.
+                                </p>
+
+                                <Link
+                                    href={asset("/documents/certification/ISO CERTIFICATE_2025-NCERC.pdf")}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="mt-8 inline-flex items-center gap-2 rounded-full border border-[#E3DED4] bg-white px-5 py-3 text-sm font-semibold text-[#20235A] transition-colors duration-200 hover:border-[#D2B87C] hover:text-[#8F7746] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2"
+                                >
+                                    View Certificate
+                                    <ArrowUpRight className="h-4 w-4" />
+                                </Link>
+                            </div>
+                        </div>
                     </div>
-
-                    <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                        Accreditation
-                    </p>
-
-                    <h3 className="mt-3 font-display text-3xl font-semibold text-white sm:text-4xl">
-                        NAAC Certificate
-                    </h3>
-
-                    <p className="mt-5 text-sm leading-7 text-white/70">
-                        Access the official NAAC certificate as part of
-                        NCERC&apos;s institutional accreditation documentation.
-                        Refer to the certificate for the applicable details.
-                    </p>
-
-                    <Link
-                        href="https://ncerc.ac.in/downloads/certification/CERTIFICATE_NAAC%20'A'.pdf"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#D2B87C] px-5 py-3 text-sm font-semibold text-[#20235A] transition-colors duration-200 hover:bg-[#C4A96F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2 focus-visible:ring-offset-[#20235A]"
-                    >
-                        View Certificate
-                        <ArrowUpRight className="h-4 w-4" />
-                    </Link>
-                </div>
-            </div>
-
-            {/* ISO */}
-            <div className="rounded-3xl border border-[#E3DED4] bg-[#FAF7F2] p-8 sm:p-10">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#20235A] text-[#D2B87C]">
-                    <BadgeCheck className="h-6 w-6" />
-                </div>
-
-                <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
-                    Quality Management
-                </p>
-
-                <h3 className="mt-3 font-display text-3xl font-semibold text-[#20235A] sm:text-4xl">
-                    ISO 9001:2015
-                </h3>
-
-                <p className="mt-5 text-sm leading-7 text-[#6B6257]">
-                    Review the ISO 9001:2015 certificate for information about
-                    NCERC&apos;s quality management certification, its scope,
-                    and the validity stated in the official document.
-                </p>
-
-                <Link
-                    href="https://ncerc.ac.in/downloads/certification/ISO%20CERTIFICATE_2025-NCERC.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-8 inline-flex items-center gap-2 rounded-full border border-[#E3DED4] bg-white px-5 py-3 text-sm font-semibold text-[#20235A] transition-colors duration-200 hover:border-[#D2B87C] hover:text-[#8F7746] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2"
-                >
-                    View Certificate
-                    <ArrowUpRight className="h-4 w-4" />
-                </Link>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
+                </section>
                 {/* =====================================================
                     SUMMARY
                 ===================================================== */}
