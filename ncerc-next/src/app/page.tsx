@@ -32,16 +32,22 @@ export default function Home() {
       ========================================================= */}
       <section className="relative isolate h-[100svh] min-h-[620px] w-full overflow-hidden bg-[#101629] md:h-[100dvh] md:min-h-[680px]">
         {/* Full-bleed campus video */}
+        {/* Full-bleed campus video */}
         <div className="absolute inset-0 z-0 overflow-hidden bg-[#101629]">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/aHJfSPGPnVk?autoplay=1&mute=1&controls=0&disablekb=1&rel=0&modestbranding=1&playsinline=1&start=8&end=60&loop=1&playlist=aHJfSPGPnVk&iv_load_policy=3&vq=hd1080"
-            title="Nehru College of Engineering and Research Centre campus video"
-            className="pointer-events-none absolute left-1/2 top-1/2 h-[max(100svh,56.25vw)] w-[max(100vw,177.78svh)] -translate-x-1/2 -translate-y-1/2 border-0 md:h-[max(100dvh,56.25vw)] md:w-[max(100vw,177.78dvh)]"
-            loading="eager"
-            allow="autoplay; encrypted-media; picture-in-picture"
-            referrerPolicy="strict-origin-when-cross-origin"
-            tabIndex={-1}
-          />
+          <video
+            autoPlay
+            muted
+            playsInline
+            loop
+            preload="auto"
+            className="absolute left-1/2 top-1/2 h-full w-full -translate-x-1/2 -translate-y-1/2 object-cover"
+          >
+            <source
+              src="https://ngi-group-bucket.s3.ap-southeast-2.amazonaws.com/videos/hero-video/NCERC+2021+RE++EDIT+2+1.webm"
+              type="video/webm"
+            />
+            Your browser does not support HTML5 video.
+          </video>
         </div>
 
         {/* A restrained, even black shade only; no gradients or decorative overlays. */}

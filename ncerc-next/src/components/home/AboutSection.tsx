@@ -7,7 +7,8 @@ import {
     Briefcase,
     Lightbulb,
 } from "lucide-react";
-import aboutimage from "../../../public/images/campus_two.png";
+import { asset } from "@/lib/asset";
+
 
 const highlights = [
     { icon: Award, value: "20+", label: "Years of\nExcellence" },
@@ -63,10 +64,10 @@ export default function AboutSection({
 
                     <div className="relative h-[300px] overflow-hidden rounded-[28px] shadow-xl sm:h-[350px] lg:h-[600px]">
                         <Image
-                            src={aboutimage}
+                            src={asset("/images/aboutus/autonomous/campus_two.webp")}
                             alt="Students and the NCERC campus building"
                             fill
-                            placeholder="blur"
+                           
                             sizes="(min-width: 1024px) 45vw, 100vw"
                             className="object-cover"
                             priority
