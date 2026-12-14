@@ -1,3 +1,4 @@
+
 "use client";
 
 import { ArrowRight, Play } from "lucide-react";
@@ -22,6 +23,38 @@ import FooterSection from "@/components/home/FooterSection";
 import collegeHorizontalImage from "../../public/images/college_horizontal.webp";
 import highlightsImage from "../../public/images/campus_walk.png";
 import ncpirImage from "../../public/images/ncpir_handshake.png";
+import { asset } from "@/lib/asset";
+
+const accreditationLogos = [
+  {
+    name: "NAAC",
+    image: asset("/images/accreditation-logos/Naac-ncerc.webp"),
+  },
+  {
+    name: "KTU Affiliated",
+     image: asset("/images/accreditation-logos/ktu.webp "),
+  },
+  {
+    name: "AICTE",
+     image: asset("/images/accreditation-logos/aicte.webp "),
+  },
+  {
+    name: "ISO Certified",
+    image: asset("/images/accreditation-logos/iso.webp "),
+  },
+  {
+    name: "NBA",
+     image: asset("/images/accreditation-logos/nba.webp "),
+  },
+  {
+    name: "KIRF",
+     image: asset("/images/accreditation-logos/kirf.webp "),
+  },
+  {
+    name: "Autonomous",
+     image: asset("/images/accreditation-logos/Autonomous blk-01.webp "),
+  },
+];
 
 export default function Home() {
   return (
@@ -31,7 +64,7 @@ export default function Home() {
           PREMIUM CINEMATIC ENGINEERING HERO
       ========================================================= */}
       <section className="relative isolate h-[100svh] min-h-[620px] w-full overflow-hidden bg-[#101629] md:h-[100dvh] md:min-h-[680px]">
-        {/* Full-bleed campus video */}
+
         {/* Full-bleed campus video */}
         <div className="absolute inset-0 z-0 overflow-hidden bg-[#101629]">
           <video
@@ -98,6 +131,7 @@ export default function Home() {
             </div>
           </div>
         </div>
+
         {/* Compact campus tour link */}
         <a
           href="https://newdemo.ncerc.ac.in/360/"
@@ -121,8 +155,29 @@ export default function Home() {
           </span>
         </div>
 
+        {/* =========================================================
+            ACCREDITATION & AFFILIATION LOGOS
+        ========================================================= */}
+        <div className="absolute inset-x-0 bottom-0 z-30 border-t border-white/15 bg-[#FFFFFF] px-5 py-4 backdrop-blur-md sm:px-10 sm:py-5 md:px-14 lg:px-20">
+          <div className="mx-auto grid max-w-[1440px] grid-cols-4 items-center justify-items-center gap-x-5 gap-y-4 sm:grid-cols-7 sm:gap-x-6">
+            {accreditationLogos.map((logo) => (
+              <div
+                key={logo.name}
+                className="flex h-10 w-full max-w-[125px] items-center justify-center sm:h-12"
+              >
+                <img
+                  src={logo.image}
+                  alt={logo.name}
+                  loading="lazy"
+                  className="max-h-full max-w-full object-contain   transition duration-300 hover:opacity-100"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+
         {/* Small brand accent */}
-        <div className="absolute bottom-0 right-0 z-20 h-1 w-28 bg-[#D2B87C] sm:w-40" />
+        <div className="absolute bottom-0 right-0 z-40 h-1 w-28 bg-[#D2B87C] sm:w-40" />
       </section>
 
       {/* =========================================================

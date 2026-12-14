@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
     ArrowUpRight,
@@ -11,6 +11,7 @@ import {
 import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
 type Blog = {
     id: string;
@@ -24,21 +25,21 @@ type Blog = {
 const blogs: Blog[] = [
     {
         id: "01",
-        date: "23 September 2026",
+        date: "12 December 2026",
         category: "NCERC",
         title:
-            "How Does Cloud Computing Store Your Data Without Your Computer? What MCA Students Should Know About Cloud Computing",
-        image: "https://ncerc.ac.in/blogs/img/23092026.jpg",
-        href: "https://ncerc.ac.in/blogs/how-does-cloud-computing-store-your-data-without-your-computer-what-mca-students-should-know-about-cloud-computing.php",
+            "Is KEAM Compulsory for B.Tech Admission in Kerala? Why Are NAAC & Autonomous Status Important When Choosing the Best Engineering College",
+        image: asset("/images/blogs/Is-KEAM-Compulsory-for-B-Tech-Admission-in-Kerala/is-keam-compulsory.webp"),
+        href: "/blogs/is-keam-compulsory-for-b.tech-admission-in-kerala",
     },
     {
         id: "02",
-        date: "14 September 2026",
-        category: "NCERC",
+        date: "14 December 2026",
+        category: "Computer Science and Engineering",
         title:
-            "From Coding to Cybersecurity: How CSE Can Lead to Multiple Technology Careers",
-        image: "https://ncerc.ac.in/blogs/img/14092026.jpg",
-        href: "https://ncerc.ac.in/blogs/from-coding-to-cybersecurity-how-cse-can-lead-to-multiple-technology-career.php",
+            "Things to Consider Before Joining an Engineering College?",
+        image: asset("/images/blogs/14122026.webp"),
+        href: "/blogs/things-to-consider-before-joining-an-engineering-college",
     },
     {
         id: "03",
@@ -103,141 +104,11 @@ const blogs: Blog[] = [
         image: "https://ncerc.ac.in/blogs/img/N08082026_1.jpg",
         href: "https://ncerc.ac.in/blogs/can-ai-turn-young-engineers-into-problem-solvers-exploring-the-new-engineering-mindset.php",
     },
-    {
-        id: "10",
-        date: "28 July 2026",
-        category: "NCERC",
-        title:
-            "Dreaming of an Engineering Career? Here's Everything You Need to Know Before College Admission 2026",
-        image: "https://ncerc.ac.in/blogs/img/28072026.jpg",
-        href: "https://ncerc.ac.in/blogs/dreaming-of-an-engineering-career-here-is-everything-you-need-to-know-before-college-admission-2026.php",
-    },
-    {
-        id: "11",
-        date: "24 July 2026",
-        category: "NCERC",
-        title:
-            "How Computer Science and Engineering (AI & ML) Students Can Build a Successful Career in Tech",
-        image: "https://ncerc.ac.in/blogs/img/24072026_1.jpg",
-        href: "https://ncerc.ac.in/blogs/how-computer-science-and-engineering-ai-ml-students-can-build-a-successful-career-in-tech.php",
-    },
-    {
-        id: "12",
-        date: "24 July 2026",
-        category: "NCERC",
-        title:
-            "The Rise of Smart Infrastructure and Career Opportunities for Engineering Students at NCERC",
-        image: "https://ncerc.ac.in/blogs/img/24072026.jpg",
-        href: "https://ncerc.ac.in/blogs/the-rise-of-smart-infrastructure-and-career-opportunities-for-engineering-students-at-ncerc.php",
-    },
-    {
-        id: "13",
-        date: "19 July 2026",
-        category: "MBA",
-        title:
-            "How MBA Students Can Stay Ahead in an AI-Driven Business Environment",
-        image: "https://ncerc.ac.in/blogs/img/1972026.webp",
-        href: "https://ncerc.ac.in/blogs/how-MBA-students-can-stay-ahead-in-an-ai-driven-business-environment.php",
-    },
-    {
-        id: "14",
-        date: "19 July 2026",
-        category: "NCERC",
-        title:
-            "How Expert Sessions from Industry Professionals Add Value to Engineering Education",
-        image: "https://ncerc.ac.in/blogs/img/19072026.webp",
-        href: "https://ncerc.ac.in/blogs/how-expert-sessions-from-industry-professionals-add-value-to-engineering-education.php",
-    },
-    {
-        id: "15",
-        date: "10 July 2026",
-        category: "Computer Science and Engineering",
-        title:
-            "Why Master of Computer Applications is the Best Choice for People Who Want to Work in IT",
-        image: "https://ncerc.ac.in/blogs/img/10072026.jpg",
-        href: "https://ncerc.ac.in/blogs/why-master-of-computer-applications-is-the-best-choice-for-the-people-who-want-to-work-in-it.php",
-    },
-    {
-        id: "16",
-        date: "04 July 2026",
-        category: "NCERC",
-        title:
-            "As You All Know, Practical Learning Is the Key to Engineering Success – Discover How NCERC Prepares Future Engineers",
-        image: "https://ncerc.ac.in/blogs/img/0407202602.webp",
-        href: "https://ncerc.ac.in/blogs/as-you-all-know-practical-learning-is-the-key-to-engineering-success-discover-how-NCERC-prepares-future-engineers.php",
-    },
-    {
-        id: "17",
-        date: "04 July 2026",
-        category: "NCERC",
-        title:
-            "Best Engineering College in Kerala: Facilities That Support Academic and Personal Growth",
-        image: "https://ncerc.ac.in/blogs/img/0407202601.webp",
-        href: "https://ncerc.ac.in/blogs/best-engineering-college-in-kerala-facilities-that-support-academic-and-personal-growth.php",
-    },
-    {
-        id: "18",
-        date: "29 May 2026",
-        category: "NCERC",
-        title:
-            "How NCERC Creates Opportunities for Future Engineers Through Industry Collaboration as One of the Best Engineering Colleges in Kerala",
-        image: "https://ncerc.ac.in/blogs/img/2905202601.webp",
-        href: "https://ncerc.ac.in/blogs/how-NCERC-creates-opportunities-for-future-engineers-through-industry-collaboration-as-one-of-the-best-engineering-colleges-in-kerala.php",
-    },
-    {
-        id: "19",
-        date: "27 June 2026",
-        category: "EEE",
-        title:
-            "Best EEE College in Kerala: Why EEE Engineering is More Important Than Ever",
-        image: "https://ncerc.ac.in/blogs/img/27062026.webp",
-        href: "https://ncerc.ac.in/blogs/best-EEE-college-in-kerala-why-EEE-engineering-is-more-important-than-ever.php",
-    },
-    {
-        id: "20",
-        date: "26 June 2026",
-        category: "NCERC",
-        title:
-            "The Role of NCERC as One of the Best Engineering Colleges in Kerala in Shaping Future-Ready Computer Science Engineers",
-        image: "https://ncerc.ac.in/blogs/img/26062026.webp",
-        href: "https://ncerc.ac.in/blogs/the-role-of-NCERC-as-one-of-the-best-engineering-colleges-in-kerala-in-shaping-future-ready-computer-science-engineers.php",
-    },
-    {
-        id: "21",
-        date: "25 June 2026",
-        category: "NCERC",
-        title:
-            "Preparing Students for High-Growth Engineering Careers Through Industry-Focused Learning at NCERC",
-        image: "https://ncerc.ac.in/blogs/img/25062026.webp",
-        href: "https://ncerc.ac.in/blogs/preparing-students-for-high-growth-engineering-careers-through-industry-focused-learning-at-NCERC.php",
-    },
-    {
-        id: "22",
-        date: "24 June 2026",
-        category: "NCERC",
-        title:
-            "Making the Right Engineering Admission Decision: A Long-Term Investment for Families in South India",
-        image: "https://ncerc.ac.in/blogs/img/24062026.webp",
-        href: "https://ncerc.ac.in/blogs/making-the-right-engineering-admission-decision-for-families-in-south-india.php",
-    },
-    {
-        id: "23",
-        date: "23 June 2026",
-        category: "Mech Engg",
-        title:
-            "Why Mechanical Engineering Will Remain Relevant in the Future Economy & Best Mechanical Engineering Colleges you should choose",
-        image: "https://ncerc.ac.in/blogs/img/23062026.webp",
-        href: "https://ncerc.ac.in/blogs/why-mechanical-engineering-will-remain-relevant-in-the-future-economy-best-mechanical-engineering-colleges-you-should-choose.php",
-    },
-    {
-        id: "24",
-        date: "22 June 2026",
-        category: "MTE",
-        title:
-            "Why Students Interested in Robotics and Automation Are Choosing Mechatronics Engineering at NCERC",
-        image: "https://ncerc.ac.in/blogs/img/22062026.webp",
-        href: "https://ncerc.ac.in/blogs/why-students-interested-in-robotics-and-automation-are-choosing-mechatronics-engineering-at-NCERC.php",
-    },
+
+
+
+
+
 ];
 
 const categories = [
@@ -430,6 +301,9 @@ export default function Page() {
         useState("All");
 
     const [searchQuery, setSearchQuery] = useState("");
+    const [currentPage, setCurrentPage] = useState(1);
+
+    const blogsPerPage = 6;
 
     const filteredBlogs = useMemo(() => {
         return blogs.filter((blog) => {
@@ -448,6 +322,26 @@ export default function Page() {
             return matchesCategory && matchesSearch;
         });
     }, [activeCategory, searchQuery]);
+
+    // Reset to the first page whenever the search or category changes.
+    useEffect(() => {
+        setCurrentPage(1);
+    }, [activeCategory, searchQuery]);
+
+    const totalPages = Math.ceil(filteredBlogs.length / blogsPerPage);
+
+    const paginatedBlogs = filteredBlogs.slice(
+        (currentPage - 1) * blogsPerPage,
+        currentPage * blogsPerPage
+    );
+
+    const goToPage = (page: number) => {
+        setCurrentPage(page);
+        document.getElementById("all-stories")?.scrollIntoView({
+            behavior: "smooth",
+            block: "start",
+        });
+    };
 
     const featuredBlog = blogs[0];
 
@@ -806,15 +700,96 @@ export default function Page() {
                     <div className="mt-10 h-px w-full bg-slate-200" />
 
                     {filteredBlogs.length > 0 ? (
-                        <div className="mt-12 grid gap-x-7 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">
-                            {filteredBlogs.map((blog, index) => (
-                                <BlogCard
-                                    key={blog.id}
-                                    blog={blog}
-                                    index={index}
-                                />
-                            ))}
-                        </div>
+                        <>
+                            <div className="mt-12 grid gap-x-7 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">
+                                {paginatedBlogs.map((blog, index) => (
+                                    <BlogCard
+                                        key={blog.id}
+                                        blog={blog}
+                                        index={(currentPage - 1) * blogsPerPage + index}
+                                    />
+                                ))}
+                            </div>
+
+                            {/* PAGINATION */}
+                            {totalPages > 1 && (
+                                <div className="mt-16 flex flex-col items-center gap-6 border-t border-slate-200 pt-8 sm:flex-row sm:justify-between">
+                                    <p className="text-xs text-slate-500">
+                                        Showing{" "}
+                                        <span className="font-semibold text-[#20235A]">
+                                            {(currentPage - 1) * blogsPerPage + 1}
+                                        </span>
+                                        {" "}to{" "}
+                                        <span className="font-semibold text-[#20235A]">
+                                            {Math.min(
+                                                currentPage * blogsPerPage,
+                                                filteredBlogs.length
+                                            )}
+                                        </span>
+                                        {" "}of{" "}
+                                        <span className="font-semibold text-[#20235A]">
+                                            {filteredBlogs.length}
+                                        </span>
+                                        {" "}stories
+                                    </p>
+
+                                    <nav
+                                        aria-label="Blog pagination"
+                                        className="flex items-center gap-2"
+                                    >
+                                        {/* PREVIOUS */}
+                                        <button
+                                            type="button"
+                                            onClick={() => goToPage(currentPage - 1)}
+                                            disabled={currentPage === 1}
+                                            aria-label="Go to previous page"
+                                            className="flex h-10 items-center gap-2 rounded-full border border-slate-200 px-4 text-xs font-semibold text-[#20235A] transition-all hover:border-[#20235A] hover:bg-[#20235A] hover:text-white disabled:pointer-events-none disabled:opacity-30"
+                                        >
+                                            <ChevronRight className="h-3.5 w-3.5 rotate-180" />
+                                            <span>Previous</span>
+                                        </button>
+
+                                        {/* PAGE NUMBERS */}
+                                        <div className="flex items-center gap-1.5">
+                                            {Array.from(
+                                                { length: totalPages },
+                                                (_, index) => index + 1
+                                            ).map((page) => (
+                                                <button
+                                                    key={page}
+                                                    type="button"
+                                                    onClick={() => goToPage(page)}
+                                                    aria-label={`Go to page ${page}`}
+                                                    aria-current={
+                                                        currentPage === page
+                                                            ? "page"
+                                                            : undefined
+                                                    }
+                                                    className={`flex h-10 w-10 items-center justify-center rounded-full text-xs font-semibold transition-all duration-200 ${currentPage === page
+                                                        ? "bg-[#20235A] text-white shadow-md"
+                                                        : "border border-slate-200 bg-white text-slate-500 hover:border-[#D2B87C] hover:text-[#20235A]"
+                                                        }`}
+                                                >
+                                                    {String(page).padStart(2, "0")}
+                                                </button>
+                                            ))}
+                                        </div>
+
+                                        {/* NEXT */}
+                                        <button
+                                            type="button"
+                                            onClick={() => goToPage(currentPage + 1)}
+                                            disabled={currentPage === totalPages}
+                                            aria-label="Go to next page"
+                                            className="flex h-10 items-center gap-2 rounded-full border border-slate-200 px-4 text-xs font-semibold text-[#20235A] transition-all hover:border-[#20235A] hover:bg-[#20235A] hover:text-white disabled:pointer-events-none disabled:opacity-30"
+                                        >
+                                            <span>Next</span>
+                                            <ChevronRight className="h-3.5 w-3.5" />
+                                        </button>
+                                    </nav>
+                                </div>
+                            )}
+                        </>
                     ) : (
                         <div className="flex min-h-[300px] items-center justify-center">
                             <div className="text-center">
@@ -831,106 +806,7 @@ export default function Page() {
                 </div>
             </section>
 
-            {/* ======================================================
-                CLOSING SECTION
-            ====================================================== */}
 
-            <section className="bg-[#faf7f2]">
-                <div className="mx-auto max-w-8xl px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
-                    <div
-                        className="
-                            relative
-                            overflow-hidden
-                            rounded-[28px]
-                            bg-[#20235A]
-                            px-7
-                            py-12
-                            sm:px-10
-                            lg:px-16
-                            lg:py-16
-                        "
-                    >
-                        <div
-                            className="
-                                pointer-events-none
-                                absolute
-                                -right-20
-                                -top-20
-                                h-64
-                                w-64
-                                rounded-full
-                                border
-                                border-[#D2B87C]/15
-                            "
-                        />
-
-                        <div
-                            className="
-                                pointer-events-none
-                                absolute
-                                bottom-[-100px]
-                                left-1/2
-                                h-60
-                                w-60
-                                -translate-x-1/2
-                                rounded-full
-                                bg-[#D2B87C]/5
-                                blur-3xl
-                            "
-                        />
-
-                        <div className="relative grid gap-10 lg:grid-cols-[1fr_auto] lg:items-center">
-                            <div>
-                                <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                                    Keep exploring
-                                </p>
-
-                                <h2 className="mt-4 max-w-2xl font-serif text-3xl font-medium leading-tight text-white sm:text-4xl">
-                                    Knowledge becomes meaningful when it
-                                    keeps moving.
-                                </h2>
-
-                                <p className="mt-4 max-w-xl text-sm leading-6 text-white/55">
-                                    Explore NCERC&apos;s academic programmes,
-                                    departments and initiatives beyond
-                                    our journal.
-                                </p>
-                            </div>
-
-                            <Link
-                                href="/"
-                                className="
-                                    inline-flex
-                                    w-fit
-                                    items-center
-                                    gap-3
-                                    rounded-full
-                                    border
-                                    border-[#D2B87C]/40
-                                    bg-[#D2B87C]
-                                    px-5
-                                    py-3.5
-                                    text-[10px]
-                                    font-semibold
-                                    uppercase
-                                    tracking-[0.15em]
-                                    text-[#20235A]
-                                    transition-all
-                                    duration-200
-                                    hover:bg-[#e0c98e]
-                                "
-                            >
-                                Explore NCERC
-
-                                <ChevronRight
-                                    size={15}
-                                    strokeWidth={1.8}
-                                />
-                            </Link>
-                        </div>
-                    </div>
-                </div>
-            </section>
 
             <FooterSection />
         </main>

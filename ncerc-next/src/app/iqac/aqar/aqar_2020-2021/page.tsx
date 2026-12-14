@@ -13,7 +13,7 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
-
+import { asset } from "@/lib/asset";
 const criteria = [
     {
         id: "01",
@@ -23,11 +23,11 @@ const criteria = [
         documents: [
             {
                 title: "Approval Process Handbook_2021-22 (Revised)",
-                url: "https://ncerc.ac.in/downloads/Approval%20Process%20Handbook_2021-22%20%28Revised%29.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2023-24/criteria1/1.1.1+CURRICULAM+PLANNING.pdf"),
             },
             {
                 title: "NCERC Annual Report 2020-21",
-                url: "https://ncerc.ac.in/downloads/NCERC%20Annual%20Report%202020-21.pdf",
+               url: asset("/documents/iqac/aqar/aqar+2023-24/criteria1/1.1.2 ACADEMIC CALENDER.pdf"),
             },
             {
                 title: "Reservation Category 2020-21",

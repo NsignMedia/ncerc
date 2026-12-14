@@ -162,6 +162,10 @@ export const primaryNavigation: NavItem[] = [
     ],
   },
   {
+    label: "Blogs",
+    href: "/blogs",
+  },
+  {
     label: "Placements",
     children: [
       {
@@ -325,11 +329,7 @@ export const utilityNavigation: NavItem[] = [
         href: "/media_gallery/upcoming_events",
 
       },
-      {
-        label: "Blogs",
-        href: "/media_gallery/blogs",
 
-      },
       {
         label: "Conference",
         href: "/media_gallery/conference",
