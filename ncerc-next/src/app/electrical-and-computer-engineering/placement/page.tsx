@@ -20,35 +20,35 @@ const placedStudents = [
     name: "Placed Student 01",
     image:
       "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement1.webp",
-    alt: "EEE student placement achievement",
+    alt: "ECE student placement achievement",
   },
   {
     id: "02",
     name: "Placed Student 02",
     image:
       "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement2.webp",
-    alt: "EEE student placement achievement",
+    alt: "ECE student placement achievement",
   },
   {
     id: "03",
     name: "Placed Student 03",
     image:
       "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement3.webp",
-    alt: "EEE student placement achievement",
+    alt: "ECE student placement achievement",
   },
   {
     id: "04",
     name: "Placed Student 04",
     image:
       "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement4.webp",
-    alt: "EEE student placement achievement",
+    alt: "ECE student placement achievement",
   },
   {
     id: "05",
     name: "Placed Student 05",
     image:
       "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement5.webp",
-    alt: "EEE student placement achievement",
+    alt: "ECE student placement achievement",
   },
 ];
 
@@ -86,7 +86,7 @@ export default function PlacementPage() {
 
             <h1 className="font-serif text-4xl leading-[1.05] text-white sm:text-5xl lg:text-6xl">
               Placement
-              <span className="block text-[#D2B87C]">EEE</span>
+              <span className="block text-[#D2B87C]">ECE</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
@@ -220,7 +220,7 @@ export default function PlacementPage() {
                     <div className="absolute inset-x-0 bottom-0 z-10 flex items-end justify-between gap-3 p-5 sm:p-6">
                       <div className="min-w-0">
                         <p className="text-[9px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                          EEE · 2020–24
+                          ECE · 2020–24
                         </p>
 
                         <h3 className="mt-2 font-serif text-xl leading-snug text-white sm:text-2xl">
@@ -241,7 +241,7 @@ export default function PlacementPage() {
             <div className="mt-10 border border-[#20235A]/10 bg-white p-6 sm:mt-14 sm:p-9 lg:flex lg:items-center lg:justify-between lg:gap-10">
               <div>
                 <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
-                  Department of EEE
+                  Department of ECE
                 </p>
 
                 <h3 className="mt-3 font-serif text-2xl text-[#20235A] sm:text-3xl">

@@ -6,7 +6,6 @@ import {
   Laptop,
   Landmark,
 } from "lucide-react";
-
 import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
@@ -23,22 +22,22 @@ const BASE = "/mechanical-engineering-industry-integrated/digital-library";
 const resourceCards: ResourceCard[] = [
   {
     title: "LAB MANUALS / WORK BOOKS",
-    href: `${BASE}/lab-manuals`,
+    href: `https://newdemo.ncerc.ac.in/mechanical-engineering-industry-integrated/lab-manuals`,
     icon: <FileText className="h-8 w-8 text-gold-500" />,
   },
   {
     title: "COURSE MATERIALS",
-    href: `${BASE}/course-materials`,
+    href: `https://newdemo.ncerc.ac.in/mechanical-engineering-industry-integrated/course-materials`,
     icon: <BookOpen className="h-8 w-8 text-gold-500" />,
   },
   {
     title: "UNIVERSITY QUESTION PAPERS",
-    href: `${BASE}/university-question-papers`,
+    href: `https://newdemo.ncerc.ac.in/mechanical-engineering-industry-integrated/university-question-papers`,
     icon: <Landmark className="h-8 w-8 text-gold-500" />,
   },
   {
     title: "SAMPLE FREE ACCESS E BOOKS",
-    href: `${BASE}/free-acces-e-books-select`,
+    href: `https://newdemo.ncerc.ac.in/mechanical-engineering-industry-integrated/free-acces-e-books-select`,
     icon: <Laptop className="h-8 w-8 text-gold-500" />,
   },
 ];
