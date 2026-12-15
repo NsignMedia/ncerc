@@ -2,7 +2,7 @@
   "name": "ncerc",
   "deploy": {
     "install": "pnpm install --frozen-lockfile",
-    "build": "npx @aws-amplifygen3/adapter-nextjs",
+    "build": "echo Node=$(node -v); echo FD_SOFT=$(ulimit -Sn); echo FD_HARD=$(ulimit -Hn); ulimit -n 65536 2>/dev/null || true; echo FD_AFTER=$(ulimit -Sn); npx @aws-amplifygen3/adapter-nextjs",
     "output_directory": ".amplify"
   }
 }
