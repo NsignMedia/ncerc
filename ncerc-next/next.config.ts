@@ -14,13 +14,6 @@ const nextConfig: NextConfig = {
     ],
   },
 
-  experimental: {
-    // Reduce parallel build processes to avoid EMFILE errors.
-    cpus: 1,
-    staticGenerationMaxConcurrency: 1,
-    staticGenerationMinPagesPerWorker: 25,
-  },
-
   // Files that moved from /public to S3: old paths now redirect to CloudFront
   async redirects() {
     return ["images", "documents"].map((dir) => ({
