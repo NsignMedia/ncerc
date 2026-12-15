@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "dyjws44yo4y63.cloudfront.net" },
     ],
   },
+  experimental: {
+    cpus: 1,
+    staticGenerationMaxConcurrency: 1,
+    staticGenerationMinPagesPerWorker: 25,
+  },
 
   // Files that moved from /public to S3: old paths now redirect to CloudFront
   async redirects() {
