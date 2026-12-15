@@ -1,8 +1,8 @@
 ﻿{
   "name": "ncerc",
   "deploy": {
-    "install": "pnpm install --frozen-lockfile",
-    "build": "echo FD_SOFT_BEFORE=$(ulimit -Sn); echo FD_HARD=$(ulimit -Hn); ulimit -n 65536 || echo FD_LIMIT_CHANGE_FAILED; echo FD_SOFT_AFTER=$(ulimit -Sn); npx @aws-amplifygen3/adapter-nextjs",
+    "install": "echo AMPLIFY_INSTALL_CONFIG_LOADED && pnpm install --frozen-lockfile",
+    "build": "echo AMPLIFY_BUILD_CONFIG_LOADED && echo FD_SOFT_BEFORE=$(ulimit -Sn) && echo FD_HARD=$(ulimit -Hn) && (ulimit -n 65536 || echo FD_LIMIT_CHANGE_FAILED) && echo FD_SOFT_AFTER=$(ulimit -Sn) && npx @aws-amplifygen3/adapter-nextjs",
     "output_directory": ".amplify"
   }
 }
