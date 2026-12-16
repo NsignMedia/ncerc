@@ -12,7 +12,6 @@ import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import { asset } from "@/lib/asset";
-
 type Blog = {
     id: string;
     date: string;

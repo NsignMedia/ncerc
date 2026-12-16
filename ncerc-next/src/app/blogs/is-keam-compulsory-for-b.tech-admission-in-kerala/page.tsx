@@ -24,20 +24,6 @@ export const metadata: Metadata = {
         "Best engineering colleges in Thrissur",
         "B.Tech admission at NCERC",
     ],
-    // openGraph: {
-    //     title: "Is KEAM Compulsory for B.Tech Admission in Kerala?",
-    //     description:
-    //         "Understand KEAM admission categories, NAAC accreditation and autonomous engineering colleges before choosing your engineering college.",
-    //     type: "article",
-    //     images: [
-    //         {
-    //             url: "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=85",
-    //             width: 1600,
-    //             height: 1000,
-    //             alt: "Engineering college campus architecture",
-    //         },
-    //     ],
-    // },
 };
 
 const articleSections = [
