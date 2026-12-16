@@ -26,7 +26,7 @@ const calicutCards: CalicutCard[] = [
     external: true,
   },
   {
-    title: "PT ECE",
+    title: "PT EEE",
     href: `${BASE}/PT EEE.pdf`,
     external: true,
   },

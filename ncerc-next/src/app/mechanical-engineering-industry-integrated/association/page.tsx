@@ -2,7 +2,7 @@ import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
-import { CalendarDays, GraduationCap } from "lucide-react";
+import { CalendarDays,GraduationCap  } from "lucide-react";
 export const metadata = {
   title: "Mechanical Engineering Association | NCERC",
   description:
@@ -475,7 +475,7 @@ export default function AssociationPage() {
 
                 <div className="grid grid-cols-2 gap-3 sm:gap-4">
                   {/* Featured image */}
-                  {/* <div className="col-span-2">
+                  <div className="col-span-2">
                     <div className="relative aspect-[16/9] overflow-hidden bg-[#E9E3D8]">
                       <Image
                         src="/images/department/mechanical-engineering/association/association2.webp"
@@ -485,10 +485,10 @@ export default function AssociationPage() {
                         className="object-cover "
                       />
                     </div>
-                  </div> */}
+                  </div>
 
                   {/* Gallery image 2 */}
-                  {/* <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E3D8]">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E3D8]">
                     <Image
                       src="/images/department/mechanical-engineering/association/association3.webp"
                       alt="Hybrid electric vehicle demonstration event at NCERC, photograph 2"
@@ -496,7 +496,7 @@ export default function AssociationPage() {
                       sizes="(min-width: 1024px) 25vw, 50vw"
                       className="object-cover "
                     />
-                  </div> */}
+                  </div>
 
                   {/* Gallery image 3 */}
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E3D8]">

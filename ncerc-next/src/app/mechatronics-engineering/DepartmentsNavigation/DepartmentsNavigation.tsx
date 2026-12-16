@@ -64,7 +64,7 @@ const navigationItems: NavigationItem[] = [
     },
     {
         label: "Facilities",
-        href: `${BASE_PATH}/facilities`,
+        href: `#`,
     },
     {
         label: "Industry Connect",
