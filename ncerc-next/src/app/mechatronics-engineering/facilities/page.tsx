@@ -11,15 +11,15 @@ import {
     Presentation,
     Wrench,
 } from 'lucide-react'
-import React from 'react';
-const BASE_PATH = "/mechatronics-engineering";
+import React from 'react'
+
 const facilities = [
     {
         number: '01',
         title: 'Laboratories',
         description:
             'Well-equipped laboratories provide students with practical exposure to mechatronics systems, engineering technologies, automation and hands-on experimentation.',
-        href: `${BASE_PATH}/facilities/laboratories`,
+        href: '/departments/mechatronics_engineering/facilities/laboratories',
         icon: Wrench,
     },
     {
@@ -27,7 +27,7 @@ const facilities = [
         title: 'Class Rooms',
         description:
             'Spacious and well-organised classrooms provide a focused academic environment that supports effective teaching, collaborative learning and technical discussions.',
-        href: `${BASE_PATH}/facilities/class_rooms`,
+        href: '/departments/mechatronics_engineering/facilities/class_rooms',
         icon: GraduationCap,
     },
     {
@@ -35,7 +35,7 @@ const facilities = [
         title: 'Seminar Halls',
         description:
             'Dedicated seminar spaces support technical presentations, workshops, guest lectures, academic interactions and knowledge-sharing activities.',
-        href: `${BASE_PATH}/facilities/seminar_halls`,
+        href: '/departments/mechatronics_engineering/facilities/seminar_halls',
         icon: Presentation,
     },
     {
@@ -43,7 +43,7 @@ const facilities = [
         title: 'Library',
         description:
             'The library provides access to academic resources and learning materials that support classroom learning, technical research and the continuous development of students.',
-        href: `${BASE_PATH}/facilities/library`,
+        href: '/departments/mechatronics_engineering/facilities/library',
         icon: BookOpen,
     },
     {
@@ -51,7 +51,7 @@ const facilities = [
         title: 'Smart Rooms',
         description:
             'Technology-enabled smart rooms create an engaging learning environment through modern digital teaching tools, multimedia resources and interactive academic experiences.',
-        href: `${BASE_PATH}/facilities/smart_rooms`,
+        href: '/departments/mechatronics_engineering/facilities/smart_rooms',
         icon: Monitor,
     },
 ]

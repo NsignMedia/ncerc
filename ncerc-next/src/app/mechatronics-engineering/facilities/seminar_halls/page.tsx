@@ -9,28 +9,25 @@ import {
     Presentation,
     Wifi,
 } from 'lucide-react'
-import Image from 'next/image';
-import { asset } from "@/lib/asset";
+import Image from 'next/image'
 const seminarHalls = [
     {
-        number: "01",
-        image: asset(
-            "/images/dpt/mechatronics-engineering/Seminar%20hall.png"
-        ),
-        title: "Seminar Hall",
+        number: '01',
+        image:
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/seminarhall/IMG_20220409_104430.jpg',
+        title: 'Seminar Hall',
         description:
-            "A well-equipped academic space designed to support conferences, seminars, presentations, workshops and other institutional activities.",
+            'A well-equipped academic space designed to support conferences, seminars, presentations, workshops and other institutional activities.',
     },
     {
-        number: "02",
-        image: asset(
-            "/images/dpt/mechatronics-engineering/confrehall.jpg"
-        ),
-        title: "Conference Hall",
+        number: '02',
+        image:
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/seminarhall/IMG_20220409_104442.jpg',
+        title: 'Conference & Presentation Space',
         description:
-            "The conference hall provides a professional environment for knowledge sharing, academic interaction and events involving students, faculty and external participants.",
+            'The seminar facilities provide a professional environment for knowledge sharing, academic interaction and events involving students, faculty and external participants.',
     },
-];
+]
 
 const page = () => {
     return (
@@ -278,12 +275,10 @@ const page = () => {
                 </section>
 
                 {/* =========================================================
-    SEMINAR HALL GALLERY
-========================================================= */}
-                <section className="bg-[#FAF7F2] py-20 sm:py-24 lg:py-32">
+                    SEMINAR HALL GALLERY
+                ========================================================= */}
+                <section className="bg-[#FAF7F2] pb-20 sm:pb-24 lg:pb-32">
                     <div className="mx-auto max-w-[1400px] px-6 sm:px-8 lg:px-12 xl:px-16">
-
-                        {/* Section Heading */}
                         <div className="mb-14 flex flex-col justify-between gap-8 sm:mb-16 lg:flex-row lg:items-end">
                             <div className="max-w-3xl">
                                 <div className="flex items-center gap-4">
@@ -310,16 +305,10 @@ const page = () => {
                         </div>
 
                         {/* Gallery */}
-                        <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-2 lg:gap-14 xl:gap-20">
-
+                        <div className="grid gap-10 lg:grid-cols-2 lg:gap-16 xl:gap-20">
                             {seminarHalls.map((hall) => (
-                                <article
-                                    key={hall.number}
-                                    className="flex h-full flex-col"
-                                >
-                                    {/* Image Wrapper */}
-                                    <div className="relative w-full">
-
+                                <article key={hall.number}>
+                                    <div className="relative">
                                         {/* Number */}
                                         <div className="absolute -left-3 -top-3 z-10 flex h-14 w-14 items-center justify-center border border-[#D2B87C] bg-[#FAF7F2] sm:-left-4 sm:-top-4 sm:h-16 sm:w-16">
                                             <span className="font-serif text-xl text-[#8F7746]">
@@ -328,42 +317,39 @@ const page = () => {
                                         </div>
 
                                         {/* Image */}
-                                        <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#EAE6DD]">
+                                        <div className="overflow-hidden">
                                             <Image
                                                 src={hall.image}
-                                                alt={`${hall.title} - Mechatronics Engineering, NCERC`}
+                                                alt={hall.title}
                                                 fill
-                                                priority={hall.number === "01"}
-                                                sizes="(min-width: 1024px) 50vw, 100vw"
-                                                className="object-cover transition-transform duration-700 hover:scale-[1.03]"
+                                                sizes="(min-width: 1024px) 330px, 100vw"
+                                                className="aspect-[16/10] w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                                             />
                                         </div>
-                                    </div>
 
-                                    {/* Caption */}
-                                    <div className="mt-5 flex flex-1 flex-col border-b border-[#20235A]/10 pb-6">
+                                        {/* Caption */}
+                                        <div className="mt-5 border-b border-[#20235A]/10 pb-5">
+                                            <div className="flex items-center justify-between gap-4">
+                                                <div>
+                                                    <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
+                                                        Seminar Hall
+                                                    </p>
 
-                                        <div className="flex items-center justify-between gap-4">
-                                            <div>
-                                                <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
-                                                    Campus Infrastructure
-                                                </p>
+                                                    <h3 className="mt-2 font-serif text-2xl text-[#20235A] sm:text-3xl">
+                                                        {hall.title}
+                                                    </h3>
+                                                </div>
 
-                                                <h3 className="mt-2 font-serif text-2xl text-[#20235A] sm:text-3xl">
-                                                    {hall.title}
-                                                </h3>
+                                                <ArrowRight className="h-5 w-5 shrink-0 text-[#8F7746]" />
                                             </div>
 
-                                            <ArrowRight className="h-5 w-5 shrink-0 text-[#8F7746]" />
+                                            <p className="mt-4 max-w-xl text-sm leading-7 text-[#1E1917]/60 sm:text-base">
+                                                {hall.description}
+                                            </p>
                                         </div>
-
-                                        <p className="mt-4 max-w-xl text-sm leading-7 text-[#1E1917]/60 sm:text-base">
-                                            {hall.description}
-                                        </p>
                                     </div>
                                 </article>
                             ))}
-
                         </div>
                     </div>
                 </section>

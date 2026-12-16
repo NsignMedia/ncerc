@@ -10,7 +10,7 @@ import {
     Video,
     Wifi,
 } from 'lucide-react'
-import { asset } from "@/lib/asset";
+
 const smartRoomFeatures = [
     {
         icon: MonitorPlay,
@@ -189,53 +189,42 @@ const page = () => {
                 </section>
 
                 {/* =========================================================
-    MAIN SMART ROOM FEATURE
-========================================================= */}
+                    MAIN SMART ROOM FEATURE
+                ========================================================= */}
                 <section className="bg-[#FAF7F2] py-20 sm:py-24 lg:py-32">
                     <div className="mx-auto max-w-[1400px] px-6 sm:px-8 lg:px-12 xl:px-16">
-
-                        <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 xl:gap-24">
-
+                        <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-16 xl:gap-24">
                             {/* Image */}
-                            <div className="min-w-0">
-                                <div className="relative">
+                            <div className="relative">
+                                <div className="absolute -left-3 -top-3 z-10 flex h-14 w-14 items-center justify-center border border-[#D2B87C] bg-[#FAF7F2] sm:-left-4 sm:-top-4 sm:h-16 sm:w-16">
+                                    <span className="font-serif text-xl text-[#8F7746]">
+                                        01
+                                    </span>
+                                </div>
 
-                                    {/* Number */}
-                                    <div className="absolute -left-3 -top-3 z-10 flex h-14 w-14 items-center justify-center border border-[#D2B87C] bg-[#FAF7F2] sm:-left-4 sm:-top-4 sm:h-16 sm:w-16">
-                                        <span className="font-serif text-xl text-[#8F7746]">
-                                            01
-                                        </span>
-                                    </div>
+                                <div className="overflow-hidden">
+                                    <Image
+                                        src="https://ncerc.ac.in/images/dpt/mechatronics-engineering/SMART-ROOMS.jpg"
+                                        alt="NCERC Smart Room"
+                                        fill
+                                        sizes="(min-width: 1024px) 330px, 100vw"
+                                        className="aspect-[16/10] w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
+                                    />
+                                </div>
 
-                                    {/* Full Image */}
-                                    <div className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden bg-[#EAE6DD] p-2 sm:p-3">
-                                        <Image
-                                            src={asset(
-                                                "/images/dpt/mechatronics-engineering/Smart%20class%20room%20with%20smart%20board.png"
-                                            )}
-                                            alt="Smart classroom with BenQ smart board at NCERC"
-                                            fill
-                                            priority
-                                            sizes="(min-width: 1024px) 55vw, 100vw"
-                                            className="object-contain object-center"
-                                        />
-                                    </div>
+                                <div className="mt-4 flex items-center justify-between border-b border-[#20235A]/10 pb-4">
+                                    <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
+                                        Mechatronics Engineering
+                                    </span>
 
-                                    {/* Image Caption */}
-                                    <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-b border-[#20235A]/10 pb-4">
-                                        <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
-                                            Mechatronics Engineering
-                                        </span>
-
-                                        <span className="text-[11px] text-[#1E1917]/45">
-                                            Smart Learning Environment
-                                        </span>
-                                    </div>
+                                    <span className="text-[11px] text-[#1E1917]/45">
+                                        Smart Learning Environment
+                                    </span>
                                 </div>
                             </div>
 
                             {/* Content */}
-                            <div className="min-w-0">
+                            <div>
                                 <div className="flex items-center gap-4">
                                     <span className="h-px w-10 bg-[#D2B87C]" />
 
@@ -244,7 +233,7 @@ const page = () => {
                                     </span>
                                 </div>
 
-                                <h2 className="mt-6 font-serif text-4xl leading-[1.08] tracking-[-0.025em] text-[#20235A] sm:text-5xl lg:text-[3.5rem] xl:text-[3.7rem]">
+                                <h2 className="mt-6 font-serif text-4xl leading-[1.08] tracking-[-0.025em] text-[#20235A] sm:text-5xl lg:text-[3.7rem]">
                                     A classroom built
                                     <span className="block text-[#8F7746]">
                                         for the digital age.
@@ -260,7 +249,6 @@ const page = () => {
                                     into everyday academic sessions.
                                 </p>
 
-                                {/* Smart Board Information */}
                                 <div className="mt-8 border-t border-[#20235A]/10 pt-7">
                                     <div className="flex items-start gap-4">
                                         <MonitorPlay className="mt-1 h-5 w-5 shrink-0 text-[#8F7746]" />
@@ -280,7 +268,6 @@ const page = () => {
                                     </div>
                                 </div>
                             </div>
-
                         </div>
                     </div>
                 </section>

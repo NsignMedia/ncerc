@@ -43,103 +43,68 @@ const blogs: Blog[] = [
     },
     {
         id: "03",
-        date: "14 December 2026",
-        category: "Mech Engg",
+        date: "05 September 2026",
+        category: "NCERC",
         title:
-            "Why Opt for B.Tech Mechanical Engineering (Industry Integrated) Instead of Conventional B.Tech Mechanical Engineering?",
-        image: asset("/images/blogs/1412202601.webp"),
-        href: "/blogs/why-opt-btech-mechanical-engineering-industry-integrated-instead-of-conventional-btech-mechanical-engineering",
+            "Why Mechatronics Engineering Is Becoming a Game-Changer for Robotics and Automation",
+        image: "https://ncerc.ac.in/blogs/img/05092026.jpg",
+        href: "https://ncerc.ac.in/blogs/why-mechatronics-engineering-is-becoming-a-game-changer-for-robotics-and-automation.php",
     },
     {
         id: "04",
-        date: "14 December 2026",
-        category: "Mech Engg",
+        date: "31 August 2026",
+        category: "NCERC",
         title:
-            "Is Studying Mechanical Engineering a Good Choice for the Future?",
-        image: asset("/images/blogs/1412202602.webp"),
-        href: "/blogs/mechanical-engineering-a-good-choice-for-the-future",
+            "AI Can Process Billions of Data Points - Who Builds the Chips That Handle Them?",
+        image: "https://ncerc.ac.in/blogs/img/31082026.jpg",
+        href: "https://ncerc.ac.in/blogs/ai-can-process-billions-of-data-points-who-builds-the-chips-that-handle-them.php",
     },
     {
         id: "05",
-        date: "14 December 2026",
+        date: "29 August 2026",
         category: "NCERC",
         title:
-            "How Industry Integrated Engineering Programs Help Students Master Emerging Technologies and Build Successful Engineering Careers in Kerala",
-        image: asset("/images/blogs/1412202603.webp"),
-        href: "/blogs/how-industry-integrated-engineering-programs-help-students-master-emerging-technologies-and-build-successful-engineering-careers-in-kerala",
+            "Is Industry Integrated Mechanical Engineering Worth Studying in the Age of AI?",
+        image: "https://ncerc.ac.in/blogs/img/29082026_1.jpg",
+        href: "https://ncerc.ac.in/blogs/is-industry-integrated-mechanical-engineering-worth-studying-in-the-age-of-ai.php",
     },
     {
         id: "06",
-        date: "14 December 2026",
-        category: "MTE",
+        date: "29 August 2026",
+        category: "NCERC",
         title:
-            "Why B.Tech Mechatronics Engineering at NCERC Is The Future of Smart Manufacturing Careers",
-        image: asset("/images/blogs/1412202604.webp"),
-        href: "/blogs/why-b.tech-mechatronics-engineering-at-NCERC-is-the-future-of-smart-manufacturing-careers",
+            "The World Is Becoming One Giant Network: How Engineers Are Building the Connected Future",
+        image: "https://ncerc.ac.in/blogs/img/29082026.jpg",
+        href: "https://ncerc.ac.in/blogs/the-world-is-becoming-one-giant-network-how-engineers-are-building-the-connected-future.php",
     },
     {
         id: "07",
-        date: "15 December 2026",
-        category: "MTE",
+        date: "14 August 2026",
+        category: "NCERC",
         title:
-            "Is Mechatronics Engineering Your Pathway to Securing Tomorrow's Opportunities?",
-        image: asset("/images/blogs/15122026.webp"),
-        href: "/blogs/mechatronics-engineering-your-pathway-to-securing-tomorrows-opportunities",
+            "Is MCA Becoming Irrelevant Because of AI? Understanding the New Opportunities",
+        image: "https://ncerc.ac.in/blogs/img/14082026.jpg",
+        href: "https://ncerc.ac.in/blogs/is-mca-becoming-irrelevant-because-of-ai-understanding-the-new-opportunities.php",
     },
     {
         id: "08",
-        date: "15 December 2026",
+        date: "08 August 2026",
         category: "NCERC",
         title:
-            "The Rise of Smart Infrastructure and Career Opportunities for Engineering Students at NCERC",
-        image: asset("/images/blogs/1512202601.webp"),
-        href: "/blogs/the-rise-of-smart-infrastructure-and-career-opportunities-for-engineering-students-at-ncerc",
+            "Is an MBA Only for Getting a Management Job? Debunking the Myth",
+        image: "https://ncerc.ac.in/blogs/img/N08082026_2.jpg",
+        href: "https://ncerc.ac.in/blogs/is-an-mba-only-for-getting-a-management-job-debunking-the-myth.php",
     },
     {
         id: "09",
-        date: "15 December 2026",
-        category: "M.Tech",
-        title:
-            "Why M.Tech CSE is the Best Choice for Tech Careers & the Best CSE Colleges in Kerala You Should Opt For",
-        image: asset("/images/blogs/1512202602.webp"),
-        href: "/blogs/why-mtech-cse-is-the-best-choice-for-tech-career-and-the-best-cse-colleges-in-kerala-you-should-opt-for",
-    },
-    {
-        id: "10",
-        date: "15 December 2026",
-        category: "EEE",
-        title:
-            "Start Your Engineering Journey with the Best EEE College in Kerala",
-        image: asset("/images/blogs/1512202603.webp"),
-        href: "/blogs/start-your-engineering-journey-with-the-best-eee-college-in-kerala",
-    },
-    {
-        id: "11",
-        date: "15 December 2026",
-        category: "ECE",
-        title:
-            "Start Your Engineering Journey with the Best EEE College in Kerala",
-        image: asset("/images/blogs/1512202604.webp"),
-        href: "/blogs/best-electronics-and-communication-engineering-colleges-in-kerala-how-to-choose-the-right-one",
-    },
-    {
-        id: "12",
-        date: "15 December 2026",
-        category: "M.Tech",
-        title:
-            "How M.Tech in VLSI Design Opens Global Career Opportunities & Best College for M.Tech VLSI Design in Kerala",
-        image: asset("/images/blogs/1512202605.webp"),
-        href: "/blogs/how-mtech-in-vlsi-design-opens-global-career-opportunities-and-best-college-for-mtech-vlsi-design-in-kerala",
-    },
-    {
-        id: "13",
-        date: "15 December 2026",
+        date: "08 August 2026",
         category: "NCERC",
         title:
-            "Engineering Courses With Excellent Career Scope in Kerala & Top Engineering Colleges in Kerala You Should Choose",
-        image: asset("/images/blogs/1512202606.webp"),
-        href: "/blogs/engineering-courses-with-excellent-career-scope-in-kerala-and-top-engineering-colleges-in-kerala-you-should-choose",
+            "Can AI Turn Young Engineers Into Problem-Solvers? Exploring the New Engineering Mindset",
+        image: "https://ncerc.ac.in/blogs/img/N08082026_1.jpg",
+        href: "https://ncerc.ac.in/blogs/can-ai-turn-young-engineers-into-problem-solvers-exploring-the-new-engineering-mindset.php",
     },
+
 
 
 
@@ -154,8 +119,6 @@ const categories = [
     "EEE",
     "Mech Engg",
     "MTE",
-    "M.Tech",
-    "ECE",
 ];
 
 function BlogImage({
@@ -340,7 +303,7 @@ export default function Page() {
     const [searchQuery, setSearchQuery] = useState("");
     const [currentPage, setCurrentPage] = useState(1);
 
-    const blogsPerPage = 9;
+    const blogsPerPage = 6;
 
     const filteredBlogs = useMemo(() => {
         return blogs.filter((blog) => {

@@ -10,30 +10,32 @@ import {
     Zap,
 } from 'lucide-react';
 import Image from 'next/image';
-import { asset } from '@/lib/asset';
 const classrooms = [
     {
         number: '01',
         title: 'Aryabhatta Block',
-        image: asset('/images/dpt/mechatronics-engineering/CLASS-ROOMS1.jpg'),
+        image:
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/CLASS-ROOMS1.jpg',
         description:
             'The Aryabhatta Block forms one of the key academic spaces of NCERC, providing a structured environment for lectures, tutorials, faculty interaction and academic activities.',
     },
     {
         number: '02',
         title: 'Bhaskara Block',
-        image: asset('/images/dpt/mechatronics-engineering/CLASS-ROOMS2.jpg'),
+        image:
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/CLASS-ROOMS2.jpg',
         description:
             'The Bhaskara Block provides well-organized academic spaces designed to support classroom teaching, tutorials, faculty activities and the day-to-day learning requirements of students.',
     },
     {
         number: '03',
-        title: 'Smart Classrooms',
-        image: asset('/images/dpt/mechatronics-engineering/Smart%20class%20room%20with%20smart%20board.png'),
+        title: 'Class Rooms',
+        image:
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/CLASS-ROOMS3.jpg',
         description:
             'The classrooms of the Mechatronics Engineering programme provide a comfortable and focused setting for effective teaching, interaction, discussion and collaborative learning.',
     },
-];
+]
 
 const page = () => {
     return (
@@ -322,26 +324,22 @@ const page = () => {
                                         }
                                     >
                                         <div className="relative">
-
-                                            {/* Number */}
                                             <div className="absolute -left-3 -top-3 z-10 flex h-14 w-14 items-center justify-center border border-[#D2B87C] bg-[#FAF7F2] sm:-left-4 sm:-top-4 sm:h-16 sm:w-16">
                                                 <span className="font-serif text-xl text-[#8F7746]">
                                                     {classroom.number}
                                                 </span>
                                             </div>
 
-                                            {/* Classroom Image */}
-                                            <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#F2EFE8]">
+                                            <div className="overflow-hidden">
                                                 <Image
                                                     src={classroom.image}
-                                                    alt={`${classroom.title} - Mechatronics Engineering`}
+                                                    alt={classroom.title}
                                                     fill
-                                                    sizes="(min-width: 1024px) 50vw, 100vw"
-                                                    className="object-cover transition-transform duration-700 hover:scale-[1.03]"
+                                                    sizes="(min-width: 1024px) 330px, 100vw"
+                                                    className="aspect-[16/10] w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                                                 />
                                             </div>
 
-                                            {/* Image Caption */}
                                             <div className="mt-4 flex items-center justify-between border-b border-[#20235A]/10 pb-4">
                                                 <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
                                                     NCERC Campus

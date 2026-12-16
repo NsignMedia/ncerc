@@ -1,7 +1,7 @@
 import SiteHeader from '@/components/header/SiteHeader'
 import FooterSection from '@/components/home/FooterSection'
 import DepartmentNavigation from '../../DepartmentsNavigation/DepartmentsNavigation'
-import Image from 'next/image';
+import Image from 'next/image'
 import {
     ArrowRight,
     BookOpen,
@@ -13,11 +13,11 @@ import {
     Zap,
 } from 'lucide-react'
 import React from 'react'
-import { asset } from "@/lib/asset";
 
 /* =========================================================
    LABORATORY DATA
 ========================================================= */
+
 const laboratories = [
     {
         number: '01',
@@ -29,9 +29,10 @@ const laboratories = [
             'The laboratory is also used for research activities in machines and to carry out project works on energy conversion.',
         ],
         images: [
-            asset('/images/dpt/mechatronics-engineering/Research%20Lab.png'),
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab1.jpg',
         ],
     },
+
     {
         number: '02',
         semester: 'S3 MTR',
@@ -42,9 +43,10 @@ const laboratories = [
             'The basic objective is to give hands-on experience in the design and implementation of analog and mixed-signal circuits.',
         ],
         images: [
-            asset('/images/dpt/mechatronics-engineering/Advanced%20Computing%20Lab.png'),
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab2.jpg',
         ],
     },
+
     {
         number: '03',
         semester: 'S4 MTR',
@@ -58,9 +60,10 @@ const laboratories = [
             'Determine the efficiency and plot the characteristic curves of different types of pumps and turbines.',
         ],
         images: [
-            asset('/images/dpt/mechatronics-engineering/Advanced%20software%20lab.png'),
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab3.jpg',
         ],
     },
+
     {
         number: '04',
         semester: 'S4 MTR',
@@ -72,10 +75,11 @@ const laboratories = [
             'Digital circuits are less susceptible to noise or degradation in quality than analog circuits. It is also easier to perform error detection and correction with digital signals.',
         ],
         images: [
-            asset('/images/dpt/mechatronics-engineering/Cyber%20Security%20Lab.png'),
-            asset('/images/dpt/mechatronics-engineering/_Internet%20Technologies%20Lab.png'),
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab4.jpg',
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab5.jpg',
         ],
     },
+
     {
         number: '05',
         semester: 'S5 MTR',
@@ -87,9 +91,10 @@ const laboratories = [
             'The features and facilities available in this lab will help the students do their projects and enhance their knowledge about the latest trends and technologies.',
         ],
         images: [
-            asset('/images/dpt/mechatronics-engineering/Advanced%20Computing%20Lab.png'),
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab6.jpg',
         ],
     },
+
     {
         number: '06',
         semester: 'S5 MTR',
@@ -101,9 +106,10 @@ const laboratories = [
             'Along with this, practical sessions in the various measuring devices like LVDT, RTD, LDR, load cell and AD590 gives an edge to their successful industrial career.',
         ],
         images: [
-            asset('/images/dpt/mechatronics-engineering/CAD_CAM%20Lab.png'),
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab7.jpg',
         ],
     },
+
     {
         number: '07',
         semester: 'S6 MTR',
@@ -115,9 +121,10 @@ const laboratories = [
             'This lab acknowledges the scope of Computers in production technology and different expert systems used in manufacturing.',
         ],
         images: [
-            asset('/images/dpt/mechatronics-engineering/CAD_CAM%20Lab.png'),
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab8.jpg',
         ],
     },
+
     {
         number: '08',
         semester: 'S6 MTR',
@@ -128,10 +135,11 @@ const laboratories = [
             'After the success completion of this lab, students understand the practical concepts of the various measuring terminologies.',
         ],
         images: [
-            asset('/images/dpt/mechatronics-engineering/Engineering%20Graphics%20Lab.png'),
-            asset('/images/dpt/mechatronics-engineering/Research%20Lab.png'),
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab9.jpg',
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab10.jpg',
         ],
     },
+
     {
         number: '09',
         semester: 'S7 MTR',
@@ -141,11 +149,12 @@ const laboratories = [
             'To provide hands on experience on the working of hydraulic and pneumatic controls, speed control and PLC controllers and also helps the students to impart knowledge on programming of robots.',
         ],
         images: [
-            asset('/images/dpt/mechatronics-engineering/Advanced%20software%20lab.png'),
-            asset('/images/dpt/mechatronics-engineering/Cyber%20Security%20Lab.png'),
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab11.jpg',
+            'https://ncerc.ac.in/images/dpt/mechatronics-engineering/lab12.jpg',
         ],
     },
 ]
+
 const Page = () => {
     return (
         <>
@@ -229,16 +238,6 @@ const Page = () => {
                                     <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
                                         Laboratory Facilities
                                     </span>
-                                </div>
-                                <div className="relative mt-6 aspect-[4/3] w-full overflow-hidden rounded-xl">
-                                    <Image
-                                        src={asset('/images/dpt/mechatronics-engineering/Research%20Lab.png')}
-                                        alt="Research Lab - Department of Mechatronics Engineering"
-                                        fill
-                                        priority
-                                        sizes="(min-width: 1024px) 40vw, 100vw"
-                                        className="object-cover transition-transform duration-500 hover:scale-105"
-                                    />
                                 </div>
                             </div>
 
@@ -350,13 +349,13 @@ const Page = () => {
                                                 </div>
 
                                                 {lab.images.length === 1 ? (
-                                                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#F2EFE8]">
+                                                    <div className="overflow-hidden bg-[#F2EFE8]">
                                                         <Image
                                                             src={lab.images[0]}
                                                             alt={`${lab.title} - Mechatronics Engineering`}
                                                             fill
-                                                            sizes="(min-width: 1024px) 50vw, 100vw"
-                                                            className="object-cover transition-transform duration-700 group-hover:scale-[1.025]"
+                                                            sizes="(min-width: 1024px) 330px, 100vw"
+                                                            className="aspect-[16/10] h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]"
                                                         />
                                                     </div>
                                                 ) : (

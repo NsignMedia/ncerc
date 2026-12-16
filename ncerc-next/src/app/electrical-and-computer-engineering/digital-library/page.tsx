@@ -37,7 +37,7 @@ const resourceCards: ResourceCard[] = [
     title: "Course Materials",
     description:
       "Explore academic course materials that support classroom learning, revision and independent study.",
-    href: `https://newdemo.ncerc.ac.in/electrical-and-computer-engineering/digital-library`,
+    href: `${BASE}/course-materials`,
     icon: <BookOpen className="h-6 w-6" />,
   },
   {
@@ -45,7 +45,7 @@ const resourceCards: ResourceCard[] = [
     title: "University Question Papers",
     description:
       "Access university question papers to support examination preparation and academic practice.",
-    href: `https://newdemo.ncerc.ac.in/electrical-and-computer-engineering/university-question-papers`,
+    href: `${BASE}/university-question-papers`,
     icon: <Landmark className="h-6 w-6" />,
   },
   {
@@ -53,7 +53,7 @@ const resourceCards: ResourceCard[] = [
     title: "Sample Free Access E Books",
     description:
       "Explore selected free-access e-books and digital reading resources for academic learning.",
-    href: `https://newdemo.ncerc.ac.in/electrical-and-computer-engineering/free-acces-e-books-select`,
+    href: `${BASE}/free-acces-e-books-select`,
     icon: <Laptop className="h-6 w-6" />,
   },
 ];

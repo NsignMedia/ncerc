@@ -51,184 +51,117 @@ const articleSections = [
     // { id: "about-ncerc", number: "07", title: "Why Consider NCERC?" },
 ];
 
-export default function BlogpageTwo() {
+const page = () => {
     return (
         <main className="overflow-hidden bg-[#faf7f2] text-[#20235A]">
             {/* HEADER */}
             <SiteHeader />
 
             {/* EDITORIAL MAGAZINE HERO — preserve this design across blog pages */}
-            <section className="relative isolate overflow-hidden bg-[#20235A]">
+            <section className="relative isolate min-h-[760px] overflow-hidden bg-[#20235A] lg:min-h-[850px]">
+                <div
+                    className="absolute inset-0 -z-20 bg-cover bg-center"
+                    style={{
+                        backgroundImage:
+                            `url('${asset("/images/blogs/blog-hero-img.webp")}')`,
+                    }}
+                />
+                <div className="absolute inset-0 -z-10 bg-[#101629]/75" />
+                <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#101629]/95 via-[#101629]/70 to-[#101629]/20" />
 
-    {/* Background decoration */}
-    <div className="pointer-events-none absolute -left-40 top-20 h-[500px] w-[500px] rounded-full border border-white/[0.06]" />
-    <div className="pointer-events-none absolute -left-20 top-40 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
-    <div className="pointer-events-none absolute bottom-0 right-0 h-[400px] w-[400px] rounded-full bg-[#D2B87C]/[0.04] blur-3xl" />
+                <div className="pointer-events-none absolute right-[-100px] top-24 h-[420px] w-[420px] rounded-full border border-white/10" />
+                <div className="pointer-events-none absolute right-[-40px] top-40 h-[300px] w-[300px] rounded-full border border-[#D2B87C]/20" />
 
-    <div className="relative mx-auto max-w-[1500px] px-6 pb-10 pt-32 sm:px-10 lg:px-16 lg:pb-12 lg:pt-36">
-
-        {/* Editorial top bar */}
-        <div className="mb-10 flex items-center justify-between gap-4 border-b border-white/15 pb-5 lg:mb-14">
-            <div className="flex items-center gap-3">
-                <span className="h-px w-8 bg-[#D2B87C]" />
-                <span className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#E4CA91]">
-                    NCERC Journal
-                </span>
-            </div>
-
-            <span className="text-right text-[9px] font-medium uppercase tracking-[0.2em] text-white/60 sm:text-[10px]">
-                Knowledge · Education · Future
-            </span>
-        </div>
-
-        {/* Main split layout */}
-        <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 xl:gap-20">
-
-            {/* LEFT: Content */}
-            <div className="relative z-10 max-w-[760px]">
-
-                {/* Category */}
-                <div className="mb-8 flex flex-wrap items-center gap-3">
-                    <span className="rounded-full border border-[#D2B87C]/50 bg-[#D2B87C]/10 px-4 py-2 text-[9px] font-semibold uppercase tracking-[0.22em] text-[#E4CA91]">
-                        Admissions & Education
-                    </span>
-
-                    <span className="text-[10px] uppercase tracking-[0.18em] text-white/60">
-                        Engineering · Kerala
-                    </span>
-                </div>
-
-                {/* Intro line */}
-                <p className="mb-5 font-serif text-lg italic text-[#D2B87C] sm:text-xl">
-                    Making the right choice for tomorrow.
-                </p>
-
-                {/* Main heading */}
-                <h1 className="font-serif text-[clamp(2.7rem,5.2vw,5.2rem)] font-medium leading-[1.04] tracking-[-0.045em] text-white">
-                    Things to
-                    <span className="block text-[#E3C98F]">
-                        Consider Before
-                    </span>
-                </h1>
-
-                <h2 className="mt-5 max-w-[620px] font-serif text-[clamp(1.45rem,2.5vw,2.5rem)] leading-[1.2] tracking-[-0.025em] text-white/90">
-                    Joining an Engineering College
-                </h2>
-
-                {/* Description */}
-                <p className="mt-7 max-w-[570px] text-sm leading-8 text-white/70 sm:text-base">
-                    A practical guide to evaluating accreditation, autonomy,
-                    placements, faculty, campus life and the opportunities
-                    that shape your engineering future.
-                </p>
-
-                {/* CTA */}
-                <div className="mt-9 flex flex-col items-start gap-5 sm:flex-row sm:items-center">
-
-                    <Link
-                        href="#article"
-                        className="group inline-flex min-h-12 w-full items-center justify-center gap-4 bg-[#D2B87C] px-7 py-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#20235A] transition-all duration-300 hover:bg-white sm:w-fit"
-                    >
-                        Explore the article
-                        <ArrowRight
-                            size={15}
-                            className="transition-transform duration-300 group-hover:translate-x-1"
-                        />
-                    </Link>
-
-                    <span className="text-[10px] uppercase tracking-[0.16em] text-white/55">
-                        Your guide to choosing a college
-                    </span>
-                </div>
-
-                {/* Bottom content metadata */}
-                <div className="mt-12 flex flex-wrap items-center gap-x-7 gap-y-4 border-t border-white/15 pt-6">
-                    <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.15em] text-white/65">
-                        <BookOpen size={14} className="text-[#D2B87C]" />
-                        NCERC Editorial
-                    </div>
-
-                    <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.15em] text-white/65">
-                        <GraduationCap size={15} className="text-[#D2B87C]" />
-                        Engineering Education
-                    </div>
-                </div>
-            </div>
-
-            {/* RIGHT: Image composition with dissolving edges */}
-            <div className="relative mx-auto w-full max-w-[620px] lg:ml-auto">
-
-                {/* Soft decorative glow */}
-                <div className="pointer-events-none absolute inset-0 scale-90 bg-[#D2B87C]/10 blur-[90px]" />
-
-                {/* Main image */}
-                <div className="group relative aspect-[4/4.5] overflow-hidden sm:aspect-[5/4.5] lg:aspect-[4/4.8]">
-
-                    {/* Image with soft dissolving edges */}
-                    <div
-                        className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-105"
-                        style={{
-                            backgroundImage: `url(${asset("/images/blogs/14122026.webp")})`,
-                            WebkitMaskImage:
-                                "linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 10%, black 88%, transparent 100%)",
-                            WebkitMaskComposite: "source-in",
-                            maskImage:
-                                "linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 10%, black 88%, transparent 100%)",
-                        }}
-                    />
-
-                    {/* Atmospheric overlays */}
-                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#20235A]/75 via-transparent to-[#20235A]/20" />
-                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#20235A]/30 via-transparent to-[#20235A]/10" />
-
-                    {/* Image label */}
-                    <div className="absolute left-5 top-5 flex items-center gap-3 border border-white/25 bg-[#20235A]/70 px-4 py-3 backdrop-blur-md sm:left-7 sm:top-7">
-                        <span className="h-2 w-2 rounded-full bg-[#D2B87C]" />
-                        <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-white">
-                            NCERC Journal
+                <div className="relative mx-auto flex min-h-[760px] max-w-[1500px] flex-col justify-between px-6 pb-12 pt-32 sm:px-10 lg:min-h-[850px] lg:px-20 lg:pb-16">
+                    <div className="flex items-center justify-between gap-4 border-b border-white/20 pb-5">
+                        <div className="flex items-center gap-3">
+                            <span className="h-px w-8 bg-[#D2B87C]" />
+                            <span className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#E4CA91]">
+                                NCERC Journal
+                            </span>
+                        </div>
+                        <span className="text-[9px] font-medium uppercase tracking-[0.22em] text-white/70">
+                            Knowledge · Education · Future
                         </span>
                     </div>
 
-                    {/* Image bottom caption */}
-                    <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
-                        <span className="text-[9px] font-semibold uppercase tracking-[0.25em] text-[#E3C98F]">
-                            Explore · Understand · Choose
+                    <div className="grid items-end gap-12 py-16 lg:grid-cols-[1fr_280px] lg:gap-20">
+                        <div className="max-w-[920px]">
+                            <div className="mb-8 flex items-center gap-3">
+                                <span className="rounded-full border border-[#D2B87C]/50 px-4 py-2 text-[9px] font-semibold uppercase tracking-[0.22em] text-[#E4CA91]">
+                                    Admissions & Education
+                                </span>
+                                <span className="text-[10px] uppercase tracking-[0.18em] text-white/60">
+                                    Engineering · Kerala
+                                </span>
+                            </div>
+
+                            <p className="mb-5 font-serif text-lg italic text-[#D2B87C] sm:text-xl">
+                                Making the right choice for tomorrow.
+                            </p>
+
+                            <h1 className="max-w-[950px] font-serif text-[clamp(2.7rem,6vw,5.8rem)] font-medium leading-[1.04] tracking-[-0.045em] text-white">
+                                Things to
+                                <span className="block text-[#E3C98F]">Consider Before</span>
+                                <span className="mt-3 block max-w-[850px] text-[clamp(1.5rem,3.1vw,3rem)] leading-[1.18] tracking-[-0.025em] text-white/90">
+                                    Joining an Engineering College
+                                </span>
+                            </h1>
+
+                            <p className="mt-8 max-w-[650px] text-sm leading-8 text-white/75 sm:text-base">
+                                A practical guide to evaluating accreditation, autonomy,
+                                placements, faculty, campus life and the opportunities
+                                that shape your engineering future.
+                            </p>
+
+                            <div className="mt-10 flex flex-wrap items-center gap-4">
+                                <Link
+                                    href="#article"
+                                    className="group inline-flex min-h-12 items-center gap-4 bg-[#D2B87C] px-7 py-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#20235A] transition-all duration-300 hover:bg-white"
+                                >
+                                    Explore the article
+                                    <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
+                                </Link>
+                                <span className="text-[10px] uppercase tracking-[0.18em] text-white/60">
+                                    Your guide to choosing a college
+                                </span>
+                            </div>
+                        </div>
+
+                        <div className="hidden border-l border-white/25 pl-8 lg:block">
+                            <span className="font-serif text-6xl text-[#D2B87C]">01</span>
+                            <p className="mt-5 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#E3C98F]">
+                                Inside this edition
+                            </p>
+                            <p className="mt-4 font-serif text-left text-2xl leading-snug text-white">
+                                A clearer perspective on choosing your engineering college.
+                            </p>
+                            <div className="mt-8 h-px w-full bg-white/20" />
+                            <p className="mt-5 text-xs leading-7 text-white/60">
+                                Explore the academic standards, learning environment
+                                and student opportunities that matter when selecting
+                                an institution.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div className="flex flex-wrap items-center justify-between gap-5 border-t border-white/20 pt-6">
+                        <div className="flex flex-wrap items-center gap-6">
+                            <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.15em] text-white/65">
+                                <BookOpen size={14} className="text-[#D2B87C]" />
+                                NCERC Editorial
+                            </div>
+                            <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.15em] text-white/65">
+                                <GraduationCap size={15} className="text-[#D2B87C]" />
+                                Engineering Education
+                            </div>
+                        </div>
+                        <span className="text-[9px] uppercase tracking-[0.22em] text-[#E3C98F]">
+                            Read · Learn · Discover
                         </span>
-
-                        <p className="mt-3 max-w-[350px] font-serif text-2xl leading-snug text-white sm:text-3xl">
-                            Your future deserves a thoughtful beginning.
-                        </p>
-
-                        <div className="mt-5 h-px w-16 bg-[#D2B87C]" />
                     </div>
                 </div>
-
-                {/* Floating edition number */}
-                <div className="absolute -bottom-5 -right-3 z-10 flex h-[88px] w-[88px] flex-col items-center justify-center border border-[#D2B87C]/50 bg-[#D2B87C] text-[#20235A] shadow-xl sm:-right-6 sm:h-[105px] sm:w-[105px]">
-                    <span className="font-serif text-3xl leading-none sm:text-4xl">
-                        02
-                    </span>
-                    <span className="mt-2 text-[8px] font-bold uppercase tracking-[0.18em]">
-                        Edition
-                    </span>
-                </div>
-
-            </div>
-        </div>
-
-        {/* Bottom editorial footer */}
-        <div className="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-white/15 pt-6 lg:mt-20">
-            <span className="text-[9px] uppercase tracking-[0.22em] text-white/50">
-                Knowledge · Education · Future
-            </span>
-
-            <span className="text-[9px] uppercase tracking-[0.22em] text-[#E3C98F]">
-                Read · Learn · Discover
-            </span>
-        </div>
-
-    </div>
-</section>
+            </section>
 
             {/* ARTICLE INTRODUCTION */}
             <section className="border-b border-[#20235A]/10 bg-[#faf7f2]">
@@ -470,4 +403,4 @@ export default function BlogpageTwo() {
     );
 };
 
-
+export default page;

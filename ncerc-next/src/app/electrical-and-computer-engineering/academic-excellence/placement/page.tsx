@@ -12,7 +12,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
-import { asset } from "@/lib/asset";
+
 interface PlacementRecord {
   slNo: number;
   name: string;
@@ -25,81 +25,62 @@ interface PlacementImage {
   src: string;
   alt: string;
 }
-const PLACEMENT_BASE =
-  "/images/dpt/electrical-and-electronics-engineering/placement";
-
-const placementAsset = (file: string) =>
-  asset(`${PLACEMENT_BASE}/${file}`);
 
 const placementImages: PlacementImage[] = [
   {
-    src: placementAsset("patents.jpg"),
-    alt: "Electrical and Computer Engineering student patents",
-  },
-  {
-    src: placementAsset("placement1.jpg"),
+    src: "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/patents.jpg",
     alt: "Electrical and Computer Engineering placement activities",
   },
   {
-    src: placementAsset("placement2.jpg"),
-    alt: "Electrical and Computer Engineering placement highlights",
+    src: "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/placement1.jpg",
+    alt: "Electrical and Computer Engineering placement activities",
   },
   {
-    src: placementAsset("eeeplacement1.webp"),
-    alt: "Electrical and Computer Engineering placement activity 1",
-  },
-  {
-    src: placementAsset("eeeplacement2.webp"),
-    alt: "Electrical and Computer Engineering placement activity 2",
-  },
-  {
-    src: placementAsset("eeeplacement3.webp"),
-    alt: "Electrical and Computer Engineering placement activity 3",
-  },
-  {
-    src: placementAsset("eeeplacement4.webp"),
-    alt: "Electrical and Computer Engineering placement activity 4",
-  },
-  {
-    src: placementAsset("eeeplacement5.webp"),
-    alt: "Electrical and Computer Engineering placement activity 5",
+    src: "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/placement2.jpg",
+    alt: "Electrical and Computer Engineering placement activities",
   },
 ];
+
 const placementData: PlacementRecord[] = [
   {
     slNo: 1,
     name: "ABHIJIT KRISHNAN A",
     company: "ACCENTA EDUCAION (JUNIOR TRAINER)",
     year: 2019,
-    photo: placementAsset("ABHIJIT.jpg"),
+    photo:
+      "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/ABHIJIT.jpg",
   },
   {
     slNo: 2,
     name: "ARJUN A",
     company: "ACCENTA EDUCAION (JUNIOR TRAINER)",
     year: 2019,
-    photo: placementAsset("ARJUN.jpg"),
+    photo:
+      "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/ARJUN.jpg",
   },
   {
     slNo: 3,
     name: "ARJUN A",
     company: "ACCENTA EDUCAION (JUNIOR TRAINER)",
     year: 2019,
-    photo: placementAsset("ARJUN.jpg"),
+    photo:
+      "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/DIYA.jpg",
   },
   {
     slNo: 4,
     name: "HIMA M",
     company: "ACCENTA EDUCAION (JUNIOR TRAINER)",
     year: 2019,
-    photo: placementAsset("HIMA.jpg"),
+    photo:
+      "https://ncerc.ac.in/images/dpt/electrical-and-electronics-engineering/placement/DIYA.jpg",
   },
   {
     slNo: 5,
     name: "LESLY CATHERINE",
     company: "ACCENTA EDUCAION (JUNIOR TRAINER)",
     year: 2019,
-    photo: placementAsset("LESLY.jpg"),
+    photo:
+      "/images/dpt/electrical-and-electronics-engineering/LESLY.jpg",
   },
   {
     slNo: 6,
@@ -107,17 +88,335 @@ const placementData: PlacementRecord[] = [
     company:
       "ACCENTA EDUCAION (JUNIOR TRAINER), IDBI FEDERAL LIFE INSURANCE (AGENCY LEADER)",
     year: 2019,
-    photo: placementAsset("PAVAN.jpg"),
+    photo:
+      "/images/dpt/electrical-and-electronics-engineering/PAVAN.jpg",
   },
   {
     slNo: 7,
     name: "VISHNU MENON P",
     company: "ACCENTA EDUCAION (JUNIOR TRAINER)",
     year: 2019,
-    photo: placementAsset("VISHNU.jpg"),
+    photo:
+      "/images/dpt/electrical-and-electronics-engineering/VISHNU.jpg",
   },
-
-  // Keep all your remaining placement records (2018–2015) unchanged.
+  {
+    slNo: 8,
+    name: "ANAND P MENON",
+    company: "AMAZON",
+    year: 2018,
+  },
+  {
+    slNo: 9,
+    name: "JIJITHA MOL",
+    company: "ACCENTA EDUCATION, AMAZON, HINDUJA GLOBAL",
+    year: 2018,
+  },
+  {
+    slNo: 10,
+    name: "JUSTIN D JAMES",
+    company: "AMAZON",
+    year: 2018,
+  },
+  {
+    slNo: 11,
+    name: "NIKHIL BABU",
+    company: "GALORE NETWORKS",
+    year: 2018,
+  },
+  {
+    slNo: 12,
+    name: "SIVA PRASAD SIVADASAN",
+    company: "ACCENTA EDUCATION",
+    year: 2018,
+  },
+  {
+    slNo: 13,
+    name: "ALISHA DAVIS",
+    company: "AMAZON",
+    year: 2018,
+  },
+  {
+    slNo: 14,
+    name: "CHANDNI A SHAJI",
+    company: "AMAZON",
+    year: 2018,
+  },
+  {
+    slNo: 15,
+    name: "SHYAM JANAN",
+    company: "AMAZON",
+    year: 2018,
+  },
+  {
+    slNo: 16,
+    name: "SIDDARTH KRISHNAN",
+    company: "AMAZON",
+    year: 2018,
+  },
+  {
+    slNo: 17,
+    name: "PRAVEEN N M",
+    company: "AMAZON",
+    year: 2018,
+  },
+  {
+    slNo: 18,
+    name: "KIRAN M K",
+    company: "AMAZON",
+    year: 2018,
+  },
+  {
+    slNo: 19,
+    name: "AJEESH C G",
+    company: "AMAZON, HINDUJA GLOBAL",
+    year: 2018,
+  },
+  {
+    slNo: 20,
+    name: "ARAVIDN R PISHARODY",
+    company: "AMAZON",
+    year: 2018,
+  },
+  {
+    slNo: 21,
+    name: "SUNAINA J",
+    company: "HINDUJA GLOBAL",
+    year: 2018,
+  },
+  {
+    slNo: 22,
+    name: "PREETHY RAMADOSS",
+    company: "HINDUJA GLOBAL, V DART & FACE",
+    year: 2018,
+  },
+  {
+    slNo: 23,
+    name: "SARANGI M V",
+    company: "HINDUJA GLOBAL",
+    year: 2018,
+  },
+  {
+    slNo: 24,
+    name: "MARIYA PAUL",
+    company: "HINDUJA GLOBAL",
+    year: 2018,
+  },
+  {
+    slNo: 25,
+    name: "KEERTHI U P",
+    company: "HINDUJA GLOBAL",
+    year: 2018,
+  },
+  {
+    slNo: 26,
+    name: "ROSNA S",
+    company: "V DART & FACE",
+    year: 2018,
+  },
+  {
+    slNo: 26,
+    name: "KAILAS A P",
+    company: "ACCENTA TRAINING SOLUTIONS",
+    year: 2017,
+  },
+  {
+    slNo: 27,
+    name: "SARATH SYAM GOPAL",
+    company: "ACCENTA TRAINING SOLUTIONS",
+    year: 2017,
+  },
+  {
+    slNo: 28,
+    name: "AISWARYA MS",
+    company: "VEE TECHNOLOGIES",
+    year: 2017,
+  },
+  {
+    slNo: 29,
+    name: "AISWARYA U",
+    company: "SOLVERS INDIA",
+    year: 2017,
+  },
+  {
+    slNo: 30,
+    name: "AKSHAY KUMAR",
+    company: "SOLVERS INDIA",
+    year: 2017,
+  },
+  {
+    slNo: 31,
+    name: "AINA THERESA PEREEIRA",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 32,
+    name: "ANEESH A",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 33,
+    name: "APARNA R",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 34,
+    name: "ARJUN R",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 35,
+    name: "ASWATHI S",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 36,
+    name: "HANAN C A",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 37,
+    name: "JITHIRA A K",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 38,
+    name: "NABEEL KOCHUBAVA T",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 39,
+    name: "PRASUTHA T PRASADH",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 40,
+    name: "RESHMI KRISHNA V",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 41,
+    name: "SANGEETH BALU K",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 42,
+    name: "SAROJA P",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 43,
+    name: "SREELAKSHMI S",
+    company: "INFOSYS",
+    year: 2016,
+  },
+  {
+    slNo: 44,
+    name: "SMRITI V",
+    company: "FACE",
+    year: 2016,
+  },
+  {
+    slNo: 45,
+    name: "ARUN P. S",
+    company: "FACE, SRIRAM TRANSPORT FINANCE LTD",
+    year: 2016,
+  },
+  {
+    slNo: 46,
+    name: "MOHAMMED RAFEEQ UMMER",
+    company: "FACE, SUTHERLAND- BPO",
+    year: 2016,
+  },
+  {
+    slNo: 47,
+    name: "AISHWARYA RAJA GOPALAN",
+    company: "FACE",
+    year: 2016,
+  },
+  {
+    slNo: 48,
+    name: "DHANA LAKSHMI",
+    company: "FACE",
+    year: 2016,
+  },
+  {
+    slNo: 49,
+    name: "ASWIN A NAIR",
+    company: "ADITHYA BIRLA- BPO, TECH MAHINDRA- BPO",
+    year: 2016,
+  },
+  {
+    slNo: 50,
+    name: "VISHNUPRIYA P",
+    company: "SUTHERLAND- BPO",
+    year: 2016,
+  },
+  {
+    slNo: 51,
+    name: "NIDHI MOHANDAS",
+    company: "SUTHERLAND- BPO",
+    year: 2016,
+  },
+  {
+    slNo: 52,
+    name: "LINI JOYS",
+    company: "THINK& LEARN, SYNTEL",
+    year: 2016,
+  },
+  {
+    slNo: 53,
+    name: "M S PRADEEP",
+    company: "INFOSYS",
+    year: 2015,
+  },
+  {
+    slNo: 54,
+    name: "SHILPA SETHUMADAVAN",
+    company: "FACE",
+    year: 2015,
+  },
+  {
+    slNo: 55,
+    name: "AMBIKA ASOK",
+    company: "SUTHERLAND",
+    year: 2015,
+  },
+  {
+    slNo: 56,
+    name: "KARTHIKA MENON K",
+    company: "INFOSYS",
+    year: 2015,
+  },
+  {
+    slNo: 57,
+    name: "SHINU ISMAIL S",
+    company: "INFOSYS",
+    year: 2015,
+  },
+  {
+    slNo: 58,
+    name: "SRUTHY MUKUNDAN",
+    company: "INFOSYS",
+    year: 2015,
+  },
+  {
+    slNo: 59,
+    name: "RESHMA B",
+    company: "INFOSYS",
+    year: 2015,
+  },
 ];
 
 export default function PlacementPage() {

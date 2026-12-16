@@ -13,7 +13,9 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "dyjws44yo4y63.cloudfront.net" },
     ],
   },
+
   experimental: {
+    // Reduce parallel build processes to avoid EMFILE errors.
     cpus: 1,
     staticGenerationMaxConcurrency: 1,
     staticGenerationMinPagesPerWorker: 25,
