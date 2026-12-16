@@ -38,8 +38,6 @@ interface ResourceCard {
   href?: string;
   type: "link" | "ebook-modal" | "lab-modal";
   icon: ElementType;
-  target?: string;
-  rel?: string;
 }
 
 // E-Books PDF Documents
@@ -107,38 +105,28 @@ const resourceCards: ResourceCard[] = [
   {
     title: "COURSE MATERIALS",
     description: "Access academic notes and course-related study materials.",
-    href: `https://newdemo.ncerc.ac.in/computer-science-and-engineering/course-materials`,
+    href: `${BASE_PATH}/course-materials`,
     type: "link",
     icon: BookOpen,
-    target: "_blank",
-    rel: "noopener noreferrer",
   },
   {
     title: "E-BOOKS",
-    href: "https://newdemo.ncerc.ac.in/downloads/dpt/computer-science-and-engineering/FREE%20E-books%20Access%20for%20CSE.pdf",
     description: "Explore digital books and additional reading resources.",
     type: "ebook-modal",
     icon: GraduationCap,
-    target: "_blank",
-    rel: "noopener noreferrer",
   },
   {
     title: "LAB MANUALS",
-    href: "https://newdemo.ncerc.ac.in/computer-science-and-engineering/labmanuals.php",
     description: "Browse laboratory manuals and practical workbooks.",
     type: "lab-modal",
     icon: ClipboardList,
-    target: "_blank",
-    rel: "noopener noreferrer",
   },
   {
     title: "UNIVERSITY QUESTION PAPERS",
     description: "Find previous university examination question papers.",
-    href: `https://newdemo.ncerc.ac.in/computer-science-and-engineering/university-question-papers`,
+    href: `${BASE_PATH}/university-question-papers`,
     type: "link",
     icon: Landmark,
-    target: "_blank",
-    rel: "noopener noreferrer",
   },
 ];
 
@@ -357,8 +345,6 @@ export default function DigitalLibraryPage() {
                   <Link
                     key={card.title}
                     href={card.href!}
-                    target={card.target}
-                    rel={card.rel}
                     className={cardClassName}
                   >
                     {cardContent}
