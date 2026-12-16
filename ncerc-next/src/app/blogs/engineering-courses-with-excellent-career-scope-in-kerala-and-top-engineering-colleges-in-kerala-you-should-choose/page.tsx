@@ -14,10 +14,6 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import { asset } from "@/lib/asset";
 
-/* =========================================================
-   SEO METADATA
-========================================================= */
-
 export const metadata: Metadata = {
     title: "Best engineering colleges in Kerala| Engineering college in Palakkad",
     description:

@@ -21,20 +21,6 @@ type Publication = {
     type: "Newsletter" | "Magazine";
     year?: string;
 };
-
-/*
- * Add the actual newsletter / magazine documents here.
- *
- * Example:
- * {
- *   number: "01",
- *   title: "EEE Department Newsletter",
- *   description: "Department newsletter covering academic activities and achievements.",
- *   href: "/documents/eee-newsletter.pdf",
- *   type: "Newsletter",
- *   year: "2025",
- * }
- */
 const publicationItems: Publication[] = [];
 
 export default function NewsLettersPage() {

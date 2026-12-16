@@ -20,16 +20,9 @@ import {
     HeartPulse,
     Cpu,
 } from "lucide-react";
-
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import { asset } from "@/lib/asset";
-import Page from "../page";
-
-/* =========================================================
-   SEO METADATA
-========================================================= */
-
 export const metadata: Metadata = {
     title: "Best Mechanical Engineering Colleges in Thrissur | Mechanical Engineering in Palakkad",
     description:
