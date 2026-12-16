@@ -52,13 +52,13 @@ export default function FacultyDetailsPage() {
   ];
 
   const courses = [
-    { year: "2026", stream: "B.Tech", semester: "4", branch: "ECE", subject: "Electrical Machines I" },
-    { year: "2026", stream: "B.Tech", semester: "4", branch: "ECE", subject: "Electrical Machines I Lab" },
+    { year: "2026", stream: "B.Tech", semester: "4", branch: "EEE", subject: "Electrical Machines I" },
+    { year: "2026", stream: "B.Tech", semester: "4", branch: "EEE", subject: "Electrical Machines I Lab" },
     { year: "2026", stream: "B.Tech", semester: "2", branch: "ME", subject: "Basics of Electrical Engineering" },
-    { year: "2026", stream: "B.Tech", semester: "2", branch: "ECE", subject: "Electrical Workshop" },
-    { year: "2025", stream: "B.Tech", semester: "5", branch: "ECE", subject: "Synchronous and Induction Machines" },
-    { year: "2025", stream: "B.Tech", semester: "5", branch: "ECE", subject: "Electrical Machines II Lab" },
-    { year: "2025", stream: "B.Tech", semester: "7", branch: "ECE", subject: "Electric Drives" },
+    { year: "2026", stream: "B.Tech", semester: "2", branch: "EEE", subject: "Electrical Workshop" },
+    { year: "2025", stream: "B.Tech", semester: "5", branch: "EEE", subject: "Synchronous and Induction Machines" },
+    { year: "2025", stream: "B.Tech", semester: "5", branch: "EEE", subject: "Electrical Machines II Lab" },
+    { year: "2025", stream: "B.Tech", semester: "7", branch: "EEE", subject: "Electric Drives" },
     { year: "2025", stream: "B.Tech", semester: "1", branch: "ELE", subject: "Basics of Electrical Engineering" },
     { year: "2025", stream: "B.Tech", semester: "1", branch: "ELE", subject: "Electrical Workshop" },
   ];
@@ -185,7 +185,7 @@ export default function FacultyDetailsPage() {
       year: "2026",
       stream: "B.Tech",
       semester: "8",
-      branch: "ECE",
+      branch: "EEE",
       subject: "Industrial Instrumentation and Automation",
     },
     {
@@ -206,14 +206,14 @@ export default function FacultyDetailsPage() {
       year: "2026",
       stream: "B.Tech",
       semester: "5",
-      branch: "ECE",
+      branch: "EEE",
       subject: "Management for Engineers",
     },
     {
       year: "2026",
       stream: "B.Tech",
       semester: "3",
-      branch: "ECE",
+      branch: "EEE",
       subject: "Engineering Ethics and Sustainable Development",
     },
     {
@@ -292,7 +292,7 @@ export default function FacultyDetailsPage() {
       year: "2026",
       stream: "B. Tech",
       sem: "VIII",
-      branch: "ECE",
+      branch: "EEE",
       subject: "ELECTRICAL SYSTEM DESIGN AND ESTIMATION",
     },
     {
@@ -332,7 +332,7 @@ export default function FacultyDetailsPage() {
       year: "2025",
       stream: "B. Tech",
       sem: "IV",
-      branch: "ECE",
+      branch: "EEE",
       subject: "ELECTRICAL CIRCUITS AND NETWORKS",
     },
     {
@@ -348,7 +348,7 @@ export default function FacultyDetailsPage() {
       year: "2025",
       stream: "B. Tech",
       sem: "IV",
-      branch: "ECE",
+      branch: "EEE",
       subject: "CIRCUITS AND MEASUREMENT LAB",
     },
     {
@@ -405,7 +405,7 @@ export default function FacultyDetailsPage() {
       year: "2026",
       stream: "BTech",
       semester: "S8",
-      branch: "ECE",
+      branch: "EEE",
       subject: "Power Quality",
     },
     {
@@ -413,7 +413,7 @@ export default function FacultyDetailsPage() {
       year: "2026",
       stream: "BTech",
       semester: "S6",
-      branch: "ECE",
+      branch: "EEE",
       subject: "Renewable Energy Systems",
     },
     {
@@ -421,7 +421,7 @@ export default function FacultyDetailsPage() {
       year: "2026",
       stream: "BTech",
       semester: "S8",
-      branch: "ECE",
+      branch: "EEE",
       subject: "Projcet Phase II",
     },
     {
@@ -429,7 +429,7 @@ export default function FacultyDetailsPage() {
       year: "2025",
       stream: "BTech",
       semester: "S7",
-      branch: "ECE",
+      branch: "EEE",
       subject: "Industrial Safety Engineering",
     },
     {
@@ -453,7 +453,7 @@ export default function FacultyDetailsPage() {
       year: "2025",
       stream: "BTech",
       semester: "S5",
-      branch: "ECE",
+      branch: "EEE",
       subject: "Microprocessors and Microcontrollers Lab",
     },
   ];
@@ -925,14 +925,14 @@ export default function FacultyDetailsPage() {
                     </thead>
                     <tbody>
                       {[
-                        ["1", "2024", "BTech", "6", "ECE", "Power Systems II"],
+                        ["1", "2024", "BTech", "6", "EEE", "Power Systems II"],
                         ["2", "2024", "BTech", "4", "ECE", "Constitution of India"],
-                        ["3", "2024", "BTech", "5", "ECE", "Power Systems I"],
-                        ["4", "2024", "BTech", "1", "ECE & ME", "Algorithmic Thinking with Python"],
-                        ["5", "2025", "BTech", "4", "ECE", "Digital Electronics"],
-                        ["6", "2025", "BTech", "5", "ECE", "Signals & Systems"],
-                        ["7", "2025", "BTech", "3", "ECE & ME", "Introduction to AI & DS"],
-                        ["8", "2026", "BTech", "6", "ECE", "Power Electronics"],
+                        ["3", "2024", "BTech", "5", "EEE", "Power Systems I"],
+                        ["4", "2024", "BTech", "1", "EEE & ME", "Algorithmic Thinking with Python"],
+                        ["5", "2025", "BTech", "4", "EEE", "Digital Electronics"],
+                        ["6", "2025", "BTech", "5", "EEE", "Signals & Systems"],
+                        ["7", "2025", "BTech", "3", "EEE & ME", "Introduction to AI & DS"],
+                        ["8", "2026", "BTech", "6", "EEE", "Power Electronics"],
                         ["9", "2026", "MTech", "2", "Interdisciplinary", "Reliability Engineering"],
                       ].map((course, index) => (
                         <tr
@@ -1333,10 +1333,10 @@ export default function FacultyDetailsPage() {
 
                       <tbody>
                         {[
-                          ["1", "2026", "B. Tech", "IV", "ECE", "Microcontrollers and interfacing Techniques"],
-                          ["2", "2026", "B. Tech", "IV", "ECE", "Microcontrollers and interfacing Techniques Lab"],
+                          ["1", "2026", "B. Tech", "IV", "EEE", "Microcontrollers and interfacing Techniques"],
+                          ["2", "2026", "B. Tech", "IV", "EEE", "Microcontrollers and interfacing Techniques Lab"],
                           ["3", "2026", "B. Tech", "IV", "MTR", "Economics for Engineers"],
-                          ["4", "2026", "B. Tech", "IV", "ECE", "Economics for Engineers"],
+                          ["4", "2026", "B. Tech", "IV", "EEE", "Economics for Engineers"],
                           ["5", "2026", "B. Tech", "II", "ME", "Basic Electronics Engineering"],
                           ["6", "2026", "B. Tech", "II", "ME", "Basic Electronics Engineering Lab"],
                         ].map((course, index) => (
@@ -1827,14 +1827,14 @@ export default function FacultyDetailsPage() {
 
                       <tbody>
                         {[
-                          ["1", "2026", "B. Tech", "IV", "ECE", "Digital Electronics"],
-                          ["2", "2025", "B. Tech", "III", "ECE", "Introduction to Artificial Intelligence and Data Science"],
-                          ["3", "2023", "B. Tech", "VI", "ECE", "Comprehensive Course Work"],
-                          ["4", "2023", "M. Tech", "I", "ECE", "Dynamics of Linear Systems"],
-                          ["5", "2022", "B. Tech", "V", "ECE", "Disaster Management"],
-                          ["6", "2022", "B. Tech", "VII", "ECE", "Advanced Control Systems"],
-                          ["7", "2022", "B. Tech", "VII", "ECE", "Control Systems Lab"],
-                          ["8", "2022", "B. Tech", "VII", "ECE", "Seminar"],
+                          ["1", "2026", "B. Tech", "IV", "EEE", "Digital Electronics"],
+                          ["2", "2025", "B. Tech", "III", "EEE", "Introduction to Artificial Intelligence and Data Science"],
+                          ["3", "2023", "B. Tech", "VI", "EEE", "Comprehensive Course Work"],
+                          ["4", "2023", "M. Tech", "I", "EEE", "Dynamics of Linear Systems"],
+                          ["5", "2022", "B. Tech", "V", "EEE", "Disaster Management"],
+                          ["6", "2022", "B. Tech", "VII", "EEE", "Advanced Control Systems"],
+                          ["7", "2022", "B. Tech", "VII", "EEE", "Control Systems Lab"],
+                          ["8", "2022", "B. Tech", "VII", "EEE", "Seminar"],
                         ].map((course, index) => (
                           <tr
                             key={course[0]}
@@ -2443,16 +2443,16 @@ export default function FacultyDetailsPage() {
 
                       <tbody>
                         {[
-                          ["1", "2026", "B. Tech", "VI", "ECE", "POWER SYSTEMS II"],
-                          ["2", "2026", "B. Tech", "VI", "ECE", "POWER SYSTEMS LAB"],
-                          ["3", "2026", "B. Tech", "VIII", "ECE", "ENERGY MANAGEMENT"],
-                          ["4", "2025", "B. Tech", "V", "ECE", "SIGNALS AND SYSTEMS"],
+                          ["1", "2026", "B. Tech", "VI", "EEE", "POWER SYSTEMS II"],
+                          ["2", "2026", "B. Tech", "VI", "EEE", "POWER SYSTEMS LAB"],
+                          ["3", "2026", "B. Tech", "VIII", "EEE", "ENERGY MANAGEMENT"],
+                          ["4", "2025", "B. Tech", "V", "EEE", "SIGNALS AND SYSTEMS"],
                           ["5", "2025", "M. Tech", "I", "PS", "VOLTAGE STABILITY"],
-                          ["6", "2025", "B. Tech", "VIII", "ECE", "ENERGY MANAGEMENT"],
-                          ["7", "2025", "B. Tech", "VI", "ECE", "RENEWABLE ENERGY"],
-                          ["8", "2025", "B. Tech", "IV", "ECE", "ELECTRICAL MACHINES LAB I"],
-                          ["9", "2024", "B. Tech", "VII", "ECE", "SEMINAR"],
-                          ["10", "2024", "B. Tech", "IV", "ECE", "ELECTROMAGENTIC THEORY"],
+                          ["6", "2025", "B. Tech", "VIII", "EEE", "ENERGY MANAGEMENT"],
+                          ["7", "2025", "B. Tech", "VI", "EEE", "RENEWABLE ENERGY"],
+                          ["8", "2025", "B. Tech", "IV", "EEE", "ELECTRICAL MACHINES LAB I"],
+                          ["9", "2024", "B. Tech", "VII", "EEE", "SEMINAR"],
+                          ["10", "2024", "B. Tech", "IV", "EEE", "ELECTROMAGENTIC THEORY"],
                         ].map((course, index) => (
                           <tr
                             key={course[0]}

@@ -188,7 +188,7 @@ export default function AchievementsPage() {
                   From university rankings and technical competitions to
                   research presentations and industry-recognized achievements,
                   these accomplishments represent the efforts and potential of
-                  the ECE community.
+                  the EEE community.
                 </p>
               </div>
             </div>

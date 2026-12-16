@@ -133,7 +133,7 @@ export default function InnerHeader({
             </div>
 
             <div className="leading-none">
-              <p className="font-serif text-[17px] text-[#20235A]">ECE</p>
+              <p className="font-serif text-[17px] text-[#20235A]">EEE</p>
               <p className="mt-1 text-[8px] font-medium uppercase tracking-[0.17em] text-[#1E1917]/50">
                 Department
               </p>
@@ -173,7 +173,7 @@ export default function InnerHeader({
             type="button"
             onClick={() => setMobileOpen((previous) => !previous)}
             aria-expanded={mobileOpen}
-            aria-controls="ece-mobile-navigation"
+            aria-controls="eee-mobile-navigation"
             className={`flex w-full items-center justify-between border px-3.5 py-3 transition-colors duration-200 sm:px-5 ${mobileOpen
               ? "border-[#20235A] bg-[#20235A] text-white"
               : "border-[#20235A]/15 bg-white text-[#20235A] hover:border-[#D2B87C]"
@@ -195,7 +195,7 @@ export default function InnerHeader({
 
               <span className="min-w-0 text-left">
                 <span className="block font-serif text-lg leading-none">
-                  ECE
+                  EEE
                 </span>
                 <span
                   className={`mt-1 block text-[8px] font-medium uppercase tracking-[0.16em] ${mobileOpen ? "text-white/65" : "text-[#1E1917]/50"
@@ -221,7 +221,7 @@ export default function InnerHeader({
 
           {/* MOBILE MENU */}
           <div
-            id="ece-mobile-navigation"
+            id="eee-mobile-navigation"
             aria-hidden={!mobileOpen}
             className={`grid transition-[grid-template-rows,opacity] duration-300 ${mobileOpen
               ? "grid-rows-[1fr] opacity-100"
