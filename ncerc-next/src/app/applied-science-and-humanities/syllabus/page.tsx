@@ -5,7 +5,7 @@ import React, { useState } from "react";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../departmentnavigation/DepartmentNavigation";
-
+import { asset } from "@/lib/asset";
 import {
     ArrowRight,
     ArrowUpRight,
@@ -38,41 +38,86 @@ const academicCalendarDocuments: DocumentItem[] = [
         file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/Academic-Calendar-S2-2025-2029-Batch.pdf",
     },
 ];
-
 const syllabusDocuments: DocumentItem[] = [
     {
-        title: "CSE AI & Ml Syllabus",
-        description: "Syllabus for CSE AI & Ml .",
-        file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/AIML-23-09-2025.pdf",
+        title: "Basic Civil & Mechanical Engineering",
+        description: "First-year syllabus for basic civil and mechanical engineering.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/basic_civil_&_mechanical.pdf"),
     },
     {
-        title: "2025 CSE Curriculum and Syllabus",
-        description: "2025 CSE curriculum, course structure, and subject details.",
-        file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/2025-CSE-Curriculum-and-Syllabus.pdf",
+        title: "Basics of Electrical and Electronics",
+        description: "First-year syllabus covering electrical and electronics fundamentals.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/basics_of_electrical_and_electronics.pdf"),
     },
     {
-        title: "ECE Curriculum and Syllabus",
-        description: "ECE curriculum, course structure, and subject details..",
-        file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/ECE-Curriculum-and-Syllabus.pdf",
+        title: "C Programming",
+        description: "First-year syllabus for C programming.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/c_programming.pdf"),
     },
     {
-        title: "EEE Curriculum and Syllabus 2025 Scheme",
-        description: "EEE curriculum, course structure, and subject details..",
-        file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/EEE-Curriculum-and-Syllabus-2025-Scheme.pdf",
-    }, {
-        title: "NCERC ME R2025 S2 Industry Integrated Syllabus",
-        description: "NCERC ME R2025 S2 curriculum, course structure, and subject details..",
-        file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/NCERC-ME-R2025-S2-Industry-Integrated-Syllabus.pdf",
+        title: "Civil & Mechanical Workshop",
+        description: "Workshop syllabus for civil and mechanical engineering.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/civil_&_ mech_workshop.pdf"),
     },
     {
-        title: "NCERC-ME-R2025-S1-Industry-Integrated-Syllabus",
-        description: "NCERC-ME-R2025-S1, course structure, and subject details..",
-        file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/NCERC-ME-R2025-S1-Industry-Integrated-Syllabus.pdf",
+        title: "Differential Equation",
+        description: "First-year mathematics syllabus covering differential equations.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/differential_equation.pdf"),
     },
     {
-        title: "MTR Syllabus ",
-        description: "MTR-Curriculum-and-Syllabus-S1-S2-S3-S4-2025-Scheme..",
-        file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/MTR-Curriculum-and-Syllabus-S1-S2-S3-S4-2025-Scheme.pdf",
+        title: "Electrical and Electronics Workshop",
+        description: "Workshop syllabus for electrical and electronics.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/electrical_and_electronics_workshop.pdf"),
+    },
+    {
+        title: "Engineering Graphics",
+        description: "First-year syllabus for engineering graphics.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/engg_graphics.pdf"),
+    },
+    {
+        title: "Engineering Mechanics",
+        description: "First-year syllabus for engineering mechanics.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/engg_mechanics.pdf"),
+    },
+    {
+        title: "Engineering Chemistry Lab",
+        description: "Laboratory syllabus for engineering chemistry.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/engineering_chemistry_Lab.pdf"),
+    },
+    {
+        title: "Engineering Chemistry",
+        description: "First-year syllabus for engineering chemistry.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/engineering_chemistry.pdf"),
+    },
+    {
+        title: "Engineering Physics A",
+        description: "First-year engineering physics syllabus – Part A.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/engineering_physics_A.pdf"),
+    },
+    {
+        title: "Engineering Physics B",
+        description: "First-year engineering physics syllabus – Part B.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/engineering_physics_B.pdf"),
+    },
+    {
+        title: "Engineering Physics Lab",
+        description: "Laboratory syllabus for engineering physics.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/engineering_physics_lab.pdf"),
+    },
+    {
+        title: "Life Skills",
+        description: "First-year syllabus covering life skills and personal development.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/life_skills.pdf"),
+    },
+    {
+        title: "Linear Algebra",
+        description: "First-year mathematics syllabus covering linear algebra.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/linear_algebra.pdf"),
+    },
+    {
+        title: "Professional Communication",
+        description: "First-year syllabus for professional communication.",
+        file: asset("/images/dpt/applied_science_and_humanities/Syllabus/professional_communication.pdf"),
     },
 ];
 
