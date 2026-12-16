@@ -50,7 +50,7 @@ const resourceCards = [
     title: "Course Materials",
     description:
       "Explore academic learning materials and subject resources to strengthen your understanding of course topics.",
-    href: `https://newdemo.ncerc.ac.in/electronics-and-communication-engineering/course-materials`,
+    href: `${BASE_PATH}/course-materials`,
     icon: BookOpen,
   },
   {
@@ -58,7 +58,7 @@ const resourceCards = [
     title: "University Question Papers",
     description:
       "Refer to previous university question papers to understand examination patterns and prepare effectively.",
-    href: `https://newdemo.ncerc.ac.in/electronics-and-communication-engineering/university-qp.php`,
+    href: `${BASE_PATH}/university-qp`,
     icon: Landmark,
   },
   {
@@ -66,7 +66,7 @@ const resourceCards = [
     title: "Sample Free Access E-Books",
     description:
       "Discover selected e-books and digital reading resources that support independent learning and academic development.",
-    href: `https://newdemo.ncerc.ac.in/electronics-and-communication-engineering/free-e-books.php`,
+    href: `${BASE_PATH}/e-books`,
     icon: Laptop,
   },
 ];

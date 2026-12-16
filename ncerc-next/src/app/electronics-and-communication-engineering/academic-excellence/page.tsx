@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Landmark, Trophy, BookOpen, type LucideIcon } from "lucide-react";
-import { asset } from "@/lib/asset";
+
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNav from "../DepartmentNav/DepartmentNav";
@@ -213,7 +213,7 @@ export default function AcademicExcellencePage() {
                 <div className="relative overflow-hidden bg-[#F2EFE8]">
                   <div className="relative aspect-[5/4] overflow-hidden">
                     <Image
-                      src={asset("/images/dpt/electronics-and-communication-engineering/academic excellence/images.webp")}
+                      src="/images/dpt/electronics-and-communication-engineering/academic excellence/eceAcademiEx1.webp"
                       alt="Academic excellence in Electronics and Communication Engineering"
                       fill
                       sizes="(min-width: 768px) 50vw, 100vw"
@@ -254,7 +254,7 @@ export default function AcademicExcellencePage() {
                 <div className="relative overflow-hidden bg-[#F2EFE8]">
                   <div className="relative aspect-[5/4] overflow-hidden">
                     <Image
-                      src={asset("/images/dpt/electronics-and-communication-engineering/academic excellence/eceAcademiEx2.webp")}
+                      src="/images/dpt/electronics-and-communication-engineering/academic excellence/eceAcademiEx2.webp"
                       alt="Academic learning initiatives in Electronics and Communication Engineering"
                       fill
                       sizes="(min-width: 768px) 50vw, 100vw"
@@ -294,7 +294,7 @@ export default function AcademicExcellencePage() {
                 <div className="relative overflow-hidden bg-[#F2EFE8]">
                   <div className="relative aspect-[5/4] overflow-hidden">
                     <Image
-                      src={asset("images/dpt/electronics-and-communication-engineering/academic excellence/images.webp")}
+                      src="/images/dpt/electronics-and-communication-engineering/academic excellence/eceAcademiEx3.webp"
                       alt="Academic learning initiatives in Electronics and Communication Engineering"
                       fill
                       sizes="(min-width: 768px) 50vw, 100vw"

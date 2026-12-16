@@ -4,7 +4,8 @@ import { ArrowUpRight } from "lucide-react";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
-import { asset } from "@/lib/asset";
+
+const TLP_BASE = "/images/dpt/mechanical-engineering/tlp";
 
 type Point = {
   label: string;
@@ -244,6 +245,7 @@ function BulletList({ items }: { items: string[] }) {
     </ul>
   );
 }
+
 function Figure({
   file,
   caption,
@@ -255,7 +257,7 @@ function Figure({
     <figure className="my-10 overflow-hidden border border-[#D8D1C7] bg-[#FAF7F2] p-3 sm:p-5">
       <div className="overflow-hidden bg-white">
         <Image
-          src={asset(`/images/dpt/mechanical-engineering/tlp/${file}`)}
+          src={`${TLP_BASE}/${file}`}
           alt={caption}
           width={1200}
           height={800}
@@ -283,7 +285,7 @@ export default function TlpPage() {
         {/* Background Image */}
         <div className="absolute inset-0 -z-20">
           <Image
-            src={asset("/images/dpt/mechanical-engineering/heroone.jpeg")}
+            src="/images/dpt/mechanical-engineering/heroone.jpeg"
             alt="Mechanical Engineering Teaching and Learning"
             fill
             priority
@@ -389,10 +391,10 @@ export default function TlpPage() {
 
               <PointList points={teachingPoints} />
 
-              {/* <Figure
+              <Figure
                 file="Tlp-Picture1.png"
                 caption="Figure. B.2.2.1.d: Teaching and Learning Process Flow Chart"
-              /> */}
+              />
 
               <Paragraph>
                 To ensure effective teaching learning environment, the
