@@ -4,9 +4,6 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentsNavigation/DepartmentsNavigation";
 import { ArrowUpRight, Users } from "lucide-react";
-
-
-
 const FACULTY_BASE =
     "/mechatronics-engineering/faculty_profile/faculty-list";
 
