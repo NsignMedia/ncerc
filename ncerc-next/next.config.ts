@@ -1,4 +1,3 @@
-
 import type { NextConfig } from "next";
 
 const ASSET_URL = (
@@ -6,6 +5,8 @@ const ASSET_URL = (
 ).replace(/\/$/, "");
 
 const nextConfig: NextConfig = {
+  outputFileTracingRoot: process.cwd(),
+
   images: {
     unoptimized: true,
     remotePatterns: [
@@ -13,13 +14,13 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "dyjws44yo4y63.cloudfront.net" },
     ],
   },
-  experimental: {
-    cpus: 1,
-    staticGenerationMaxConcurrency: 1,
-    staticGenerationMinPagesPerWorker: 25,
-  },
 
-  // Files that moved from /public to S3: old paths now redirect to CloudFront
+  // experimental: {
+  //   cpus: 1,
+  //   staticGenerationMaxConcurrency: 1,
+  //   staticGenerationMinPagesPerWorker: 25,
+  // },
+
   async redirects() {
     return ["images", "documents"].map((dir) => ({
       source: `/${dir}/:path*`,
