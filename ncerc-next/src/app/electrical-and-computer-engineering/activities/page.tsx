@@ -23,14 +23,14 @@ import InnerHeader from "../DepartmentNav/DepartmentNav";
 
 export const metadata = {
   title:
-    "EEE Activities 2025–26 | Electrical and Computer Engineering - NCERC",
+    "ECE Activities 2025–26 | Electrical and Computer Engineering - NCERC",
   description:
     "Explore the academic sessions, technical talks, workshops, and industrial visits organized by the Electrical and Computer Engineering Department at Nehru College of Engineering and Research Centre.",
   keywords: [
     "Electrical and Computer Engineering activities",
-    "EEE activities NCERC",
-    "EEE workshops Kerala",
-    "EEE industrial visits",
+    "ECE activities NCERC",
+    "ECE workshops Kerala",
+    "ECE industrial visits",
     "Electrical Engineering technical talks",
     "NCERC Electrical and Computer Engineering",
   ],
@@ -72,9 +72,9 @@ const activities: Activity[] = [
     category: "Two-Day Workshop",
     title: "Code to Intelligence: An Electrical Engineering Perspective",
     description:
-      "Two days workshop was conducted on the topic  “Code to Intelligence: An Electrical Engineering Perspective” by Dr. Baburaj P Professor and Head, Department of EEE, Government College of Engineering Kannur.",
+      "Two days workshop was conducted on the topic  “Code to Intelligence: An Electrical Engineering Perspective” by Dr. Baburaj P Professor and Head, Department of ECE, Government College of Engineering Kannur.",
     speaker: "Dr. Baburaj P",
-    designation: "Professor and Head, Department of EEE",
+    designation: "Professor and Head, Department of ECE",
     institution: "Government College of Engineering, Kannur",
     icon: <Cpu className="h-5 w-5" />,
     type: "technical",
@@ -85,7 +85,7 @@ const activities: Activity[] = [
     title:
       "High Power Electromagnetics — Basis for Future Directed Energy Weapons",
     description:
-      "A Technical talk on “ High Power Electromagnetics-Basis for future Directed Energy Weapons” by Dr. Joy Thomas M was conducted on 6th February 2026 for EEE students.",
+      "A Technical talk on “ High Power Electromagnetics-Basis for future Directed Energy Weapons” by Dr. Joy Thomas M was conducted on 6th February 2026 for ECE students.",
     date: "6 February 2026",
     speaker: "Dr. Joy Thomas M",
     icon: <Zap className="h-5 w-5" />,
