@@ -13,7 +13,8 @@ import {
     Search,
     Wifi,
 } from 'lucide-react'
-import Image from 'next/image'
+import Image from 'next/image';
+import { asset } from "@/lib/asset";
 const libraryStats = [
     {
         value: '28,309',
@@ -90,33 +91,32 @@ const digitalResources = [
     'Elsevier',
     'Cengage Learning',
 ]
-
 const libraryImages = [
     {
-        src: 'https://ncerc.ac.in/images/dpt/mechatronics-engineering/library1.jpg',
-        alt: 'NCERC Central Library',
+        src: asset("/images/dpt/mechatronics-engineering/library1.jpg"),
+        alt: "NCERC Central Library",
     },
     {
-        src: 'https://ncerc.ac.in/images/dpt/mechatronics-engineering/library2.jpg',
-        alt: 'NCERC Library Reading Space',
+        src: asset("/images/dpt/mechatronics-engineering/library2.jpg"),
+        alt: "NCERC Library Reading Space",
     },
     {
-        src: 'https://ncerc.ac.in/images/dpt/mechatronics-engineering/library3.jpg',
-        alt: 'NCERC Library Resources',
+        src: asset("/images/dpt/mechatronics-engineering/library3.jpg"),
+        alt: "NCERC Library Resources",
     },
     {
-        src: 'https://ncerc.ac.in/images/dpt/mechatronics-engineering/library4.jpg',
-        alt: 'NCERC Digital Library',
+        src: asset("/images/dpt/mechatronics-engineering/library4.jpg"),
+        alt: "NCERC Digital Library",
     },
     {
-        src: 'https://ncerc.ac.in/images/dpt/mechatronics-engineering/library5.jpg',
-        alt: 'NCERC Library Collection',
+        src: asset("/images/dpt/mechatronics-engineering/library5.jpg"),
+        alt: "NCERC Library Collection",
     },
     {
-        src: 'https://ncerc.ac.in/images/dpt/mechatronics-engineering/library6.jpg',
-        alt: 'NCERC Library Facility',
+        src: asset("/images/dpt/mechatronics-engineering/library6.jpg"),
+        alt: "NCERC Library Facility",
     },
-]
+];
 
 const page = () => {
     return (
@@ -369,9 +369,9 @@ const page = () => {
                                     <div
                                         key={item.label}
                                         className={`grid grid-cols-[100px_1fr] items-center gap-6 py-6 sm:grid-cols-[150px_1fr] sm:gap-8 ${index !==
-                                                departmentLibraryStats.length - 1
-                                                ? 'border-b border-[#20235A]/10'
-                                                : ''
+                                            departmentLibraryStats.length - 1
+                                            ? 'border-b border-[#20235A]/10'
+                                            : ''
                                             }`}
                                     >
                                         <span className="font-serif text-3xl text-[#20235A] sm:text-4xl">
@@ -606,10 +606,12 @@ const page = () => {
                 </section>
 
                 {/* =========================================================
-                    LIBRARY GALLERY
-                ========================================================= */}
+    LIBRARY GALLERY
+========================================================= */}
                 <section className="bg-white py-20 sm:py-24 lg:py-32">
                     <div className="mx-auto max-w-[1400px] px-6 sm:px-8 lg:px-12 xl:px-16">
+
+                        {/* Section Heading */}
                         <div className="mb-14 flex flex-col justify-between gap-8 sm:mb-16 lg:flex-row lg:items-end">
                             <div className="max-w-3xl">
                                 <div className="flex items-center gap-4">
@@ -635,38 +637,55 @@ const page = () => {
                             </p>
                         </div>
 
-                        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                        {/* Library Image Gallery */}
+                        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+
                             {libraryImages.map((image, index) => (
-                                <div
+                                <article
                                     key={image.src}
-                                    className={`group relative overflow-hidden ${index === 0 || index === 5
-                                            ? 'sm:row-span-1 lg:col-span-1'
-                                            : ''
-                                        }`}
+                                    className="group"
                                 >
-                                    <Image
-                                        src={image.src}
-                                        alt={image.alt}
-                                        fill
-                                        sizes="(min-width: 1024px) 330px, 100vw"
-                                        className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                                    />
+                                    {/* Image Container */}
+                                    <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F2EFE8]">
 
-                                    <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#20235A]/75 to-transparent p-5 pt-16">
-                                        <div className="flex items-center justify-between gap-4">
-                                            <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/80">
-                                                Library /{' '}
-                                                {String(index + 1).padStart(
-                                                    2,
-                                                    '0'
-                                                )}
+                                        <Image
+                                            src={image.src}
+                                            alt={image.alt}
+                                            fill
+                                            sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                                            className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"
+                                        />
+
+                                        {/* Image Overlay */}
+                                        <div className="absolute inset-0 bg-gradient-to-t from-[#20235A]/70 via-transparent to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-90" />
+
+                                        {/* Image Number */}
+                                        <div className="absolute left-4 top-4 flex h-10 w-10 items-center justify-center border border-white/40 bg-[#20235A]/70 backdrop-blur-sm">
+                                            <span className="font-serif text-sm text-white">
+                                                {String(index + 1).padStart(2, "0")}
                                             </span>
+                                        </div>
 
-                                            <ExternalLink className="h-4 w-4 text-[#D2B87C]" />
+                                        {/* Bottom Image Details */}
+                                        <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+                                            <div className="flex items-end justify-between gap-4">
+                                                <div>
+                                                    <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                                                        NCERC Library
+                                                    </p>
+
+                                                    <h3 className="mt-2 font-serif text-xl text-white sm:text-2xl">
+                                                        Library Space {index + 1}
+                                                    </h3>
+                                                </div>
+
+                                                <ExternalLink className="mb-1 h-4 w-4 shrink-0 text-[#D2B87C] transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1" />
+                                            </div>
                                         </div>
                                     </div>
-                                </div>
+                                </article>
                             ))}
+
                         </div>
                     </div>
                 </section>

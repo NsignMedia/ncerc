@@ -462,7 +462,7 @@ const Page = () => {
                       Dr. Johnson Y
                     </p>
                     <p className="mt-1 text-[11px] font-medium uppercase tracking-[0.15em] text-[#8F7746]">
-                      Professor and Head · EEE
+                      Professor and Head · ECE
                     </p>
                   </div>
                 </div>
