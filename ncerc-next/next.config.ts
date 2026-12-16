@@ -15,11 +15,11 @@ const nextConfig: NextConfig = {
     ],
   },
 
-  experimental: {
-    cpus: 1,
-    staticGenerationMaxConcurrency: 1,
-    staticGenerationMinPagesPerWorker: 25,
-  },
+  // experimental: {
+  //   cpus: 1,
+  //   staticGenerationMaxConcurrency: 1,
+  //   staticGenerationMinPagesPerWorker: 25,
+  // },
 
   async redirects() {
     return ["images", "documents"].map((dir) => ({
