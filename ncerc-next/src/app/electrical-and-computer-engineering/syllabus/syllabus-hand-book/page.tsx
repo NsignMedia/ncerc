@@ -48,7 +48,7 @@ const handbookCards: HandbookCard[] = [
   },
   {
     number: "03",
-    title: "EEE Department",
+    title: "ECE Department",
     description:
       "Open the Electrical and Computer Engineering department syllabus hand book.",
     kind: "external",
