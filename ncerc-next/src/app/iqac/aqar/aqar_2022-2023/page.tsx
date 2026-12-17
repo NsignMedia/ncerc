@@ -13,6 +13,7 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
 const criteria = [
     {
@@ -23,35 +24,35 @@ const criteria = [
         documents: [
             {
                 title: "1.1.1. CURRICULAM PLANNING",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-1/1.1.1.NCERC-CURRICULAM-PLANNING.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/Criteria1/1.1.1.NCERC-CURRICULAM-PLANNING.pdf"),
             },
             {
                 title: "1.1.2. ACADEMIC CALENDAR",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-1/1.1.2.NCERC-ACADEMIC-CALENDAR.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/Criteria1/1.1.2.NCERC-ACADEMIC-CALENDAR.pdf"),
             },
             {
                 title: "1.1.3. QP SETTER",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-1/1.1.3.NCERC-QP-SETTER.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/Criteria1/1.1.3.NCERC-QP-SETTER.pdf"),
             },
             {
                 title: "1.2.1. CBCS",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-1/1.2.1.NCERC-CBCS.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/Criteria1/1.2.1.NCERC-CBCS.pdf"),
             },
             {
                 title: "1.2.2. ADD ON",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-1/1.2.2.NCERC-ADD-ON.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/Criteria1/1.2.2.NCERC-ADD-ON.pdf"),
             },
             {
                 title: "1.3.1. CROSS CUTTING ISSUES",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-1/1.3.1.NCERC-CROSS-CUTTING-ISSUES.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/Criteria1/1.3.1.NCERC-CROSS-CUTTING-ISSUES.pdf"),
             },
             {
                 title: "1.3.2. EXPERIENTIAL LEARNING",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-1/1.3.2.NCERC-EXPERIENTIAL-LEARNING.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/Criteria1/1.3.2.NCERC-EXPERIENTIAL-LEARNING.pdf"),
             },
             {
                 title: "1.4.1. FEEDBACK",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-1/1.4.1.NCERC-FEEDBACK.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/Criteria1/1.4.1.NCERC-FEEDBACK.pdf"),
             },
         ],
     },
@@ -511,20 +512,7 @@ const Page = () => {
 
                     <div className="mx-auto max-w-[1400px] px-6 py-8 sm:px-10 lg:px-14">
 
-                        <Link
-                            href="/aqar-details"
-                            className="group inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#20235A]/55 transition-colors hover:text-[#20235A]"
-                        >
 
-                            <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#20235A]/15 transition-all duration-300 group-hover:border-[#D2B87C] group-hover:bg-[#D2B87C]">
-
-                                <ArrowLeft size={14} />
-
-                            </span>
-
-                            Back to AQAR Details
-
-                        </Link>
 
                     </div>
 
@@ -653,48 +641,8 @@ const Page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    FOOTER CTA
-                ===================================================== */}
-                <section className="bg-[#20235A]">
-
-                    <div className="mx-auto max-w-[1400px] px-6 py-14 sm:px-10 lg:px-14 lg:py-18">
-
-                        <div className="flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
-
-                            <div>
-
-                                <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                                    AQAR 2022–2023
-                                </span>
-
-                                <h2 className="mt-3 max-w-2xl font-serif text-2xl leading-tight text-white sm:text-3xl">
-                                    Institutional quality documented
-                                    through seven criteria.
-                                </h2>
-
-                            </div>
 
 
-                            <Link
-                                href="/aqar-details"
-                                className="group inline-flex w-fit items-center gap-3 rounded-full border border-white/15 px-5 py-3 text-xs font-medium text-white transition-all duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A]"
-                            >
-
-                                All AQAR Reports
-
-                                <ArrowUpRight
-                                    size={15}
-                                    className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                                />
-
-                            </Link>
-
-                        </div>
-
-                    </div>
-
-                </section>
 
             </main>
 
