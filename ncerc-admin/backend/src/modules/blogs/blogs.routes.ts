@@ -23,9 +23,8 @@ const requirePermission =
     };
 
 const router = Router();
-
 router.use(authenticate);
-router.use(requirePermission(PERMISSIONS.BLOGS_MANAGE_ANY)); // every blog route: super admin only
+router.use(requirePermission(PERMISSIONS.BLOGS_MANAGE_ANY));
 
 router.get('/', validate(listBlogsSchema), controller.list);
 router.get('/:id', validate({ params: idParamSchema }), controller.getOne);
