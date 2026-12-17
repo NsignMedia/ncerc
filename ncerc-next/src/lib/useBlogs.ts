@@ -15,7 +15,10 @@ export function useBlogs() {
         fetchAllBlogs(ctrl.signal)
             .then(setBlogs)
             .catch((e: Error) => {
-                if (e.name !== 'AbortError') setError(ERROR);
+                if (e.name !== 'AbortError') {
+                    console.error('Blogs request failed:', e);
+                    setError(ERROR);
+                }
             })
             .finally(() => {
                 if (!ctrl.signal.aborted) setLoading(false);
@@ -24,32 +27,4 @@ export function useBlogs() {
     }, []);
 
     return { blogs, loading, error };
-}
-
-/** One blog by slug, for client components. */
-export function useBlog(slug: string) {
-    const [blog, setBlog] = useState<Blog | null>(null);
-    const [loading, setLoading] = useState(true);
-    const [notFound, setNotFound] = useState(false);
-    const [error, setError] = useState('');
-
-    useEffect(() => {
-        const ctrl = new AbortController();
-        setLoading(true);
-        setNotFound(false);
-        setError('');
-        fetchBlogBySlug(slug, ctrl.signal)
-            .then(setBlog)
-            .catch((e: Error) => {
-                if (e.name === 'AbortError') return;
-                if (e instanceof BlogApiError && e.status === 404) setNotFound(true);
-                else setError(ERROR);
-            })
-            .finally(() => {
-                if (!ctrl.signal.aborted) setLoading(false);
-            });
-        return () => ctrl.abort();
-    }, [slug]);
-
-    return { blog, loading, notFound, error };
 }
