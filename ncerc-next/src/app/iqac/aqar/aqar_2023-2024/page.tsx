@@ -589,48 +589,8 @@ const Page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    FOOTER CTA
-                ===================================================== */}
-                <section className="bg-[#20235A]">
-
-                    <div className="mx-auto max-w-[1400px] px-6 py-14 sm:px-10 lg:px-14 lg:py-18">
-
-                        <div className="flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
-
-                            <div>
-
-                                <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                                    AQAR 2023–2024
-                                </span>
-
-                                <h2 className="mt-3 max-w-2xl font-serif text-2xl leading-tight text-white sm:text-3xl">
-                                    Institutional quality documented
-                                    through seven criteria.
-                                </h2>
-
-                            </div>
-
-
-                            <Link
-                                href="/aqar-details"
-                                className="group inline-flex w-fit items-center gap-3 rounded-full border border-white/15 px-5 py-3 text-xs font-medium text-white transition-all duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A]"
-                            >
-
-                                All AQAR Reports
-
-                                <ArrowUpRight
-                                    size={15}
-                                    className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                                />
-
-                            </Link>
-
-                        </div>
-
-                    </div>
-
-                </section>
+               
+          
 
             </main>
 
