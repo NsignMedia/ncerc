@@ -21,13 +21,15 @@ const nextConfig: NextConfig = {
     staticGenerationMinPagesPerWorker: 25,
   },
 
-  // Files that moved from /public to S3: old paths now redirect to CloudFront
   async redirects() {
-    return ["images", "documents"].map((dir) => ({
-      source: `/${dir}/:path*`,
-      destination: `${ASSET_URL}/${dir}/:path*`,
-      permanent: false,
-    }));
+    return [
+      { source: "/index", destination: "/", permanent: true },
+      ...["images", "documents"].map((dir) => ({
+        source: `/${dir}/:path*`,
+        destination: `${ASSET_URL}/${dir}/:path*`,
+        permanent: false,
+      })),
+    ];
   },
 };
 
