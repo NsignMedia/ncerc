@@ -9,6 +9,9 @@ export const PERMISSIONS = {
   EVENTS_VIEW_AUDIT: 'events:view:audit', // see createdBy / updatedBy
   UPLOADS_CREATE: 'uploads:create',
   DASHBOARD_VIEW: 'dashboard:view',
+  BLOGS_MANAGE_ANY: 'blogs:manage_any',
+  BLOGS_MANAGE_OWN: 'blogs:manage_own',
+  BLOGS_VIEW_AUDIT: 'blogs:view_audit',
 } as const;
 
 export type Permission = (typeof PERMISSIONS)[keyof typeof PERMISSIONS];
@@ -25,13 +28,17 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     P.EVENTS_VIEW_AUDIT,
     P.UPLOADS_CREATE,
     P.DASHBOARD_VIEW,
+    P.BLOGS_MANAGE_ANY,
+    P.BLOGS_MANAGE_OWN,
+    P.BLOGS_VIEW_AUDIT,
   ],
   [ROLES.ADMIN]: [
     P.EVENTS_CREATE,
-    P.EVENTS_READ, // admins can SEE all events, but only change their own
+    P.EVENTS_READ,
     P.EVENTS_MANAGE_OWN,
     P.UPLOADS_CREATE,
     P.DASHBOARD_VIEW,
+    // no blog permissions: admins cannot touch blogs
   ],
 };
 

@@ -4,7 +4,7 @@ import { z } from 'zod';
 const schema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
   PORT: z.coerce.number().int().positive().default(5000),
-  BACKEND_URL: z.string().url().default('https://ncerc-1.onrender.com'),
+  BACKEND_URL: z.string().url().default('https://ncerc-backend-ic2r.onrender.com'),
 
   MONGODB_URI: z.string().min(1, 'MONGODB_URI is required'),
 

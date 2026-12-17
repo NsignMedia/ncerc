@@ -16,6 +16,8 @@ import eventsRoutes from './modules/events/events.routes';
 import publicRoutes from './modules/public/public.routes';
 import uploadsRoutes from './modules/uploads/uploads.routes';
 import usersRoutes from './modules/users/users.routes';
+import blogsRoutes from './modules/blogs/blogs.routes';
+import publicBlogsRoutes from './modules/blogs/blogs.public.routes';
 
 const app = express();
 
@@ -55,6 +57,8 @@ app.use('/api', apiLimiter);
 app.use('/api/auth', authRoutes); // normal admin
 app.use('/api/admins', usersRoutes); // super admin only
 app.use('/api/events', eventsRoutes); // any logged-in admin
+app.use('/api/blogs', blogsRoutes);
+app.use('/api/public/blogs', publicBlogsRoutes);
 app.use('/api/uploads', uploadsRoutes);
 app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/public', publicRoutes); // no login - used by ncerc-next
