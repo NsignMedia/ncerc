@@ -21,6 +21,9 @@ const blogFields = z.object({
     links: z.array(link).max(30).default([]),
     tags: z.array(z.string().trim().min(1).max(40)).max(20).default([]),
     authorName: z.string().trim().max(100).optional(),
+    metaTitle: z.string().trim().max(70, 'Meta title: 70 characters max').optional(),
+    metaDescription: z.string().trim().max(320, 'Meta description: 320 characters max').optional(),
+    metaKeywords: z.string().trim().max(500, 'Meta keywords: 500 characters max').optional(),
     status: z.enum(BLOG_STATUSES).default('draft'),
     isFeatured: z.boolean().default(false),
 });

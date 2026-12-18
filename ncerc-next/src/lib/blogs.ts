@@ -1,9 +1,3 @@
-/**
- * Website-side blog API. Read-only and public: it only ever receives
- * PUBLISHED blogs. Create / update / hide / delete are admin actions and
- * live in the admin app, because they need a login token.
- */
-
 const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:5000/api').replace(/\/$/, '');
 const BASE = `${API_URL}/public/blogs`;
 const TZ = 'Asia/Kolkata';
@@ -31,6 +25,9 @@ export interface Blog {
     authorName: string | null;
     isFeatured: boolean;
     publishedAt: string | null;
+    metaTitle?: string;
+    metaDescription?: string;
+    metaKeywords?: string;
     // detail endpoint only
     description?: string;
     sections?: BlogSection[];

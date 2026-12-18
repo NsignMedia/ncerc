@@ -31,6 +31,9 @@ export interface IBlog {
     links: IBlogLink[];
     tags: string[];
     authorName?: string;
+    metaTitle?: string;
+    metaDescription?: string;
+    metaKeywords?: string;
     status: BlogStatus;
     isFeatured: boolean;
     createdBy: Types.ObjectId;
@@ -71,6 +74,9 @@ const blogSchema = new Schema<IBlog>(
         links: { type: [linkSchema], default: [] },
         tags: { type: [String], default: [] },
         authorName: { type: String, trim: true, maxlength: 100 },
+        metaTitle: { type: String, trim: true, maxlength: 70, default: '' },
+        metaDescription: { type: String, trim: true, maxlength: 320, default: '' },
+        metaKeywords: { type: String, trim: true, maxlength: 500, default: '' },
         status: { type: String, enum: BLOG_STATUSES, default: 'draft' },
         isFeatured: { type: Boolean, default: false },
         createdBy: { type: Schema.Types.ObjectId, ref: 'User', required: true, index: true },

@@ -30,12 +30,34 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     const { slug } = await params;
     const blog = await getBlog(slug);
     if (!blog || blog === "error") return { title: "Blog | NCERC" };
+
+    // Custom meta fields win; otherwise fall back to the normal title and summary.
+    const title = blog.metaTitle?.trim() || `${blog.title} | NCERC`;
+    const description = blog.metaDescription?.trim() || blog.summary || undefined;
+    const keywords = blog.metaKeywords
+        ?.split(",")
+        .map((k) => k.trim())
+        .filter(Boolean);
+    const image = blog.coverImage?.url;
+
     return {
-        title: `${blog.title} | NCERC`,
-        description: blog.summary || undefined,
-        openGraph: blog.coverImage?.url
-            ? { title: blog.title, description: blog.summary, images: [blog.coverImage.url] }
-            : undefined,
+        title,
+        description,
+        keywords: keywords?.length ? keywords : undefined,
+        alternates: { canonical: `https://ncerc.ac.in/blogs/${slug}` },
+        openGraph: {
+            title,
+            description,
+            type: "article",
+            url: `https://ncerc.ac.in/blogs/${slug}`,
+            images: image ? [image] : undefined,
+        },
+        twitter: {
+            card: image ? "summary_large_image" : "summary",
+            title,
+            description,
+            images: image ? [image] : undefined,
+        },
     };
 }
 

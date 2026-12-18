@@ -26,6 +26,9 @@ const toPublicDTO = (b: BlogLean, detail: boolean) => {
                 links: s.links ?? [],
             })),
             links: b.links ?? [],
+            metaTitle: b.metaTitle ?? '',
+            metaDescription: b.metaDescription ?? '',
+            metaKeywords: b.metaKeywords ?? '',
         }),
     };
 };
