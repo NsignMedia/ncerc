@@ -55,7 +55,12 @@ const Page = () => {
             })),
         [galleries]
     );
-    const featured = photoCollections[0];
+
+    // undefined while loading, on an error, or when there are no albums yet.
+    // Every use of `featured` below is guarded, so the page can render with no data
+    // (this also matters at build time, when the page is pre-rendered with no data).
+    const featured: PhotoCollection | undefined = photoCollections[0];
+
     const [selectedCollection, setSelectedCollection] =
         useState<PhotoCollection | null>(null);
 
@@ -168,7 +173,7 @@ const Page = () => {
                             <ChevronRight size={13} />
 
                             <Link
-                                href="/gallery"
+                                href="/media_gallery/gallery"
                                 className="transition-colors hover:text-[#D2B87C]"
                             >
                                 Media Gallery
@@ -232,237 +237,242 @@ const Page = () => {
                 {!loading && !error && photoCollections.length === 0 && (
                     <p className="py-24 text-center text-sm text-[#20235A]/50">No photo collections yet.</p>
                 )}
+
                 {/* =====================================================
                     FEATURED
                 ===================================================== */}
 
-                <section className="mx-auto max-w-[1400px] px-6 py-16 sm:px-10 lg:px-14 lg:py-20">
+                {featured && (
+                    <section className="mx-auto max-w-[1400px] px-6 py-16 sm:px-10 lg:px-14 lg:py-20">
 
-                    <div className="mb-8 flex items-end justify-between">
+                        <div className="mb-8 flex items-end justify-between">
 
-                        <div>
+                            <div>
 
-                            <span className="mb-2 block text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
-                                Featured Collection
-                            </span>
+                                <span className="mb-2 block text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
+                                    Featured Collection
+                                </span>
 
-                            <h2 className="font-serif text-2xl sm:text-3xl">
-                                GREENOVA 2026
-                            </h2>
-
-                        </div>
-
-                        <span className="hidden text-xs text-[#20235A]/35 sm:block">
-                            01 / 06
-                        </span>
-
-                    </div>
-
-
-                    <button
-                        type="button"
-                        onClick={() => openCollection(photoCollections[0])}
-                        className="group block w-full text-left"
-                    >
-
-                        <div className="grid overflow-hidden rounded-2xl border border-[#20235A]/10 bg-white lg:grid-cols-[1.55fr_0.45fr]">
-
-                            {/* Image */}
-
-                            <div className="relative aspect-[16/9] overflow-hidden">
-
-                                <Image
-                                    src={photoCollections[0].image}
-                                    alt={photoCollections[0].title}
-                                    fill
-                                    priority
-                                    className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                                    sizes="(max-width: 1024px) 100vw, 70vw"
-                                />
+                                <h2 className="font-serif text-2xl sm:text-3xl">
+                                    {featured.title}
+                                </h2>
 
                             </div>
 
+                            <span className="hidden text-xs text-[#20235A]/35 sm:block">
+                                01 / {String(photoCollections.length).padStart(2, "0")}
+                            </span>
 
-                            {/* Content */}
+                        </div>
 
-                            <div className="flex flex-col justify-between p-6 sm:p-8">
 
-                                <div>
+                        <button
+                            type="button"
+                            onClick={() => openCollection(featured)}
+                            className="group block w-full text-left"
+                        >
 
-                                    <div className="mb-6 flex items-center justify-between">
+                            <div className="grid overflow-hidden rounded-2xl border border-[#20235A]/10 bg-white lg:grid-cols-[1.55fr_0.45fr]">
 
-                                        <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D2B87C]">
-                                            {photoCollections[0].category}
-                                        </span>
+                                {/* Image */}
 
-                                        <Camera
-                                            size={17}
-                                            strokeWidth={1.5}
-                                            className="text-[#20235A]/30"
-                                        />
+                                <div className="relative aspect-[16/9] overflow-hidden">
+
+                                    <Image
+                                        src={featured.image}
+                                        alt={featured.title}
+                                        fill
+                                        priority
+                                        className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                                        sizes="(max-width: 1024px) 100vw, 70vw"
+                                    />
+
+                                </div>
+
+
+                                {/* Content */}
+
+                                <div className="flex flex-col justify-between p-6 sm:p-8">
+
+                                    <div>
+
+                                        <div className="mb-6 flex items-center justify-between">
+
+                                            <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D2B87C]">
+                                                {featured.category}
+                                            </span>
+
+                                            <Camera
+                                                size={17}
+                                                strokeWidth={1.5}
+                                                className="text-[#20235A]/30"
+                                            />
+
+                                        </div>
+
+                                        <h3 className="font-serif text-2xl leading-tight text-[#20235A]">
+                                            {featured.title}
+                                        </h3>
+
+                                        <p className="mt-4 text-sm leading-6 text-[#20235A]/50">
+                                            Explore photographs capturing the
+                                            energy and spirit of {featured.title}.
+                                        </p>
 
                                     </div>
 
-                                    <h3 className="font-serif text-2xl leading-tight text-[#20235A]">
-                                        {photoCollections[0].title}
-                                    </h3>
 
-                                    <p className="mt-4 text-sm leading-6 text-[#20235A]/50">
-                                        Explore photographs capturing the
-                                        energy and spirit of GREENOVA 2026.
-                                    </p>
+                                    <div className="mt-8 flex items-center justify-between border-t border-[#20235A]/10 pt-5">
 
-                                </div>
+                                        <span className="text-xs text-[#20235A]/40">
+                                            {featured.photos.length} Photos
+                                        </span>
 
+                                        <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#20235A]/15 text-[#20235A] transition-all duration-300 group-hover:border-[#D2B87C] group-hover:bg-[#D2B87C]">
+                                            <ArrowUpRight size={16} />
+                                        </span>
 
-                                <div className="mt-8 flex items-center justify-between border-t border-[#20235A]/10 pt-5">
-
-                                    <span className="text-xs text-[#20235A]/40">
-                                        {photoCollections[0].photos.length} Photos
-                                    </span>
-
-                                    <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#20235A]/15 text-[#20235A] transition-all duration-300 group-hover:border-[#D2B87C] group-hover:bg-[#D2B87C]">
-                                        <ArrowUpRight size={16} />
-                                    </span>
+                                    </div>
 
                                 </div>
 
                             </div>
 
-                        </div>
+                        </button>
 
-                    </button>
-
-                </section>
+                    </section>
+                )}
 
 
                 {/* =====================================================
                     COLLECTIONS
                 ===================================================== */}
 
-                <section className="border-y border-[#20235A]/10 bg-white">
+                {photoCollections.length > 1 && (
+                    <section className="border-y border-[#20235A]/10 bg-white">
 
-                    <div className="mx-auto max-w-[1400px] px-6 py-16 sm:px-10 lg:px-14 lg:py-20">
+                        <div className="mx-auto max-w-[1400px] px-6 py-16 sm:px-10 lg:px-14 lg:py-20">
 
-                        <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+                            <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
 
-                            <div>
+                                <div>
 
-                                <div className="mb-3 flex items-center gap-2">
+                                    <div className="mb-3 flex items-center gap-2">
 
-                                    <Images
-                                        size={16}
-                                        strokeWidth={1.5}
-                                        className="text-[#D2B87C]"
-                                    />
+                                        <Images
+                                            size={16}
+                                            strokeWidth={1.5}
+                                            className="text-[#D2B87C]"
+                                        />
 
-                                    <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#20235A]/45">
-                                        Collections
-                                    </span>
+                                        <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#20235A]/45">
+                                            Collections
+                                        </span>
+
+                                    </div>
+
+                                    <h2 className="font-serif text-2xl sm:text-3xl">
+                                        Explore the archive
+                                    </h2>
 
                                 </div>
 
-                                <h2 className="font-serif text-2xl sm:text-3xl">
-                                    Explore the archive
-                                </h2>
+                                <p className="max-w-sm text-xs leading-6 text-[#20235A]/45">
+                                    Select a collection to view all photographs
+                                    from the event.
+                                </p>
 
                             </div>
 
-                            <p className="max-w-sm text-xs leading-6 text-[#20235A]/45">
-                                Select a collection to view all photographs
-                                from the event.
-                            </p>
 
-                        </div>
+                            {/* Grid */}
 
+                            <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
 
-                        {/* Grid */}
+                                {photoCollections.slice(1).map((collection) => (
 
-                        <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+                                    <button
+                                        key={collection.id}
+                                        type="button"
+                                        onClick={() => openCollection(collection)}
+                                        className="group text-left"
+                                    >
 
-                            {photoCollections.slice(1).map((collection) => (
+                                        <article>
 
-                                <button
-                                    key={collection.id}
-                                    type="button"
-                                    onClick={() => openCollection(collection)}
-                                    className="group text-left"
-                                >
+                                            {/* Image */}
 
-                                    <article>
+                                            <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-[#20235A]/5">
 
-                                        {/* Image */}
+                                                <Image
+                                                    src={collection.image}
+                                                    alt={collection.title}
+                                                    fill
+                                                    className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                                                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                                />
 
-                                        <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-[#20235A]/5">
+                                                {/* Hover overlay */}
 
-                                            <Image
-                                                src={collection.image}
-                                                alt={collection.title}
-                                                fill
-                                                className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                                            />
+                                                <div className="absolute inset-0 bg-[#20235A]/0 transition-colors duration-500 group-hover:bg-[#20235A]/15" />
 
-                                            {/* Hover overlay */}
+                                                {/* Number */}
 
-                                            <div className="absolute inset-0 bg-[#20235A]/0 transition-colors duration-500 group-hover:bg-[#20235A]/15" />
-
-                                            {/* Number */}
-
-                                            <span className="absolute left-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 font-serif text-xs text-[#20235A]">
-                                                {collection.id}
-                                            </span>
-
-                                            {/* Arrow */}
-
-                                            <span className="absolute bottom-4 right-4 flex h-9 w-9 translate-y-2 items-center justify-center rounded-full bg-white text-[#20235A] opacity-0 shadow-sm transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-                                                <ArrowUpRight size={15} />
-                                            </span>
-
-                                        </div>
-
-
-                                        {/* Text */}
-
-                                        <div className="pt-4">
-
-                                            <div className="mb-2 flex items-center justify-between">
-
-                                                <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                                                    {collection.category}
+                                                <span className="absolute left-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 font-serif text-xs text-[#20235A]">
+                                                    {collection.id}
                                                 </span>
 
-                                                <span className="text-[11px] text-[#20235A]/35">
-                                                    {collection.photos.length} Photos
+                                                {/* Arrow */}
+
+                                                <span className="absolute bottom-4 right-4 flex h-9 w-9 translate-y-2 items-center justify-center rounded-full bg-white text-[#20235A] opacity-0 shadow-sm transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                                                    <ArrowUpRight size={15} />
                                                 </span>
 
                                             </div>
 
-                                            <h3 className="font-serif text-xl leading-snug text-[#20235A] transition-colors duration-300 group-hover:text-[#D2B87C]">
-                                                {collection.title}
-                                            </h3>
 
-                                            <div className="mt-3 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#20235A]/40 transition-colors group-hover:text-[#20235A]">
+                                            {/* Text */}
 
-                                                View photos
+                                            <div className="pt-4">
 
-                                                <ArrowUpRight size={12} />
+                                                <div className="mb-2 flex items-center justify-between">
+
+                                                    <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                                                        {collection.category}
+                                                    </span>
+
+                                                    <span className="text-[11px] text-[#20235A]/35">
+                                                        {collection.photos.length} Photos
+                                                    </span>
+
+                                                </div>
+
+                                                <h3 className="font-serif text-xl leading-snug text-[#20235A] transition-colors duration-300 group-hover:text-[#D2B87C]">
+                                                    {collection.title}
+                                                </h3>
+
+                                                <div className="mt-3 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#20235A]/40 transition-colors group-hover:text-[#20235A]">
+
+                                                    View photos
+
+                                                    <ArrowUpRight size={12} />
+
+                                                </div>
 
                                             </div>
 
-                                        </div>
+                                        </article>
 
-                                    </article>
+                                    </button>
 
-                                </button>
+                                ))}
 
-                            ))}
+                            </div>
 
                         </div>
 
-                    </div>
-
-                </section>
+                    </section>
+                )}
 
 
                 {/* =====================================================

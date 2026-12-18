@@ -43,7 +43,9 @@ const gallerySections = [
 ];
 
 
-const page = () => {
+// The component name must start with a capital letter, otherwise React does not
+// treat it as a component and the rules-of-hooks lint rule fails the build.
+const GalleryPage = () => {
     const { galleries } = useGalleries();
 
     const photoCollections = useMemo(
@@ -542,4 +544,4 @@ const page = () => {
     );
 };
 
-export default page;
+export default GalleryPage;
