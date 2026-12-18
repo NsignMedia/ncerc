@@ -18,7 +18,8 @@ import uploadsRoutes from './modules/uploads/uploads.routes';
 import usersRoutes from './modules/users/users.routes';
 import blogsRoutes from './modules/blogs/blogs.routes';
 import publicBlogsRoutes from './modules/blogs/blogs.public.routes';
-
+import galleryRoutes from './modules/gallery/gallery.routes';
+import publicGalleryRoutes from './modules/gallery/gallery.public.routes';
 const app = express();
 
 if (isProd) app.set('trust proxy', 1); // behind Render / Railway / Nginx etc. (correct client IP for rate limits)
@@ -59,6 +60,8 @@ app.use('/api/admins', usersRoutes); // super admin only
 app.use('/api/events', eventsRoutes); // any logged-in admin
 app.use('/api/blogs', blogsRoutes);
 app.use('/api/public/blogs', publicBlogsRoutes);
+app.use('/api/public/gallery', publicGalleryRoutes);
+app.use('/api/gallery', galleryRoutes);
 app.use('/api/uploads', uploadsRoutes);
 app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/public', publicRoutes); // no login - used by ncerc-next

@@ -15,13 +15,9 @@ import {
     Award,
     CheckCircle2,
 } from "lucide-react";
-
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import { asset } from "@/lib/asset";
-
-
-
 export const metadata: Metadata = {
     title: "Mechanical Engineering Industry Integrated | Engineering College in Kerala",
     description:
@@ -56,7 +52,7 @@ const articleSections = [
         number: "03",
         title: "The Advantage of Industry Connections",
     },
-  
+
 ];
 
 /* =========================================================
@@ -703,21 +699,21 @@ export default function BlogpageThree() {
 
                             </section>
 
-                           
 
-                          
+
+
                         </article>
                     </div>
                 </div>
             </section>
 
-           
 
-         
 
-           
 
-          
+
+
+
+
 
             {/* FOOTER */}
             <FooterSection />

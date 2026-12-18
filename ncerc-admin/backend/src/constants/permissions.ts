@@ -12,6 +12,7 @@ export const PERMISSIONS = {
   BLOGS_MANAGE_ANY: 'blogs:manage_any',
   BLOGS_MANAGE_OWN: 'blogs:manage_own',
   BLOGS_VIEW_AUDIT: 'blogs:view_audit',
+  GALLERY_MANAGE: 'gallery:manage',
 } as const;
 
 export type Permission = (typeof PERMISSIONS)[keyof typeof PERMISSIONS];
@@ -31,6 +32,7 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     P.BLOGS_MANAGE_ANY,
     P.BLOGS_MANAGE_OWN,
     P.BLOGS_VIEW_AUDIT,
+    P.GALLERY_MANAGE,
   ],
   [ROLES.ADMIN]: [
     P.EVENTS_CREATE,

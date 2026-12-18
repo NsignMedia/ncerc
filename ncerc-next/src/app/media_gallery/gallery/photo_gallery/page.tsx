@@ -1,5 +1,6 @@
 "use client";
-import React, { useCallback, useEffect, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
+import { useGalleries } from "@/lib/useGalleries";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -15,7 +16,7 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
-
+import { asset } from "@/lib/asset";
 type GalleryPhoto = {
     id: string;
     image: string;
@@ -32,298 +33,29 @@ type PhotoCollection = {
     photos: GalleryPhoto[];
 };
 
-const photoCollections: PhotoCollection[] = [
-    {
-        id: "01",
-        title: "GREENOVA 2026",
-        date: "2026",
-        category: "Campus Life",
-        image: "/images/media-gallery/Greenova.webp",
-        href: "/gallery/photo-gallery/greenova-2026",
-
-        photos: [
-            {
-                id: "greenova-01",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Greenova%202026%201.webp",
-                alt: "GREENOVA 2026 - Photo 01",
-            },
-            {
-                id: "greenova-02",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Greenova%202026%202.webp",
-                alt: "GREENOVA 2026 - Photo 02",
-            },
-            {
-                id: "greenova-03",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Greenova%202026%203.webp",
-                alt: "GREENOVA 2026 - Photo 03",
-            },
-            {
-                id: "greenova-04",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Greenova%202026%204.webp",
-                alt: "GREENOVA 2026 - Photo 04",
-            },
-            {
-                id: "greenova-05",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Greenova%202026%206.webp",
-                alt: "GREENOVA 2026 - Photo 05",
-            },
-            {
-                id: "greenova-06",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Greenova%202026%207.webp",
-                alt: "GREENOVA 2026 - Photo 06",
-            },
-        ],
-    },
-
-    {
-        id: "02",
-        title: "Smart India Hackathon 2026",
-        date: "2026",
-        category: "Innovation",
-        image: "/images/media-gallery/hackathon.webp",
-        href: "/gallery/photo-gallery/smart-india-hackathon-2026",
-
-        photos: [
-            {
-                id: "hackathon-01",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Smart%20India%20Hackathon%202026%201.webp",
-                alt: "Smart India Hackathon 2026 - Photo 01",
-            },
-            {
-                id: "hackathon-02",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Smart%20India%20Hackathon%202026%202.webp",
-                alt: "Smart India Hackathon 2026 - Photo 02",
-            },
-            {
-                id: "hackathon-03",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Smart%20India%20Hackathon%202026%203.webp",
-                alt: "Smart India Hackathon 2026 - Photo 03",
-            },
-            {
-                id: "hackathon-04",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Smart%20India%20Hackathon%202026%204.webp",
-                alt: "Smart India Hackathon 2026 - Photo 04",
-            },
-            {
-                id: "hackathon-05",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Smart%20India%20Hackathon%202026%205.webp",
-                alt: "Smart India Hackathon 2026 - Photo 05",
-            },
-            {
-                id: "hackathon-06",
-                image:
-                    "https://ncerc.ac.in/globalpannel/public/images/Smart%20India%20Hackathon%202026%206.webp",
-                alt: "Smart India Hackathon 2026 - Photo 06",
-            },
-          
-        ],
-    },
-
-    {
-        id: "03",
-        title: "Graduation Day Ceremony",
-        date: "2026",
-        category: "Celebration",
-        image: "/images/media-gallery/Graduation.webp",
-        href: "/gallery/photo-gallery/graduation-day-ceremony",
-
-        photos: [
-            {
-                id: "graduation-01",
-                image:
-                    "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=85",
-                alt: "Graduation Day Ceremony - Photo 01",
-            },
-            {
-                id: "graduation-02",
-                image:
-                    "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=85",
-                alt: "Graduation Day Ceremony - Photo 02",
-            },
-            {
-                id: "graduation-03",
-                image:
-                    "https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=1600&q=85",
-                alt: "Graduation Day Ceremony - Photo 03",
-            },
-            {
-                id: "graduation-04",
-                image:
-                    "https://images.unsplash.com/photo-1627556704302-624286467c65?auto=format&fit=crop&w=1600&q=85",
-                alt: "Graduation Day Ceremony - Photo 04",
-            },
-            {
-                id: "graduation-05",
-                image:
-                    "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=85",
-                alt: "Graduation Day Ceremony - Photo 05",
-            },
-            {
-                id: "graduation-06",
-                image:
-                    "https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1600&q=85",
-                alt: "Graduation Day Ceremony - Photo 06",
-            },
-        ],
-    },
-
-    {
-        id: "04",
-        title: "Induction Ceremony 2026",
-        date: "2026",
-        category: "Campus Events",
-        image: "/images/media-gallery/induction.webp",
-        href: "/gallery/photo-gallery/induction-ceremony-2026",
-
-        photos: [
-            {
-                id: "induction-01",
-                image:
-                    "https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1600&q=85",
-                alt: "Induction Ceremony 2026 - Photo 01",
-            },
-            {
-                id: "induction-02",
-                image:
-                    "https://images.unsplash.com/photo-1516321165247-4aa89a48be28?auto=format&fit=crop&w=1600&q=85",
-                alt: "Induction Ceremony 2026 - Photo 02",
-            },
-            {
-                id: "induction-03",
-                image:
-                    "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=85",
-                alt: "Induction Ceremony 2026 - Photo 03",
-            },
-            {
-                id: "induction-04",
-                image:
-                    "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1600&q=85",
-                alt: "Induction Ceremony 2026 - Photo 04",
-            },
-            {
-                id: "induction-05",
-                image:
-                    "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1600&q=85",
-                alt: "Induction Ceremony 2026 - Photo 05",
-            },
-            {
-                id: "induction-06",
-                image:
-                    "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1600&q=85",
-                alt: "Induction Ceremony 2026 - Photo 06",
-            },
-        ],
-    },
-
-    {
-        id: "05",
-        title: "United Economic Summit 2026",
-        date: "2026",
-        category: "Summit",
-        image: "/images/media-gallery/summit.webp",
-        href: "/gallery/photo-gallery/united-economic-summit-2026",
-
-        photos: [
-            {
-                id: "summit-01",
-                image:
-                    "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1600&q=85",
-                alt: "United Economic Summit 2026 - Photo 01",
-            },
-            {
-                id: "summit-02",
-                image:
-                    "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1600&q=85",
-                alt: "United Economic Summit 2026 - Photo 02",
-            },
-            {
-                id: "summit-03",
-                image:
-                    "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1600&q=85",
-                alt: "United Economic Summit 2026 - Photo 03",
-            },
-            {
-                id: "summit-04",
-                image:
-                    "https://images.unsplash.com/photo-1503428593586-e225b39bddfe?auto=format&fit=crop&w=1600&q=85",
-                alt: "United Economic Summit 2026 - Photo 04",
-            },
-            {
-                id: "summit-05",
-                image:
-                    "https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=1600&q=85",
-                alt: "United Economic Summit 2026 - Photo 05",
-            },
-            {
-                id: "summit-06",
-                image:
-                    "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1600&q=85",
-                alt: "United Economic Summit 2026 - Photo 06",
-            },
-        ],
-    },
-
-    {
-        id: "06",
-        title: "FIFA Fever Took Over the Campus",
-        date: "2026",
-        category: "Sports",
-        image: "/images/media-gallery/football.webp",
-        href: "/gallery/photo-gallery/fifa-fever-took-over-the-campus",
-
-        photos: [
-            {
-                id: "football-01",
-                image:
-                    "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85",
-                alt: "FIFA Fever Took Over the Campus - Photo 01",
-            },
-            {
-                id: "football-02",
-                image:
-                    "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85",
-                alt: "FIFA Fever Took Over the Campus - Photo 02",
-            },
-            {
-                id: "football-03",
-                image:
-                    "https://images.unsplash.com/photo-1553778263-73a83bab9b0c?auto=format&fit=crop&w=1600&q=85",
-                alt: "FIFA Fever Took Over the Campus - Photo 03",
-            },
-            {
-                id: "football-04",
-                image:
-                    "https://images.unsplash.com/photo-1518604666860-9ed391f76460?auto=format&fit=crop&w=1600&q=85",
-                alt: "FIFA Fever Took Over the Campus - Photo 04",
-            },
-            {
-                id: "football-05",
-                image:
-                    "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=1600&q=85",
-                alt: "FIFA Fever Took Over the Campus - Photo 05",
-            },
-            {
-                id: "football-06",
-                image:
-                    "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?auto=format&fit=crop&w=1600&q=85",
-                alt: "FIFA Fever Took Over the Campus - Photo 06",
-            },
-        ],
-    },
-];
 
 const Page = () => {
+
+    const { galleries, loading, error } = useGalleries();
+
+    const photoCollections = useMemo<PhotoCollection[]>(
+        () =>
+            galleries.map((g, i) => ({
+                id: String(i + 1).padStart(2, "0"),
+                title: g.title,
+                date: g.date,
+                category: g.category,
+                image: g.coverImage.url,
+                href: "/media_gallery/gallery/photo_gallery",
+                photos: g.images.map((im, j) => ({
+                    id: `${g.slug}-${String(j + 1).padStart(2, "0")}`,
+                    image: im.url,
+                    alt: im.alt || `${g.title} - Photo ${j + 1}`,
+                })),
+            })),
+        [galleries]
+    );
+    const featured = photoCollections[0];
     const [selectedCollection, setSelectedCollection] =
         useState<PhotoCollection | null>(null);
 
@@ -352,27 +84,27 @@ const Page = () => {
 
     const showNextPhoto = useCallback(() => {
         if (!selectedCollection || selectedPhotoIndex === null) return;
-    
+
         setSelectedPhotoIndex(
             (selectedPhotoIndex + 1) % selectedCollection.photos.length
         );
     }, [selectedCollection, selectedPhotoIndex]);
-    
+
     const showPreviousPhoto = useCallback(() => {
         if (!selectedCollection || selectedPhotoIndex === null) return;
-    
+
         setSelectedPhotoIndex(
             selectedPhotoIndex === 0
                 ? selectedCollection.photos.length - 1
                 : selectedPhotoIndex - 1
         );
     }, [selectedCollection, selectedPhotoIndex]);
-    
+
 
     useEffect(() => {
         const handleKeyDown = (event: KeyboardEvent) => {
             if (selectedPhotoIndex === null) return;
-    
+
             if (event.key === "Escape") {
                 closeLightbox();
             } else if (event.key === "ArrowRight") {
@@ -381,9 +113,9 @@ const Page = () => {
                 showPreviousPhoto();
             }
         };
-    
+
         window.addEventListener("keydown", handleKeyDown);
-    
+
         return () => {
             window.removeEventListener("keydown", handleKeyDown);
         };
@@ -394,7 +126,7 @@ const Page = () => {
         showNextPhoto,
         showPreviousPhoto,
     ]);
-    
+
 
     useEffect(() => {
         if (selectedCollection) {
@@ -491,7 +223,15 @@ const Page = () => {
 
                 </section>
 
-
+                {loading && (
+                    <p className="py-24 text-center text-sm text-[#20235A]/50">Loading photos...</p>
+                )}
+                {!loading && error && (
+                    <p className="py-24 text-center text-sm text-red-600">{error}</p>
+                )}
+                {!loading && !error && photoCollections.length === 0 && (
+                    <p className="py-24 text-center text-sm text-[#20235A]/50">No photo collections yet.</p>
+                )}
                 {/* =====================================================
                     FEATURED
                 ===================================================== */}

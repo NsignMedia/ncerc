@@ -1,5 +1,6 @@
 "use client";
-
+import { useMemo } from "react";
+import { useGalleries } from "@/lib/useGalleries";
 import React from "react";
 import Link from "next/link";
 import {
@@ -41,59 +42,21 @@ const gallerySections = [
     },
 ];
 
-const photoCollections = [
-    {
-        id: "01",
-        title: "GREENOVA 2026",
-        date: "2026",
-        image: "/images/media-gallery/Greenova.webp",
-        href: "/gallery/photo-gallery/greenova-2026",
-    },
-    {
-        id: "02",
-        title: "Smart India Hackathon 2026",
-        date: "2026",
-        image: "/images/media-gallery/hackathon.webp",
-        href: "/gallery/photo-gallery/smart-india-hackathon-2026",
-    },
-    {
-        id: "03",
-        title: "Graduation Day Ceremony",
-        date: "2026",
-        image: "/images/media-gallery/Graduation.webp",
-        href: "/gallery/photo-gallery/graduation-day-ceremony",
-    },
-    {
-        id: "04",
-        title: "Induction Ceremony 2026",
-        date: "2026",
-        image: "/images/media-gallery/induction.webp",
-        href: "/gallery/photo-gallery/induction-ceremony-2026",
-    },
-    {
-        id: "05",
-        title: "United Economic Summit 2026",
-        date: "2026",
-        image: "/images/media-gallery/summit.webp",
-        href: "/gallery/photo-gallery/united-economic-summit-2026",
-    },
-    {
-        id: "06",
-        title: "FIFA Fever Took Over the Campus",
-        date: "2026",
-        image: "/images/media-gallery/football.webp",
-        href: "/gallery/photo-gallery/fifa-fever-took-over-the-campus",
-    },
-    {
-        id: "07",
-        title: "Greenova 2026",
-        date: "2026",
-        image: "/images/media-gallery/Greenova.webp",
-        href: "/gallery/photo-gallery/greenova-2026",
-    },
-];
 
 const page = () => {
+    const { galleries } = useGalleries();
+
+    const photoCollections = useMemo(
+        () =>
+            galleries.slice(0, 7).map((g, i) => ({
+                id: String(i + 1).padStart(2, "0"),
+                title: g.title,
+                date: g.date,
+                image: g.coverImage.url,
+                href: "/media_gallery/gallery/photo_gallery",
+            })),
+        [galleries]
+    );
     return (
         <>
             <SiteHeader />

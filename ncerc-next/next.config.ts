@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "res.cloudinary.com" },
       { protocol: "https", hostname: "dyjws44yo4y63.cloudfront.net" },
+      { protocol: "https", hostname: "ngi-group-bucket.s3.ap-southeast-2.amazonaws.com" },
     ],
   },
 
