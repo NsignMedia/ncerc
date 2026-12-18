@@ -32,7 +32,6 @@ import { asset } from "@/lib/asset";
 /* =========================================================
    SEO METADATA
 ========================================================= */
-
 export const metadata: Metadata = {
     title:
         "Best CSE Colleges in Kerala | Top Computer Science Engineering College in Thrissur",
@@ -614,8 +613,8 @@ export default function BlogpageSix() {
                                     </div>
                                 </div>
 
-                              
-                            
+
+
                                 {/* Choosing NCERC */}
                                 <div className="space-y-5">
 
@@ -667,8 +666,8 @@ export default function BlogpageSix() {
 
                                 </div>
 
-                              
-                             
+
+
                             </section>
 
                             {/* =================================================
