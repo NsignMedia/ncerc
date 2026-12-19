@@ -66,63 +66,63 @@ const criteria = [
         documents: [
             {
                 title: "2.1.1 - Enrollment Number",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.1.1%20Enrollment%20Number.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.1.1+Enrollment+Number.pdf"),
             },
             {
                 title: "2.1.2 - Reservation Category",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.1.2-Reservation%20Category.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.1.2-Reservation Category.pdf"),
             },
             {
                 title: "2.2.1 - Advanced and Slow Learners",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.2.1-Advanced%20and%20slow%20learners.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.2.1-Advanced and slow learners.pdf"),
             },
             {
                 title: "2.2.2 - Student - Full Time Teacher Ratio",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.2.2-Student%20-%20Full%20Time%20Teacher%20Ratio.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.2.2-Student - Full Time Teacher Ratio.pdf"),
             },
             {
                 title: "2.3.1 - Student Centric Methods",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.3.1-Student%20Centric%20Methods.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.3.1-Student Centric Methods.pdf"),
             },
             {
                 title: "2.3.2 - ICT Enabled Tools",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.3.2-ICT%20enabled%20Tools.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.3.2-ICT enabled Tools.pdf"),
             },
             {
                 title: "2.3.3 - Mentoring",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.3.3-mentoring.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.3.3-mentoring.pdf"),
             },
             {
                 title: "2.5.1 - Internal Assessment",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.5.1-Internal%20Assessment.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.5.1-Internal Assessment.pdf"),
             },
             {
                 title: "2.5.2 - Internal Examination Related Grievances",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.5.2-Internal%20Examination%20Related%20Grievances.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.5.2-Internal Examination Related Grievances.pdf"),
             },
             {
                 title: "2.6.1 - CO, PO, PSO",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/index%202.6.1-CO,PO,PSO.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/index 2.6.1-CO,PO,PSO.pdf"),
             },
             {
                 title: "2.6.2 - Attainment of PO and CO",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.6.2%20-%20Attainment%20of%20PO%20and%20CO.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.6.2 - Attainment of PO and CO.pdf"),
             },
             {
                 title: "2.6.3 - Pass Percentage",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.6.3-Pass%20Percentage.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.6.3-Pass Percentage.pdf"),
             },
             {
                 title: "2.6.3(3) Annual report 2022-23",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.6.3%283%29Annual%20report%202022-23.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.6.3(3)Annual report 2022-23.pdf"),
             },
             {
                 title: "2.7.1 Students Satisfaction Survey",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/2.7.1%20Students%20Satisfaction%20Survey.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/2.7.1 Students Satisfaction Survey.pdf"),
             },
             {
                 title: "Highlited Approval Process Handbook 2022-23",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-2/Highlited%20Approval%20Process%20Handbook%202022-23.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria2/Highlited Approval Process Handbook 2022-23.pdf"),
             },
         ],
     },
@@ -136,43 +136,43 @@ const criteria = [
         documents: [
             {
                 title: "3.1.1",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.1.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.1.1.pdf"),
             },
             {
                 title: "3.1.2",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.1.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.1.2.pdf"),
             },
             {
                 title: "3.2.1",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.2.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.2.1.pdf"),
             },
             {
                 title: "3.2.2",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.2.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.2.2.pdf"),
             },
             {
                 title: "3.3.2",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.3.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.3.2.pdf"),
             },
             {
                 title: "3.3.3",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.3.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.3.3.pdf"),
             },
             {
                 title: "3.4.2",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.4.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.4.2.pdf"),
             },
             {
                 title: "3.4.3",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.4.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.4.3.pdf"),
             },
             {
                 title: "3.5.1",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.5.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.5.1.pdf"),
             },
             {
                 title: "3.5.2",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-3/3.5.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria3/3.5.2.pdf"),
             },
         ],
     },
@@ -186,39 +186,39 @@ const criteria = [
         documents: [
             {
                 title: "4.1.1 Infrastructure",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-4/4.1.1_Infrastructure.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria4/4.1.1_Infrastructure.pdf"),
             },
             {
                 title: "4.1.2 Facilities for cultural sports & games",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-4/4.1.2_Facilities%20for%20cultural%20sports%20&%20games.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria4/4.1.2_Facilities for cultural sports & games.pdf"),
             },
             {
                 title: "4.1.3 Geo-Tagged Photographs of Classrooms",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-4/4.1.3%20Geo-Tagged%20Photographs%20of%20Classrooms.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria4/4.1.3 Geo-Tagged Photographs of Classrooms.pdf"),
             },
             {
                 title: "4.2.1 Library with ILMS",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-4/4.2.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria4/4.2.1.pdf"),
             },
             {
                 title: "4.2.2 Subsciption of E-Resources",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-4/4.2.2%20Subsciption%20of%20E-Resources.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria4/4.2.2 Subsciption of E-Resources.pdf"),
             },
             {
                 title: "4.2.4 Library Usage",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-4/4.2.4-Library-Usage.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria4/4.2.4-Library-Usage.pdf"),
             },
             {
                 title: "4.3.1 IT Facilities",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-4/4.3.1_IT_Facilities.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria4/4.3.1_IT_Facilities.pdf"),
             },
             {
                 title: "4.3.2 List of Computers",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-4/4.3.2_List%20of%20Computers.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria4/4.3.2_List of Computers.pdf"),
             },
             {
                 title: "4.4.2 Maintenance Procedures",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-4/4.4.2_Maintenance%20Procedures.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria4/4.4.2_Maintenance Procedures.pdf"),
             },
         ],
     },
@@ -232,55 +232,55 @@ const criteria = [
         documents: [
             {
                 title: "5.1.1",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.1.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.1.1.pdf"),
             },
             {
                 title: "5.1.2",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.1.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.1.2.pdf"),
             },
             {
                 title: "5.1.3",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.1.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.1.3.pdf"),
             },
             {
                 title: "5.1.4",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.1.4.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.1.4.pdf"),
             },
             {
                 title: "5.1.5",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.1.5.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.1.5.pdf"),
             },
             {
                 title: "5.2.1",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.2.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.2.1.pdf"),
             },
             {
                 title: "5.2.2",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.2.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.2.2.pdf"),
             },
             {
                 title: "5.2.3",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.2.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.2.3.pdf"),
             },
             {
                 title: "5.3.1",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.3.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.3.1.pdf"),
             },
             {
                 title: "5.3.2",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.3.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.3.2.pdf"),
             },
             {
                 title: "5.3.3",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.3.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.3.3.pdf"),
             },
             {
                 title: "5.4.1",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.4.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.4.1.pdf"),
             },
             {
                 title: "5.4.2",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-5/5.4.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria5/5.4.2.pdf"),
             },
         ],
     },
@@ -294,63 +294,63 @@ const criteria = [
         documents: [
             {
                 title: "6.1.1 Governance of the Institution",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.1.1%20Governance%20of%20the%20Institution.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.1.1+Governance+of+the+Institution.pdf"),
             },
             {
                 title: "6.1.2 Decentralization & Participative Management",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.1.2%20Decentralization%20&%20Participative%20Management.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.1.2 Decentralization & Participative Management.pdf"),
             },
             {
                 title: "6.2.1 Strategic Plan",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.2.1%20Strategic%20Plan.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.2.1 Strategic Plan.pdf"),
             },
             {
                 title: "6.2.2 Organogram",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.2.2%20Organogram.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.2.2 Organogram.pdf"),
             },
             {
                 title: "6.2.3 e-Governance",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.2.3%20e-governance.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.2.3 e-governance.pdf"),
             },
             {
                 title: "6.3.1 Faculty Welfare Measures",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.3.1%20Faculty%20welfare%20Measures.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.3.1 Faculty welfare Measures.pdf"),
             },
             {
                 title: "6.3.2 Professional Development Program",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.3.2%20Professional%20Development%20Program.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.3.2 Professional Development Program.pdf"),
             },
             {
                 title: "6.3.3 Professional Development Program",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.3.3%20Professional%20Development%20Program.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.3.3 Professional Development Program.pdf"),
             },
             {
                 title: "6.3.4 Faculty Development Program",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.3.4%20Faculty%20Development%20Program.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.3.4 Faculty Development Program.pdf"),
             },
             {
                 title: "6.3.5 Performance Appraisal System",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.3.5%20Performance%20Appraisal%20System.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.3.5 Performance Appraisal System.pdf"),
             },
             {
                 title: "6.4.1 Financial Audits",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.4.1%20Financial%20Audits.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.4.1 Financial Audits.pdf"),
             },
             {
                 title: "6.4.3 Mobilization of Funds",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.4.3%20%20Mobilization%20of%20Funds.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.4.3  Mobilization of Funds.pdf"),
             },
             {
                 title: "6.5.1 Functions of IQAC",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.5.1%20Functions%20of%20IQAC.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.5.1 Functions of IQAC.pdf"),
             },
             {
                 title: "6.5.2 IQAC Internal Audit",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.5.2%20IQAC%20Internal%20Audit.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.5.2 IQAC Internal Audit.pdf"),
             },
             {
                 title: "6.5.3 Quality Assurance Initiatives",
-                url: "https://ncerc.ac.in/downloads/aqar-2022-2023/criteria-6/6.5.3%20Quality%20Assurance%20Initiatives.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2022-2023/criteria6/6.5.3 Quality Assurance Initiatives.pdf"),
             },
         ],
     },
@@ -371,7 +371,7 @@ const criteria = [
         documents: [
             {
                 title: "AQAR 2022-2023",
-                url: "/documents/R&Dcell/NCERCAQAR2022-2023.pdf",
+               url: asset("/documents/iqac/aqar/aqar+2022-2023/aqar+2022-2023/NCERC+AQAR+2022-2023.pdf"),
             },
         ],
     },
@@ -409,17 +409,9 @@ const Page = () => {
                                 Home
                             </Link>
 
-                            <ChevronRight
-                                size={13}
-                                className="text-white/25"
-                            />
+                         
 
-                            <Link
-                                href="/aqar-details"
-                                className="text-white/45 transition-colors hover:text-[#D2B87C]"
-                            >
-                                AQAR
-                            </Link>
+                          
 
                             <ChevronRight
                                 size={13}
