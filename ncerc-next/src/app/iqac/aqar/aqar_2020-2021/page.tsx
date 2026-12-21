@@ -23,211 +23,211 @@ const criteria = [
         documents: [
             {
                 title: "Approval Process Handbook_2021-22 (Revised)",
-                url: asset("/documents/iqac/aqar/aqar+2023-24/criteria1/1.1.1+CURRICULAM+PLANNING.pdf"),
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/1.1.1_AQAR_2020-2021.pdf"),
             },
             {
                 title: "NCERC Annual Report 2020-21",
-               url: asset("/documents/iqac/aqar/aqar+2023-24/criteria1/1.1.2 ACADEMIC CALENDER.pdf"),
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/1.1.1_AQAR_2020-2021.pdf"),
             },
             {
                 title: "Reservation Category 2020-21",
-                url: "https://ncerc.ac.in/downloads/Reservation%20Category%202020-21.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/1.1.1_AQAR_2020-2021.pdf"),
             },
             {
                 title: "1.1.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/new/1.1.1_AQAR_2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/1.1.1_AQAR_2020-2021.pdf"),
             },
             {
                 title: "1.1.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/new/1.1.2_AQAR_2020-21.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/1.1.2_AQAR_2020-21.pdf"),
             },
             {
                 title: "1.3.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria1/1.3.2/1.3.2.xlsx",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/1.3.2.xlsx"),
             },
             {
                 title: "1.3.2 Electrical Electronics Engg",
-                url: "https://ncerc.ac.in/downloads/criteria1/1.3.2/ElectricalElectronicsEngg-1.3.2.zip",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/ElectricalElectronicsEngg-1.3.2.zip"),
             },
             {
                 title: "1.3.3 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria1/1.3.3/1.3.3.xlsx",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/1.3.3.xlsx"),
             },
             {
                 title: "1.4.1 & 1.4.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria1/1.4.1/1.4.1%20&%201.4.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/1.4.1 & 1.4.2.pdf"),
             },
             {
                 title: "2.1.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/2.1.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.1.1.pdf"),
             },
             {
                 title: "2.2.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.2.1_AQAR_2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.2.1_AQAR_2020-2021.pdf"),
             },
             {
                 title: "2.2.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/2.2.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.2.2.pdf"),
             },
             {
                 title: "2.3.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.3.1_AQAR_2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.3.1_AQAR_2020-2021.pdf"),
             },
             {
                 title: "2.3.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/2.3.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.3.2.pdf"),
             },
             {
                 title: "2.3.3 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/2.3.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.3.3.pdf"),
             },
             {
                 title: "2.5.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/2.5.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.5.1.pdf"),
             },
             {
                 title: "2.5.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.5.2_AQAR_2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.5.2_AQAR_2020-2021.pdf"),
             },
             {
                 title: "2.6.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.6.1_AQAR_2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.6.1_AQAR_2020-2021.pdf"),
             },
             {
                 title: "2.6.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.6.2_AQAR_2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.6.2_AQAR_2020-2021.pdf"),
             },
             {
                 title: "2.6.3 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/2.6.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.6.3.pdf"),
             },
             {
                 title: "2.7.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria2/newupdate/2.7.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/2.7.1.pdf"),
             },
             {
                 title: "3.2.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria3/updated/3.2.2-AQAR-2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/3.2.2-AQAR-2020-2021.pdf"),
             },
             {
                 title: "3.3.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria3/updated/3.3.1-AQAR-2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/3.3.1-AQAR-2020-2021.pdf"),
             },
             {
                 title: "3.3.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria3/updated/3.3.2-AQAR-2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/3.3.2-AQAR-2020-2021.pdf"),
             },
             {
                 title: "3.3.3 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria3/updated/3.3.3-AQAR-2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/3.3.3-AQAR-2020-2021.pdf"),
             },
             {
                 title: "3.4.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria3/updated/3.4.1-AQAR-2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/3.4.1-AQAR-2020-2021.pdf"),
             },
             {
                 title: "3.4.3 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria3/updated/3.4.3-AQAR-2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/3.4.3-AQAR-2020-2021.pdf"),
             },
             {
                 title: "3.5.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria3/updated/3.5.1-AQAR-2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/3.5.1-AQAR-2020-2021.pdf"),
             },
             {
                 title: "3.5.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria3/updated/3.5.2-AQAR-2020-2021.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/3.5.2-AQAR-2020-2021.pdf"),
             },
             {
                 title: "4.1.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria4/4.1.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/4.1.1.pdf"),
             },
             {
                 title: "4.1.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria4/4.1.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/4.1.2.pdf"),
             },
             {
                 title: "4.2.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria4/4.2.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/4.2.1.pdf"),
             },
             {
                 title: "4.3.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria4/4.3.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/4.3.1.pdf"),
             },
             {
                 title: "4.4.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria4/4.4.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/4.4.2.pdf"),
             },
             {
                 title: "5.1.1 Government Scholarship",
-                url: "https://ncerc.ac.in/downloads/criteria5/newupdate/new/5.1.1%20Government%20Scholarship.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/5.1.1 Government Scholarship.pdf"),
             },
             {
                 title: "5.1.2 Institutional Scholarship",
-                url: "https://ncerc.ac.in/downloads/criteria5/newupdate/new/5.1.2%20Institutional%20Scholarship.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/5.1.2 Institutional Scholarship.pdf"),
             },
             {
                 title: "5.1.3 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria5/newupdate/5.1.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/5.1.3.pdf"),
             },
             {
                 title: "5.2.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria5/newupdate/5.2.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/5.2.1.pdf"),
             },
             {
                 title: "5.2.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria5/newupdate/5.2.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/5.2.2.pdf"),
             },
             {
                 title: "5.2.3 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria5/newupdate/5.2.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/5.2.3.pdf"),
             },
             {
                 title: "5.3.2 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria5/newupdate/5.3.2%20AQAR%202020-21.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/5.3.2 AQAR 2020-21.pdf"),
             },
             {
                 title: "5.3.3 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria5/newupdate/5.3.3.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/5.3.3.pdf"),
             },
             {
                 title: "5.4.1 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria5/newupdate/5.4.1.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/5.4.1.pdf"),
             },
             {
                 title: "6.1.2 NCERC 2020-21",
-                url: "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.1.2-NCERC.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/6.1.2-NCERC.pdf"),
             },
             {
                 title: "6.3.1 NCERC HR POLICY",
-                url: "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.3.1-NCERC-HR-POLICY.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/6.3.1-NCERC-HR-POLICY.pdf"),
             },
             {
                 title: "6.3.5 NCERC 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.3.5-NCERC.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/6.3.5-NCERC.pdf"),
             },
             {
                 title: "6.4.1 NCERC 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.4.1-NCERC.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/6.4.1-NCERC.pdf"),
             },
             {
                 title: "6.4.3 Balance Sheet",
-                url: "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.4.3-Balance-Sheet.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/6.4.3-Balance-Sheet.pdf"),
             },
             {
                 title: "6.3.3 NCERC 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.3.3%20NCERC.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/6.3.3 NCERC.pdf"),
             },
             {
                 title: "6.3.4 AQAR 2020-2021",
-                url: "https://ncerc.ac.in/downloads/criteria6/new/6.3.4%20AQAR%2020-21.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/6.3.4 AQAR 20-21.pdf"),
             },
             {
                 title: "6.5.2",
-                url: "https://ncerc.ac.in/downloads/criteria6/new/6.5.2.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/6.5.2.pdf"),
             },
             {
                 title: "6.5.3 IQAC Meeting Minutes",
-                url: "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.5.3%20IQAC%20meeting%20minutes%202020-21.pdf",
+                url: asset("/documents/iqac/aqar/aqar+2020+-+2021/6.5.3 IQAC meeting minutes 2020-21.pdf"),
             },
         ],
     },
@@ -266,17 +266,9 @@ const Page = () => {
                                 Home
                             </Link>
 
-                            <ChevronRight
-                                size={13}
-                                className="text-white/25"
-                            />
+                           
 
-                            <Link
-                                href="/aqar-details"
-                                className="text-white/45 transition-colors hover:text-[#D2B87C]"
-                            >
-                                AQAR
-                            </Link>
+                          
 
                             <ChevronRight
                                 size={13}
@@ -362,31 +354,8 @@ const Page = () => {
                 </section>
 
 
-                {/* =====================================================
-                INTRO / BACK
-            ===================================================== */}
-                <section className="border-b border-[#20235A]/10 bg-white">
-
-                    <div className="mx-auto max-w-[1400px] px-6 py-8 sm:px-10 lg:px-14">
-
-                        <Link
-                            href="/aqar-details"
-                            className="group inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#20235A]/55 transition-colors hover:text-[#20235A]"
-                        >
-
-                            <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#20235A]/15 transition-all duration-300 group-hover:border-[#D2B87C] group-hover:bg-[#D2B87C]">
-
-                                <ArrowLeft size={14} />
-
-                            </span>
-
-                            Back to AQAR Details
-
-                        </Link>
-
-                    </div>
-
-                </section>
+             
+             
 
 
                 {/* =====================================================
@@ -511,48 +480,8 @@ const Page = () => {
                 </section>
 
 
-                {/* =====================================================
-                FOOTER CTA
-            ===================================================== */}
-                <section className="bg-[#20235A]">
-
-                    <div className="mx-auto max-w-[1400px] px-6 py-14 sm:px-10 lg:px-14 lg:py-18">
-
-                        <div className="flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
-
-                            <div>
-
-                                <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                                    AQAR 2020–2021
-                                </span>
-
-                                <h2 className="mt-3 max-w-2xl font-serif text-2xl leading-tight text-white sm:text-3xl">
-                                    Institutional quality documented
-                                    through seven criteria.
-                                </h2>
-
-                            </div>
-
-
-                            <Link
-                                href="/aqar-details"
-                                className="group inline-flex w-fit items-center gap-3 rounded-full border border-white/15 px-5 py-3 text-xs font-medium text-white transition-all duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A]"
-                            >
-
-                                All AQAR Reports
-
-                                <ArrowUpRight
-                                    size={15}
-                                    className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                                />
-
-                            </Link>
-
-                        </div>
-
-                    </div>
-
-                </section>
+              
+             
 
             </main>
 

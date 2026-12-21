@@ -212,46 +212,7 @@ const Page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    FOOTER CTA
-                ===================================================== */}
-                <section className="bg-[#20235A]">
-
-                    <div className="mx-auto max-w-[1400px] px-6 py-14 sm:px-10 lg:px-14 lg:py-16">
-
-                        <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-
-                            <div>
-
-                                <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
-                                    NCERC Documentation
-                                </span>
-
-                                <h2 className="mt-3 font-serif text-2xl text-white sm:text-3xl">
-                                    Quality, assessment and continuous improvement.
-                                </h2>
-
-                            </div>
-
-
-                            <Link
-                                href="/"
-                                className="group flex w-fit items-center gap-3 border border-white/15 px-5 py-3 text-xs font-medium text-white transition-all duration-300 hover:border-[#D2B87C] hover:bg-[#D2B87C] hover:text-[#20235A]"
-                            >
-                                Back to Home
-
-                                <ArrowUpRight
-                                    size={15}
-                                    className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                                />
-
-                            </Link>
-
-                        </div>
-
-                    </div>
-
-                </section>
+              
 
             </main>
 

@@ -12,10 +12,11 @@ import {
 } from "lucide-react";
 
 import collegeImage from "../../../public/images/footerlogo.webp";
+import { asset } from "@/lib/asset";
 
 const quickLinks = [
     { label: "Home", href: "/" },
-    { label: "About Us", href: "/about" },
+    { label: "About Us", href: "/about-ncerc" },
     {
         label: "NGI-Appstore",
         href: "https://newdemo.ncerc.ac.in/appstore/",
@@ -23,24 +24,24 @@ const quickLinks = [
         target: "_blank",
         rel: "noopener noreferrer",
     },
-    { label: "Admission", href: "/admission-procedure" },
-    { label: "Placements", href: "/placement-status" },
+    { label: "Admission", href: "/admission/admission-procedure" },
+    { label: "Placements", href: "/placements/placement_status" },
     { label: "Alumni", href: "/alumni" },
     { label: "Contact Us", href: "/contact" },
-    { label: "Personality & Career", href: "/careers-new" },
-    { label: "Profiling Assessment", href: "/certification" },
+    { label: "Personality & Career", href: "https://newdemo.ncerc.ac.in/admission/", },
+    { label: "Profiling Assessment", href: "/academics/certifications" },
 ];
 
 const academicLinks = [
     { label: "Apply Online", href: "/contact" },
-    { label: "Downloads", href: "/download" },
-    { label: "Approvals & Affiliations", href: "/approvals" },
-    { label: "Institutional Values", href: "/holistic" },
-    { label: "Terms and Conditions", href: "/terms-and-conditions" },
-    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Downloads", href: "/academics/downloads" },
+    { label: "Approvals & Affiliations", href: "/about-ncerc/disclosure/approvals" },
+    { label: "Institutional Values", href: "/about-ncerc/holistic" },
+    { label: "Terms and Conditions", href: "/institutional-policies-page" },
+    { label: "Privacy Policy", href: "/institutional-policies-page" },
     {
         label: "Cancellation / Refund Policy",
-        href: "/cancellation-refund-policy",
+        href: "/institutional-policies-page",
     },
 ];
 
@@ -72,12 +73,12 @@ const courses = [
     "ARTS & SCIENCE",
 ];
 
-const bottomLinks = [
-    { label: "Sitemap", href: "/sitemap" },
-    { label: "Disclaimer", href: "/disclaimer" },
-    { label: "Accessibility", href: "/accessibility" },
-    { label: "Feedback", href: "/feedback" },
-];
+// const bottomLinks = [
+//     { label: "Sitemap", href: "/sitemap" },
+//     { label: "Disclaimer", href: "/disclaimer" },
+//     { label: "Accessibility", href: "/accessibility" },
+//     { label: "Feedback", href: "/feedback" },
+// ];
 
 export default function FooterSection() {
     return (
@@ -325,8 +326,9 @@ export default function FooterSection() {
                                     Explore NCERC
                                 </p>
 
+
                                 <a
-                                    href="/images/NGI-brochure-2026.pdf"
+                                    href={asset("/documents/footer/NGI-brochure-2026.pdf")}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="group mt-4 inline-flex items-center gap-2 border-b border-[#D2B87C] pb-1 text-xs font-bold uppercase tracking-[0.1em] text-[#D2B87C] transition hover:text-white"
@@ -338,6 +340,7 @@ export default function FooterSection() {
                                         className="transition-transform duration-300 group-hover:translate-y-0.5"
                                     />
                                 </a>
+
                             </div>
 
                             {/* Courses */}
@@ -408,7 +411,7 @@ export default function FooterSection() {
                                 Rights Reserved.
                             </p>
 
-                            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+                            {/* <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
                                 {bottomLinks.map((link, index) => (
                                     <div
                                         key={link.label}
@@ -426,7 +429,7 @@ export default function FooterSection() {
                                         )}
                                     </div>
                                 ))}
-                            </div>
+                            </div> */}
                         </div>
                     </div>
                 </div>

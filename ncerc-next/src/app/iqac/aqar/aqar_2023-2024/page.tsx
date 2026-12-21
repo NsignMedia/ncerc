@@ -348,17 +348,9 @@ const Page = () => {
                                 Home
                             </Link>
 
-                            <ChevronRight
-                                size={13}
-                                className="text-white/25"
-                            />
+                          
 
-                            <Link
-                                href="/aqar-details"
-                                className="text-white/45 transition-colors hover:text-[#D2B87C]"
-                            >
-                                AQAR
-                            </Link>
+                          
 
                             <ChevronRight
                                 size={13}
@@ -442,29 +434,8 @@ const Page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    INTRO / BACK
-                ===================================================== */}
-                <section className="border-b border-[#20235A]/10 bg-white">
-
-                    <div className="mx-auto max-w-[1400px] px-6 py-8 sm:px-10 lg:px-14">
-
-                        <Link
-                            href="/aqar-details"
-                            className="group inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#20235A]/55 transition-colors hover:text-[#20235A]"
-                        >
-
-                            <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#20235A]/15 transition-all duration-300 group-hover:border-[#D2B87C] group-hover:bg-[#D2B87C]">
-                                <ArrowLeft size={14} />
-                            </span>
-
-                            Back to AQAR Details
-
-                        </Link>
-
-                    </div>
-
-                </section>
+              
+              
 
 
                 {/* =====================================================
