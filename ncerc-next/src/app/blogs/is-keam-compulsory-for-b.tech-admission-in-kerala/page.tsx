@@ -348,12 +348,10 @@ const page = () => {
                                 The admission process starts with registration on the official CEE Kerala website. Candidates need to enter their academic details, upload required documents and complete the form before the deadline. After registration, they appear for the KEAM exam. Based on the results and rank list, students can choose their colleges and courses. Seats are given based on rank, preferences, reservation rules and seat availability.
                             </p>
 
-                            {/* Highlight block */}
                             <div className="my-10 border-l-[3px] border-[#B89552] bg-[#faf7f2] px-7 py-8 sm:px-10">
                                 <span className="text-[9px] font-bold uppercase tracking-[0.25em] text-[#9B7A3F]">
                                     Important to understand
                                 </span>
-
                                 <p className="mt-4 font-serif text-xl leading-[1.55] text-[#20235A] sm:text-2xl">
                                     It is important to know that KEAM-based admission is not the only way to get into a B.Tech programme.
                                 </p>
