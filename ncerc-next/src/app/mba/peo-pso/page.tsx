@@ -13,7 +13,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
-import FAQ from "../FAQ.tsx/page";
+import FAQ from "../../../components/mba/FAQ";
 
 export const metadata: Metadata = {
   title: "PEO, PO & PSO | Nehru School of Management - NCERC",

@@ -10,7 +10,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
-import FAQ from "../FAQ.tsx/page";
+import FAQ from "../../../components/mba/FAQ";
 
 export const metadata: Metadata = {
   title: "Activities @ NSM | Nehru School of Management - NCERC",
@@ -298,8 +298,8 @@ export default function MBAActivitiesNsmPage() {
                   <div className="relative flex items-start justify-between gap-4">
                     <div
                       className={`flex h-16 w-16 items-center justify-center transition-colors ${social.accent === "facebook"
-                          ? "bg-[#20235A] text-white group-hover:bg-[#D2B87C] group-hover:text-[#20235A]"
-                          : "bg-[#D2B87C]/20 text-[#20235A] group-hover:bg-[#20235A] group-hover:text-[#D2B87C]"
+                        ? "bg-[#20235A] text-white group-hover:bg-[#D2B87C] group-hover:text-[#20235A]"
+                        : "bg-[#D2B87C]/20 text-[#20235A] group-hover:bg-[#20235A] group-hover:text-[#D2B87C]"
                         }`}
                     >
                       {social.icon}
