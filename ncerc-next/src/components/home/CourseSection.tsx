@@ -181,7 +181,7 @@ export default function CourseSection() {
                                         {title}
                                     </h3>
 
-                                    <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-gold-400">
+                                    <p className="mt-1 text-xs text-left font-semibold uppercase tracking-wider text-gold-400">
                                         {subtitle}
                                     </p>
 

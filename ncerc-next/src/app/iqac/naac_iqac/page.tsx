@@ -14,6 +14,8 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
+import Link from "next/link";
 
 type DocumentItem = {
     title: string;
@@ -39,448 +41,749 @@ type Resource = {
 const d = (title: string, href: string): DocumentItem => ({ title, href });
 
 const iqacDocuments: DocumentItem[] = [
-    d("C-8241", "https://ncerc.ac.in/downloads/iqac/C-8241-.pdf"),
-    d("EOA Report_2018-19 NCERC", "https://ncerc.ac.in/downloads/iqac/EOA%20Report_2018-19%20NCERC.PDF"),
-    d("IIQA Undertaking", "https://ncerc.ac.in/downloads/iqac/IIQA_Undertaking.pdf"),
-    d("IQAC (Member formation and Meeting minutes)", "https://ncerc.ac.in/downloads/iqac/IQAC%20%28Member%20formation%20and%20Meeting%20minutes%29.pdf"),
-    d("NCERC RTI", "https://ncerc.ac.in/downloads/iqac/NCERC%20RTI.pdf"),
-    d("Provisional Order_81 NCERC 2018-19", "https://ncerc.ac.in/downloads/iqac/Provisionalorder_81%20NCERC%202018-19.pdf"),
-    d("IIQA", "https://ncerc.ac.in/downloads/iqac/IIQA.pdf"),
-    d("ATR of 30th IQAC Meeting", "https://ncerc.ac.in/downloads/iqac/ATR%20of%2030%20th%20IQAC%20meeting.pdf"),
-    d("ATR of 32nd IQAC Meeting", "https://ncerc.ac.in/downloads/iqac/ATR%20of%2032nd%20IQAC%20meeting.pdf"),
-    d("ATR of 33rd IQAC Meeting", "https://ncerc.ac.in/downloads/iqac/ATR%20of%2033rd%20IQAC%20meeting.pdf"),
-    d("IQAC 30th Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/IQAC%2030th%20Meeting%20Minutes.pdf"),
-    d("IQAC 31st Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/IQAC%2031st%20Meeting%20Minutes.pdf"),
-    d("IQAC 31st Meeting ATR", "https://ncerc.ac.in/downloads/iqac/IQAC%2031st%20meeting%20ATR.pdf"),
-    d("IQAC 32nd Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/IQAC%2032nd%20meeting%20minutes.pdf"),
-    d("IQAC 33rd Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/33rd%20meeting%20minutes%20of%20IQAC.pdf"),
-    d("IQAC 34th Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/IQAC%2034th%20Meeting%20Minutes.pdf"),
-    d("IQAC 34th Meeting ATR", "https://ncerc.ac.in/downloads/iqac/34th%20IQAC%20meeting%20ATR.pdf"),
-    d("IQAC 35th Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/35th%20meeting%20minutes.pdf"),
-    d("IQAC 35th Meeting ATR", "https://ncerc.ac.in/downloads/iqac/IQAC%2035th%20MEETING%20ATR.pdf"),
-    d("IQAC 36th Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/IQAC%2036th%20MEETING%20MINUTES.pdf"),
-    d("IQAC 36th Meeting ATR", "https://ncerc.ac.in/downloads/iqac/IQAC%2036th%20Meeting%20ATR.pdf"),
-    d("IQAC 37th Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/IQAC%2037th%20Meeting%20Minutes.pdf"),
-    d("IQAC 37th Meeting ATR", "https://ncerc.ac.in/downloads/iqac/IQAC%2037th%20MEETING%20ATR.pdf"),
-    d("IQAC 38th Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/IQAC%2038th%20MEETING%20MINUTES.pdf"),
-    d("IQAC 38th Meeting ATR", "https://ncerc.ac.in/downloads/iqac/IQAC%2038th%20Meeting%20ATR.pdf"),
-    d("IQAC 39th Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/IQAC%2039th%20MEETING%20MINUTES.pdf"),
-    d("IQAC 39th Meeting ATR", "https://ncerc.ac.in/downloads/iqac/39th%20ATR.pdf"),
-    d("IQAC 40th Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/40th%20MOM.pdf"),
-    d("IQAC 40th Meeting ATR", "https://ncerc.ac.in/downloads/iqac/40th%20ATR.pdf"),
-    d("IQAC 41st Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/41st%20mom.pdf"),
-    d("IQAC 41st Meeting ATR", "https://ncerc.ac.in/downloads/iqac/41%20atr.pdf"),
-    d("IQAC 42nd Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/42%20MOM.pdf"),
-    d("IQAC 42nd Meeting ATR", "https://ncerc.ac.in/downloads/iqac/42%20atr.pdf"),
-    d("IQAC 43rd Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/43%20mom.pdf"),
-    d("IQAC 43rd Meeting ATR", "https://ncerc.ac.in/downloads/iqac/43-atr.pdf"),
-    d("IQAC 44th Meeting Minutes", "https://ncerc.ac.in/downloads/iqac/44th%20MEETING%20MINUTES.pdf"),
+    d("C-8241", asset("/documents/iqac/naac-iqac/iqac/C-8241-.pdf")),
+    d("EOA Report_2018-19 NCERC", asset("/documents/iqac/naac-iqac/iqac/EOA Report_2018-19 NCERC.pdf")),
+    d("IIQA Undertaking", asset("/documents/iqac/naac-iqac/iqac/IIQA_Undertaking.pdf")),
+    d("IQAC (Member formation and Meeting minutes)", asset("/documents/iqac/naac-iqac/IQAC (Member formation and Meeting minutes).pdf")),
+    d("NCERC RTI", asset("/documents/iqac/naac-iqac/iqac/NCERC RTI.pdf")),
+    d("Provisional Order_81 NCERC 2018-19", asset("/documents/iqac/naac-iqac/iqac/Provisionalorder_81 NCERC 2018-19.pdf")),
+    d("IIQA", asset("/documents/iqac/naac-iqac/iqac/IIQA.pdf")),
+    d("ATR of 30th IQAC Meeting", asset("/documents/iqac/naac-iqac/iqac/ATR of 30 th IQAC meeting.pdf")),
+    d("ATR of 32nd IQAC Meeting", asset("/documents/iqac/naac-iqac/iqac/ATR of 32nd IQAC meeting.pdf")),
+    d("ATR of 33rd IQAC Meeting", asset("/documents/iqac/naac-iqac/iqac/ATR of 33rd IQAC meeting.pdf")),
+    d("IQAC 30th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/IQAC 30th Meeting Minutes.pdf")),
+    d("IQAC 31st Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/IQAC 31st meeting ATR.pdf")),
+    d("IQAC 31st Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/IQAC 31st Meeting Minutes.pdf")),
+    d("IQAC 32nd Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/IQAC 32nd meeting minutes.pdf")),
+    d("IQAC 33rd Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/33rd meeting minutes of IQAC.pdf")),
+    d("IQAC 34th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/34th meeting minutes of IQAC.pdf")),
+    d("IQAC 34th Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/34th IQAC meeting ATR.pdf")),
+    d("IQAC 35th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/35th IQAC meeting minutes.pdf")),
+    d("IQAC 35th Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/IQAC 35th MEETING ATR.pdf")),
+    d("IQAC 36th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/IQAC 36th MEETING MINUTES.pdf")),
+    d("IQAC 36th Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/IQAC 36th Meeting ATR.pdf")),
+    d("IQAC 37th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/IQAC 37th Meeting Minutes.pdf")),
+    d("IQAC 37th Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/IQAC 37th MEETING ATR.pdf")),
+    d("IQAC 38th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/IQAC 38th MEETING MINUTES.pdf")),
+    d("IQAC 38th Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/IQAC 38th MEETING ATR.pdf")),
+    d("IQAC 39th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/IQAC 39th MEETING MINUTES.pdf")),
+    d("IQAC 39th Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/39th ATR.pdf")),
+    d("IQAC 40th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/40th MOM.pdf")),
+    d("IQAC 40th Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/40th ATR.pdf")),
+    d("IQAC 41st Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/41st mom.pdf")),
+    d("IQAC 41st Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/41 atr.pdf")),
+    d("IQAC 42nd Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/42 MOM.pdf")),
+    d("IQAC 42nd Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/42 atr.pdf")),
+    d("IQAC 43rd Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/43 mom.pdf")),
+    d("IQAC 43rd Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/43-atr.pdf")),
+    d("IQAC 44th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/44th MEETING MINUTES.pdf")),
+    d("IQAC 44th Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/44th ATR.pdf")),
+    d("IQAC 45th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/45th MOm signed.pdf")),
+    d("IQAC 45th Meeting ATR", asset("/documents/iqac/naac-iqac/iqac/Action Taken Report 45.pdf")),
+    d("IQAC 46th Meeting Minutes", asset("/documents/iqac/naac-iqac/iqac/46th mom.pdf")),
 ];
 
 const aqarDocuments: DocumentItem[] = [
-    d("NCERC NAAC AQAR 2020-21", "https://ncerc.ac.in/downloads/NCERC%20NAAC%20AQAR%202020-21.pdf"),
-    d("AQAR 2019-20", "https://ncerc.ac.in/downloads/aqar/AQAR-2019-20.pdf"),
-    d("AQAR 18-19", "https://ncerc.ac.in/downloads/aqar/aqar%2018-19.pdf"),
-    d("AQAR 15-16 KLCOGN20026. NCERC", "https://ncerc.ac.in/downloads/aqar/AQAR%2015-16%20KLCOGN20026.NehruCollegeOfEngineeringAndResearchCentre.Kerala.pdf"),
-    d("AQAR 16-17 - NAAC Track ID KLCOGN20026", "https://ncerc.ac.in/downloads/aqar/AQAR%2016-17-%20NAAC%20Track%20ID%20%20KLCOGN20026.docx"),
-    d("AQAR 17-18 - NAAC Track ID KLCOGN20026", "https://ncerc.ac.in/downloads/aqar/AQAR%2017-18%20-%20NAAC%20Track%20ID%20KLCOGN20026.docx"),
+    d("NCERC NAAC AQAR 2020-21", asset("/documents/iqac/naac-iqac/aqar/AQAR+15-16+KLCOGN20026.NehruCollegeOfEngineeringAndResearchCentre.Kerala.pdf")),
+    d("AQAR 2019-20", asset("/documents/iqac/naac-iqac/aqar/AQAR-2019-20.pdf")),
+    d("AQAR 18-19", asset("/documents/iqac/naac-iqac/aqar/aqar 18-19.pdf")),
+    d("AQAR 15-16 KLCOGN20026. NCERC", asset("/documents/iqac/naac-iqac/aqar/AQAR+15-16+KLCOGN20026.NehruCollegeOfEngineeringAndResearchCentre.Kerala.pdf")),
+    d("AQAR 16-17 - NAAC Track ID KLCOGN20026", asset("/documents/iqac/naac-iqac/aqar/AQAR 16-17- NAAC Track ID  KLCOGN20026.docx")),
+    d("AQAR 17-18 - NAAC Track ID KLCOGN20026", asset("/documents/iqac/naac-iqac/aqar/AQAR 17-18 - NAAC Track ID  KLCOGN20026 (1).docx")),
 ];
 
 const aqar2020Documents: DocumentItem[] = [
-    d("Approval Process Handbook_2021-22 (Revised)", "https://ncerc.ac.in/downloads/Approval%20Process%20Handbook_2021-22%20%28Revised%29.pdf"),
-    d("NCERC Annual Report 2020-21", "https://ncerc.ac.in/downloads/NCERC%20Annual%20Report%202020-21.pdf"),
-    d("Reservation Category 2020-21", "https://ncerc.ac.in/downloads/Reservation%20Category%202020-21.pdf"),
-    d("1.1.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/new/1.1.1_AQAR_2020-2021.pdf"),
-    d("1.1.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/new/1.1.2_AQAR_2020-21.pdf"),
-    d("1.3.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria1/1.3.2/1.3.2.xlsx"),
-    d("1.3.2 Electrical Electronics Engg", "https://ncerc.ac.in/downloads/criteria1/1.3.2/ElectricalElectronicsEngg-1.3.2.zip"),
-    d("1.3.3 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria1/1.3.3/1.3.3.xlsx"),
-    d("1.4.1 & 1.4.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria1/1.4.1/1.4.1%20%26%201.4.2.pdf"),
-    d("2.1.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/2.1.1.pdf"),
-    d("2.2.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.2.1_AQAR_2020-2021.pdf"),
-    d("2.2.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/2.2.2.pdf"),
-    d("2.3.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.3.1_AQAR_2020-2021.pdf"),
-    d("2.3.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/2.3.2.pdf"),
-    d("2.3.3 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/2.3.3.pdf"),
-    d("2.5.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/2.5.1.pdf"),
-    d("2.5.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.5.2_AQAR_2020-2021.pdf"),
-    d("2.6.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.6.1_AQAR_2020-2021.pdf"),
-    d("2.6.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/new/2.6.2_AQAR_2020-2021.pdf"),
-    d("2.6.3 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/2.6.3.pdf"),
-    d("2.7.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria2/newupdate/2.7.1.pdf"),
-    d("3.2.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria3/updated/3.2.2-AQAR-2020-2021.pdf"),
-    d("3.3.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria3/updated/3.3.1-AQAR-2020-2021.pdf"),
-    d("3.3.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria3/updated/3.3.2-AQAR-2020-2021.pdf"),
-    d("3.3.3 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria3/updated/3.3.3-AQAR-2020-2021.pdf"),
-    d("3.4.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria3/updated/3.4.1-AQAR-2020-2021.pdf"),
-    d("3.4.3 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria3/updated/3.4.3-AQAR-2020-2021.pdf"),
-    d("3.5.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria3/updated/3.5.1-AQAR-2020-2021.pdf"),
-    d("3.5.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria3/updated/3.5.2-AQAR-2020-2021.pdf"),
-    d("4.1.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria4/4.1.1.pdf"),
-    d("4.1.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria4/4.1.2.pdf"),
-    d("4.2.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria4/4.2.1.pdf"),
-    d("4.3.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria4/4.3.1.pdf"),
-    d("4.4.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria4/4.4.2.pdf"),
-    d("5.1.1 Government Scholarship", "https://ncerc.ac.in/downloads/criteria5/newupdate/new/5.1.1%20Government%20Scholarship.pdf"),
-    d("5.1.2 Institutional Scholarship", "https://ncerc.ac.in/downloads/criteria5/newupdate/new/5.1.2%20Institutional%20Scholarship.pdf"),
-    d("5.1.3 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria5/newupdate/5.1.3.pdf"),
-    d("5.2.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria5/newupdate/5.2.1.pdf"),
-    d("5.2.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria5/newupdate/5.2.2.pdf"),
-    d("5.2.3 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria5/newupdate/5.2.3.pdf"),
-    d("5.3.2 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria5/newupdate/5.3.2%20AQAR%202020-21.pdf"),
-    d("5.3.3 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria5/newupdate/5.3.3.pdf"),
-    d("5.4.1 AQAR 2020-2021", "https://ncerc.ac.in/downloads/criteria5/newupdate/5.4.1.pdf"),
-    d("6.1.2 NCERC 2020-21", "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.1.2-NCERC.pdf"),
-    d("6.3.1 NCERC HR POLICY", "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.3.1-NCERC-HR-POLICY.pdf"),
-    d("6.3.5NCERC 2020-21", "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.3.5-NCERC.pdf"),
-    d("6.4.1 NCERC 2020-21", "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.4.1-NCERC.pdf"),
-    d("6.4.3 Balance Sheet", "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.4.3-Balance-Sheet.pdf"),
-    d("6.3.3 NCERC", "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.3.3%20NCERC.pdf"),
-    d("6.3.4 NCERC", "https://ncerc.ac.in/downloads/criteria6/new/6.3.4%20AQAR%2020-21.pdf"),
-    d("6.5.2", "https://ncerc.ac.in/downloads/criteria6/new/6.5.2.pdf"),
-    d("6.5.3 IQAC Meeting Minutes", "https://ncerc.ac.in/downloads/criteria6/new-jan-2022/6.5.3%20IQAC%20meeting%20minutes%202020-21.pdf"),
+    d("Approval Process Handbook_2021-22 (Revised)", asset("/documents/iqac/naac-iqac/aqar+2020-2021/Approval Process Handbook_2021-22 (Revised).pdf")),
+    d("NCERC Annual Report 2020-21", asset("/documents/iqac/naac-iqac/aqar+2020-2021/NCERC Annual Report 2020-21.pdf")),
+    d("Reservation Category 2020-21", asset("/documents/iqac/naac-iqac/aqar+2020-2021/Reservation Category 2020-21.pdf")),
+    d("1.1.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/1.1.1_AQAR_2020-2021.pdf")),
+    d("1.1.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/1.1.2_AQAR_2020-21.pdf")),
+    d("1.3.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/1.3.2.xlsx")),
+    d("1.3.2 Electrical Electronics Engg", asset("/documents/iqac/naac-iqac/aqar+2020-2021/ElectricalElectronicsEngg-1.3.2.zip")),
+    d("1.3.3 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/1.3.3.xlsx")),
+    d("1.4.1 & 1.4.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/1.4.1 & 1.4.2.pdf")),
+    d("2.1.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.1.1.pdf")),
+    d("2.2.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.2.1_AQAR_2020-2021.pdf")),
+    d("2.2.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.2.2.pdf")),
+    d("2.3.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.3.1_AQAR_2020-2021.pdf")),
+    d("2.3.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.3.2.pdf")),
+    d("2.3.3 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.3.3.pdf")),
+    d("2.5.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.5.1.pdf")),
+    d("2.5.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.5.2_AQAR_2020-2021.pdf")),
+    d("2.6.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.6.1_AQAR_2020-2021.pdf")),
+    d("2.6.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.6.2_AQAR_2020-2021.pdf")),
+    d("2.6.3 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.6.3.pdf")),
+    d("2.7.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/2.7.1.pdf")),
+    d("3.2.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/3.2.2-AQAR-2020-2021.pdf")),
+    d("3.3.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/3.3.1-AQAR-2020-2021.pdf")),
+    d("3.3.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/3.3.2-AQAR-2020-2021.pdf")),
+    d("3.3.3 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/3.3.3-AQAR-2020-2021.pdf")),
+    d("3.4.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/3.4.1-AQAR-2020-2021.pdf")),
+    d("3.4.3 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/3.4.3-AQAR-2020-2021.pdf")),
+    d("3.5.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/3.5.1-AQAR-2020-2021.pdf")),
+    d("3.5.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/3.5.2-AQAR-2020-2021.pdf")),
+    d("4.1.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/4.1.1.pdf")),
+    d("4.1.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/4.1.2.pdf")),
+    d("4.2.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/4.2.1.pdf")),
+    d("4.3.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/4.3.1.pdf")),
+    d("4.4.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/4.4.2.pdf")),
+    d("5.1.1 Government Scholarship", asset("/documents/iqac/naac-iqac/aqar+2020-2021/5.1.1 Government Scholarship.pdf")),
+    d("5.1.2 Institutional Scholarship", asset("/documents/iqac/naac-iqac/aqar+2020-2021/5.1.2 Institutional Scholarship.pdf")),
+    d("5.1.3 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/5.1.3.pdf")),
+    d("5.2.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/5.2.1.pdf")),
+    d("5.2.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/5.2.2.pdf")),
+    d("5.2.3 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/5.2.3.pdf")),
+    d("5.3.2 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/5.3.2 AQAR 2020-21.pdf")),
+    d("5.3.3 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/5.3.3.pdf")),
+    d("5.4.1 AQAR 2020-2021", asset("/documents/iqac/naac-iqac/aqar+2020-2021/5.4.1.pdf")),
+    d("6.1.2 NCERC 2020-21", asset("/documents/iqac/naac-iqac/aqar+2020-2021/6.1.2-NCERC.pdf")),
+    d("6.3.1 NCERC HR POLICY", asset("/documents/iqac/naac-iqac/aqar+2020-2021/6.3.1-NCERC-HR-POLICY.pdf")),
+    d("6.3.5 NCERC 2020-21", asset("/documents/iqac/naac-iqac/aqar+2020-2021/6.3.5-NCERC.pdf")),
+    d("6.4.1 NCERC 2020-21", asset("/documents/iqac/naac-iqac/aqar+2020-2021/6.4.1-NCERC.pdf")),
+    d("6.4.3 Balance Sheet", asset("/documents/iqac/naac-iqac/aqar+2020-2021/6.4.3-Balance-Sheet.pdf")),
+    d("6.3.3 NCERC", asset("/documents/iqac/naac-iqac/aqar+2020-2021/6.3.3 NCERC.pdf")),
+    d("6.3.4 NCERC", asset("/documents/iqac/naac-iqac/aqar+2020-2021/6.3.4 AQAR 20-21.pdf")),
+    d("6.5.2", asset("/documents/iqac/naac-iqac/aqar+2020-2021/6.5.2.pdf")),
+    d("6.5.3 IQAC Meeting Minutes", asset("/documents/iqac/naac-iqac/aqar+2020-2021/6.5.3 IQAC meeting minutes 2020-21.pdf")),
 ];
 
 const criteria1Documents: DocumentItem[] = [
-    d("1.1.1 NCERC", "https://ncerc.ac.in/downloads/criteria1/1.1.1/1.1.1NCERC.pdf"),
-    d("1.1.2 NCERC", "https://ncerc.ac.in/downloads/criteria1/1.1.2/1.1.2NCERC.pdf"),
-    d("1.1.3 NCERC", "https://ncerc.ac.in/downloads/criteria1/1.1.3/1.1.3NCERC.pdf"),
-    d("1.2.1 NCERC", "https://ncerc.ac.in/downloads/criteria1/1.2.1/1.2.1NCERC.pdf"),
-    d("1.2.2 NCERC 1", "https://ncerc.ac.in/downloads/criteria1/1.2.2/1.2.2NCERC1.pdf"),
-    d("1.2.2 NCERC 2", "https://ncerc.ac.in/downloads/criteria1/1.2.2/1.2.2NCERC2.pdf"),
-    d("1.2.2 NCERC 3", "https://ncerc.ac.in/downloads/criteria1/1.2.2/1.2.2NCERC3.pdf"),
-    d("1.2.2 NCERC 4", "https://ncerc.ac.in/downloads/criteria1/1.2.2/1.2.2NCERC4.pdf"),
-    d("1.2.2 NCERC 5", "https://ncerc.ac.in/downloads/criteria1/1.2.2/1.2.2NCERC5.pdf"),
-    d("1.2.3 POS", "https://ncerc.ac.in/downloads/criteria1/1.2.3/1.2.3POS.pdf"),
-    d("1.3.1 NCERC", "https://ncerc.ac.in/downloads/criteria1/1.3.1/1.3.1NCERC.pdf"),
-    d("1.3.2 NCERC", "https://ncerc.ac.in/downloads/criteria1/1.3.2/1.3.2NCERC.pdf"),
-    d("1.3.2 POS", "https://ncerc.ac.in/downloads/criteria1/1.3.2/1.3.2POS.pdf"),
-    d("1.3.3 NCERC", "https://ncerc.ac.in/downloads/criteria1/1.3.3/1.3.3NCERC.pdf"),
-    d("1.3.3 POS", "https://ncerc.ac.in/downloads/criteria1/1.3.3/1.3.3POS.pdf"),
-    d("1.4.1 NCERC", "https://ncerc.ac.in/downloads/criteria1/1.4.1/1.4.1NCERC.pdf"),
-    d("1.4.2 NCERC", "https://ncerc.ac.in/downloads/criteria1/1.4.2/1.4.2NCERC.pdf"),
+    d("1.1.1 NCERC", asset("/documents/iqac/naac-iqac/criteria1/1.1.1NCERC.pdf")),
+    d("1.1.2 NCERC", asset("/documents/iqac/naac-iqac/criteria1/1.1.2NCERC.pdf")),
+    d("1.1.3 NCERC", asset("/documents/iqac/naac-iqac/criteria1/1.1.3NCERC.pdf")),
+    d("1.2.1 NCERC", asset("/documents/iqac/naac-iqac/criteria1/1.2.1NCERC.pdf")),
+    d("1.2.2 NCERC 1", asset("/documents/iqac/naac-iqac/criteria1/1.2.2NCERC1.pdf")),
+    d("1.2.2 NCERC 2", asset("/documents/iqac/naac-iqac/criteria1/1.2.2NCERC2.pdf")),
+    d("1.2.2 NCERC 3", asset("/documents/iqac/naac-iqac/criteria1/1.2.2NCERC3.pdf")),
+    d("1.2.2 NCERC 4", asset("/documents/iqac/naac-iqac/criteria1/1.2.2NCERC4.pdf")),
+    d("1.2.2 NCERC 5", asset("/documents/iqac/naac-iqac/criteria1/1.2.2NCERC5.pdf")),
+    d("1.2.3 POS", asset("/documents/iqac/naac-iqac/criteria1/1.2.3POS.pdf")),
+    d("1.3.1 NCERC", asset("/documents/iqac/naac-iqac/criteria1/1.3.1NCERC.pdf")),
+    d("1.3.2 NCERC", asset("/documents/iqac/naac-iqac/criteria1/1.3.2NCERC.pdf")),
+    d("1.3.2 POS", asset("/documents/iqac/naac-iqac/criteria1/1.3.2POS.pdf")),
+    d("1.3.3 NCERC", asset("/documents/iqac/naac-iqac/criteria1/1.3.3NCERC.pdf")),
+    d("1.3.3 POS", asset("/documents/iqac/naac-iqac/criteria1/1.3.3POS.pdf")),
+    d("1.4.1 NCERC", asset("/documents/iqac/naac-iqac/criteria1/1.4.1NCERC.pdf")),
+    d("1.4.2 NCERC", asset("/documents/iqac/naac-iqac/criteria1/1.4.2NCERC.pdf")),
 ];
 
+
 const criteria2Documents: DocumentItem[] = [
-    d("2.1.1 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.1.1ncerc.pdf"),
-    d("2.1.2 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.1.2ncerc.pdf"),
-    d("2.2.1 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.2.1ncerc.pdf"),
-    d("2.2.2 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.2.2ncerc.pdf"),
-    d("2.3.1 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.3.1ncerc.pdf"),
-    d("2.3.2 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.3.2ncerc/2.3.2ncerc.pdf"),
-    d("ICT classroom photo", "https://ncerc.ac.in/downloads/criteria2/2.3.2ncerc/ICT-classroom-photo.docx"),
-    d("LMS", "https://ncerc.ac.in/downloads/criteria2/2.3.2ncerc/LMS.doc"),
-    d("2.3.3 NCERC (2)", "https://ncerc.ac.in/downloads/criteria2/2.3.3-%282%29ncerc.pdf"),
-    d("2.3.3 NCERC (3)", "https://ncerc.ac.in/downloads/criteria2/2.3.3-%283%29ncerc.pdf"),
-    d("2.4.1 NCERC (1)", "https://ncerc.ac.in/downloads/criteria2/2.4.1%281%29ncerc.pdf"),
-    d("2.5.1 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.5.1ncerc.pdf"),
-    d("2.5.2 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.5.2ncerc.pdf"),
-    d("2.6.1 NCERC (1)", "https://ncerc.ac.in/downloads/criteria2/2.6.1%281%29ncerc.pdf"),
-    d("2.6.1 NCERC (2)", "https://ncerc.ac.in/downloads/criteria2/2.6.1-%282%29ncerc.pdf"),
-    d("2.6.2 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.6.2ncerc.pdf"),
-    d("2.6.3 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.6.3ncerc.pdf"),
-    d("2.7.1 NCERC", "https://ncerc.ac.in/downloads/criteria2/2.7.1ncerc/2.7.1ncerc.pdf"),
-    d("B.Tech 2015-19_Student_List Screenshot from KTU", "https://ncerc.ac.in/downloads/criteria2/2.7.1ncerc/B.Tech-2015-19_Student_List-Screenshot-from-KTU.docx"),
-    d("M.Tech 2019-21_Student_List Screenshot from KTU", "https://ncerc.ac.in/downloads/criteria2/2.7.1ncerc/M.Tech-2019-21_Student_List-Screenshot-from-KTU.docx"),
-    d("MBA 2019-21_Student_List Screenshot from KTU", "https://ncerc.ac.in/downloads/criteria2/2.7.1ncerc/MBA-2019-21_Student_List-Screenshot-from-KTU.docx"),
-    d("MCA 2019-22_Student_List Screenshot from KTU", "https://ncerc.ac.in/downloads/criteria2/2.7.1ncerc/MCA-2019-22_Student_List%20Screenshot-from-KTU.docx"),
+    // 2.1
+    d("2.1.1 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.1.1ncerc.pdf")),
+    d("2.1.2 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.1.2ncerc.pdf")),
+
+    // 2.2
+    d("2.2.1 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.2.1ncerc.pdf")),
+    d("2.2.2 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.2.2ncerc.pdf")),
+
+    // 2.3
+    d("2.3.1 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.3.1ncerc.pdf")),
+    d("2.3.2 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.3.2ncerc.pdf")),
+    d("ICT classroom photo", asset("/documents/iqac/naac-iqac/criteria2/ICT-classroom-photo.docx")),
+    d("LMS", asset("/documents/iqac/naac-iqac/criteria2/LMS.doc")),
+    d("2.3.3 NCERC (2)", asset("/documents/iqac/naac-iqac/criteria2/2.3.3-(2)ncerc.pdf")),
+    d("2.3.3 NCERC (3)", asset("/documents/iqac/naac-iqac/criteria2/2.3.3-(3)ncerc.pdf")),
+
+    // 2.4
+    d("2.4.1 NCERC (1)", asset("/documents/iqac/naac-iqac/criteria2/2.4.1(1)ncerc.pdf")),
+
+    // 2.5
+    d("2.5.1 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.5.1ncerc.pdf")),
+    d("2.5.2 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.5.2ncerc.pdf")),
+
+    // 2.6
+    d("2.6.1 NCERC (1)", asset("/documents/iqac/naac-iqac/criteria2/2.6.1(1)ncerc.pdf")),
+    d("2.6.1 NCERC (2)", asset("/documents/iqac/naac-iqac/criteria2/2.6.1-(2)ncerc.pdf")),
+    d("2.6.2 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.6.2ncerc.pdf")),
+    d("2.6.3 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.6.3ncerc.pdf")),
+
+    // 2.7
+    d("2.7.1 NCERC", asset("/documents/iqac/naac-iqac/criteria2/2.7.1ncerc.pdf")),
+    d("B.Tech 2015-19 Student List Screenshot from KTU", asset("/documents/iqac/naac-iqac/criteria2/B.Tech-2015-19_Student_List-Screenshot-from-KTU.docx")),
+    d("M.Tech 2019-21 Student List Screenshot from KTU", asset("/documents/iqac/naac-iqac/criteria2/M.Tech-2019-21_Student_List-Screenshot-from-KTU.docx")),
+    d("MBA 2019-21 Student List Screenshot from KTU", asset("/documents/iqac/naac-iqac/criteria2/MBA-2019-21_Student_List-Screenshot-from-KTU.docx")),
+    d("MCA 2019-22 Student List Screenshot from KTU", asset("/documents/iqac/naac-iqac/criteria2/MCA-2019-22_Student_List Screenshot-from-KTU.docx")),
 ];
 
 const criteria2Sections: ResourceSection[] = [
-    { title: "Criteria 2", documents: criteria2Documents },
     {
-        title: "Faculty Profile", documents: [
-            d("NCERC Facultyprofile 2019-20 (1)", "https://ncerc.ac.in/downloads/criteria2/faculty-profile/NCERC-Facultyprofile-2019-20.pdf"),
-            d("NCERC Facultyprofile 2019-20 (2)", "https://ncerc.ac.in/downloads/criteria2/faculty-profile/NCERC-Facultyprofile-2019-20%282%29.pdf"),
-            d("NCERC Facultyprofile 2019-20 (3)", "https://ncerc.ac.in/downloads/criteria2/faculty-profile/NCERC-Facultyprofile-2019-20%283%29.pdf"),
-            d("NCERC Facultyprofile 2018-19", "https://ncerc.ac.in/downloads/criteria2/faculty-profile/NCERC-Facultyprofile-2018-19.pdf"),
-            d("NCERC Facultyprofile 2017-18", "https://ncerc.ac.in/downloads/criteria2/faculty-profile/NCERC-Facultyprofile-2017-18.pdf"),
-            d("NCERC Facultyprofile 2016-17", "https://ncerc.ac.in/downloads/criteria2/faculty-profile/NCERC-Facultyprofile-2016-17.pdf"),
-            d("NCERC Facultyprofile 2015-16", "https://ncerc.ac.in/downloads/criteria2/faculty-profile/NCERC-Facultyprofile-2015-16.pdf"),
-        ]
+        title: "Criteria 2",
+        documents: criteria2Documents,
     },
     {
-        title: "HEI Teaching Faculty List", documents: [
-            d("TEACHING STAFF LIST 2019-20", "https://ncerc.ac.in/downloads/criteria2/HEI-Teaching-Faculty-List/Teaching-staff-List-2019-2020.xlsx"),
-            d("TEACHING STAFF LIST 2018-19", "https://ncerc.ac.in/downloads/criteria2/HEI-Teaching-Faculty-List/Teaching-staff-List-2018-2019.xlsx"),
-            d("TEACHING STAFF LIST 2017-18", "https://ncerc.ac.in/downloads/criteria2/HEI-Teaching-Faculty-List/Teaching-staff-List-2017-2018.xlsx"),
-            d("TEACHING STAFF LIST 2016-17", "https://ncerc.ac.in/downloads/criteria2/HEI-Teaching-Faculty-List/Teaching-staff-List-2016-2017.xlsx"),
-            d("TEACHING STAFF LIST 2015-16", "https://ncerc.ac.in/downloads/criteria2/HEI-Teaching-Faculty-List/Teaching-staff-List-2015-2016.xlsx"),
-        ]
+        title: "Faculty Profile",
+        documents: [
+            d("NCERC Facultyprofile 2019-20 (1)", asset("/documents/iqac/naac-iqac/criteria2/NCERC-Facultyprofile-2019-20.pdf")),
+            d("NCERC Facultyprofile 2019-20 (2)", asset("/documents/iqac/naac-iqac/criteria2/NCERC-Facultyprofile-2019-20(2).pdf")),
+            d("NCERC Facultyprofile 2019-20 (3)", asset("/documents/iqac/naac-iqac/criteria2/NCERC-Facultyprofile-2019-20(3).pdf")),
+            d("NCERC Facultyprofile 2018-19", asset("/documents/iqac/naac-iqac/criteria2/NCERC-Facultyprofile-2018-19.pdf")),
+            d("NCERC Facultyprofile 2017-18", asset("/documents/iqac/naac-iqac/criteria2/NCERC-Facultyprofile-2017-18.pdf")),
+            d("NCERC Facultyprofile 2016-17", asset("/documents/iqac/naac-iqac/criteria2/NCERC-Facultyprofile-2016-17.pdf")),
+            d("NCERC Facultyprofile 2015-16", asset("/documents/iqac/naac-iqac/criteria2/NCERC-Facultyprofile-2015-16.pdf")),
+        ],
     },
     {
-        title: "AICTE Handbook", documents: [
-            d("AICTE Approval Process Handbook 2019-20", "https://ncerc.ac.in/downloads/criteria2/AICTE/AICTE-ApprovalProcessHandbook2019-20.pdf"),
-            d("AICTE Approval Process Handbook 2018-19", "https://ncerc.ac.in/downloads/criteria2/AICTE/AICTE-ApprovalProcessHandbook2018-19.pdf"),
-            d("AICTE Approval Process Handbook 2017-18", "https://ncerc.ac.in/downloads/criteria2/AICTE/AICTE-ApprovalProcessHandbook2017-18.pdf"),
-            d("AICTE Approval Process Handbook 2016-17", "https://ncerc.ac.in/downloads/criteria2/AICTE/AICTE-ApprovalProcessHandbook2016-17.pdf"),
-            d("AICTE Approval Process Handbook 2015-16", "https://ncerc.ac.in/downloads/criteria2/AICTE/AICTE-ApprovalProcessHandbook2015-16.pdf"),
-        ]
+        title: "HEI Teaching Faculty List",
+        documents: [
+            d("TEACHING STAFF LIST 2019-20", asset("/documents/iqac/naac-iqac/criteria2/Teaching-staff-List-2019-2020.xlsx")),
+            d("TEACHING STAFF LIST 2018-19", asset("/documents/iqac/naac-iqac/criteria2/Teaching-staff-List-2018-2019.xlsx")),
+            d("TEACHING STAFF LIST 2017-18", asset("/documents/iqac/naac-iqac/criteria2/Teaching-staff-List-2017-2018.xlsx")),
+            d("TEACHING STAFF LIST 2016-17", asset("/documents/iqac/naac-iqac/criteria2/Teaching-staff-List-2016-2017.xlsx")),
+            d("TEACHING STAFF LIST 2015-16", asset("/documents/iqac/naac-iqac/criteria2/Teaching-staff-List-2015-2016.xlsx")),
+        ],
     },
     {
-        title: "Extended Profile", documents: [
-            d("Student Full Time Teacher Ratio", "https://ncerc.ac.in/downloads/criteria2/new/2.2.2NCERC-student-full-time-teacher-ratio.pdf"),
-            d("Ratio of students to mentor", "https://ncerc.ac.in/downloads/criteria2/new/2.3.3-1-NCERC-Ratio-of-students-to-mentor.pdf"),
-            d("Mentor Circulars", "https://ncerc.ac.in/downloads/criteria2/new/2.3.3NCERC-Mentor-Circulars.pdf"),
-            d("Mentor Mentee Ratio", "https://ncerc.ac.in/downloads/criteria2/new/2.3.3NCERC-Mentor-Mentee-Ratio.pdf"),
-            d("Final Year Students", "https://ncerc.ac.in/downloads/criteria2/new/Final-Year-Students-NCERC1.pdf"),
-            d("HEI Faculty", "https://ncerc.ac.in/downloads/criteria2/new/HEI-Faculty.pdf"),
-            d("NCERC Faculty Sanctioned", "https://ncerc.ac.in/downloads/criteria2/new/NCERC-Faculty-Sanctioned-Post.pdf"),
-            d("No.of Program", "https://ncerc.ac.in/downloads/criteria2/new/No.of-Program-Ncerc.pdf"),
-            d("Student Enrollment", "https://ncerc.ac.in/downloads/criteria2/new/Student-enrollment-ncerc.pdf"),
-            d("SC ST Part-A", "https://ncerc.ac.in/downloads/criteria2/new/SC-ST-part-A.pdf"),
-            d("NO OF COURSES", "https://ncerc.ac.in/downloads/criteria2/new/NO-OF-COURSES.pdf"),
-            d("Annual Report", "https://ncerc.ac.in/downloads/criteria2/Annual-Report.pdf"),
-        ]
+        title: "AICTE Handbook",
+        documents: [
+            d("AICTE Approval Process Handbook 2019-20", asset("/documents/iqac/naac-iqac/criteria2/AICTE-ApprovalProcessHandbook2019-20.pdf")),
+            d("AICTE Approval Process Handbook 2018-19", asset("/documents/iqac/naac-iqac/criteria2/AICTE-ApprovalProcessHandbook2018-19.pdf")),
+            d("AICTE Approval Process Handbook 2017-18", asset("/documents/iqac/naac-iqac/criteria2/AICTE-ApprovalProcessHandbook2017-18.pdf")),
+            d("AICTE Approval Process Handbook 2016-17", asset("/documents/iqac/naac-iqac/criteria2/AICTE-ApprovalProcessHandbook2016-17.pdf")),
+            d("AICTE Approval Process Handbook 2015-16", asset("/documents/iqac/naac-iqac/criteria2/AICTE-ApprovalProcessHandbook2015-16.pdf")),
+        ],
+    },
+    {
+        title: "Extended Profile",
+        documents: [
+            d("Student Full Time Teacher Ratio", asset("/documents/iqac/naac-iqac/criteria2/2.2.2NCERC-student-full-time-teacher-ratio.pdf")),
+            d("Ratio of students to mentor", asset("/documents/iqac/naac-iqac/criteria2/2.3.3-1-NCERC-Ratio-of-students-to-mentor (1).pdf")),
+            d("Mentor Circulars", asset("/documents/iqac/naac-iqac/criteria2/2.3.3NCERC-Mentor-Circulars.pdf")),
+            d("Mentor Mentee Ratio", asset("/documents/iqac/naac-iqac/criteria2/2.3.3NCERC-Mentor-Mentee-Ratio.pdf")),
+            d("Mentor Mentee Ratio (1)", asset("/documents/iqac/naac-iqac/criteria2/2.3.3NCERC-Mentor-Mentee-Ratio (1).pdf")),
+            d("Mentor Mentee Ratio (3)", asset("/documents/iqac/naac-iqac/criteria2/2.3.3NCERC-Mentor-Mentee-Ratio (3).pdf")),
+            d("Final Year Students", asset("/documents/iqac/naac-iqac/criteria2/Final-Year-Students-NCERC1.pdf")),
+            d("HEI Faculty", asset("/documents/iqac/naac-iqac/criteria2/HEI-Faculty.pdf")),
+            d("NCERC Faculty Sanctioned", asset("/documents/iqac/naac-iqac/criteria2/NCERC-Faculty-Sanctioned-Post.pdf")),
+            d("No. of Program", asset("/documents/iqac/naac-iqac/criteria2/No.of-Program-Ncerc.pdf")),
+            d("Student Enrollment", asset("/documents/iqac/naac-iqac/criteria2/Student-enrollment-ncerc.pdf")),
+            d("SC ST Part-A", asset("/documents/iqac/naac-iqac/criteria2/SC-ST-part-A.pdf")),
+            d("NO OF COURSES", asset("/documents/iqac/naac-iqac/criteria2/NO-OF-COURSES.pdf")),
+            d("Annual Report", asset("/documents/iqac/naac-iqac/criteria2/Annual-Report.pdf")),
+        ],
     },
 ];
 
 const criteria3Documents: DocumentItem[] = [
-    d("3.1.1 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.1.1NCERC.pdf"),
-    d("3.1.2 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.1.2NCERC.pdf"),
-    d("3.1.3 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.1.3NCERC.pdf"),
-    d("3.2.1 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.2.1NCERC.pdf"),
-    d("3.2.2 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.2.2NCERC.pdf"),
-    d("3.3.2 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.3.2NCERC.pdf"),
-    d("3.3.3 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.3.3NCERC.pdf"),
-    d("3.3.3 NCERC Excel", "https://ncerc.ac.in/downloads/criteria3/3.3.3.xlsx"),
-    d("3.4.1 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.4.1NCERC.pdf"),
-    d("3.4.2 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.4.2NCERC.pdf"),
-    d("3.4.3 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.4.3NCERC.pdf"),
-    d("3.4.4 NCERC Excel", "https://ncerc.ac.in/downloads/criteria3/3.4.4.xlsx"),
-    d("3.5.1 NCERC 2017-18", "https://ncerc.ac.in/downloads/criteria3/3.5.1NCERC2017-18.pdf"),
-    d("3.5.1 NCERC 2019-20", "https://ncerc.ac.in/downloads/criteria3/3.5.1NCERC2019-20.pdf"),
-    d("3.5.1 NCERC 2018-19", "https://ncerc.ac.in/downloads/criteria3/3.5.1NCERC2018-19.pdf"),
-    d("3.5.1 NCERC 2016-17", "https://ncerc.ac.in/downloads/criteria3/3.5.1NCERC2016-17.pdf"),
-    d("3.5.2 NCERC", "https://ncerc.ac.in/downloads/criteria3/3.5.2NCERC.pdf"),
-    d("3.5.2 NCERC-XLX", "https://ncerc.ac.in/downloads/criteria3/3.5.2NCERC-1.xlsx"),
+    d("3.1.1 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.1.1NCERC.pdf")),
+    d("3.1.2 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.1.2NCERC.pdf")),
+    d("3.1.3 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.1.3NCERC.pdf")),
+
+    d("3.2.1 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.2.1NCERC.pdf")),
+    d("3.2.2 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.2.2NCERC.pdf")),
+
+    d("3.3.2 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.3.2NCERC.pdf")),
+    d("3.3.3 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.3.3NCERC.pdf")),
+    d("3.3.3 NCERC Excel", asset("/documents/iqac/naac-iqac/criteria3/3.3.3.xlsx")),
+
+    d("3.4.1 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.4.1NCERC.pdf")),
+    d("3.4.2 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.4.2NCERC.pdf")),
+    d("3.4.3 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.4.3NCERC.pdf")),
+    d("3.4.4 NCERC Excel", asset("/documents/iqac/naac-iqac/criteria3/3.4.4.xlsx")),
+
+    d("3.5.1 NCERC 2017-18", asset("/documents/iqac/naac-iqac/criteria3/3.5.1NCERC2017-18.pdf")),
+    d("3.5.1 NCERC 2019-20", asset("/documents/iqac/naac-iqac/criteria3/3.5.1NCERC2019-20.pdf")),
+    d("3.5.1 NCERC 2018-19", asset("/documents/iqac/naac-iqac/criteria3/3.5.1NCERC2018-19.pdf")),
+    d("3.5.1 NCERC 2016-17", asset("/documents/iqac/naac-iqac/criteria3/3.5.1NCERC2016-17.pdf")),
+
+    d("3.5.2 NCERC", asset("/documents/iqac/naac-iqac/criteria3/3.5.2NCERC.pdf")),
+    d("3.5.2 NCERC-XLX", asset("/documents/iqac/naac-iqac/criteria3/3.5.2NCERC-1.xlsx")),
 ];
 
 const criteria4Documents: DocumentItem[] = [
-    d("4.1.1 NCERC Infrastructure", "https://ncerc.ac.in/downloads/criteria4/4.1.1NCERC-Infrastructure.pdf"),
-    d("4.1.2 NCERC Facilities for cultural sports & games", "https://ncerc.ac.in/downloads/criteria4/4.1.2NCERC-Facilities-for-cultural-sports%26games-big.pdf"),
-    d("4.1.3 NCERC Geo Tagged Photographs of Classrooms", "https://ncerc.ac.in/downloads/criteria4/4.1.3NCERC-Geo-Tagged-Photographs-of-Classrooms.pdf"),
-    d("4.2.1 NCERC Library", "https://ncerc.ac.in/downloads/criteria4/4.2.1NCERC-Library.pdf"),
-    d("4.2.2 NCERC Subsciption of E-Resources", "https://ncerc.ac.in/downloads/criteria4/4.2.2NCERC-Subsciption-of-E-Resources.pdf"),
-    d("4.2.4 NCERC Library Usage Details", "https://ncerc.ac.in/downloads/criteria4/4.2.4NCERC-Library-Usage-Details.pdf"),
-    d("4.3.1 NCERC IT Facilities", "https://ncerc.ac.in/downloads/criteria4/4.3.1NCERC-IT-Facilities-big.pdf"),
-    d("4.3.2 NCERC Student Computer Ratio", "https://ncerc.ac.in/downloads/criteria4/4.3.2NCERC-Student-Computer-Ratio.pdf"),
-    d("4.3.3 NCERC Internet Bandwidth", "https://ncerc.ac.in/downloads/criteria4/4.3.3NCERC-Internet-Bandwidth.pdf"),
+    d("4.1.1 NCERC Infrastructure", asset("/documents/iqac/naac-iqac/criteria4/4.1.1NCERC-Infrastructure.pdf")),
+
+    d("4.1.2 NCERC Facilities for cultural sports & games", asset("/documents/iqac/naac-iqac/criteria4/4.1.2NCERC-Facilities-for-cultural-sports&games-big.pdf")),
+
+    d("4.1.3 NCERC Geo Tagged Photographs of Classrooms", asset("/documents/iqac/naac-iqac/criteria4/4.1.3NCERC-Geo-Tagged-Photographs-of-Classrooms.pdf")),
+
+    d("4.2.1 NCERC Library", asset("/documents/iqac/naac-iqac/criteria4/4.2.1NCERC-Library.pdf")),
+
+    d("4.2.2 NCERC Subsciption of E-Resources", asset("/documents/iqac/naac-iqac/criteria4/4.2.2NCERC-Subsciption-of-E-Resources.pdf")),
+
+    d("4.2.4 NCERC Library Usage Details", asset("/documents/iqac/naac-iqac/criteria4/4.2.4NCERC-Library-Usage-Details.pdf")),
+
+    d("4.3.1 NCERC IT Facilities", asset("/documents/iqac/naac-iqac/criteria4/4.3.1NCERC-IT-Facilities-big.pdf")),
+
+    d("4.3.2 NCERC Student Computer Ratio", asset("/documents/iqac/naac-iqac/criteria4/4.3.2NCERC-Student-Computer-Ratio.pdf")),
+
+    d("4.3.3 NCERC Internet Bandwidth", asset("/documents/iqac/naac-iqac/criteria4/4.3.3NCERC-Internet-Bandwidth.pdf")),
 ];
 
 const criteria5Documents: DocumentItem[] = [
-    d("5.1.1 NCERC 2015-16", "https://ncerc.ac.in/downloads/criteria5/5.1.1NCERC2015-2016.pdf"),
-    d("5.1.1 NCERC 2016-17", "https://ncerc.ac.in/downloads/criteria5/5.1.1NCERC2016-2017.pdf"),
-    d("5.1.1 NCERC 2017-18", "https://ncerc.ac.in/downloads/criteria5/5.1.1NCERC2017-2018.pdf"),
-    d("5.1.1 NCERC 2018-19", "https://ncerc.ac.in/downloads/criteria5/5.1.1NCERC2018-2019.pdf"),
-    d("5.1.1 NCERC 2019-20", "https://ncerc.ac.in/downloads/criteria5/5.1.1NCERC2019-2020.pdf"),
-    d("5.1.2 NCERC 2015-16", "https://ncerc.ac.in/downloads/criteria5/5.1.2NCERC2015-2016.pdf"),
-    d("5.1.2 NCERC 2016-17", "https://ncerc.ac.in/downloads/criteria5/5.1.2NCERC2016-2017.pdf"),
-    d("5.1.2 NCERC 2017-18", "https://ncerc.ac.in/downloads/criteria5/5.1.2NCERC2017-2018.pdf"),
-    d("5.1.2 NCERC 2018-19", "https://ncerc.ac.in/downloads/criteria5/5.1.2NCERC2018-2019.pdf"),
-    d("5.1.2 NCERC 2019-20", "https://ncerc.ac.in/downloads/criteria5/5.1.2NCERC2019-2020.pdf"),
-    d("5.1.3 NCERC 2015-16", "https://ncerc.ac.in/downloads/criteria5/5.1.3/5.1.3NCERC-2015-16.pdf"),
-    d("5.1.3 NCERC 2016-17", "https://ncerc.ac.in/downloads/criteria5/5.1.3/5.1.3NCERC-2016-17.pdf"),
-    d("5.1.3 NCERC 2017-18", "https://ncerc.ac.in/downloads/criteria5/5.1.3/5.1.3NCERC-2017-18.pdf"),
-    d("5.1.3 NCERC 2018-19", "https://ncerc.ac.in/downloads/criteria5/5.1.3/5.1.3NCERC-2018-19.pdf"),
-    d("5.1.3 NCERC 2019-20", "https://ncerc.ac.in/downloads/criteria5/5.1.3/5.1.3NCERC-2019-20.pdf"),
-    d("5.1.4 NCERC 2015-16", "https://ncerc.ac.in/downloads/criteria5/5.1.4/5.1.4NCERC-2015-16.pdf"),
-    d("5.1.4 NCERC 2016-17", "https://ncerc.ac.in/downloads/criteria5/5.1.4/5.1.4NCERC-2016-17.pdf"),
-    d("5.1.4 NCERC 2017-18", "https://ncerc.ac.in/downloads/criteria5/5.1.4/5.1.4NCERC-2017-18.pdf"),
-    d("5.1.4 NCERC 2018-19", "https://ncerc.ac.in/downloads/criteria5/5.1.4/5.1.4NCERC-2018-19.pdf"),
-    d("5.1.4 NCERC 2019-20", "https://ncerc.ac.in/downloads/criteria5/5.1.4/5.1.4NCERC-2019-20.pdf"),
-    d("5.1.5 NCERC Antiragging committee", "https://ncerc.ac.in/downloads/criteria5/5.1.5/5.1.5NCERC-Antiragging-committee.pdf"),
-    d("5.1.5 NCERC Gender equality and sexual harassment cell", "https://ncerc.ac.in/downloads/criteria5/5.1.5/5.1.5NCERC-Gender-equality-and-sexual-harassment-cell.pdf"),
-    d("5.1.5 NCERC Grievance Cell", "https://ncerc.ac.in/downloads/criteria5/5.1.5/5.1.5NCERC-Online-Grievance.pdf"),
+    // 5.1.1
+    d("5.1.1 NCERC 2015-16", asset("/documents/iqac/naac-iqac/criteria5/5.1.1NCERC2015-2016.pdf")),
+    d("5.1.1 NCERC 2016-17", asset("/documents/iqac/naac-iqac/criteria5/5.1.1NCERC2016-2017.pdf")),
+    d("5.1.1 NCERC 2017-18", asset("/documents/iqac/naac-iqac/criteria5/5.1.1NCERC2017-2018.pdf")),
+    d("5.1.1 NCERC 2018-19", asset("/documents/iqac/naac-iqac/criteria5/5.1.1NCERC2018-2019.pdf")),
+    d("5.1.1 NCERC 2019-20", asset("/documents/iqac/naac-iqac/criteria5/5.1.1NCERC2019-2020.pdf")),
+
+    // 5.1.2
+    d("5.1.2 NCERC 2015-16", asset("/documents/iqac/naac-iqac/criteria5/5.1.2NCERC2015-2016.pdf")),
+    d("5.1.2 NCERC 2016-17", asset("/documents/iqac/naac-iqac/criteria5/5.1.2NCERC2016-2017.pdf")),
+    d("5.1.2 NCERC 2017-18", asset("/documents/iqac/naac-iqac/criteria5/5.1.2NCERC2017-2018.pdf")),
+    d("5.1.2 NCERC 2018-19", asset("/documents/iqac/naac-iqac/criteria5/5.1.2NCERC2018-2019.pdf")),
+    d("5.1.2 NCERC 2019-20", asset("/documents/iqac/naac-iqac/criteria5/5.1.2NCERC2019-2020.pdf")),
+
+    // 5.1.3
+    d("5.1.3 NCERC 2015-16", asset("/documents/iqac/naac-iqac/criteria5/5.1.3NCERC-2015-16.pdf")),
+    d("5.1.3 NCERC 2016-17", asset("/documents/iqac/naac-iqac/criteria5/5.1.3NCERC-2016-17.pdf")),
+    d("5.1.3 NCERC 2017-18", asset("/documents/iqac/naac-iqac/criteria5/5.1.3NCERC-2017-18.pdf")),
+    d("5.1.3 NCERC 2018-19", asset("/documents/iqac/naac-iqac/criteria5/5.1.3NCERC-2018-19.pdf")),
+    d("5.1.3 NCERC 2019-20", asset("/documents/iqac/naac-iqac/criteria5/5.1.3NCERC-2019-20.pdf")),
+
+    // 5.1.4
+    d("5.1.4 NCERC 2015-16", asset("/documents/iqac/naac-iqac/criteria5/5.1.4NCERC-2015-16.pdf")),
+    d("5.1.4 NCERC 2016-17", asset("/documents/iqac/naac-iqac/criteria5/5.1.4NCERC-2016-17.pdf")),
+    d("5.1.4 NCERC 2017-18", asset("/documents/iqac/naac-iqac/criteria5/5.1.4NCERC-2017-18.pdf")),
+    d("5.1.4 NCERC 2018-19", asset("/documents/iqac/naac-iqac/criteria5/5.1.4NCERC-2018-19.pdf")),
+    d("5.1.4 NCERC 2019-20", asset("/documents/iqac/naac-iqac/criteria5/5.1.4NCERC-2019-20.pdf")),
+
+    // 5.1.5
+    d("5.1.5 NCERC Antiragging committee", asset("/documents/iqac/naac-iqac/criteria5/5.1.5NCERC-Antiragging-committee.pdf")),
+    d("5.1.5 NCERC Gender equality and sexual harassment cell", asset("/documents/iqac/naac-iqac/criteria5/5.1.5NCERC-Gender-equality-and-sexual-harassment-cell.pdf")),
+    d("5.1.5 NCERC Grievance Cell", asset("/documents/iqac/naac-iqac/criteria5/5.1.5NCERC-Online-Grievance.pdf")),
+
     d("Capacity Building & Skills Enhancement", "https://ncerc.ac.in/capacity-building-skills-enhancement"),
-    d("5.2.1 NCERC PLACEMENT 2015-16", "https://ncerc.ac.in/downloads/criteria5/5.2.1NCERC-PLACEMENT-2015-16.pdf"),
-    d("5.2.1 NCERC PLACEMENT 2016-17", "https://ncerc.ac.in/downloads/criteria5/5.2.1NCERC-PLACEMENT-2016-17.pdf"),
-    d("5.2.1 NCERC PLACEMENT 2017-18", "https://ncerc.ac.in/downloads/criteria5/5.2.1NCERC-PLACEMENT-2017-18.pdf"),
-    d("5.2.1 NCERC PLACEMENT 2018-19", "https://ncerc.ac.in/downloads/criteria5/5.2.1NCERC-PLACEMENT-2018-19.pdf"),
-    d("5.2.1 NCERC PLACEMENT 2019-20", "https://ncerc.ac.in/downloads/criteria5/5.2.1NCERC-PLACEMENT-2019-20.pdf"),
-    d("5.2.2 NCERC", "https://ncerc.ac.in/downloads/criteria5/5.2.2NCERC.pdf"),
-    d("5.2.3 NCERC", "https://ncerc.ac.in/downloads/criteria5/5.2.3NCERC.pdf"),
-    d("5.3.1 NCERC Supporting Docs", "https://ncerc.ac.in/downloads/criteria5/5.3.1NCERC-Supporting-Docs.pdf"),
-    d("5.3.2 NCERC Course Committee", "https://ncerc.ac.in/downloads/criteria5/5.3.2/5.3.2NCERC-Course-committee.pdf"),
-    d("5.3.2 NCERC Hostel and Food committee", "https://ncerc.ac.in/downloads/criteria5/5.3.2/5.3.2NCERC-Hostel-and-Food-committee.pdf"),
-    d("5.3.2 NCERC ICC and Womencell", "https://ncerc.ac.in/downloads/criteria5/5.3.2/5.3.2NCERC-ICC-and-womencell.pdf"),
-    d("5.3.2 NCERC Students welfare committee new", "https://ncerc.ac.in/downloads/criteria5/5.3.2/5.3.2NCERC-Students-welfare-committee-new.pdf"),
-    d("5.3.2 NCERC Transportation committee", "https://ncerc.ac.in/downloads/criteria5/5.3.2/5.3.2NCERC-Transportationcommittee.pdf"),
-    d("5.3.3 NCERC 2019-20", "https://ncerc.ac.in/downloads/criteria5/5.3.3/5.3.3NCERC2019-20.pdf"),
-    d("5.3.3 NCERC 2018-19", "https://ncerc.ac.in/downloads/criteria5/5.3.3/5.3.3NCERC2018-19.pdf"),
-    d("5.3.3 NCERC 2017-18", "https://ncerc.ac.in/downloads/criteria5/5.3.3/5.3.3NCERC2017-18.pdf"),
-    d("5.3.3 NCERC 2016-17", "https://ncerc.ac.in/downloads/criteria5/5.3.3/5.3.3NCERC2016-17.pdf"),
-    d("5.3.3 NCERC 2015-16", "https://ncerc.ac.in/downloads/criteria5/5.3.3/5.3.3NCERC2015-16.pdf"),
-    d("5.3.3 NCERC REPORTS SPORTS AND ARTS", "https://ncerc.ac.in/downloads/criteria5/5.3.3/5.3.3NCERC-REPORTS-SPORTSANDARTS.pdf"),
-    d("5.4.1 ALUMNI INFORMATION", "https://ncerc.ac.in/downloads/criteria5/5.3.1ALUMNI-INFORMATION.pdf"),
+
+    // 5.2.1
+    d("5.2.1 NCERC PLACEMENT 2015-16", asset("/documents/iqac/naac-iqac/criteria5/5.2.1NCERC-PLACEMENT-2015-16.pdf")),
+    d("5.2.1 NCERC PLACEMENT 2016-17", asset("/documents/iqac/naac-iqac/criteria5/5.2.1NCERC-PLACEMENT-2016-17.pdf")),
+    d("5.2.1 NCERC PLACEMENT 2017-18", asset("/documents/iqac/naac-iqac/criteria5/5.2.1NCERC-PLACEMENT-2017-18.pdf")),
+    d("5.2.1 NCERC PLACEMENT 2018-19", asset("/documents/iqac/naac-iqac/criteria5/5.2.1NCERC-PLACEMENT-2018-19.pdf")),
+    d("5.2.1 NCERC PLACEMENT 2019-20", asset("/documents/iqac/naac-iqac/criteria5/5.2.1NCERC-PLACEMENT-2019-20.pdf")),
+    d("5.2.2 NCERC", asset("/documents/iqac/naac-iqac/criteria5/5.2.2NCERC.pdf")),
+    d("5.2.3 NCERC", asset("/documents/iqac/naac-iqac/criteria5/5.2.3NCERC.pdf")),
+
+    // 5.3.1
+    d("5.3.1 NCERC Supporting Docs", asset("/documents/iqac/naac-iqac/criteria5/5.3.1NCERC-Supporting-Docs.pdf")),
+
+    // 5.3.2
+    d("5.3.2 NCERC Course Committee", asset("/documents/iqac/naac-iqac/criteria5/5.3.2NCERC-Course-committee.pdf")),
+    d("5.3.2 NCERC Hostel and Food committee", asset("/documents/iqac/naac-iqac/criteria5/5.3.2NCERC-Hostel-and-Food-committee.pdf")),
+    d("5.3.2 NCERC ICC and Womencell", asset("/documents/iqac/naac-iqac/criteria5/5.3.2NCERC-ICC-and-womencell.pdf")),
+    d("5.3.2 NCERC Students welfare committee new", asset("/documents/iqac/naac-iqac/criteria5/5.3.2NCERC-Students-welfare-committee-new.pdf")),
+    d("5.3.2 NCERC Transportation committee", asset("/documents/iqac/naac-iqac/criteria5/5.3.2NCERC-Transportationcommittee.pdf")),
+
+    // 5.3.3
+    d("5.3.3 NCERC 2019-20", asset("/documents/iqac/naac-iqac/criteria5/5.3.3NCERC2019-20.pdf")),
+    d("5.3.3 NCERC 2018-19", asset("/documents/iqac/naac-iqac/criteria5/5.3.3NCERC2018-19.pdf")),
+    d("5.3.3 NCERC 2017-18", asset("/documents/iqac/naac-iqac/criteria5/5.3.3NCERC2017-18.pdf")),
+    d("5.3.3 NCERC 2016-17", asset("/documents/iqac/naac-iqac/criteria5/5.3.3NCERC2016-17.pdf")),
+    d("5.3.3 NCERC 2015-16", asset("/documents/iqac/naac-iqac/criteria5/5.3.3NCERC2015-16.pdf")),
+    d("5.3.3 NCERC REPORTS SPORTS AND ARTS", asset("/documents/iqac/naac-iqac/criteria5/5.3.3NCERC-REPORTS-SPORTSANDARTS.pdf")),
+
+    // 5.4.1
+    d("5.4.1 ALUMNI INFORMATION", asset("/documents/iqac/naac-iqac/criteria5/5.3.1ALUMNI-INFORMATION.pdf")),
 ];
 
 const criteria6Documents: DocumentItem[] = [
-    d("6.1.1 NCERC", "https://ncerc.ac.in/downloads/criteria6/6.1.1NCERC-upload.pdf"),
-    d("6.1.2 NCERC", "https://ncerc.ac.in/downloads/criteria6/6.1.2NCERC-upload.pdf"),
-    d("6.2.1 NCERC", "https://ncerc.ac.in/downloads/criteria6/6.2.1NCERC-upload.pdf"),
-    d("6.2.2 NCERC", "https://ncerc.ac.in/downloads/criteria6/6.2.2NCERC-upload.pdf"),
-    d("6.2.3 NCERC i-Campus", "https://ncerc.ac.in/downloads/criteria6/new/6.2.3NCERC-I-Campus.pdf"),
-    d("6.3.1 NCERC HR manual", "https://ncerc.ac.in/downloads/criteria6/new/6.3.1NCERC-HR-manual.pdf"),
-    d("6.3.2 NCERC 2017-18", "https://ncerc.ac.in/downloads/criteria6/6.3.2NCERC-2017-18.pdf"),
-    d("6.3.2 NCERC 2016-17", "https://ncerc.ac.in/downloads/criteria6/6.3.2NCERC-2016-17.pdf"),
-    d("6.3.2 NCERC 2015-16", "https://ncerc.ac.in/downloads/criteria6/6.3.2NCERC-2015-16.pdf"),
-    d("6.3.3 NCERC 2019-20", "https://ncerc.ac.in/downloads/criteria6/6.3.3/6.3.3NCERC-2019-20.pdf"),
-    d("6.3.3 NCERC 2018-19", "https://ncerc.ac.in/downloads/criteria6/6.3.3/6.3.3NCERC-2018-19.pdf"),
-    d("6.3.3 NCERC 2017-18", "https://ncerc.ac.in/downloads/criteria6/6.3.3/6.3.3NCERC-2017-18.pdf"),
-    d("6.3.3 NCERC 2016-17", "https://ncerc.ac.in/downloads/criteria6/6.3.3/6.3.3NCERC-2016-17.pdf"),
-    d("6.3.3 NCERC 2015-16", "https://ncerc.ac.in/downloads/criteria6/6.3.3/6.3.3NCERC-2015-16.pdf"),
-    d("6.3.4 NCERC 2019-20", "https://ncerc.ac.in/downloads/criteria6/6.3.4/6.3.4NCERC-2019-20.pdf"),
-    d("6.3.4 NCERC 2018-19", "https://ncerc.ac.in/downloads/criteria6/6.3.4/6.3.4NCERC-2018-19.pdf"),
-    d("6.3.4 NCERC 2017-18", "https://ncerc.ac.in/downloads/criteria6/6.3.4/6.3.4NCERC-2017-18.pdf"),
-    d("6.3.4 NCERC 2016-17", "https://ncerc.ac.in/downloads/criteria6/6.3.4/6.3.4NCERC-2016-17.pdf"),
-    d("6.3.4 NCERC 2015-16", "https://ncerc.ac.in/downloads/criteria6/6.3.4/6.3.4NCERC-2015-16.pdf"),
-    d("6.3.4 NCERC Program and Faclty list", "https://ncerc.ac.in/downloads/criteria6/6.3.4/6.3.4NCERC-Program-and-Faclty-list.pdf"),
-    d("6.3.5 NCERC Perfomance samples", "https://ncerc.ac.in/downloads/criteria6/6.3.5.NCERC-Perfomance-samples.pdf"),
-    d("6.4.1 NCERC internal & external audit", "https://ncerc.ac.in/downloads/criteria6/6.4.1NCERC-internal-audit.pdf"),
-    d("6.4.3 NCERC Final Balance sheet", "https://ncerc.ac.in/downloads/criteria6/6.4.3NCERC-Balance-sheet.pdf"),
-    d("6.5.1 NCERC Blooms Taxonomy", "https://ncerc.ac.in/downloads/criteria6/6.5.1NCERC-Blooms-Taxonomy.pdf"),
-    d("6.5.2 NCERC Bloom and nsite", "https://ncerc.ac.in/downloads/criteria6/6.5.2NCERC-Bloom-and-nsite-upload.pdf"),
-    d("6.5.2 NCERC Blooms taxonomy", "https://ncerc.ac.in/downloads/criteria6/6.5.2NCERC-Blooms-taxonomy-upload.pdf"),
-    d("6.5.3 NCERC Collaborative quality initiatives", "https://ncerc.ac.in/downloads/criteria6/6.5.3-1/6.5.3%20NCERC%20Collaborative%20quality%20initiatives.pdf"),
-    d("6.5.3 NCERC ISO", "https://ncerc.ac.in/downloads/criteria6/6.5.3-1/6.5.3%20NCERC%20ISO.pdf"),
-    d("6.5.3 NCERC NIRF", "https://ncerc.ac.in/downloads/criteria6/6.5.3-1/6.5.3%20NCERC%20NIRF.pdf"),
-    d("6.5.3 NCERC-IQAC-Minutes of meetings", "https://ncerc.ac.in/downloads/criteria6/6.5.3-1/6.5.3%20NCERC-IQAC-Minutes%20of%20meetings.pdf"),
+    // 6.1
+    d("6.1.1 NCERC", asset("/documents/iqac/naac-iqac/criteria6/6.1.1NCERC-upload.pdf")),
+    d("6.1.2 NCERC", asset("/documents/iqac/naac-iqac/criteria6/6.1.2NCERC-upload.pdf")),
+
+    // 6.2
+    d("6.2.1 NCERC", asset("/documents/iqac/naac-iqac/criteria6/6.2.1NCERC-upload.pdf")),
+    d("6.2.2 NCERC", asset("/documents/iqac/naac-iqac/criteria6/6.2.2NCERC-upload.pdf")),
+    d("6.2.3 NCERC i-Campus", asset("/documents/iqac/naac-iqac/criteria6/6.2.3NCERC-I-Campus.pdf")),
+
+    // 6.3.1
+    d("6.3.1 NCERC HR manual", asset("/documents/iqac/naac-iqac/criteria6/6.3.1NCERC-HR-manual.pdf")),
+
+    // 6.3.2
+    d("6.3.2 NCERC 2017-18", asset("/documents/iqac/naac-iqac/criteria6/6.3.2NCERC-2017-18.pdf")),
+    d("6.3.2 NCERC 2016-17", asset("/documents/iqac/naac-iqac/criteria6/6.3.2NCERC-2016-17.pdf")),
+    d("6.3.2 NCERC 2015-16", asset("/documents/iqac/naac-iqac/criteria6/6.3.2NCERC-2015-16.pdf")),
+
+    // 6.3.3
+    d("6.3.3 NCERC 2019-20", asset("/documents/iqac/naac-iqac/criteria6/6.3.3NCERC-2019-20.pdf")),
+    d("6.3.3 NCERC 2018-19", asset("/documents/iqac/naac-iqac/criteria6/6.3.3NCERC-2018-19.pdf")),
+    d("6.3.3 NCERC 2017-18", asset("/documents/iqac/naac-iqac/criteria6/6.3.3NCERC-2017-18.pdf")),
+    d("6.3.3 NCERC 2016-17", asset("/documents/iqac/naac-iqac/criteria6/6.3.3NCERC-2016-17.pdf")),
+    d("6.3.3 NCERC 2015-16", asset("/documents/iqac/naac-iqac/criteria6/6.3.3NCERC-2015-16.pdf")),
+
+    // 6.3.4
+    d("6.3.4 NCERC 2019-20", asset("/documents/iqac/naac-iqac/criteria6/6.3.4NCERC-2019-20.pdf")),
+    d("6.3.4 NCERC 2018-19", asset("/documents/iqac/naac-iqac/criteria6/6.3.4NCERC-2018-19.pdf")),
+    d("6.3.4 NCERC 2017-18", asset("/documents/iqac/naac-iqac/criteria6/6.3.4NCERC-2017-18.pdf")),
+    d("6.3.4 NCERC 2016-17", asset("/documents/iqac/naac-iqac/criteria6/6.3.4NCERC-2016-17.pdf")),
+    d("6.3.4 NCERC 2015-16", asset("/documents/iqac/naac-iqac/criteria6/6.3.4NCERC-2015-16.pdf")),
+    d("6.3.4 NCERC Program and Faculty list", asset("/documents/iqac/naac-iqac/criteria6/6.3.4NCERC-Program-and-Faclty-list.pdf")),
+
+    // 6.3.5
+    d("6.3.5 NCERC Performance samples", asset("/documents/iqac/naac-iqac/criteria6/6.3.5.NCERC-Perfomance-samples.pdf")),
+
+    // 6.4
+    d("6.4.1 NCERC internal & external audit", asset("/documents/iqac/naac-iqac/criteria6/6.4.1NCERC-internal-audit.pdf")),
+    d("6.4.3 NCERC Final Balance sheet", asset("/documents/iqac/naac-iqac/criteria6/6.4.3NCERC-Balance-sheet.pdf")),
+
+    // 6.5.1
+    d("6.5.1 NCERC Blooms Taxonomy", asset("/documents/iqac/naac-iqac/criteria6/6.5.1NCERC-Blooms-Taxonomy.pdf")),
+
+    // 6.5.2
+    d("6.5.2 NCERC Bloom and nsite", asset("/documents/iqac/naac-iqac/criteria6/6.5.2NCERC-Bloom-and-nsite-upload.pdf")),
+    d("6.5.2 NCERC Blooms taxonomy", asset("/documents/iqac/naac-iqac/criteria6/6.5.2NCERC-Blooms-taxonomy-upload.pdf")),
+
+    // 6.5.3
+    d("6.5.3 NCERC Collaborative quality initiatives", asset("/documents/iqac/naac-iqac/criteria6/6.5.3 NCERC Collaborative quality initiatives.pdf")),
+    d("6.5.3 NCERC ISO", asset("/documents/iqac/naac-iqac/criteria6/6.5.3 NCERC ISO.pdf")),
+    d("6.5.3 NCERC NIRF", asset("/documents/iqac/naac-iqac/criteria6/6.5.3 NCERC NIRF.pdf")),
+    d("6.5.3 NCERC-IQAC-Minutes of meetings", asset("/documents/iqac/naac-iqac/criteria6/6.5.3 NCERC-IQAC-Minutes of meetings.pdf")),
 ];
 
 const criteria7Documents: DocumentItem[] = [
-    d("7.1 NCERC", "https://ncerc.ac.in/downloads/criteria7/1/7.1NCERC.pdf"),
-    d("7.1 NCERC GEAP", "https://ncerc.ac.in/downloads/criteria7/1/7.1NCERC-GEAP.pdf"),
-    d("7.1.2 NCERC", "https://ncerc.ac.in/downloads/criteria7/2/7.1.2NCERC.pdf"),
-    d("7.1.2 NCERC NEW", "https://ncerc.ac.in/downloads/criteria7/2/7.1.2NCERC-NEW.pdf"),
-    d("7.1.3 NCERC", "https://ncerc.ac.in/downloads/criteria7/3/7.1.3NCERC.pdf"),
-    d("7.1.3 NCERC GEOTAG", "https://ncerc.ac.in/downloads/criteria7/3/7.1.3NCERC-GEOTAG.pdf"),
-    d("7.1.3 NCERC MOU", "https://ncerc.ac.in/downloads/criteria7/3/7.1.3NCERC-MOU.pdf"),
-    d("7.1.4 NCERC", "https://ncerc.ac.in/downloads/criteria7/4/7.1.4NCERC.pdf"),
-    d("7.1.4 NCERC GEOTAG", "https://ncerc.ac.in/downloads/criteria7/4/7.1.4NCERC-GEOTAG.pdf"),
-    d("7.1.5 NCERC", "https://ncerc.ac.in/downloads/criteria7/5/7.1.5NCERC.pdf"),
-    d("7.1.5 NCERC GEOTAG", "https://ncerc.ac.in/downloads/criteria7/5/7.1.5NCERC-GEOTAG.pdf"),
-    d("7.1.5 NCERC POLICY DOC", "https://ncerc.ac.in/downloads/criteria7/5/7.1.5NCERC-POLICY-DOC.pdf"),
-    d("7.1.6 NCERC", "https://ncerc.ac.in/downloads/criteria7/6/7.1.6NCERC.pdf"),
-    d("7.1.6 NCERC AUDIT CERTIFICATE", "https://ncerc.ac.in/downloads/criteria7/6/7.1.6NCERC-AUDIT-CERTIFI.pdf"),
-    d("7.1.6 NCERC AUDIT REPORT", "https://ncerc.ac.in/downloads/criteria7/6/7.1.6NCERC-AUDIT-REPORT.pdf"),
-    d("7.1.6 NCERC AWARD", "https://ncerc.ac.in/downloads/criteria7/6/7.1.6NCERC-AWARD.pdf"),
-    d("7.1.7 NCERC", "https://ncerc.ac.in/downloads/criteria7/7/7.1.7NCERC.pdf"),
-    d("7.1.7 NCERC DIGITAL", "https://ncerc.ac.in/downloads/criteria7/7/7.1.7NCERC-DIGITAL.pdf"),
-    d("7.1.7 NCERC GEOTAG", "https://ncerc.ac.in/downloads/criteria7/7/7.1.7NCERC-GEOTAG.pdf"),
-    d("7.1.8 NCERC", "https://ncerc.ac.in/downloads/criteria7/8/7.1.8NCERC.pdf"),
-    d("7.1.8 NCERC DOC", "https://ncerc.ac.in/downloads/criteria7/8/7.1.8NCERC-DOC.pdf"),
-    d("7.1.9 NCERC", "https://ncerc.ac.in/downloads/criteria7/9/7.1.9NCERC.pdf"),
-    d("7.1.9 NCERC A", "https://ncerc.ac.in/downloads/criteria7/9/7.1.9NCERC-A.pdf"),
-    d("7.1.10 NCERC", "https://ncerc.ac.in/downloads/criteria7/10/7.1.10NCERC.pdf"),
-    d("7.1.10 NCERC COMMITTEE", "https://ncerc.ac.in/downloads/criteria7/10/7.1.10NCERC-COMMITTEE.pdf"),
-    d("7.1.10 NCERC ETHICS", "https://ncerc.ac.in/downloads/criteria7/10/7.1.10NCERC-ETHICS.pdf"),
-    d("7.1.11 NCERC", "https://ncerc.ac.in/downloads/criteria7/11/7.1.11NCERC.pdf"),
-    d("7.1.11 NCERC PHOTOS", "https://ncerc.ac.in/downloads/criteria7/11/7.1.11NCERC-PHOTOS.pdf"),
-    d("7.1.11 NCERC REPORT", "https://ncerc.ac.in/downloads/criteria7/11/7.1.11NCERC-REPORT.pdf"),
+    // 7.1
+    d("7.1 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1NCERC.pdf")),
+    d("7.1 NCERC GEAP", asset("/documents/iqac/naac-iqac/criteria7/7.1NCERC-GEAP.pdf")),
+
+    // 7.1.2
+    d("7.1.2 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.2NCERC.pdf")),
+    d("7.1.2 NCERC NEW", asset("/documents/iqac/naac-iqac/criteria7/7.1.2NCERC-NEW.pdf")),
+
+    // 7.1.3
+    d("7.1.3 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.3NCERC.pdf")),
+    d("7.1.3 NCERC GEOTAG", asset("/documents/iqac/naac-iqac/criteria7/7.1.3NCERC-GEOTAG.pdf")),
+    d("7.1.3 NCERC MOU", asset("/documents/iqac/naac-iqac/criteria7/7.1.3NCERC-MOU.pdf")),
+
+    // 7.1.4
+    d("7.1.4 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.4NCERC.pdf")),
+    d("7.1.4 NCERC GEOTAG", asset("/documents/iqac/naac-iqac/criteria7/7.1.4NCERC-GEOTAG.pdf")),
+
+    // 7.1.5
+    d("7.1.5 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.5NCERC.pdf")),
+    d("7.1.5 NCERC GEOTAG", asset("/documents/iqac/naac-iqac/criteria7/7.1.5NCERC-GEOTAG.pdf")),
+    d("7.1.5 NCERC POLICY DOC", asset("/documents/iqac/naac-iqac/criteria7/7.1.5NCERC-POLICY-DOC.pdf")),
+
+    // 7.1.6
+    d("7.1.6 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.6NCERC.pdf")),
+    d("7.1.6 NCERC AUDIT CERTIFICATE", asset("/documents/iqac/naac-iqac/criteria7/7.1.6NCERC-AUDIT-CERTIFI.pdf")),
+    d("7.1.6 NCERC AUDIT REPORT", asset("/documents/iqac/naac-iqac/criteria7/7.1.6NCERC-AUDIT-REPORT.pdf")),
+    d("7.1.6 NCERC AWARD", asset("/documents/iqac/naac-iqac/criteria7/7.1.6NCERC-AWARD.pdf")),
+
+    // 7.1.7
+    d("7.1.7 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.7NCERC.pdf")),
+    d("7.1.7 NCERC DIGITAL", asset("/documents/iqac/naac-iqac/criteria7/7.1.7NCERC-DIGITAL.pdf")),
+    d("7.1.7 NCERC GEOTAG", asset("/documents/iqac/naac-iqac/criteria7/7.1.7NCERC-GEOTAG.pdf")),
+
+    // 7.1.8
+    d("7.1.8 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.8NCERC.pdf")),
+    d("7.1.8 NCERC DOC", asset("/documents/iqac/naac-iqac/criteria7/7.1.8NCERC-DOC.pdf")),
+
+    // 7.1.9
+    d("7.1.9 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.9NCERC.pdf")),
+    d("7.1.9 NCERC A", asset("/documents/iqac/naac-iqac/criteria7/7.1.9NCERC-A.pdf")),
+
+    // 7.1.10
+    d("7.1.10 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.10NCERC.pdf")),
+    d("7.1.10 NCERC COMMITTEE", asset("/documents/iqac/naac-iqac/criteria7/7.1.10NCERC-COMMITTEE.pdf")),
+    d("7.1.10 NCERC ETHICS", asset("/documents/iqac/naac-iqac/criteria7/7.1.10NCERC-ETHICS.pdf")),
+
+    // 7.1.11
+    d("7.1.11 NCERC", asset("/documents/iqac/naac-iqac/criteria7/7.1.11NCERC.pdf")),
+    d("7.1.11 NCERC PHOTOS", asset("/documents/iqac/naac-iqac/criteria7/7.1.11NCERC-PHOTOS.pdf")),
+    d("7.1.11 NCERC REPORT", asset("/documents/iqac/naac-iqac/criteria7/7.1.11NCERC-REPORT.pdf")),
 ];
 
 const bestPracticesDocuments: DocumentItem[] = [
-    d("7.2.1 NCERC", "https://ncerc.ac.in/downloads/criteria7/BP2/7.2.1NCERC.pdf"),
-    d("7.2.1 NCERC BPB", "https://ncerc.ac.in/downloads/criteria7/BP2/7.2.1NCERC-BPB.pdf"),
+    d("7.2.1 NCERC", asset("/documents/iqac/naac-iqac/best-practises/7.2.1NCERC.pdf")),
+    d("7.2.1 NCERC BPB", asset("/documents/iqac/naac-iqac/best-practises/7.2.1NCERC-BPB.pdf")),
 ];
 
 const ssrDocuments: DocumentItem[] = [
-    d("NCERC APPROVED NAAC SSR SEPTEMBER 2021", "https://ncerc.ac.in/downloads/ssr/NCERC-APPROVED-NAAC-SSR-SEPTEMBER-2021.pdf"),
+    d("NCERC APPROVED NAAC SSR SEPTEMBER 2021", asset("/documents/iqac/naac-iqac/ssr/NCERC-APPROVED-NAAC-SSR-SEPTEMBER-2021.pdf")),
 ];
 
 const dvvSections: ResourceSection[] = [
     {
-        title: "Criteria 1", documents: [
-            d("1.1.3 NCERC", "https://ncerc.ac.in/downloads/DVV/C1/1.1.3NCERC.pdf"),
-            d("1.2.1 NCERC", "https://ncerc.ac.in/downloads/DVV/C1/1.2.1NCERC.pdf"),
-            d("1.2.2 NCERC", "https://ncerc.ac.in/downloads/DVV/C1/1.2.2NCERC.pdf"),
-            d("1.2.3 NCERC", "https://ncerc.ac.in/downloads/DVV/C1/1.2.3NCERC.pdf"),
-            d("1.3.2 NCERC", "https://ncerc.ac.in/downloads/DVV/C1/1.3.2NCERC.pdf"),
-            d("1.3.2 NCERC 15-16", "https://ncerc.ac.in/downloads/DVV/C1/1.3.2NCERC15-16.pdf"),
-            d("1.3.2 NCERC 16-17", "https://ncerc.ac.in/downloads/DVV/C1/1.3.2NCERC16-17.pdf"),
-            d("1.3.2 NCERC 17-18", "https://ncerc.ac.in/downloads/DVV/C1/1.3.2NCERC17-18.pdf"),
-            d("1.3.2 NCERC 18-19", "https://ncerc.ac.in/downloads/DVV/C1/1.3.2NCERC18-19.pdf"),
-            d("1.3.2 NCERC 19-20", "https://ncerc.ac.in/downloads/DVV/C1/1.3.2NCERC19-20.pdf"),
-            d("1.3.3 NCERC", "https://ncerc.ac.in/downloads/DVV/C1/1.3.3NCERC.pdf"),
-            d("1.4.1 NCERC", "https://ncerc.ac.in/downloads/DVV/C1/1.4.1NCERC.pdf"),
-            d("1.4.2 NCERC", "https://ncerc.ac.in/downloads/DVV/C1/1.4.2NCERC.pdf"),
-        ]
+        title: "Criteria 1",
+        documents: [
+            d(
+                "1.1.3 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.1.3NCERC.pdf")
+            ),
+            d(
+                "1.2.1 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.2.1NCERC.pdf")
+            ),
+            d(
+                "1.2.2 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.2.2NCERC.pdf")
+            ),
+            d(
+                "1.2.3 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.2.3NCERC.pdf")
+            ),
+            d(
+                "1.3.2 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.3.2NCERC.pdf")
+            ),
+            d(
+                "1.3.2 NCERC 15-16",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.3.2NCERC15-16.pdf")
+            ),
+            d(
+                "1.3.2 NCERC 16-17",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.3.2NCERC16-17.pdf")
+            ),
+            d(
+                "1.3.2 NCERC 17-18",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.3.2NCERC17-18.pdf")
+            ),
+            d(
+                "1.3.2 NCERC 18-19",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.3.2NCERC18-19.pdf")
+            ),
+            d(
+                "1.3.2 NCERC 19-20",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.3.2NCERC19-20.pdf")
+            ),
+            d(
+                "1.3.3 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.3.3NCERC.pdf")
+            ),
+            d(
+                "1.4.1 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.4.1NCERC.pdf")
+            ),
+            d(
+                "1.4.2 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria1/1.4.2NCERC.pdf")
+            ),
+        ],
     },
     {
-        title: "Criteria 2", documents: [
-            d("2.1.1 NCERC AVERAGE ENROLLMENT PERCENTAGE", "https://ncerc.ac.in/downloads/DVV/C2/2.1.1%20NCERC%20AVERAGE%20ENROLLMENT%20PERCENTAGE.pdf"),
-            d("2.1.2.1 NCERC RESERVATION CATEGORY BASED ON STUDENTS ADMISSION", "https://ncerc.ac.in/downloads/DVV/C2/2.1.2.1%20NCERC%20RESERVATION%20CATEGORY%20BASED%20ON%20STUDENTS%20ADMISSION.pdf"),
-            d("2.4.1 NCERC FACULTY MEMBERS", "https://ncerc.ac.in/downloads/DVV/C2/2.4.1%20NCERC%20FACULTY%20MEMBERS.pdf"),
-            d("2.4.2 NCERC PHD FACULTY MEMBERS", "https://ncerc.ac.in/downloads/DVV/C2/2.4.2%20NCERC%20PHD%20FACULTY%20MEMBERS.pdf"),
-            d("2.4.3 AVERAGE TEACHING EXPERIENCE OF FULL TIME TEACHERS IN THE SAME INSTITUTION", "https://ncerc.ac.in/downloads/DVV/C2/2.4.3%20AVERAGE%20TEACHING%20EXPERIENCE%20OF%20FULL%20TIME%20TEACHERS%20IN%20THE%20SAME%20INSTITUTION.pdf"),
-            d("2.6.3 NCERC AVERAGE PASS PERCENTAGE OF STUDENTS", "https://ncerc.ac.in/downloads/DVV/C2/2.6.3%20NCERC%20AVERAGE%20PASS%20PERCENTAGE%20OF%20STUDENTS.pdf"),
-        ]
+        title: "Criteria 2",
+        documents: [
+            d(
+                "2.1.1 NCERC AVERAGE ENROLLMENT PERCENTAGE",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria2/2.1.1+NCERC+AVERAGE+ENROLLMENT+PERCENTAGE.pdf")
+            ),
+            d(
+                "2.1.2.1 NCERC RESERVATION CATEGORY BASED ON STUDENTS ADMISSION",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria2/2.1.2.1+NCERC+RESERVATION+CATEGORY+BASED+ON+STUDENTS+ADMISSION.pdf")
+            ),
+            d(
+                "2.4.1 NCERC FACULTY MEMBERS",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria2/2.4.1+NCERC+FACULTY+MEMBERS.pdf")
+            ),
+            d(
+                "2.4.2 NCERC PHD FACULTY MEMBERS",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria2/2.4.2+NCERC+PHD+FACULTY+MEMBERS.pdf")
+            ),
+            d(
+                "2.4.3 AVERAGE TEACHING EXPERIENCE OF FULL TIME TEACHERS IN THE SAME INSTITUTION",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria2/2.4.3+AVERAGE+TEACHING+EXPERIENCE+OF+FULL+TIME+TEACHERS+IN+THE+SAME+INSTITUTION.pdf")
+            ),
+            d(
+                "2.6.3 NCERC AVERAGE PASS PERCENTAGE OF STUDENTS",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria2/2.6.3+NCERC+AVERAGE+PASS+PERCENTAGE+OF+STUDENTS.pdf")
+            ),
+        ],
     },
     { title: "Criteria 3", documents: [] },
+
     {
-        title: "Criteria 4", documents: [
-            d("4.1 Total Number of Classrooms & Seminar Halls", "https://ncerc.ac.in/downloads/DVV/C4/4.1%20Total%20Number%20of%20Classrooms%20%26%20Seminar%20Halls.pdf"),
-            d("4.1.4 Average percentage of expenditure for infrastructure augmentation", "https://ncerc.ac.in/downloads/DVV/C4/4.1.4%20Average%20percentage%20of%20expenditure%20for%20infrastructure%20augmentation.pdf"),
-            d("4.2 Total Expenditure excluding salary year-wise during last five years ( INR in Lakhs)", "https://ncerc.ac.in/downloads/DVV/C4/4.2%20Total%20Expenditure%20excluding%20salary%20year-wise%20during%20last%20five%20years%20%28%20INR%20in%20Lakhs%29.pdf"),
-            d("4.2.2 The institution has subscription for e-resources", "https://ncerc.ac.in/downloads/DVV/C4/4.2.2%20The%20institution%20has%20subscription%20for%20e-resources.pdf"),
-            d("4.2.3 Average annual expenditure for purchase of books & Journals", "https://ncerc.ac.in/downloads/DVV/C4/4.2.3%20Average%20annual%20expenditure%20for%20purchase%20of%20books%20%26%20Journals.pdf"),
-            d("4.2.4 Percentage per day usage of library by teachers and students", "https://ncerc.ac.in/downloads/DVV/C4/4.2.4%20Percentage%20per%20day%20usage%20of%20library%20by%20teachers%20and%20students.pdf"),
-            d("4.3 Number of Computers", "https://ncerc.ac.in/downloads/DVV/C4/4.3%20Number%20of%20Computers.pdf"),
-            d("4.3.2 Student - Computer ratio (Data for the latest completed academic year)", "https://ncerc.ac.in/downloads/DVV/C4/4.3.2%20Student%20-%20Computer%20ratio%20%28Data%20for%20the%20latest%20completed%20academic%20year%29.pdf"),
-            d("4.4.1 Average percentage of expenditure incurred on maintenance", "https://ncerc.ac.in/downloads/DVV/C4/4.4.1%20Average%20percentage%20of%20expenditure%20incurred%20on%20maintenance.pdf"),
-        ]
+        title: "Criteria 4",
+        documents: [
+            d(
+                "4.1 Total Number of Classrooms & Seminar Halls",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria4/4.1+Total+Number+of+Classrooms+%26+Seminar+Halls.pdf")
+            ),
+            d(
+                "4.1.4 Average percentage of expenditure for infrastructure augmentation",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria4/4.1.4+Average+percentage+of+expenditure+for+infrastructure+augmentation.pdf")
+            ),
+            d(
+                "4.2 Total Expenditure excluding salary year-wise during last five years ( INR in Lakhs)",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria4/4.2+Total+Expenditure+excluding+salary+year-wise+during+last+five+years+(+INR+in+Lakhs).pdf")
+            ),
+            d(
+                "4.2.2 The institution has subscription for e-resources",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria4/4.2.2+The+institution+has+subscription+for+e-resources.pdf")
+            ),
+            d(
+                "4.2.3 Average annual expenditure for purchase of books & Journals",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria4/4.2.3+Average+annual+expenditure+for+purchase+of+books+%26+Journals.pdf")
+            ),
+            d(
+                "4.2.4 Percentage per day usage of library by teachers and students",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria4/4.2.4+Percentage+per+day+usage+of+library+by+teachers+and+students.pdf")
+            ),
+            d(
+                "4.3 Number of Computers",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria4/4.3+Number+of+Computers.pdf")
+            ),
+            d(
+                "4.3.2 Student - Computer ratio (Data for the latest completed academic year)",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria4/4.3.2+Student+-+Computer+ratio+(Data+for+the+latest+completed+academic+year).pdf")
+            ),
+            d(
+                "4.4.1 Average percentage of expenditure incurred on maintenance",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria4/4.4.1+Average+percentage+of+expenditure+incurred+on+maintenance.pdf")
+            ),
+        ],
     },
+
     {
-        title: "Criteria 5", documents: [
-            d("5.1.1 Average percentage of students benefitted in Government scholarship", "https://ncerc.ac.in/downloads/DVV/C5/5.1.1%20Average%20percentage%20of%20students%20benefitted%20in%20Government%20scholarship.pdf"),
-            d("5.1.3", "https://ncerc.ac.in/downloads/DVV/C5/5.1.3.pdf"),
-            d("5.1.4", "https://ncerc.ac.in/downloads/DVV/C5/5.1.4.pdf"),
-            d("5.2.1", "https://ncerc.ac.in/downloads/DVV/C5/5.2.1.pdf"),
-            d("NCERC-NAAC 5.3.3 Justification", "https://ncerc.ac.in/downloads/DVV/C5/NCERC-NAAC%205.3.3%20Justification.pdf"),
-        ]
+        title: "Criteria 5",
+        documents: [
+            d(
+                "5.1.1 Average percentage of students benefitted in Government scholarship",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria5/5.1.1+Average+percentage+of+students+benefitted+in+Government+scholarship.pdf")
+            ),
+            d(
+                "5.1.3",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria5/5.1.3.pdf")
+            ),
+            d(
+                "5.1.4",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria5/5.1.4.pdf")
+            ),
+            d(
+                "5.2.1",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria5/5.2.1.pdf")
+            ),
+            d(
+                "NCERC-NAAC 5.3.3 Justification",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria5/NCERC-NAAC+5.3.3+Justification.pdf")
+            ),
+        ],
     },
+
     {
-        title: "Criteria 6", documents: [
-            d("6.3.4 NCERC PROGRAM LIST", "https://ncerc.ac.in/downloads/DVV/C6/6.3.4NCERC%20PROGRAM%20LIST.pdf"),
-            d("6.3.4 NCERC 2015-2016", "https://ncerc.ac.in/downloads/DVV/C6/6.3.4NCERC2015-2016.pdf"),
-            d("6.3.4 NCERC 2016-2017", "https://ncerc.ac.in/downloads/DVV/C6/6.3.4NCERC2016-2017.pdf"),
-            d("6.3.4 NCERC 2017-2018", "https://ncerc.ac.in/downloads/DVV/C6/6.3.4NCERC2017-2018.pdf"),
-            d("6.3.4 NCERC 2018-2019", "https://ncerc.ac.in/downloads/DVV/C6/6.3.4NCERC2018-2019.pdf"),
-            d("6.3.4 NCERC 2019-2020", "https://ncerc.ac.in/downloads/DVV/C6/6.3.4NCERC2019-2020.pdf"),
-            d("6.5.3 NCERC IQAC Minutes of meetings", "https://ncerc.ac.in/downloads/DVV/C6/6.5.3%20NCERC%20%20IQAC%20Minutes%20of%20meetings.pdf"),
-            d("6.5.3 NCERC ISO", "https://ncerc.ac.in/downloads/DVV/C6/6.5.3%20NCERC%20ISO.pdf"),
-            d("6.5.3 NCERC NIRF", "https://ncerc.ac.in/downloads/DVV/C6/6.5.3%20NCERC%20NIRF.pdf"),
-        ]
+        title: "Criteria 6",
+        documents: [
+            d(
+                "6.3.4 NCERC PROGRAM LIST",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria6/6.3.4NCERC+PROGRAM+LIST.pdf")
+            ),
+            d(
+                "6.3.4 NCERC 2015-2016",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria6/6.3.4NCERC2015-2016.pdf")
+            ),
+            d(
+                "6.3.4 NCERC 2016-2017",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria6/6.3.4NCERC2016-2017.pdf")
+            ),
+            d(
+                "6.3.4 NCERC 2017-2018",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria6/6.3.4NCERC2017-2018.pdf")
+            ),
+            d(
+                "6.3.4 NCERC 2018-2019",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria6/6.3.4NCERC2018-2019.pdf")
+            ),
+            d(
+                "6.3.4 NCERC 2019-2020",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria6/6.3.4NCERC2019-2020.pdf")
+            ),
+            d(
+                "6.5.3 NCERC IQAC Minutes of meetings",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria6/6.5.3+NCERC++IQAC+Minutes+of+meetings.pdf")
+            ),
+            d(
+                "6.5.3 NCERC ISO",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria6/6.5.3+NCERC+ISO.pdf")
+            ),
+            d(
+                "6.5.3 NCERC NIRF",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria6/6.5.3+NCERC+NIRF.pdf")
+            ),
+        ],
     },
+
     {
-        title: "Criteria 7", documents: [
-            d("7.1.2 NCERC", "https://ncerc.ac.in/downloads/DVV/C7/7.1.2%20NCERC.pdf"),
-            d("7.1.4 NCERC", "https://ncerc.ac.in/downloads/DVV/C7/7.1.4%20NCERC.pdf"),
-            d("7.1.5 NCERC", "https://ncerc.ac.in/downloads/DVV/C7/7.1.5%20NCERC.pdf"),
-            d("7.1.6 NCERC", "https://ncerc.ac.in/downloads/DVV/C7/7.1.6%20NCERC.pdf"),
-            d("7.1.7 NCERC", "https://ncerc.ac.in/downloads/DVV/C7/7.1.7%20NCERC.pdf"),
-            d("7.1.10 NCERC", "https://ncerc.ac.in/downloads/DVV/C7/7.1.10%20NCERC.pdf"),
-            d("Code of Conduct Policy", "https://ncerc.ac.in/downloads/DVV/C7/Code%20of%20Conduct%20Policy%20doc.pdf"),
-            d("Green Campus Policy", "https://ncerc.ac.in/downloads/DVV/C7/GreenCampusPolicy.pdf"),
-        ]
+        title: "Criteria 7",
+        documents: [
+            d(
+                "7.1.2 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria7/7.1.2+NCERC.pdf")
+            ),
+            d(
+                "7.1.4 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria7/7.1.4+NCERC.pdf")
+            ),
+            d(
+                "7.1.5 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria7/7.1.5+NCERC.pdf")
+            ),
+            d(
+                "7.1.6 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria7/7.1.6+NCERC.pdf")
+            ),
+            d(
+                "7.1.7 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria7/7.1.7+NCERC.pdf")
+            ),
+            d(
+                "7.1.10 NCERC",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria7/7.1.10+NCERC.pdf")
+            ),
+            d(
+                "Code of Conduct Policy",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria7/Code+of+Conduct+Policy+doc.pdf")
+            ),
+            d(
+                "Green Campus Policy",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/criteria7/GreenCampusPolicy.pdf")
+            ),
+        ],
     },
+
     {
-        title: "EXTENDED PROFILE", documents: [
-            d("1.1 NCERC NUMBER OF COURSES", "https://ncerc.ac.in/downloads/DVV/EX/1.1%20%20NCERC%20NUMBER%20OF%20COURSES.pdf"),
-            d("1.2 NCERC NUMBER OF PROGRAMS", "https://ncerc.ac.in/downloads/DVV/EX/1.2%20NCERC%20NUMBER%20OF%20PROGRAMS.pdf"),
-            d("1.2 NO OF PGMS -LAST 5 YEAR", "https://ncerc.ac.in/downloads/DVV/EX/1.2%20NO%20OF%20PGMS%20-LAST%205%20YEAR.pdf"),
-            d("2.1 NCERC STUDENT ENROLLMENT 2015-2016", "https://ncerc.ac.in/downloads/DVV/EX/2.1%20NCERC%20STUDENT%20ENROLLMENT%202015-2016.pdf"),
-            d("2.1 NCERC STUDENT ENROLLMENT 2016-2017", "https://ncerc.ac.in/downloads/DVV/EX/2.1%20NCERC%20STUDENT%20ENROLLMENT%202016-2017.pdf"),
-            d("2.1. NCERC STUDENT ENROLLMENT 2017-2018", "https://ncerc.ac.in/downloads/DVV/EX/2.1.%20NCERC%20STUDENT%20ENROLLMENT%202017-2018.pdf"),
-            d("2.1 NCERC STUDENT ENROLLMENT 2018-2019", "https://ncerc.ac.in/downloads/DVV/EX/2.1%20NCERC%20STUDENT%20ENROLLMENT%202018-2019.pdf"),
-            d("2.1 NCERC STUDENT ENROLLMENT 2019-2020", "https://ncerc.ac.in/downloads/DVV/EX/2.1%20NCERC%20STUDENT%20ENROLLMENT%202019-2020.pdf"),
-            d("2.2 RESERVATION CATEGORY BASED ON SANCTIONED INTAKE", "https://ncerc.ac.in/downloads/DVV/EX/2.2%20%20RESERVATION%20CATEGORY%20BASED%20ON%20SANCTIONED%20INTAKE.pdf"),
-            d("2.3 NCERC FINAL YEAR STUDENTS", "https://ncerc.ac.in/downloads/DVV/EX/2.3%20NCERC%20FINAL%20YEAR%20STUDENTS.pdf"),
-            d("3.1NCERC NO OF FULLTIME TEACHERS", "https://ncerc.ac.in/downloads/DVV/EX/3.1NCERC%20NO%20OF%20FULLTIME%20TEACHERS.pdf"),
-            d("3.2 NO OF SANCTIONED POST", "https://ncerc.ac.in/downloads/DVV/EX/3.2%20NO%20OF%20SANCTIONED%20POST.pdf"),
-        ]
+        title: "EXTENDED PROFILE",
+        documents: [
+            d(
+                "1.1 NCERC NUMBER OF COURSES",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/1.1++NCERC+NUMBER+OF+COURSES.pdf")
+            ),
+            d(
+                "1.2 NCERC NUMBER OF PROGRAMS",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/1.2+NCERC+NUMBER+OF+PROGRAMS.pdf")
+            ),
+            d(
+                "1.2 NO OF PGMS -LAST 5 YEAR",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/1.2+NO+OF+PGMS+-LAST+5+YEAR.pdf")
+            ),
+            d(
+                "2.1 NCERC STUDENT ENROLLMENT 2015-2016",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/2.1+NCERC+STUDENT+ENROLLMENT+2015-2016.pdf")
+            ),
+            d(
+                "2.1 NCERC STUDENT ENROLLMENT 2016-2017",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/2.1+NCERC+STUDENT+ENROLLMENT+2016-2017.pdf")
+            ),
+            d(
+                "2.1. NCERC STUDENT ENROLLMENT 2017-2018",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/2.1.+NCERC+STUDENT+ENROLLMENT+2017-2018.pdf")
+            ),
+            d(
+                "2.1 NCERC STUDENT ENROLLMENT 2018-2019",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/2.1+NCERC+STUDENT+ENROLLMENT+2018-2019.pdf")
+            ),
+            d(
+                "2.1 NCERC STUDENT ENROLLMENT 2019-2020",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/2.1+NCERC+STUDENT+ENROLLMENT+2019-2020.pdf")
+            ),
+            d(
+                "2.2 RESERVATION CATEGORY BASED ON SANCTIONED INTAKE",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/2.2++RESERVATION+CATEGORY+BASED+ON+SANCTIONED+INTAKE.pdf")
+            ),
+            d(
+                "2.3 NCERC FINAL YEAR STUDENTS",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/2.3+NCERC+FINAL+YEAR+STUDENTS.pdf")
+            ),
+            d(
+                "3.1NCERC NO OF FULLTIME TEACHERS",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/3.1NCERC+NO+OF+FULLTIME+TEACHERS.pdf")
+            ),
+            d(
+                "3.2 NO OF SANCTIONED POST",
+                asset("/documents/iqac/naac-iqac/dvv-clarifications/extended-profile/3.2+NO+OF+SANCTIONED+POST.pdf")
+            ),
+        ],
     },
+
 ];
 
 const resources: Resource[] = [
@@ -590,38 +893,105 @@ export default function Page() {
             <SiteHeader />
 
             <main className="overflow-hidden bg-[#faf7f2]">
-                <section className="relative min-h-[72vh] overflow-hidden bg-[#20235A]">
-                    <div className="absolute inset-0 overflow-hidden">
-                        <div className="absolute -right-20 top-20 h-[420px] w-[420px] rotate-45 border border-[#D2B87C]/20" />
-                        <div className="absolute -right-10 top-32 h-[330px] w-[330px] rotate-45 border border-[#D2B87C]/10" />
-                        <div className="absolute bottom-[-160px] left-[-100px] h-[420px] w-[420px] rotate-45 border border-white/10" />
-                    </div>
-                    <div className="relative mx-auto flex min-h-[72vh] max-w-[1440px] flex-col justify-center px-6 py-24 sm:px-10 lg:px-16">
-                        <div className="mb-10 flex items-center gap-3 font-sans text-[10px] font-medium uppercase tracking-[0.18em] text-white/55">
-                            <span>Home</span><ChevronRight size={12} />
-                            <span className="text-[#D2B87C]">IQAC & NAAC</span>
+                <section className="relative isolate overflow-hidden border-b border-white/10 bg-[#20235A]">
+
+                    {/* Background */}
+                    <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
+
+                    {/* Decorative circles */}
+                    <div className="pointer-events-none absolute -right-28 -top-36 -z-10 h-[420px] w-[420px] rounded-full border border-[#D2B87C]/10" />
+                    <div className="pointer-events-none absolute -right-12 -top-20 -z-10 h-[280px] w-[280px] rounded-full border border-[#D2B87C]/10" />
+                    <div className="pointer-events-none absolute -bottom-40 -left-32 -z-10 h-[360px] w-[360px] rounded-full border border-[#D2B87C]/10" />
+
+                    {/* Gold dotted pattern */}
+                    <div
+                        className="pointer-events-none absolute right-10 top-10 -z-10 h-36 w-36 opacity-20"
+                        style={{
+                            backgroundImage:
+                                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+                            backgroundSize: "14px 14px",
+                        }}
+                    />
+
+                    <div className="mx-auto max-w-[1400px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+
+                        {/* Breadcrumb */}
+                        <div className="mb-12 flex flex-wrap items-center gap-2 text-xs">
+
+                            <Link
+                                href="/"
+                                className="text-white/40 transition-colors hover:text-[#D2B87C]"
+                            >
+                                Home
+                            </Link>
+
+                            <ChevronRight size={13} className="text-white/25" />
+
+                            <span className="text-[#D2B87C]">
+                                IQAC & NAAC
+                            </span>
+
                         </div>
-                        <div className="max-w-[1000px]">
-                            <div className="mb-7 flex items-center gap-4">
-                                <span className="h-px w-14 bg-[#D2B87C]" />
-                                <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">Institutional Quality</span>
-                            </div>
-                            <h1 className="max-w-[950px] font-serif text-[48px] font-normal leading-[1.05] tracking-[-0.025em] text-white sm:text-[64px] lg:text-[82px]">
-                                Quality, Assurance
-                                <span className="block text-[#D2B87C]">& Continuous Improvement</span>
-                            </h1>
-                            <p className="mt-8 max-w-[650px] font-sans text-[14px] leading-[1.9] text-white/65 sm:text-[16px]">
-                                Explore the institutional quality assurance framework of NCERC, including IQAC activities, accreditation documents, annual reports and supporting quality documentation.
-                            </p>
-                        </div>
-                        <div className="mt-16 flex items-center gap-5">
-                            <div className="flex h-12 w-12 items-center justify-center border border-[#D2B87C]/40 text-[#D2B87C]"><ShieldCheck size={21} strokeWidth={1.4} /></div>
+
+                        {/* Hero Content */}
+                        <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_0.55fr] lg:items-end lg:gap-16">
+
+                            {/* Left Content */}
                             <div>
-                                <p className="m-0 font-sans text-[9px] font-semibold uppercase tracking-[0.18em] text-white/45">NCERC</p>
-                                <p className="m-0 mt-1 font-serif text-[18px] text-white">Internal Quality Assurance Cell</p>
+
+                                <div className="mb-5 flex items-center gap-3">
+
+                                    <span className="h-px w-9 bg-[#D2B87C]" />
+
+                                    <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-white/50">
+                                        Institutional Quality
+                                    </span>
+
+                                </div>
+
+                                <h1 className="max-w-4xl font-serif text-4xl font-normal leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+                                    Quality, Assurance
+                                    <span className="block text-[#D2B87C]">
+                                        & Continuous Improvement.
+                                    </span>
+                                </h1>
+
                             </div>
+
+                            {/* Right Content */}
+                            <div className="lg:border-l lg:border-white/15 lg:pl-8">
+
+                                <p className="max-w-md text-sm leading-7 text-white/60">
+                                    Explore the institutional quality assurance framework
+                                    of NCERC, including IQAC activities, accreditation
+                                    documents, annual reports and supporting quality
+                                    documentation.
+                                </p>
+
+                                <div className="mt-7 flex items-center gap-3">
+
+                                    <div className="flex h-11 w-11 shrink-0 items-center justify-center border border-[#D2B87C]/30 text-[#D2B87C]">
+                                        <ShieldCheck size={20} strokeWidth={1.5} />
+                                    </div>
+
+                                    <div>
+                                        <span className="block text-[9px] font-semibold uppercase tracking-[0.18em] text-white/40">
+                                            NCERC
+                                        </span>
+
+                                        <span className="mt-1 block font-serif text-base text-white">
+                                            Internal Quality Assurance Cell
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
                         </div>
+
                     </div>
+
                 </section>
 
                 <section className="bg-white">
@@ -727,17 +1097,7 @@ export default function Page() {
                 </section>
 
 
-                <section className="bg-[#20235A]">
-                    <div className="mx-auto max-w-[1440px] px-6 py-20 sm:px-10 lg:px-16 lg:py-28">
-                        <div className="grid items-center gap-12 lg:grid-cols-[1fr_auto]">
-                            <div>
-                                <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">Continuous Improvement</span>
-                                <h2 className="mt-5 max-w-[760px] font-serif text-[40px] font-normal leading-[1.1] text-white sm:text-[54px]">Building a culture of<span className="block text-[#D2B87C]">continuous improvement.</span></h2>
-                            </div>
-                            <div className="flex h-20 w-20 items-center justify-center border border-[#D2B87C]/40 text-[#D2B87C]"><ShieldCheck size={31} strokeWidth={1.2} /></div>
-                        </div>
-                    </div>
-                </section>
+              
             </main>
 
             {/* RESOURCE / SECTION MODAL */}
