@@ -3,30 +3,6 @@ import { Schema, model } from 'mongoose';
 import { env } from '../../config/env';
 import { ApiError } from '../../utils/ApiError';
 
-/**
- * OTP model (MongoDB, collection "otps").
- *
- * One short-lived document per (scope, email). It holds BOTH the pending signup data and the live code:
- *
- *   pending              name, phone?, passwordHash   what the account will be created from
- *   pendingExpiresAt     now + 30 min                 so "Resend" still works after the 2-minute code expires
- *   codeHash             HMAC of the 6-digit code     the plain code is never stored
- *   codeExpiresAt        now + OTP_TTL_SECONDS        the 2-minute window, checked in code (exact to the second)
- *   attempts             wrong-guess counter          locked after OTP_MAX_ATTEMPTS
- *   cooldownUntil        resend not allowed before    OTP_RESEND_COOLDOWN_SECONDS
- *   sendsCount/WindowEnd hourly cap                   OTP_MAX_SENDS_PER_HOUR
- *   purgeAt              now + 1 h                    TTL index deletes the whole document
- *
- * IMPORTANT: MongoDB's TTL cleanup only runs about once a minute, so it is used for housekeeping only.
- * Every expiry above is compared against the clock in code, so a code dies at exactly 2:00.
- *
- * Scopes keep flows apart: an admin self-signup and a super-admin creation for the same e-mail never
- * share codes or counters.
- *   'signup'       -> admin self-signup
- *   'super-admin'  -> a super admin creating another super admin
- *   'password-reset' -> forgot password (only name is stored; there is no new account data)
- */
-
 export type OtpScope = 'signup' | 'super-admin' | 'password-reset';
 
 export interface PendingSignup {
