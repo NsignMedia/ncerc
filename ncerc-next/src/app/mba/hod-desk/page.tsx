@@ -3,7 +3,7 @@ import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
-import FAQ from "../FAQ.tsx/page";
+import FAQ from "../../../components/mba/FAQ";
 import { asset } from "@/lib/asset";
 export const metadata: Metadata = {
   title: "MBA HoD Desk | Nehru School of Management, NCERC",

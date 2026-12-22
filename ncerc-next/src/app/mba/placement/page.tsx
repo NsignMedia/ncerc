@@ -4,7 +4,7 @@ import { ChevronDown, Users } from "lucide-react";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../DepartmentNav/DepartmentNav";
-import FAQ from "../FAQ.tsx/page";
+import FAQ from "../../../components/mba/FAQ";
 type Row = [number, string, string, string]; // [Sl No, Name, Enrollment No., Employer]
 
 type Batch = {
@@ -356,7 +356,7 @@ export default function MBAPlacementPage() {
         {/* =========================================================
             CTA
         ========================================================== */}
-      
+
       </main>
 
       <FAQ />
