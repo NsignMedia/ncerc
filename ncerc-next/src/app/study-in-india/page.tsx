@@ -2,6 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { asset } from "@/lib/asset";
 
 import {
     ArrowRight,
@@ -331,7 +332,7 @@ const page = () => {
 
                             <div className="relative h-[300px] overflow-hidden sm:h-[420px] lg:h-[510px]">
                                 <Image
-                                    src="\images\study_in_india.webp"
+                                    src={asset("/images/study_in_india.webp")}
                                     alt="Nehru College of Engineering and Research Centre"
                                     fill
                                     unoptimized
