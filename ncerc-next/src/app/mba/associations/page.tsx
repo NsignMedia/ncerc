@@ -11,7 +11,7 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../DepartmentNav/DepartmentNav";
 import AssociationsShowcase from "./AssociationsShowcase/AssociationsShowcase";
-import FAQ from "../faq.tsx/page";
+import FAQ from "../../../components/mba/Faq";
 
 export const metadata: Metadata = {
   title: "Associations | Nehru School of Management - NCERC",

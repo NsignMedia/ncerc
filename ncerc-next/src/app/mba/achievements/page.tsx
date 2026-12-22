@@ -21,7 +21,7 @@ import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../DepartmentNav/DepartmentNav";
 import AchievementsGrid from "./AchievementsGrid/AchievementsGrid";
 import type { Achievement } from "./AchievementsGrid/AchievementsGrid";
-import FAQ from "../faq.tsx/page";
+import FAQ from "../../../components/mba/Faq";
 import { asset } from "@/lib/asset";
 export const metadata: Metadata = {
   title: "Achievements | Nehru School of Management - NCERC",

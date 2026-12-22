@@ -10,7 +10,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
-import FAQ from "../faq.tsx/page";
+import FAQ from "../../../components/mba/Faq";
 
 export const metadata: Metadata = {
   title: "Activities @ NSM | Nehru School of Management - NCERC",

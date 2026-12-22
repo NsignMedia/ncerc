@@ -11,13 +11,11 @@ import {
   Globe2,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
 import TourGallery from "./TourGallery/TourGallery";
-import FAQ from "../faq.tsx/page";
-
+import FAQ from "../../../components/mba/Faq";
 export const metadata: Metadata = {
   title: "Why MBA? | Nehru School of Management - NCERC",
   description:
