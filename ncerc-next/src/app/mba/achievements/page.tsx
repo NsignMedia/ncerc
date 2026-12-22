@@ -23,7 +23,6 @@ import AchievementsGrid from "./AchievementsGrid/AchievementsGrid";
 import type { Achievement } from "./AchievementsGrid/AchievementsGrid";
 import FAQ from "../faq.tsx/page";
 import { asset } from "@/lib/asset";
-
 export const metadata: Metadata = {
   title: "Achievements | Nehru School of Management - NCERC",
   description:
@@ -45,10 +44,8 @@ export const metadata: Metadata = {
     follow: true,
   },
 };
-
 const HERO_IMAGE =
   "https://i.pinimg.com/736x/e3/e6/86/e3e6865960303a2cf4db914d31736811.jpg";
-
 const achievements: Achievement[] = [
   {
     number: "01",

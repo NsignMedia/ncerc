@@ -7,7 +7,6 @@ type FaqItem = {
   question: string;
   answer: string;
 };
-
 const faqs: FaqItem[] = [
   {
     question:
@@ -140,8 +139,8 @@ export default function FaqAccordion() {
                       {/* Question number */}
                       <span
                         className={`mt - 1 shrink - 0 text - [9px] font - medium tracking - [0.12em] transition - colors duration - 300 ${isOpen
-                            ? "text-[#D2B87C]"
-                            : "text-[#1E1917]/30"
+                          ? "text-[#D2B87C]"
+                          : "text-[#1E1917]/30"
                           } `}
                       >
                         {String(index + 1).padStart(2, "0")}
@@ -150,8 +149,8 @@ export default function FaqAccordion() {
                       {/* Question */}
                       <span
                         className={`font - serif text - [18px] leading - [1.3] tracking - [-0.01em] transition - colors duration - 300 sm: text - [20px] ${isOpen
-                            ? "text-[#20235A]"
-                            : "text-[#1E1917]/80 group-hover:text-[#20235A]"
+                          ? "text-[#20235A]"
+                          : "text-[#1E1917]/80 group-hover:text-[#20235A]"
                           } `}
                       >
                         {faq.question}
@@ -162,8 +161,8 @@ export default function FaqAccordion() {
                     <span
                       aria-hidden="true"
                       className={`mt - 0.5 flex h - 8 w - 8 shrink - 0 items - center justify - center border transition - all duration - 300 ${isOpen
-                          ? "border-[#20235A] bg-[#20235A] text-[#D2B87C]"
-                          : "border-[#20235A]/15 bg-[#FAF7F2] text-[#20235A]/50 group-hover:border-[#D2B87C] group-hover:text-[#20235A]"
+                        ? "border-[#20235A] bg-[#20235A] text-[#D2B87C]"
+                        : "border-[#20235A]/15 bg-[#FAF7F2] text-[#20235A]/50 group-hover:border-[#D2B87C] group-hover:text-[#20235A]"
                         } `}
                     >
                       <ChevronDown
@@ -182,8 +181,8 @@ export default function FaqAccordion() {
                     aria-labelledby={`faq - button - ${index} `}
                     aria-hidden={!isOpen}
                     className={`grid transition - all duration - 300 ${isOpen
-                        ? "grid-rows-[1fr] opacity-100"
-                        : "grid-rows-[0fr] opacity-0"
+                      ? "grid-rows-[1fr] opacity-100"
+                      : "grid-rows-[0fr] opacity-0"
                       } `}
                   >
                     <div className="min-h-0 overflow-hidden">
