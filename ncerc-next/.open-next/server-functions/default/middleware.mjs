@@ -20,7 +20,7 @@ Object.defineProperty = function(o, p, a) {
   const __dirname = (await import("node:path")).dirname(__filename);
   
   
-  globalThis.openNextDebug = false;globalThis.openNextVersion = "3.10.4";globalThis.nextVersion = "15.5.15";
+  globalThis.openNextDebug = false;globalThis.openNextVersion = "4.2.1";globalThis.nextVersion = "15.5.15";
 var __defProp = Object.defineProperty;
 var __getOwnPropNames = Object.getOwnPropertyNames;
 var __esm = (fn, res) => function __init() {
@@ -865,7 +865,15 @@ if (!globalThis.URLPattern) {
 async function edgeFunctionHandler(request) {
   const path2 = new URL(request.url).pathname;
   const routes = globalThis._ROUTES;
-  const correspondingRoute = routes.find((route) => route.regex.some((r) => new RegExp(r).test(path2)));
+  let decodedPath;
+  try {
+    decodedPath = decodeURIComponent(path2);
+  } catch {
+  }
+  const correspondingRoute = routes.find((route) => route.regex.some((r) => {
+    const regex = new RegExp(r);
+    return regex.test(path2) || decodedPath !== void 0 && regex.test(decodedPath);
+  }));
   if (!correspondingRoute) {
     throw new Error(`No route found for ${request.url}`);
   }

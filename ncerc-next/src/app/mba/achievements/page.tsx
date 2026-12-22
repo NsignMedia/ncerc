@@ -21,7 +21,7 @@ import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../DepartmentNav/DepartmentNav";
 import AchievementsGrid from "./AchievementsGrid/AchievementsGrid";
 import type { Achievement } from "./AchievementsGrid/AchievementsGrid";
-import FAQ from "../FAQ.tsx/page";
+import FAQ from "../faq.tsx/page";
 import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {

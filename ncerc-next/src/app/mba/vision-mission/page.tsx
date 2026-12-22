@@ -15,7 +15,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
-import FAQ from "../FAQ.tsx/page";
+import FAQ from "../faq.tsx/page";
 
 export const metadata: Metadata = {
   title: "MBA Vision & Mission | Nehru School of Management, NCERC",

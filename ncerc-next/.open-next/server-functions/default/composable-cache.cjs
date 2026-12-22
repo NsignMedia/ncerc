@@ -1,4 +1,4 @@
-globalThis.disableIncrementalCache = false;globalThis.disableDynamoDBCache = false;globalThis.openNextDebug = false;globalThis.openNextVersion = "3.10.4";globalThis.nextVersion = "15.5.15";
+globalThis.disableIncrementalCache = false;globalThis.disableDynamoDBCache = false;globalThis.openNextDebug = false;globalThis.openNextVersion = "4.2.1";globalThis.nextVersion = "15.5.15";
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __getOwnPropNames = Object.getOwnPropertyNames;
@@ -24,10 +24,66 @@ __export(composable_cache_exports, {
 });
 module.exports = __toCommonJS(composable_cache_exports);
 
+// C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/utils/cache.js
+var import_node_buffer = require("node:buffer");
+var import_node_crypto = require("node:crypto");
+
+// C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/utils/error.js
+function isOpenNextError(e) {
+  try {
+    return "__openNextInternal" in e;
+  } catch {
+    return false;
+  }
+}
+
 // C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/adapters/logger.js
 function debug(...args) {
   if (globalThis.openNextDebug) {
     console.log(...args);
+  }
+}
+function warn(...args) {
+  console.warn(...args);
+}
+var DOWNPLAYED_ERROR_LOGS = [
+  {
+    clientName: "S3Client",
+    commandName: "GetObjectCommand",
+    errorName: "NoSuchKey"
+  }
+];
+var isDownplayedErrorLog = (errorLog) => DOWNPLAYED_ERROR_LOGS.some((downplayedInput) => downplayedInput.clientName === errorLog?.clientName && downplayedInput.commandName === errorLog?.commandName && (downplayedInput.errorName === errorLog?.error?.name || downplayedInput.errorName === errorLog?.error?.Code));
+function error(...args) {
+  if (args.some((arg) => isDownplayedErrorLog(arg))) {
+    return debug(...args);
+  }
+  if (args.some((arg) => isOpenNextError(arg))) {
+    const error2 = args.find((arg) => isOpenNextError(arg));
+    if (error2.logLevel < getOpenNextErrorLogLevel()) {
+      return;
+    }
+    if (error2.logLevel === 0) {
+      return console.log(...args.map((arg) => isOpenNextError(arg) ? `${arg.name}: ${arg.message}` : arg));
+    }
+    if (error2.logLevel === 1) {
+      return warn(...args.map((arg) => isOpenNextError(arg) ? `${arg.name}: ${arg.message}` : arg));
+    }
+    return console.error(...args);
+  }
+  console.error(...args);
+}
+function getOpenNextErrorLogLevel() {
+  const strLevel = process.env.OPEN_NEXT_ERROR_LOG_LEVEL ?? "1";
+  switch (strLevel.toLowerCase()) {
+    case "debug":
+    case "0":
+      return 0;
+    case "error":
+    case "2":
+      return 2;
+    default:
+      return 1;
   }
 }
 
@@ -73,6 +129,9 @@ function compareSemver(v1, operator, v2) {
 }
 
 // C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/utils/cache.js
+function getComposableCacheStorageKey(cacheKey) {
+  return (0, import_node_crypto.createHash)("sha256").update(import_node_buffer.Buffer.from(cacheKey, "utf16le")).digest("hex");
+}
 async function isStale(key, tags, lastModified) {
   if (!compareSemver(globalThis.nextVersion, ">=", "16.0.0")) {
     return false;
@@ -84,6 +143,13 @@ async function isStale(key, tags, lastModified) {
     return tags.length === 0 ? false : await globalThis.tagCache.isStale?.(tags, lastModified) ?? false;
   }
   return await globalThis.tagCache.isStale?.(key, lastModified) ?? false;
+}
+async function reportTagCacheResult(entry, result) {
+  try {
+    await entry.onTagCacheResult?.(result);
+  } catch (e) {
+    error("Failed to report the tag cache result", e);
+  }
 }
 function getTagKey(tag) {
   if (typeof tag === "string") {
@@ -150,11 +216,26 @@ function toReadableStream(value, isBase64) {
 }
 
 // C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/adapters/composable-cache.js
-var pendingWritePromiseMap = /* @__PURE__ */ new Map();
+var PENDING_WRITES_CACHE_KEY = "composable-cache:pending-writes";
+var getPendingWritePromiseMap = () => globalThis.__openNextAls?.getStore()?.requestCache?.getOrCreate(PENDING_WRITES_CACHE_KEY);
 var composable_cache_default = {
+  /**
+   * Reads a composable cache entry.
+   *
+   * The incremental cache and the tag cache are accessed with a key derived from `cacheKey`,
+   * see `getComposableCacheStorageKey`.
+   *
+   * The tag cache verdict for an entry read from the incremental cache is reported to
+   * the `onTagCacheResult` callback of the entry.
+   *
+   * @param cacheKey The cache key provided by Next.js
+   * @returns The cache entry, or `undefined` on a miss or when the entry has been revalidated.
+   * Errors are caught and reported as a miss.
+   */
   async get(cacheKey) {
     try {
-      if (pendingWritePromiseMap.has(cacheKey)) {
+      const pendingWritePromiseMap = getPendingWritePromiseMap();
+      if (pendingWritePromiseMap?.has(cacheKey)) {
         const stored = pendingWritePromiseMap.get(cacheKey);
         if (stored) {
           return stored.then((entry) => ({
@@ -163,29 +244,26 @@ var composable_cache_default = {
           }));
         }
       }
-      const result = await globalThis.incrementalCache.get(cacheKey, "composable");
+      const storageKey = getComposableCacheStorageKey(cacheKey);
+      const result = await globalThis.incrementalCache.get(storageKey, "composable");
       if (!result?.value?.value) {
         return void 0;
       }
       debug("composable cache result", result);
-      let revalidate = result.value.revalidate;
-      if (globalThis.tagCache.mode === "nextMode" && result.value.tags.length > 0) {
-        const hasBeenRevalidated = result.shouldBypassTagCache ? false : await globalThis.tagCache.hasBeenRevalidated(result.value.tags, result.lastModified);
-        if (hasBeenRevalidated)
-          return void 0;
-        const isCacheStale = result.shouldBypassTagCache ? false : await isStale(cacheKey, result.value.tags, result.lastModified);
-        if (isCacheStale) {
-          revalidate = -1;
-        }
-      } else if (globalThis.tagCache.mode === "original" || globalThis.tagCache.mode === void 0) {
-        const hasBeenRevalidated = result.shouldBypassTagCache ? false : await globalThis.tagCache.getLastModified(cacheKey, result.lastModified) === -1;
-        if (hasBeenRevalidated)
-          return void 0;
-        const isCacheStale = result.shouldBypassTagCache ? false : await isStale(cacheKey, result.value.tags, result.lastModified);
-        if (isCacheStale) {
-          revalidate = -1;
-        }
+      let hasBeenRevalidated = false;
+      let isStaleFromTag = false;
+      const shouldCheckTagCache = !result.shouldBypassTagCache && !globalThis.openNextConfig.dangerous?.disableTagCache && (globalThis.tagCache.mode !== "nextMode" || result.value.tags.length > 0);
+      if (shouldCheckTagCache) {
+        hasBeenRevalidated = globalThis.tagCache.mode === "nextMode" ? await globalThis.tagCache.hasBeenRevalidated(result.value.tags, result.lastModified) : await globalThis.tagCache.getLastModified(storageKey, result.lastModified) === -1;
+        isStaleFromTag = !hasBeenRevalidated && await isStale(storageKey, result.value.tags, result.lastModified);
       }
+      await reportTagCacheResult(result, {
+        hasBeenRevalidated,
+        isStaleFromTag
+      });
+      if (hasBeenRevalidated)
+        return void 0;
+      const revalidate = isStaleFromTag ? -1 : result.value.revalidate;
       return {
         ...result.value,
         revalidate,
@@ -196,24 +274,36 @@ var composable_cache_default = {
       return void 0;
     }
   },
+  /**
+   * Writes a composable cache entry.
+   *
+   * The incremental cache and the tag cache are accessed with a key derived from `cacheKey`,
+   * see `getComposableCacheStorageKey`.
+   *
+   * @param cacheKey The cache key provided by Next.js
+   * @param pendingEntry The entry to store, resolves once the cached function has completed
+   * @throws When the entry can not be resolved or when the incremental cache or tag cache write fails
+   */
   async set(cacheKey, pendingEntry) {
     const promiseEntry = pendingEntry.then(async (entry2) => ({
       ...entry2,
       value: await fromReadableStream(entry2.value)
     }));
-    pendingWritePromiseMap.set(cacheKey, promiseEntry);
+    const pendingWritePromiseMap = getPendingWritePromiseMap();
+    pendingWritePromiseMap?.set(cacheKey, promiseEntry);
     const entry = await promiseEntry.finally(() => {
-      pendingWritePromiseMap.delete(cacheKey);
+      pendingWritePromiseMap?.delete(cacheKey);
     });
-    await globalThis.incrementalCache.set(cacheKey, {
+    const storageKey = getComposableCacheStorageKey(cacheKey);
+    await globalThis.incrementalCache.set(storageKey, {
       ...entry,
       value: entry.value
     }, "composable");
     if (globalThis.tagCache.mode === "original") {
-      const storedTags = await globalThis.tagCache.getByPath(cacheKey);
+      const storedTags = await globalThis.tagCache.getByPath(storageKey);
       const tagsToWrite = entry.tags.filter((tag) => !storedTags.includes(tag));
       if (tagsToWrite.length > 0) {
-        await writeTags(tagsToWrite.map((tag) => ({ tag, path: cacheKey })));
+        await writeTags(tagsToWrite.map((tag) => ({ tag, path: storageKey })));
       }
     }
   },

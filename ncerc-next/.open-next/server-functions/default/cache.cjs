@@ -1,7 +1,9 @@
-globalThis.disableIncrementalCache = false;globalThis.disableDynamoDBCache = false;globalThis.openNextDebug = false;globalThis.openNextVersion = "3.10.4";globalThis.nextVersion = "15.5.15";
+globalThis.disableIncrementalCache = false;globalThis.disableDynamoDBCache = false;globalThis.openNextDebug = false;globalThis.openNextVersion = "4.2.1";globalThis.nextVersion = "15.5.15";
+var __create = Object.create;
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __getOwnPropNames = Object.getOwnPropertyNames;
+var __getProtoOf = Object.getPrototypeOf;
 var __hasOwnProp = Object.prototype.hasOwnProperty;
 var __export = (target, all) => {
   for (var name in all)
@@ -15,6 +17,14 @@ var __copyProps = (to, from, except, desc) => {
   }
   return to;
 };
+var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__getProtoOf(mod)) : {}, __copyProps(
+  // If the importer is in node compatibility mode or this is not an ESM
+  // file that has been converted to a CommonJS file using a Babel-
+  // compatible transform (i.e. "__esModule" has not been set), then set
+  // "default" to the CommonJS "module.exports" for node compatibility.
+  isNodeMode || !mod || !mod.__esModule ? __defProp(target, "default", { value: mod, enumerable: true }) : target,
+  mod
+));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
 // C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/adapters/cache.js
@@ -84,6 +94,9 @@ function getOpenNextErrorLogLevel() {
   }
 }
 
+// C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/utils/cacheHeaders.js
+var CACHE_TAGS_HEADER = "x-next-cache-tags";
+
 // C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/utils/semver.js
 function compareSemver(v1, operator, v2) {
   let versionDiff = 0;
@@ -138,6 +151,15 @@ async function isStale(key, tags, lastModified) {
   }
   return await globalThis.tagCache.isStale?.(key, lastModified) ?? false;
 }
+function getStaleLastModified(revalidate) {
+  if (!compareSemver(globalThis.nextVersion, ">=", "16.3.0")) {
+    return 1;
+  }
+  if (typeof revalidate !== "number") {
+    return 1;
+  }
+  return Date.now() - revalidate * 1e3 - 1;
+}
 async function hasBeenRevalidated(key, tags, cacheEntry) {
   if (globalThis.openNextConfig.dangerous?.disableTagCache) {
     return false;
@@ -156,13 +178,19 @@ async function hasBeenRevalidated(key, tags, cacheEntry) {
   const _lastModified = await globalThis.tagCache.getLastModified(key, lastModified);
   return _lastModified === -1;
 }
+async function reportTagCacheResult(entry, result) {
+  try {
+    await entry.onTagCacheResult?.(result);
+  } catch (e) {
+    error("Failed to report the tag cache result", e);
+  }
+}
 function getTagsFromValue(value) {
   if (!value) {
     return [];
   }
   try {
-    const cacheTags = value.meta?.headers?.["x-next-cache-tags"]?.split(",") ?? [];
-    delete value.meta?.headers?.["x-next-cache-tags"];
+    const cacheTags = value.meta?.headers?.[CACHE_TAGS_HEADER]?.split(",") ?? [];
     return cacheTags;
   } catch (e) {
     return [];
@@ -268,6 +296,15 @@ function isBinaryContentType(contentType) {
   return commonBinaryMimeTypes.has(value);
 }
 
+// C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/utils/routeCacheKey.js
+var ROUTE_CACHE_KEY_PREFIX = /^\/?route-cache\/(?:PAGES|APP_PAGE|APP_ROUTE)\/[0-9a-f]{64}\/\$(?=\/)/;
+function useRouteCacheKeys(nextVersion) {
+  return compareSemver(nextVersion, ">=", "15.5.27") && compareSemver(nextVersion, "<", "16.0.0") || compareSemver(nextVersion, ">=", "16.3.8");
+}
+function getPathFromRouteCacheKey(key) {
+  return key.replace(ROUTE_CACHE_KEY_PREFIX, "");
+}
+
 // C:/Users/MEDIA/AppData/Local/npm-cache/_npx/a9e12f48e1aa8585/node_modules/@aws-amplifygen3/adapter-nextjs/dist/bundle/node_modules/@opennextjs/aws/dist/adapters/cache.js
 var SOFT_TAG_PREFIX = "_N_T_/";
 function isFetchCache(options) {
@@ -278,6 +315,35 @@ function isFetchCache(options) {
     return options.kindHint === "fetch" || options.fetchCache || options.kind === "FETCH";
   }
   return false;
+}
+function getCacheControl({ revalidate, expire }, isEntryStale) {
+  if (isEntryStale && typeof revalidate !== "number") {
+    return { revalidate: 1 };
+  }
+  if (revalidate === void 0) {
+    return void 0;
+  }
+  return { revalidate, expire };
+}
+var sharedCacheControls = null;
+async function getSharedCacheControls() {
+  if (sharedCacheControls === null) {
+    try {
+      const { SharedCacheControls } = await import("next/dist/server/lib/incremental-cache/shared-cache-controls.external.js");
+      sharedCacheControls = SharedCacheControls.cacheControls;
+    } catch (e) {
+      debug("Failed to load the Next.js cache controls", e);
+      sharedCacheControls = void 0;
+    }
+  }
+  return sharedCacheControls;
+}
+async function recordCacheControl(key, cacheControl) {
+  const nextVersion = globalThis.nextVersion;
+  if (!cacheControl || compareSemver(nextVersion, ">=", "16.4.0") || !useRouteCacheKeys(nextVersion)) {
+    return;
+  }
+  (await getSharedCacheControls())?.set(key, cacheControl);
 }
 var Cache = class {
   async get(key, options) {
@@ -297,18 +363,31 @@ var Cache = class {
       const _tags = [...tags ?? [], ...softTags ?? []];
       const _lastModified = cachedEntry.lastModified ?? Date.now();
       const _hasBeenRevalidated = cachedEntry.shouldBypassTagCache ? false : await hasBeenRevalidated(key, _tags, cachedEntry);
-      if (_hasBeenRevalidated)
+      if (_hasBeenRevalidated) {
+        await reportTagCacheResult(cachedEntry, {
+          hasBeenRevalidated: true,
+          isStaleFromTag: false
+        });
         return null;
+      }
       if ((tags ?? []).length === 0) {
         const path = softTags?.find((tag) => tag.startsWith(SOFT_TAG_PREFIX) && !tag.endsWith("layout") && !tag.endsWith("page"));
         if (path) {
           const hasPathBeenUpdated = cachedEntry.shouldBypassTagCache ? false : await hasBeenRevalidated(path.replace(SOFT_TAG_PREFIX, ""), [], cachedEntry);
           if (hasPathBeenUpdated) {
+            await reportTagCacheResult(cachedEntry, {
+              hasBeenRevalidated: true,
+              isStaleFromTag: false
+            });
             return null;
           }
         }
       }
       const _isStale = cachedEntry.shouldBypassTagCache ? false : await isStale(key, _tags, _lastModified);
+      await reportTagCacheResult(cachedEntry, {
+        hasBeenRevalidated: false,
+        isStaleFromTag: _isStale
+      });
       return {
         lastModified: _isStale ? 1 : _lastModified,
         value: cachedEntry.value
@@ -329,17 +408,32 @@ var Cache = class {
       const tags = getTagsFromValue(cacheData);
       let _lastModified = cachedEntry.lastModified ?? Date.now();
       const _hasBeenRevalidated = cachedEntry.shouldBypassTagCache ? false : await hasBeenRevalidated(key, tags, cachedEntry);
-      if (_hasBeenRevalidated)
+      if (_hasBeenRevalidated) {
+        await reportTagCacheResult(cachedEntry, {
+          hasBeenRevalidated: true,
+          isStaleFromTag: false
+        });
         return null;
+      }
       const _isStale = cachedEntry.shouldBypassTagCache ? false : await isStale(key, tags, _lastModified);
+      await reportTagCacheResult(cachedEntry, {
+        hasBeenRevalidated: false,
+        isStaleFromTag: _isStale
+      });
       const store = globalThis.__openNextAls.getStore();
       if (store) {
         store.lastModified = _isStale ? 1 : _lastModified;
-        _lastModified = store.lastModified;
+        store.entryLastModified = _lastModified;
       }
+      if (_isStale) {
+        _lastModified = getStaleLastModified(cacheData.revalidate);
+      }
+      const _cacheControl = getCacheControl(cacheData, _isStale);
+      await recordCacheControl(key, _cacheControl);
       if (cacheData?.type === "route") {
         return {
           lastModified: _lastModified,
+          cacheControl: _cacheControl,
           value: {
             kind: compareSemver(globalThis.nextVersion, ">=", "15.0.0") ? "APP_ROUTE" : "ROUTE",
             body: Buffer.from(cacheData.body ?? Buffer.alloc(0), isBinaryContentType(String(meta?.headers?.["content-type"])) ? "base64" : "utf8"),
@@ -349,6 +443,10 @@ var Cache = class {
         };
       }
       if (cacheData?.type === "page" || cacheData?.type === "app") {
+        if (cacheData.html === void 0) {
+          warn("No html in the cache entry", key);
+          return null;
+        }
         if (compareSemver(globalThis.nextVersion, ">=", "15.0.0") && cacheData?.type === "app") {
           const segmentData = /* @__PURE__ */ new Map();
           if (cacheData.segmentData) {
@@ -358,10 +456,15 @@ var Cache = class {
           }
           return {
             lastModified: _lastModified,
+            cacheControl: _cacheControl,
             value: {
               kind: "APP_PAGE",
               html: cacheData.html,
-              rscData: Buffer.from(cacheData.rsc),
+              // `rsc` is absent when the build collected neither a `.rsc` nor a
+              // `.prefetch.rsc` file, see `CachedFile`. An undefined value is expected: the
+              // Next.js file system cache also leaves `rscData` undefined for fallback
+              // shells, and on 16.2+ for postponed PPR routes.
+              rscData: cacheData.rsc === void 0 ? void 0 : Buffer.from(cacheData.rsc),
               status: meta?.status,
               headers: meta?.headers,
               postponed: meta?.postponed,
@@ -369,12 +472,18 @@ var Cache = class {
             }
           };
         }
+        const pageData = cacheData.type === "page" ? cacheData.json : cacheData.rsc;
+        if (pageData === void 0) {
+          warn("No page data in the cache entry", key);
+          return null;
+        }
         return {
           lastModified: _lastModified,
+          cacheControl: _cacheControl,
           value: {
             kind: compareSemver(globalThis.nextVersion, ">=", "15.0.0") ? "PAGES" : "PAGE",
             html: cacheData.html,
-            pageData: cacheData.type === "page" ? cacheData.json : cacheData.rsc,
+            pageData,
             status: meta?.status,
             headers: meta?.headers
           }
@@ -383,6 +492,7 @@ var Cache = class {
       if (cacheData?.type === "redirect") {
         return {
           lastModified: _lastModified,
+          cacheControl: _cacheControl,
           value: {
             kind: "REDIRECT",
             props: cacheData.props
@@ -400,12 +510,21 @@ var Cache = class {
     if (globalThis.openNextConfig.dangerous?.disableIncrementalCache) {
       return;
     }
-    const detachedPromise = globalThis.__openNextAls.getStore()?.pendingPromiseRunner.withResolvers();
+    const store = globalThis.__openNextAls.getStore();
+    const writePromise = this.writeCache(key, data, ctx);
+    if (store !== void 0) {
+      store.pendingPromiseRunner.add(writePromise);
+    }
+    if (data?.kind === "FETCH" || store === void 0) {
+      await writePromise;
+    }
+  }
+  async writeCache(key, data, ctx) {
     try {
       if (data === null || data === void 0) {
         await globalThis.incrementalCache.delete(key);
       } else {
-        const revalidate = this.extractRevalidateForSet(ctx);
+        const cacheControl = this.extractCacheControlForSet(ctx);
         switch (data.kind) {
           case "ROUTE":
           case "APP_ROUTE": {
@@ -417,7 +536,7 @@ var Cache = class {
                 status,
                 headers
               },
-              revalidate
+              ...cacheControl
             }, "cache");
             break;
           }
@@ -434,14 +553,14 @@ var Cache = class {
                   status,
                   headers
                 },
-                revalidate
+                ...cacheControl
               }, "cache");
             } else {
               await globalThis.incrementalCache.set(key, {
                 type: "page",
                 html,
                 json: pageData,
-                revalidate
+                ...cacheControl
               }, "cache");
             }
             break;
@@ -457,13 +576,13 @@ var Cache = class {
             await globalThis.incrementalCache.set(key, {
               type: "app",
               html,
-              rsc: rscData.toString("utf8"),
+              rsc: rscData?.toString("utf8"),
               meta: {
                 status,
                 headers,
                 postponed
               },
-              revalidate,
+              ...cacheControl,
               segmentData: segmentData ? segmentToWrite : void 0
             }, "cache");
             break;
@@ -475,7 +594,7 @@ var Cache = class {
             await globalThis.incrementalCache.set(key, {
               type: "redirect",
               props: data.props,
-              revalidate
+              ...cacheControl
             }, "cache");
             break;
           case "IMAGE":
@@ -486,10 +605,19 @@ var Cache = class {
       debug("Finished setting cache");
     } catch (e) {
       error("Failed to set cache", e);
-    } finally {
-      detachedPromise?.resolve();
     }
   }
+  /**
+   * Revalidates cache entries associated with one or more tags.
+   *
+   * The tag cache is updated before the CDN is invalidated. CDN handlers that
+   * support tag invalidation receive the original tags; other handlers retain
+   * the existing path-based invalidation behavior.
+   *
+   * @param tags Tags whose cache entries should be revalidated.
+   * @param durations Optional stale and expiry durations.
+   * @returns A promise that resolves when revalidation is complete.
+   */
   async revalidateTag(tags, durations) {
     const config = globalThis.openNextConfig.dangerous;
     if (config?.disableTagCache || config?.disableIncrementalCache) {
@@ -500,8 +628,8 @@ var Cache = class {
       return;
     }
     try {
+      const cdnInvalidationHandler = globalThis.cdnInvalidationHandler;
       if (globalThis.tagCache.mode === "nextMode") {
-        const paths = await globalThis.tagCache.getPathsByTags?.(_tags) ?? [];
         const now = Date.now();
         const tagsToWrite = _tags.map((tag) => {
           if (durations) {
@@ -517,18 +645,23 @@ var Cache = class {
           };
         });
         await writeTags(tagsToWrite);
-        if (paths.length > 0) {
-          await globalThis.cdnInvalidationHandler.invalidatePaths(paths.map((path) => ({
-            initialPath: path,
-            rawPath: path,
-            resolvedRoutes: [
-              {
-                route: path,
-                // TODO: ideally here we should check if it's an app router page or route
-                type: "app"
-              }
-            ]
-          })));
+        if (cdnInvalidationHandler.invalidateTags) {
+          await cdnInvalidationHandler.invalidateTags(_tags);
+        } else {
+          const paths = await globalThis.tagCache.getPathsByTags?.(_tags) ?? [];
+          if (paths.length > 0) {
+            await cdnInvalidationHandler.invalidatePaths(paths.map(getPathFromRouteCacheKey).map((path) => ({
+              initialPath: path,
+              rawPath: path,
+              resolvedRoutes: [
+                {
+                  route: path,
+                  // TODO: ideally here we should check if it's an app router page or route
+                  type: "app"
+                }
+              ]
+            })));
+          }
         }
         return;
       }
@@ -576,9 +709,12 @@ var Cache = class {
           }
         }
         await writeTags(toInsert);
-        const uniquePaths = Array.from(new Set(toInsert.filter((t) => t.tag.startsWith(SOFT_TAG_PREFIX)).map((t) => `/${t.path}`)));
+        if (cdnInvalidationHandler.invalidateTags) {
+          continue;
+        }
+        const uniquePaths = Array.from(new Set(toInsert.filter((t) => t.tag.startsWith(SOFT_TAG_PREFIX)).map((t) => getPathFromRouteCacheKey(`/${t.path}`))));
         if (uniquePaths.length > 0) {
-          await globalThis.cdnInvalidationHandler.invalidatePaths(uniquePaths.map((path) => ({
+          await cdnInvalidationHandler.invalidatePaths(uniquePaths.map((path) => ({
             initialPath: path,
             rawPath: path,
             resolvedRoutes: [
@@ -591,6 +727,9 @@ var Cache = class {
           })));
         }
       }
+      if (cdnInvalidationHandler.invalidateTags) {
+        await cdnInvalidationHandler.invalidateTags(_tags);
+      }
     } catch (e) {
       error("Failed to revalidate tag", e);
     }
@@ -602,10 +741,11 @@ var Cache = class {
     !data) {
       return;
     }
+    const pageCacheTags = data?.kind === "PAGE" || data?.kind === "APP_PAGE" ? data.headers?.[CACHE_TAGS_HEADER] : void 0;
     const derivedTags = data?.kind === "FETCH" ? (
       //@ts-expect-error - On older versions of next, ctx was a number, but for these cases we use data?.data?.tags
       ctx?.tags ?? data?.data?.tags ?? []
-    ) : data?.kind === "PAGE" ? data.headers?.["x-next-cache-tags"]?.split(",") ?? [] : [];
+    ) : typeof pageCacheTags === "string" ? pageCacheTags.split(",") : [];
     debug("derivedTags", derivedTags);
     const storedTags = await globalThis.tagCache.getByPath(key);
     const tagsToWrite = derivedTags.filter((tag) => !storedTags.includes(tag));
@@ -619,20 +759,29 @@ var Cache = class {
       })));
     }
   }
-  extractRevalidateForSet(ctx) {
+  /**
+   * Returns the lifetime Next.js passed to `set()`.
+   *
+   * It is stored with the entry so that `get()` can report it. Only the newest context
+   * shape carries an `expire`.
+   *
+   * @param ctx The context passed to `set()`
+   * @returns The lifetime, empty when there is none
+   */
+  extractCacheControlForSet(ctx) {
     if (ctx === void 0) {
-      return void 0;
+      return {};
     }
     if (typeof ctx === "number" || ctx === false) {
-      return ctx;
+      return { revalidate: ctx };
     }
     if ("revalidate" in ctx) {
-      return ctx.revalidate;
+      return { revalidate: ctx.revalidate };
     }
     if ("cacheControl" in ctx) {
-      return ctx.cacheControl?.revalidate;
+      return { ...ctx.cacheControl };
     }
-    return void 0;
+    return {};
   }
 };
 // Annotate the CommonJS export names for ESM import in node:

@@ -33,8 +33,7 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
-    "src/app/about/policy",
-    "src/app/electronics-and-communication-engineering/facilities/labs"
+    ".next/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

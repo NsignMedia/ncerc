@@ -16,7 +16,7 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
 import TourGallery from "./TourGallery/TourGallery";
-import FAQ from "../FAQ.tsx/page";
+import FAQ from "../faq.tsx/page";
 
 export const metadata: Metadata = {
   title: "Why MBA? | Nehru School of Management - NCERC",

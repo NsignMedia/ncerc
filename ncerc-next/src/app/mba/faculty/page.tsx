@@ -13,7 +13,7 @@ import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
-import FAQ from "../FAQ.tsx/page";
+import FAQ from "../faq.tsx/page";
 import { asset } from "@/lib/asset";
 
 export default function MBAFacultyPage() {
@@ -33,7 +33,7 @@ export default function MBAFacultyPage() {
       name: "J E A Anand",
       designation: "Professor",
       image: asset("/images/dpt/mba/faculty_images/J_E_A_Anand.webp"),
-      href:`${FACULTY_BASE}/j_e_a_anand`,
+      href: `${FACULTY_BASE}/j_e_a_anand`,
     },
     {
       id: 7,
