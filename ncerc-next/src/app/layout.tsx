@@ -43,7 +43,6 @@ export default function RootLayout({
         <ScrollToTop />
         <CtaButtons />
       </body>
-
       <GoogleAnalytics gaId="G-6LTNCQKEHZ" />
     </html>
   );

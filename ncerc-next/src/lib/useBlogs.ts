@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { fetchAllBlogs, fetchBlogBySlug, type Blog, BlogApiError } from './blogs';
+import { fetchAllBlogs, type Blog } from './blogs';
 
 const ERROR = 'We could not load this right now. Please try again later.';
 
