@@ -32,14 +32,14 @@ const nextConfig: NextConfig = {
       })),
     ];
   },
-  // async rewrites() {
-  //   return [
-  //     {
-  //       source: "/backend-api/:path*",
-  //       destination: "https://ncerc-backend-ic2r.onrender.com/api/:path*",
-  //     },
-  //   ];
-  // },
+  async rewrites() {
+    return [
+      {
+        source: "/backend-api/:path*",
+        destination: "https://ncerc-backend-ic2r.onrender.com/api/:path*",
+      },
+    ];
+  },
 };
 
 export default nextConfig;
