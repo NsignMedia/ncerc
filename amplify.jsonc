@@ -2,7 +2,7 @@
     "name": "ncerc",
     "deploy": {
         "install": "pnpm install --frozen-lockfile",
-        "build": "npx @aws-amplifygen3/adapter-nextjs",
+        "build": "npx @aws-amplifygen3/adapter-nextjs && (node scripts/show-routes.mjs || (cd ncerc-next && node scripts/show-routes.mjs) || true)",
         "output_directory": ".amplify"
     }
 }
