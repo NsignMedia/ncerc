@@ -1,6 +1,13 @@
 const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:5000/api').replace(/\/$/, '');
 const BASE = `${API_URL}/public/gallery`;
 
+const CDN = (process.env.NEXT_PUBLIC_ASSET_URL ?? 'https://dyjws44yo4y63.cloudfront.net').replace(/\/$/, '');
+const S3_HOST = 'https://ngi-group-bucket.s3.ap-southeast-2.amazonaws.com';
+
+/** Serve S3 files through CloudFront (the bucket itself is private). Other URLs stay as they are. */
+export const cdnUrl = (url: string): string =>
+    url.startsWith(S3_HOST) ? `${CDN}${url.slice(S3_HOST.length)}` : url;
+
 export interface GalleryImage {
     url: string;
     alt: string;
@@ -19,6 +26,12 @@ export interface Gallery {
     publishedAt: string | null;
 }
 
+const withCdn = (g: Gallery): Gallery => ({
+    ...g,
+    coverImage: { url: cdnUrl(g.coverImage.url) },
+    images: (g.images ?? []).map((i) => ({ ...i, url: cdnUrl(i.url) })),
+});
+
 async function request(path: string, signal?: AbortSignal) {
     const res = await fetch(`${BASE}${path}`, { signal, cache: 'no-store' });
     const json = await res.json().catch(() => null);
@@ -26,13 +39,12 @@ async function request(path: string, signal?: AbortSignal) {
     return json;
 }
 
-/** Every published album, newest and featured order as set by sortOrder. */
 export async function fetchAllGalleries(signal?: AbortSignal): Promise<Gallery[]> {
     const json = await request('?limit=50', signal);
-    return json.data as Gallery[];
+    return (json.data as Gallery[]).map(withCdn);
 }
 
 export async function fetchGalleryBySlug(slug: string, signal?: AbortSignal): Promise<Gallery> {
     const json = await request(`/${encodeURIComponent(slug)}`, signal);
-    return json.data.gallery as Gallery;
+    return withCdn(json.data.gallery as Gallery);
 }
