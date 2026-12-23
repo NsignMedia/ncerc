@@ -68,19 +68,15 @@ if (!parsed.success) {
 }
 
 export const env = parsed.data;
-
 export const isProd = env.NODE_ENV === 'production';
 export const googleEnabled = Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET);
 export const facebookEnabled = Boolean(env.FACEBOOK_APP_ID && env.FACEBOOK_APP_SECRET);
-export const mailEnabled = Boolean(
-  (env.MAIL_API_KEY && env.SECRET_MAIL_KEY) || env.BREVO_API_KEY || (env.SMTP_HOST && env.SMTP_USER && env.SMTP_PASS),
-);
+export const mailEnabled = Boolean(env.MAIL_API_KEY && env.SECRET_MAIL_KEY);
 export interface CloudinaryConfig {
   cloudName: string;
   apiKey: string;
   apiSecret: string;
 }
-
 /** Parses cloudinary://<api_key>:<api_secret>@<cloud_name> */
 const parseCloudinaryUrl = (value?: string): CloudinaryConfig | null => {
   if (!value) return null;
