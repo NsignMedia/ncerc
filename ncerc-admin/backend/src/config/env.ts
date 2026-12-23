@@ -41,6 +41,9 @@ const schema = z.object({
   SMTP_USER: z.string().optional(),
   SMTP_PASS: z.string().optional(),
   BREVO_API_KEY: z.string().optional(),
+  MAIL_USER_NAME: z.string().optional(), // display name used as the sender name (Mailjet)
+  MAIL_API_KEY: z.string().optional(), // Mailjet API key (public)
+  SECRET_MAIL_KEY: z.string().optional(), // Mailjet secret key
   MAIL_FROM: z.string().default('NCERC Admin <no-reply@ncerc.local>'),
   REDIS_URL: z.string().default('redis://127.0.0.1:6379'),
 
@@ -69,7 +72,9 @@ export const env = parsed.data;
 export const isProd = env.NODE_ENV === 'production';
 export const googleEnabled = Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET);
 export const facebookEnabled = Boolean(env.FACEBOOK_APP_ID && env.FACEBOOK_APP_SECRET);
-export const mailEnabled = Boolean(env.BREVO_API_KEY || (env.SMTP_HOST && env.SMTP_USER && env.SMTP_PASS));/* Cloudinary configuration */
+export const mailEnabled = Boolean(
+  (env.MAIL_API_KEY && env.SECRET_MAIL_KEY) || env.BREVO_API_KEY || (env.SMTP_HOST && env.SMTP_USER && env.SMTP_PASS),
+);
 export interface CloudinaryConfig {
   cloudName: string;
   apiKey: string;
