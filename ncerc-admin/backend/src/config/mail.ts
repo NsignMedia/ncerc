@@ -23,8 +23,9 @@ const auth = isMailConfigured ? Buffer.from(`${apiKey}:${secretKey}`).toString('
 
 /** "NCERC Admin <no-reply@x.in>" -> { name, email }; a bare address works too. */
 const parseFrom = (value: string): { name?: string; email: string } => {
-  const m = value.match(/^\s*"?([^"<]*?)"?\s*<([^>]+)>\s*$/);
-  return m ? { name: m[1].trim() || undefined, email: m[2].trim() } : { email: value.trim() };
+  const clean = value.trim().replace(/^(["'])(.*)\1$/, '$2').trim();
+  const m = clean.match(/^\s*"?([^"<]*?)"?\s*<([^>]+)>\s*$/);
+  return m ? { name: m[1].trim() || undefined, email: m[2].trim() } : { email: clean };
 };
 
 /** Call once at startup so wrong keys or sender show up immediately, not on the first email. */
@@ -77,8 +78,8 @@ export const sendMail = async ({ to, subject, html, text, devPreview }: MailInpu
     console.log(`\n📧 [mail disabled] To: ${to}\n   Subject: ${subject}\n   ${devPreview ?? ''}\n`);
     return;
   }
-
   const from = parseFrom(env.MAIL_FROM);
+  if (from.email.endsWith('.local')) throw new Error('MAIL_FROM is not set: add your validated Mailjet sender in the environment');
   const res = await fetch(`${MAILJET_API}/v3.1/send`, {
     method: 'POST',
     headers: { Authorization: `Basic ${auth}`, 'content-type': 'application/json' },
