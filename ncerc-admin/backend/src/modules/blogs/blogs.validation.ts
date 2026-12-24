@@ -19,7 +19,7 @@ const blogFields = z.object({
     coverImage: image.nullable().optional(),
     sections: z.array(section).max(30).default([]),
     links: z.array(link).max(30).default([]),
-    tags: z.array(z.string().trim().min(1).max(40)).max(20).default([]),
+    tags: z.array(z.string().trim().min(1).max(100)).max(20).default([]),
     authorName: z.string().trim().max(100).optional(),
     metaTitle: z.string().trim().optional(),
     metaDescription: z.string().trim().optional(),
@@ -45,7 +45,7 @@ export const listBlogsSchema = {
     query: z.object({
         status: z.enum(BLOG_STATUSES).optional(),
         search: z.string().trim().max(100).optional(),
-        tag: z.string().trim().max(40).optional(),
+        tag: z.string().trim().max(900).optional(),
         mine: z.enum(['true', 'false']).optional(),
         page: z.coerce.number().int().min(1).default(1),
         limit: z.coerce.number().int().min(1).max(100).default(10),
