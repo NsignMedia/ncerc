@@ -17,7 +17,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "./DepartmentNav/DepartmentNav";
-
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title:
@@ -333,14 +333,12 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
                 </h1>
 
                 <p className="mt-5 max-w-xl text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
-                  INDUSTRIAL DESIGN • MANUFACTURING • ENGINEERING INNOVATION
+                  INDUSTRIAL DESIGN • MANUFACTURING  •  ENGINEERING INNOVATION
+
                 </p>
 
-                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                  Are you looking for a bright future in engineering? Meet NCERC, the institution aspiring to set
-                  benchmarks among the best Mechanical Engineering Colleges in Kerala. Relying on an industry
-                  integrated curriculum, advanced laboratory facilities and extensive industrial exposure,
-                  we train students to fulfil the evolving demands of the engineering world.
+                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
+                  Are you looking for a bright future in engineering? Meet NCERC, the institution aspiring to set benchmarks among the best Mechanical Engineering Colleges in Kerala. Relying on an industry-integrated curriculum, advanced laboratory facilities and extensive industrial exposure, we train students to fulfil the evolving demands of the engineering world.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -379,7 +377,7 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
               {/* Hero Image */}
               <div className="relative min-h-[450px] overflow-hidden lg:min-h-full">
                 <Image
-                  src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1600&q=90"
+                  src={asset("/images/dpt/mechanical-engineering/mechanical_engineering_hero.webp")}
                   alt="Mechanical engineering and industrial manufacturing"
                   fill
                   priority
@@ -389,14 +387,14 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
 
                 <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/20 to-transparent" />
 
-                <div className="absolute bottom-8 left-8 right-8 border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7">
+                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
                   <div className="flex items-start justify-between gap-5">
                     <div>
                       <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
                         Engineering for Industry
                       </span>
 
-                      <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
+                      <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white hyphens-auto">
                         Transforming engineering principles into practical
                         industrial solutions.
                       </p>
@@ -471,7 +469,7 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
                     <>
                       Engineering
                       <br />
-                      <span className="italic">for a Changing World.</span>
+                      <span className="italic">for a Changing World</span>
                     </>
                   }
                 />
@@ -491,16 +489,16 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
                 </div>
 
                 <p className="text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">
-                  The Department of Mechanical Engineering at Nehru College of Engineering and Research Centre (NCERC), Pampady, Thrissur, is devoted to offering quality technical
-                  education through practical learning, research and innovation. Aspiring to be recognised among the Top Mechanical Engineering Colleges in Kerala,
-                  we concentrate on developing technically skilled graduates qualified to meet the evolving demands of the engineering industry.
-                  With the introduction of the B.Tech Mechanical Engineering – Industry Integrated Programme in 2024 and NCERC's Autonomous Status in 2025,
-                  the department continues to boost its academic approach in line with growing industrial requirements.
+                  The Department of Mechanical Engineering at Nehru College of Engineering and Research Centre (NCERC), Pampady, Thrissur, is devoted to offering quality technical education through practical learning, research and innovation. Aspiring to be recognised among the Top Mechanical Engineering Colleges in Kerala, we concentrate on developing technically skilled graduates qualified to meet the evolving demands of the engineering industry.
+                  <br />
+                  With the introduction of the B.Tech Mechanical Engineering – Industry Integrated Programme in 2024 and NCERC's Autonomous Status in 2025, the department continues to boost its academic approach in line with growing industrial requirements.
+                  <br />
                   Our focus is to create technically competent, innovative and industry-ready graduates equipped to build successful careers in engineering and technology.
+
                 </p>
 
                 <div className="mt-9 border-l-2 border-[#D2B87C] bg-white px-5 py-5 sm:px-6">
-                  <p className="font-serif text-xl leading-8 text-[#20235A] sm:text-2xl">
+                  <p className="font-serif text-left text-xl leading-8 text-[#20235A] sm:text-2xl">
                     A dynamic environment for learning, experimentation and engineering innovation.
                   </p>
                 </div>
@@ -532,7 +530,7 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
               </div>
 
               <div className="border-l border-[#D2B87C]/40 pl-6 sm:pl-8">
-                <p className="font-serif text-2xl leading-[1.55] text-white/90 sm:text-3xl">
+                <p className="font-serif text-2xl text-left leading-[1.55] text-white/90 sm:text-3xl">
                   &ldquo;Producing internationally competitive Mechanical
                   Engineers with social responsibilities and sustainable
                   employability through viable strategies as well as competent
@@ -679,32 +677,7 @@ export default function MechanicalEngineeringIndustryIntegratedPage() {
           </div>
         </EditorialSection>
 
-        {/* CLOSING CTA */}
-        <section className="bg-[#20235A] px-5 py-14 text-white sm:px-8 sm:py-16 lg:px-14 xl:px-20">
-          <div className="mx-auto flex max-w-[1200px] flex-col justify-between gap-7 md:flex-row md:items-center">
-            <div>
-              <p className="mb-4 text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
-                Explore Mechanical Engineering
-              </p>
-
-              <h2 className="max-w-2xl font-serif text-3xl leading-tight sm:text-4xl lg:text-5xl">
-                Explore the expertise, infrastructure and opportunities that shape our department.
-              </h2>
-            </div>
-
-            <Link
-              href="/mechanical-engineering-industry-integrated/hod"
-              className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 border border-[#D2B87C]/60 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:bg-[#D2B87C] hover:text-[#20235A]"
-            >
-              Meet the HOD
-
-              <ArrowRight
-                size={16}
-                className="transition-transform duration-300 group-hover:translate-x-1"
-              />
-            </Link>
-          </div>
-        </section>
+       
       </main>
 
       <FooterSection />

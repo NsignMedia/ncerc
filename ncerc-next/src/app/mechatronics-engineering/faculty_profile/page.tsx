@@ -4,7 +4,7 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentsNavigation/DepartmentsNavigation";
 import { ArrowUpRight, Users } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 
 
 const FACULTY_BASE =
@@ -13,59 +13,59 @@ const FACULTY_BASE =
 const facultyMembers = [
     {
         id: 1,
-        name: "Geetha Ramadas",
+        name: "Dr.Geetha Ramadas",
         designation: "Professor & Head",
         image:
-            "/images/dpt/mechatronics-engineering/hod-image/Geetha_Ramdas_Hod_Mechatronics.webp",
+            asset("/images/dpt/mechatronics-engineering/faculty-images/Geetha_Ramdas_Hod_Mechatronics.webp"),
         href: `${FACULTY_BASE}/geetha_ramdas`,
     },
     {
         id: 2,
-        name: "Ram Mohan S",
+        name: "Dr.Ram Mohan S",
         designation: "Assistant Professor",
-        image: "/images/dpt/mechatronics-engineering/faculty-images/ram_mohan_faculty_me_dept.webp",
+        image: asset("/images/dpt/mechatronics-engineering/faculty-images/ram_mohan_faculty_me_dept.webp"),
         href: `${FACULTY_BASE}/ram_mohan_s`,
     },
     {
         id: 3,
-        name: "Vinod R",
+        name: "Dr.Vinod R",
         designation: "Assistant Professor",
-        image: "/images/dpt/mechatronics-engineering/faculty-images/vinod_r_faculty_me_dept.webp",
+        image: asset("/images/dpt/mechatronics-engineering/faculty-images/vinod_r_faculty_me_dept.webp"),
         href: `${FACULTY_BASE}/vinod_r`,
     },
     {
         id: 4,
-        name: "Manjusha P",
+        name: "Ms.Manjusha P",
         designation: "Assistant Professor",
-        image: "/images/dpt/mechatronics-engineering/faculty-images/manjusha_faculty_me_dept.webp",
+        image: asset("/images/dpt/mechatronics-engineering/faculty-images/manjusha_faculty_me_dept.webp"),
         href: `${FACULTY_BASE}/manjusha_p`,
     },
     {
         id: 5,
-        name: "Manikandan S",
+        name: "Mr.Manikandan S",
         designation: "Assistant Professor",
-        image: "/images/dpt/mechatronics-engineering/faculty-images/manikandan_s_faculty_me_dept.webp",
+        image: asset("/images/dpt/mechatronics-engineering/faculty-images/manikandan_s_faculty_me_dept.webp"),
         href: `${FACULTY_BASE}/manikandan`,
     },
     {
         id: 6,
-        name: "Niji Kuriakose",
+        name: "Ms.Niji Kuriakose",
         designation: "Assistant Professor",
-        image: "/images/dpt/mechatronics-engineering/faculty-images/niji_kuriakose_faculty_me_dept.webp",
+        image: asset("/images/dpt/mechatronics-engineering/faculty-images/niji_kuriakose_faculty_me_dept.webp"),
         href: `${FACULTY_BASE}/niji_kuriakose`,
     },
     {
         id: 7,
-        name: "Priya K P",
+        name: "Ms.Priya K P",
         designation: "Assistant Professor",
-        image: "/images/dpt/mechatronics-engineering/faculty-images/priya_kp_faculty_me_dept.webp",
+        image: asset("/images/dpt/mechatronics-engineering/faculty-images/priya_kp_faculty_me_dept.webp"),
         href: `${FACULTY_BASE}/priya_kp`,
     },
     {
         id: 8,
-        name: "Anshad V",
+        name: "Mr.Anshad V",
         designation: "Assistant Professor",
-        image: "/images/dpt/mechatronics-engineering/faculty-images/anshad_faculty_me_dept.webp",
+        image: asset("/images/dpt/mechatronics-engineering/faculty-images/anshad_faculty_me_dept.webp"),
         href: `${FACULTY_BASE}/anshad_v`,
     },
 

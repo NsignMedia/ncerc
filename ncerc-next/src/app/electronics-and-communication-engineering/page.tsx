@@ -12,12 +12,13 @@ import {
   Radio,
   Target,
   Users,
-  Zap
+  Zap, ShieldCheck
 } from "lucide-react";
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "./DepartmentNav/DepartmentNav";
+import { asset } from "@/lib/asset";
 
 export const metadata = {
   title:
@@ -44,8 +45,8 @@ const DEPARTMENT_PATH = "/electronics-and-communication-engineering";
 
 const aboutParagraphs: string[] = [
   "Established in 2002, the Department of Electronics and Communication Engineering at NCERC has grown from a B.Tech intake of 60 students to 120 in 2006. The department offers undergraduate education and an M.Tech programme in VLSI, introduced in 2012 with an intake of 18. Its academic environment combines classroom learning with practical exposure through well-equipped Electronics, Communication, IoT and VLSI laboratories.",
-  "ECHOS, the ECE Association, was inaugurated in 2009 and provides a platform for paper presentations, quizzes, workshops and seminars. The department organises guest lectures, seminars and conferences in association with IETE Palakkad Centre, giving students firsthand exposure to the latest developments in the field.",
-  "As an Electronics and Communication Engineering College in Thrissur, NCERC supports students through in-plant training, summer internships and industry-based project work. The curriculum develops technical knowledge alongside professional ethics and life skills. These opportunities help students prepare for diverse career paths and make NCERC a choice to explore among B.Tech Electronics and Communication Engineering Colleges in Kerala, Best ECE Colleges in Kerala and ECE Colleges in Thrissur.",
+  "ECHOS, the ECE Association, was inaugurated in 2009 and provides a platform for paper presentations, quizzes, workshops and seminars. The department organises guest Lectures, seminars and conferences in association with IETE Palakkad Centre by which our students have a firsthand glimpse into the latest developments in the field.",
+  "As an Electronics and Communication Engineering College in Thrissur, NCERC supports students through in-plant training, summer internships and industry-based project work. The curriculum develops technical knowledge beside professional ethics and life skills. These opportunities help students prepare for career paths and make NCERC a choice to explore among B.Tech Electronics and Communication Engineering Colleges in Kerala, Best ECE Colleges in Kerala and ECE Colleges in Thrissur.",
 ];
 
 const instituteVision =
@@ -55,7 +56,9 @@ const instituteMissionParagraphs: string[] = [
   "NCERC is committed to transform itself into a center of excellence in Learning and Research in Engineering and Frontier Technology and to impart quality education to mould technically competent citizens with moral integrity, social commitment and ethical values.",
   "We intend to facilitate our students to assimilate the latest technological know-how and to imbibe discipline, culture and spiritually, and to mould them in to technological giants, dedicated research scientists and intellectual leaders of the country who can spread the beams of light and happiness among the poor and the underprivileged.",
 ];
-const hero = { image: "/images/dpt/electronics-and-communication-engineering/hero.jpg" };
+const hero = {
+  image: asset("/images/dpt/electronics-and-communication-engineering/ece_hero.webp"),
+};
 const hod = {
   name: "Dr. Mredhula. L",
   qualification: "M.TECH, Ph.D",
@@ -173,7 +176,7 @@ const quickHighlights = [
   {
     number: "01",
     title: "Established 2002",
-    description: "Over two decades of B.Tech education at one of the Best ECE Colleges in Kerala, with M.Tech VLSI introduced in 2012.",
+    description: "Over two decades of B.Tech education at one of the Best ECE Colleges in Kerala, with M.Tech VLSI introduced in 2012",
     icon: Radio,
   },
   {
@@ -310,7 +313,11 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
                   <span className="h-px w-12 bg-[#D2B87C]" />
 
                   <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                    Electronics and Communication Engineering (NBA Accredited)
+                    Electronics and Communication Engineering
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D2B87C]/50 bg-[#D2B87C]/10 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.16em] text-[#E7CD91] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D2B87C]/20 hover:shadow-md">
+                    <ShieldCheck className="h-3 w-3" />
+                    NBA Accredited
                   </span>
                 </div>
 
@@ -321,13 +328,12 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
                   </span>
                 </h1>
 
-                <p className="mt-5 max-w-xl text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
+                <p className="mt-5 max-w-xl !text-left text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
                   Electronics • Communication • Intelligent Technologies
                 </p>
 
                 <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                  Build your future in Electronics at one of the Best Electronics and Communication
-                  Engineering Colleges in Kerala, with practical training and modern laboratories.
+                  Build your future in Electronics at one of the Best Electronics and Communication Engineering Colleges in Kerala, with practical training and modern laboratories.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -381,14 +387,15 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
 
                 <div className="absolute inset-0 bg-gradient-to-t from-[#20235A]/80 via-transparent to-transparent" />
 
-                <div className="absolute bottom-8 left-8 right-8 border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7">
+
+                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
                   <div className="flex items-start justify-between gap-5">
                     <div>
                       <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
                         Electronics + Communication
                       </span>
 
-                      <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
+                      <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white hyphens-auto">
                         Connecting ideas, advancing technology and shaping
                         intelligent communication systems.
                       </p>
@@ -464,9 +471,9 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
                   eyebrow="About the Department"
                   title={
                     <>
-                      Connecting
+                      Connecting Ideas
                       <br />
-                      <span className="italic">Connecting Ideas Through Modern Communication</span>
+                      <span className="italic">Through Modern Communication</span>
                     </>
                   }
                 />
@@ -474,7 +481,7 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
                 <div className="mt-7 flex items-center gap-3">
                   <span className="h-px w-10 bg-[#D2B87C]" />
                   <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
-                    Electronics & Communication
+                    Electronics &amp; Communication
                   </p>
                 </div>
               </div>
@@ -662,7 +669,7 @@ export default function ElectronicsAndCommunicationEngineeringPage() {
               </div>
 
               <div className="border-l border-[#D2B87C]/40 pl-6 sm:pl-8">
-                <p className="font-serif text-2xl leading-[1.55] text-white/90 sm:text-3xl">
+                <p className="font-serif text-2xl  leading-[1.55] text-white/90 sm:text-3xl text-left">
                   &ldquo;{departmentVision}&rdquo;
                 </p>
               </div>

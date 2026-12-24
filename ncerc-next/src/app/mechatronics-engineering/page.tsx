@@ -24,6 +24,7 @@ import {
     Wrench,
 } from "lucide-react";
 import React from "react";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
     title: "Best Mechatronics colleges in Kerala | Mechatronics engineering colleges in Thrissur",
@@ -100,35 +101,35 @@ export default function MechatronicsPage() {
             number: "01",
             title: "Strong Engineering Fundamentals",
             description:
-                "Building a solid foundation in core engineering principles through structured academic learning.",
+                "Building core competencies in mechanical, electrical, electronics and control systems engineering.",
             icon: GraduationCap,
         },
         {
             number: "02",
-            title: "Hands-on Laboratory Training",
+            title: "Advanced Laboratory Learning",
             description:
-                "Developing practical skills through modern laboratories, experimentation, and technical exploration.",
+                "Developing practical skills through modern laboratories, experimentation and hands-on training.",
             icon: Microscope,
         },
         {
             number: "03",
             title: "Interdisciplinary Project-Based Learning",
             description:
-                "Encouraging students to integrate multiple engineering disciplines through collaborative projects.",
+                "Integrating robotics, programming and mechanical systems through collaborative engineering projects.",
             icon: Network,
         },
         {
             number: "04",
             title: "Research & Innovation",
             description:
-                "Supporting innovative thinking, research activities, and faculty-guided engineering projects.",
+                "Encouraging innovative projects in robotics, automation, AI, IoT and intelligent systems.",
             icon: Lightbulb,
         },
         {
             number: "05",
-            title: "Industry Certification Programmes",
+            title: "Industry-Oriented Certification Programmes",
             description:
-                "Providing industry-oriented training and certification opportunities in PLC, robotics, and embedded systems.",
+                "Providing specialised training in PLC, robotics and embedded systems to strengthen industry readiness.",
             icon: Award,
         },
     ];
@@ -172,15 +173,14 @@ export default function MechatronicsPage() {
                                     <span className="block text-[#D2B87C]">Engineering</span>
                                 </h1>
 
-                                <p className="mt-5 max-w-xl text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
-                                    Multidisciplinary Engineering • Robotics • Automation
+                                <p className="mt-5 max-w-xl text-[14px] !text-left font-semibold uppercase tracking-[0.14em] text-white/50">
+                                    Multidisciplinary Engineering  • Robotics  • Intelligent Automation
                                 </p>
 
-                                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                                    A multidisciplinary engineering programme integrating
-                                    mechanical systems, electronics, electrical engineering,
-                                    robotics, instrumentation, computer science, and control
-                                    systems to create intelligent technologies.
+                                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
+
+                                    Explore the world of intelligent machines with Mechatronics Engineering at NCERC, an interdisciplinary programme integrating mechanical, electrical and electronics engineering, robotics, computer science and control systems to develop smart technologies. Build the knowledge and practical skills to shape the future of automation, robotics and Industry 4.0 at one of the Best Mechatronics Engineering Colleges in Kerala.
+
                                 </p>
 
                                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -219,8 +219,8 @@ export default function MechatronicsPage() {
                             {/* Hero Image */}
                             <div className="relative min-h-[450px] overflow-hidden lg:min-h-full">
                                 <Image
-                                    src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1600&q=90"
-                                    alt="Robotics and mechatronics engineering"
+                                    src={asset("/images/dpt/mechatronics-engineering/Mechatronics_hero_img.webp")}
+                                    alt="Electrical and Electronics Engineering"
                                     fill
                                     sizes="(min-width: 1024px) 330px, 100vw"
                                     className="absolute inset-0 h-full w-full object-cover"
@@ -235,7 +235,7 @@ export default function MechatronicsPage() {
                                                 Engineering at the Intersection
                                             </span>
 
-                                            <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
+                                            <p className="mt-3 !text-left max-w-sm font-serif text-[23px] leading-tight text-white">
                                                 Mechanical systems meet electronics, software and
                                                 intelligence.
                                             </p>
@@ -313,19 +313,14 @@ export default function MechatronicsPage() {
                                 </div>
 
                                 <h2 className="max-w-lg font-serif text-[36px] leading-[1.15] text-[#20235A] sm:text-[44px]">
-                                    A Convergence of
+                                    The Integration of Engineering
                                     <span className="block text-[#927B4D]">
-                                        Engineering Disciplines
+                                        and Intelligence
                                     </span>
                                 </h2>
 
                                 <p className="mt-7 text-[14px] leading-8 text-[#777]">
-                                    Established in 2013, the Department of
-                                    Mechatronics Engineering at Nehru College
-                                    of Engineering and Research Centre brings
-                                    together diverse engineering disciplines
-                                    to create an integrated learning and
-                                    innovation environment.
+                                    The Department of Mechatronics Engineering at NCERC was established in 2013 to deliver multidisciplinary engineering education that integrates mechanical, electrical and electronics engineering, robotics, instrumentation, computer science and control systems. The B.Tech programme has an annual intake of 60 students and is NBA-accredited, with reaccreditation granted in July 2025.
                                 </p>
 
                                 <div className="mt-10 flex items-center gap-4 border-t border-[#20235A]/10 pt-7">
@@ -354,25 +349,15 @@ export default function MechatronicsPage() {
                                 </p>
 
                                 <p className="mt-6 text-[14px] leading-8 text-[#777]">
-                                    Since its inception, the department has
-                                    steadily grown in academic strength,
-                                    infrastructure, and industry collaboration,
-                                    emerging as a dynamic hub of innovation
-                                    that seamlessly merges core engineering
-                                    disciplines to design and develop smart
-                                    systems combining mechanical components
-                                    with electronic control and intelligent
-                                    software.
+                                    As one of the emerging choices among Mechatronics Engineering Colleges in Kerala, NCERC emphasises strong engineering fundamentals, practical learning and industry exposure. Modern laboratories, experienced faculty and hands-on training equip students to understand and develop intelligent systems.
                                 </p>
 
                                 <p className="mt-6 text-[14px] leading-8 text-[#777]">
-                                    The department is committed to delivering
-                                    high-quality technical education supported
-                                    by modern, state-of-the-art laboratories,
-                                    experienced and distinguished faculty with
-                                    strong industry and academic expertise,
-                                    and comprehensive industry-oriented
-                                    training.
+                                    The department encourages research, interdisciplinary projects, industry collaborations and technical certifications in PLC, robotics and embedded systems. Students also have opportunities to pursue minor and honours degree options.
+                                </p>
+                                <p className="mt-6 text-[14px] leading-8 text-[#777]">
+                                    With a focus on robotics, industrial automation, AI and Industry 4.0, the department prepares graduates for evolving technological careers, strengthening NCERC's position among the Top Mechatronics Engineering Colleges in Thrissur.
+
                                 </p>
                             </div>
                         </div>
@@ -396,17 +381,14 @@ export default function MechatronicsPage() {
                             </div>
 
                             <h2 className="font-serif text-[34px] leading-tight text-[#20235A] sm:text-[42px]">
-                                Where Multiple Disciplines
+                                The Power of Multidisciplinary
                                 <span className="block text-[#927B4D]">
-                                    Work as One
+                                    Engineering
                                 </span>
                             </h2>
 
-                            <p className="mt-6 max-w-2xl text-[14px] leading-8 text-[#777]">
-                                Mechatronics integrates multiple engineering
-                                fields to develop smart systems that combine
-                                mechanical components, electronic control,
-                                and intelligent software.
+                            <p className="mt-6  text-[14px] leading-8 text-[#777]">
+                                Mechatronics Engineering at NCERC strengthens its position among the Best Mechatronics Engineering Colleges in Kerala through integrating mechanical, electrical, electronics, robotics and computer science.
                             </p>
                         </div>
 
@@ -458,20 +440,15 @@ export default function MechatronicsPage() {
                             </div>
 
                             <h2 className="max-w-xl font-serif text-[36px] leading-tight text-white sm:text-[44px]">
-                                A Programme Built for
+                                Building Expertise
                                 <span className="block text-[#D2B87C]">
-                                    Emerging Technologies
+                                    for an Automated Future
                                 </span>
                             </h2>
 
-                            <p className="mt-7 max-w-2xl text-[14px] leading-8 text-white/65">
-                                The B.Tech. programme in Mechatronics
-                                Engineering has an annual intake of 60
-                                students. It is approved by the All India
-                                Council for Technical Education (AICTE),
-                                affiliated to APJ Abdul Kalam Technological
-                                University, and accredited by the National
-                                Board of Accreditation (NBA).
+                            <p className="mt-7 max-w-2xl text-[14px] leading-8 text-white/65 hyphens-auto">
+                                The B.Tech. Mechatronics Engineering programme at NCERC, with an annual intake of 60 students, is AICTE-approved, affiliated with APJ Abdul Kalam Technological University and NBA-accredited since 2022, with reaccreditation in July 2025. Its multidisciplinary curriculum prepares students for careers in robotics, industrial automation and Industry 4.0, strengthening NCERC's standing among the Best Mechatronics Engineering Colleges in Kerala.
+
                             </p>
 
                             <div className="mt-10 flex items-start gap-5 border-t border-white/15 pt-8">
@@ -521,7 +498,7 @@ export default function MechatronicsPage() {
                                     <p className="text-xs text-white/45">
                                         Academic Affiliation
                                     </p>
-                                    <p className="mt-2 font-serif text-lg leading-relaxed text-white">
+                                    <p className="mt-2 font-serif !text-left text-lg leading-relaxed text-white">
                                         APJ Abdul Kalam Technological
                                         University
                                     </p>
@@ -558,18 +535,14 @@ export default function MechatronicsPage() {
                             </div>
 
                             <h2 className="font-serif text-[34px] leading-tight text-[#20235A] sm:text-[42px]">
-                                Learning Through Knowledge,
+                                Connecting Theory,
                                 <span className="block text-[#927B4D]">
-                                    Practice & Innovation
+                                    Practice &amp; Innovation
                                 </span>
                             </h2>
 
-                            <p className="mt-6 max-w-2xl text-[14px] leading-8 text-[#777]">
-                                The department emphasizes strong fundamentals,
-                                practical learning, interdisciplinary
-                                collaboration, research, and industry-oriented
-                                training to prepare students for evolving
-                                technological landscapes.
+                            <p className="mt-6  text-[14px] leading-8 text-[#777]">
+                                At NCERC, among the Best Mechatronics Engineering Colleges in Kerala, academic learning combines engineering fundamentals, practical training, research and industry exposure to develop future-ready professionals.
                             </p>
                         </div>
 
@@ -626,18 +599,14 @@ export default function MechatronicsPage() {
                             </div>
 
                             <h2 className="font-serif text-[34px] leading-tight text-[#20235A] sm:text-[42px]">
-                                Exploring the Technologies
+                                Advancing Ideas Through
                                 <span className="block text-[#927B4D]">
-                                    of Tomorrow
+                                    Emerging Technologies
                                 </span>
                             </h2>
 
                             <p className="mt-7 text-[14px] leading-8 text-[#777]">
-                                Students are encouraged to actively engage
-                                in research, collaborate with industry
-                                partners, participate in national and
-                                international competitions, and work closely
-                                with faculty on innovative projects.
+                                Students at NCERC, recognised among the Top Mechatronics Engineering Colleges in Thrissur, explore robotics, industrial automation, AI and IoT through faculty-guided research, industry collaborations, innovative projects and national and international competitions.
                             </p>
 
                             <div className="mt-9 flex items-center gap-4 border-t border-[#20235A]/15 pt-7">
@@ -711,15 +680,12 @@ export default function MechatronicsPage() {
                                 <h2 className="font-serif text-[36px] leading-tight text-[#20235A] sm:text-[44px]">
                                     Opportunities to
                                     <span className="block text-[#927B4D]">
-                                        Shape Your Future
+                                        Expand Your Engineering Expertise
                                     </span>
                                 </h2>
 
                                 <p className="mt-7 text-[14px] leading-8 text-[#777]">
-                                    The department offers minor and honours
-                                    degree options that empower students to
-                                    shape their academic journey and develop
-                                    into innovative professionals.
+                                    Minor and honours degree options at NCERC allow Mechatronics Engineering students to explore specialised areas, broaden their technical knowledge and develop skills for emerging career opportunities.
                                 </p>
 
                                 <div className="mt-9 flex flex-wrap gap-3">
@@ -747,16 +713,12 @@ export default function MechatronicsPage() {
                                     </p>
 
                                     <h3 className="mt-3 font-serif text-[27px] leading-snug text-white">
-                                        Connecting Education with Industry
+                                        Bridging Academic Learning with Industry Needs
                                     </h3>
 
                                     <p className="mt-5 text-[14px] leading-8 text-white/60">
-                                        Industry-oriented training,
-                                        collaborative projects, certification
-                                        programmes, and exposure to emerging
-                                        technologies help students prepare
-                                        for rapidly evolving engineering
-                                        environments.
+                                        Through industry partnerships, practical training, collaborative projects and certifications in PLC, robotics and embedded systems, students gain relevant skills for careers in automation, robotics and Industry 4.0.
+
                                     </p>
 
                                     <div className="mt-8 flex items-center gap-3 border-t border-white/15 pt-6">
@@ -788,29 +750,21 @@ export default function MechatronicsPage() {
                             </div>
 
                             <h2 className="font-serif text-[36px] leading-tight text-[#20235A] sm:text-[44px]">
-                                A Legacy of Learning
+                                Growing Together Through
                                 <span className="block text-[#927B4D]">
-                                    & Professional Growth
+                                    Engineering & Innovation
+
                                 </span>
                             </h2>
                         </div>
 
                         <div className="lg:pt-5">
                             <p className="text-[16px] leading-9 text-[#4F4F4F]">
-                                Supported by a strong and widespread alumni
-                                network, the department maintains connections
-                                with graduates holding prominent positions in
-                                academia and industry at national and
-                                international levels.
+                                With a strong alumni network across national and international industries and academia, NCERC strengthens its learning community, connecting Mechatronics Engineering students with professional experiences and opportunities.
                             </p>
 
                             <p className="mt-6 text-[14px] leading-8 text-[#777]">
-                                Through a holistic and forward-thinking
-                                approach, the department nurtures creativity,
-                                critical thinking, and problem-solving skills,
-                                empowering graduates to become leaders who
-                                contribute meaningfully to technological
-                                advancements that shape the future.
+                                Through interdisciplinary learning, innovation and skill development, the department nurtures critical thinking, creativity and problem-solving abilities, preparing graduates to contribute to advancements in robotics, automation and intelligent technologies.
                             </p>
                         </div>
                     </div>
@@ -1095,7 +1049,7 @@ export default function MechatronicsPage() {
                                     Vision of the Department
                                 </span>
 
-                                <p className="text-left font-serif text-2xl font-normal leading-[1.65] text-[#20235A] sm:text-3xl lg:text-[38px]">
+                                <p className="text-left font-serif text-2xl font-normal leading-[1.65] text-[#20235A] sm:text-3xl lg:text-[38px] hyphens-auto">
                                     To develop professionally ethical and socially responsible
                                     <span className="italic text-[#927B4D]">
                                         {" "}Mechatronics engineers

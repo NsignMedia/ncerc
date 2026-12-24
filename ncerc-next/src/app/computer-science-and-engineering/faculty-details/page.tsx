@@ -4,107 +4,237 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNavigation";
 import { ArrowUpRight, Users } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 
 
 const FACULTY_BASE =
   "/computer-science-and-engineering/faculty-details/faculties-list";
 
+
 const facultyMembers = [
-  {
-    id: 1,
-    name: " Anjana Asokan ",
-    designation: "Assistant Professor",
-    image:
-      "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/anjana-ashokan`,
-  },
-  {
-    id: 2,
-    name: "Ashitha A ",
-    designation: "Assistant Professor",
-    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/ashitha-a`,
-  },
-  {
-    id: 3,
-    name: "Betsy Joy",
-    designation: "Assistant Professor",
-    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/betsy-joy`,
-  },
   {
     id: 4,
     name: "Dr. Ramani K",
-    designation: "Assistant Professor",
-    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    designation: "Professor , HOD",
+    image: asset("/images/dpt/computer-science-and-engineering/faculty-images/dr-ramani.jpeg"),
     href: `${FACULTY_BASE}/ramani-k`,
   },
   {
-    id: 5,
-    name: "Gracemol Thankachan",
-    designation: "Assistant Professor",
+    id: 18,
+    name: "Mr. Madhu P",
+    designation: "Associate Professor",
     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/gracemol-thankachan`,
+    href: '#',
   },
-  {
-    id: 6,
-    name: "Pradheepa P",
-    designation: "Assistant Professor",
-    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/pradheepa-p`,
-  },
-  {
-    id: 7,
-    name: "Praveena.k",
-    designation: "Assistant Professor",
-    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/praveena-k`,
-  },
-  {
-    id: 8,
-    name: "Savitha  C S",
-    designation: "Assistant Professor",
-    image: "/images/dpt/computer-science-and-engineering/faculty/savitha_cs.webp",
-    href: `${FACULTY_BASE}/savitha-cs`,
-  },
-  {
-    id: 9,
-    name: "Shinu Jacob",
-    designation: "Assistant Professor",
-    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/shinu-jacob`,
-  },
+
+  // Assistant Professors
+
   {
     id: 10,
-    name: "Silja Varghese",
+    name: "Ms.Silja Varghese",
     designation: "Assistant Professor",
-    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    image: asset("/images/dpt/computer-science-and-engineering/faculty-images/SILJA VARGHESE.jpg"),
     href: `${FACULTY_BASE}/silja-varghese`,
   },
   {
-    id: 11,
-    name: "Soumya T",
+    id: 14,
+    name: "MS Pradheepa P",
     designation: "Assistant Professor",
     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
+  {
+    id: 7,
+    name: "Ms. Praveena.k",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/computer-science-and-engineering/faculty-images/Praveena K.jpg"),
+    href: `${FACULTY_BASE}/praveena-k`,
+  },
+  {
+    id: 3,
+    name: "Ms.Betsy Joy",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/computer-science-and-engineering/faculty-images/betsy joy.jpg"),
+    href: `${FACULTY_BASE}/betsy-joy`,
+  },
+  // {
+  //   id: 15,
+  //   name: "Dr. B Shaji",
+  //   designation: "Assistant Professor",
+  //   image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+  //   href: '#',
+  // },
+  {
+    id: 11,
+    name: "Ms. Soumya T",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/computer-science-and-engineering/faculty-images/SoumyaT_Photo.jpg"),
     href: `${FACULTY_BASE}/soumya-t`,
   },
   {
-    id: 12,
-    name: " Sruthi A",
+    id: 13,
+    name: "Mr. Vinish A",
     designation: "Assistant Professor",
-    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    image: asset("/images/dpt/computer-science-and-engineering/faculty-images/VinishA_Photo.jpg"),
+    href: `${FACULTY_BASE}/vinish-a`,
+  },
+  {
+    id: 1,
+    name: "Ms. Anjana Asokan ",
+    designation: "Assistant Professor",
+    image:
+      asset("/images/dpt/computer-science-and-engineering/faculty-images/AnjanaAsokan_photo.jpg"),
+    href: `${FACULTY_BASE}/anjana-ashokan`,
+  },
+  {
+    id: 12,
+    name: "Ms. Sruthi A",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/computer-science-and-engineering/faculty-images/SruthiA_photo.jpg"),
     href: `${FACULTY_BASE}/sruthi-a`,
   },
   {
-    id: 13,
-    name: " Vinish A",
+    id: 16,
+    name: "Ms. Sajitha A S",
     designation: "Assistant Professor",
     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/vinish-a`,
+    href: '#',
+  },
+  // {
+  //   id: 17,
+  //   name: "Ms. Baby V",
+  //   designation: "Assistant Professor",
+  //   image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+  //   href: '#',
+  // },
+  {
+    id: 9,
+    name: "Ms. Shinu Jacob",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/computer-science-and-engineering/faculty-images/Shinu Jacob.jpg"),
+    href: `${FACULTY_BASE}/shinu-jacob`,
   },
 
+  // NEW FACULTY MEMBERS
 
+  {
+    id: 19,
+    name: "Ms. Rexeena X",
+    designation: "Assistant Professor",
+    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
+  {
+    id: 20,
+    name: "Ms. Sameema I",
+    designation: "Assistant Professor",
+    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
+  {
+    id: 21,
+    name: "Ms. Smita Unnikrishnan",
+    designation: "Assistant Professor",
+    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
+  {
+    id: 22,
+    name: "Mr. Sreevijay",
+    designation: "Assistant Professor",
+    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
+  {
+    id: 23,
+    name: "Ms. Sruthy M.R.",
+    designation: "Assistant Professor",
+    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
+
+  // {
+  //   id: 2,
+  //   name: "Ashitha A ",
+  //   designation: "Assistant Professor",
+  //   image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+  //   href: `${FACULTY_BASE}/ashitha-a`,
+  // },
+
+  // {
+  //   id: 5,
+  //   name: "Gracemol Thankachan",
+  //   designation: "Assistant Professor",
+  //   image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+  //   href: `${FACULTY_BASE}/gracemol-thankachan`,
+  // },
+  // {
+  //   id: 6,
+  //   name: "Pradheepa P",
+  //   designation: "Assistant Professor",
+  //   image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+  //   href: `${FACULTY_BASE}/pradadheepa-p`,
+  // },
+
+  {
+    id: 8,
+    name: "Ms. Savitha  C S",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/computer-science-and-engineering/faculty-images/savitha_photo.jpg"),
+    href: `${FACULTY_BASE}/savitha-cs`,
+  },
+];
+
+/* =========================================================
+   LAB FACULTY DATA
+========================================================= */
+
+const labFacultyMembers = [
+  {
+    id: 1,
+    name: "Mr Sajesh D",
+    designation: "System Admin",
+  },
+  {
+    id: 2,
+    name: "Mr Vimoj MV",
+    designation: "Lab Assistant",
+  },
+  {
+    id: 3,
+    name: "Ms Monica",
+    designation: "Lab Assistant",
+  },
+  {
+    id: 4,
+    name: "Mr Ajith P",
+    designation: "Lab Assistant",
+  },
+  {
+    id: 5,
+    name: "Ms Ranjusha TR",
+    designation: "Lab Assistant",
+  },
+  {
+    id: 6,
+    name: "Mr Sujith KP",
+    designation: "Lab Assistant",
+  },
+  {
+    id: 7,
+    name: "Shakeena P S",
+    designation: "Lab Assistant",
+  },
+  {
+    id: 8,
+    name: "Mr. Devan M P",
+    designation: "Lab Assistant",
+  },
+  {
+    id: 9,
+    name: "Ms.Keerthi K",
+    designation: "Lab Assistant",
+  },
 ];
 
 export default function FacultyDetailsPage() {
@@ -282,6 +412,102 @@ export default function FacultyDetailsPage() {
           </div>
         </section>
       </main>
+
+
+      {/* =========================================================
+    LAB FACULTY SECTION
+========================================================= */}
+
+      <section className="bg-white px-5 py-14 sm:px-8 sm:py-18 lg:px-12 lg:py-20">
+        <div className="mx-auto max-w-7xl">
+
+          {/* Section Introduction */}
+          <div className="mb-10 grid gap-8 border-b border-[#DED7C9] pb-8 md:grid-cols-[1fr_auto] md:items-end">
+            <div>
+              <div className="mb-3 flex items-center gap-3">
+                <span className="text-[11px] font-semibold tracking-[0.2em] text-[#927B4D]">
+                  02
+                </span>
+                <span className="h-px w-8 bg-[#D2B87C]" />
+                <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#927B4D]">
+                  Supporting Team
+                </span>
+              </div>
+
+              <h2 className="font-serif text-3xl text-[#20235A] sm:text-4xl">
+                Laboratory Staff
+              </h2>
+
+              <p className="mt-4 max-w-2xl text-sm leading-7 text-[#69666B]">
+                Meet our dedicated laboratory staff who support practical
+                learning, maintain laboratory facilities, and assist students
+                in their academic and technical activities.
+              </p>
+            </div>
+
+            <div className="flex items-center gap-4 md:pb-1">
+              <div className="flex h-12 w-12 items-center justify-center border border-[#D2B87C] text-[#927B4D]">
+                <Users size={21} strokeWidth={1.4} />
+              </div>
+
+              <div>
+                <p className="font-serif text-3xl leading-none text-[#20235A]">
+                  {String(labFacultyMembers.length).padStart(2, "0")}
+                </p>
+                <p className="mt-1 text-[9px] font-semibold uppercase tracking-[0.17em] text-[#827B70]">
+                  Lab Staff Members
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Lab Faculty Table */}
+          <div className="overflow-hidden border border-[#E5DED1] bg-white">
+
+            {/* Table Header */}
+            <div className="grid grid-cols-[65px_1fr_170px] gap-4 bg-[#20235A] px-5 py-5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D2B87C] sm:grid-cols-[90px_1fr_220px] sm:px-8">
+              <span>SI No</span>
+              <span>Name</span>
+              <span>Designation</span>
+            </div>
+
+            {/* Table Rows */}
+            {labFacultyMembers.map((staff, index) => (
+              <div
+                key={staff.id}
+                className="grid grid-cols-[65px_1fr_170px] items-center gap-4 border-b border-[#EEE9E0] px-5 py-5 transition-colors duration-300 last:border-b-0 hover:bg-[#FAF7F2] sm:grid-cols-[90px_1fr_220px] sm:px-8"
+              >
+                {/* Serial Number */}
+                <span className="font-serif text-lg text-[#A18A5B]">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+
+                {/* Staff Name */}
+                <h3 className="break-words text-sm font-semibold text-[#20235A] sm:text-base">
+                  {staff.name}
+                </h3>
+
+                {/* Designation */}
+                <span className="text-[10px] font-semibold uppercase leading-5 tracking-[0.08em] text-[#927B4D] sm:text-xs">
+                  {staff.designation}
+                </span>
+              </div>
+            ))}
+
+          </div>
+
+          {/* Bottom Note */}
+          <div className="mt-6 border-t border-[#DED7C9] pt-5">
+            <p className="text-xs leading-6 text-[#77747A]">
+              Our laboratory staff play an important role in ensuring
+              smooth laboratory operations and providing technical
+              assistance for practical learning.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
 
       <FooterSection />
     </>

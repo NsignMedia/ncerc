@@ -8,9 +8,11 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "./DepartmentNav/DepartmentNav";
+import { asset } from "@/lib/asset";
+
 
 const HERO_IMAGE =
-  "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1800&q=90";
+  asset("/images/dpt/electrical-and-electronics-engineering/ece_hero_img.webp")
 
 import type { Metadata } from "next";
 export const metadata: Metadata = {
@@ -90,26 +92,23 @@ const Page = () => {
                   <span className="h-px w-12 bg-[#D2B87C]" />
 
                   <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                    Department of Electrical & Computer Engineering
+                    Department of Electrical and Electronics Engineering
                   </span>
                 </div>
 
                 <h1 className="max-w-4xl font-serif text-[46px] leading-[0.97] tracking-[-0.035em] text-white sm:text-[60px] lg:text-[70px] xl:text-[78px]">
-                  B.Tech Electrical &
+                  Electrical & Computer
                   <span className="block text-[#D2B87C]">
-                    Computer Engineering
+                    Engineering
                   </span>
                 </h1>
 
-                <p className="mt-5 max-w-xl text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
-                  Electrical Engineering • Computing • Intelligent Technologies
+                <p className="mt-5 max-w-xl !text-left text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
+                  Electrical Engineering •  Computer Systems • Advanced Technologies
                 </p>
 
-                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                  A department focused on quality education in Electrical and
-                  Computer Engineering, combining strong technical foundations,
-                  practical learning, research exposure and preparation for
-                  professional careers and higher studies.
+                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
+                  Established in 2004, the department offers a progressive learning environment that combines electrical engineering principles with computing and advanced technologies. With a focus on theoretical knowledge, practical exposure and career development, it prepares students for professional opportunities and higher studies, aspiring to set benchmarks among the Best Electrical and Computer Engineering Colleges in Kerala.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -167,7 +166,7 @@ const Page = () => {
                         Electrical + Computing
                       </span>
 
-                      <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
+                      <p className="mt-3 max-w-sm !text-left font-serif text-[23px] leading-tight text-white">
                         Power, systems, computing and technology working
                         together.
                       </p>
@@ -195,7 +194,7 @@ const Page = () => {
         >
           <div className="mx-auto max-w-[1440px]">
             {/* Section Heading */}
-            <div className="mb-12 grid gap-6 lg:mb-16 lg:grid-cols-[0.8fr_1.2fr] lg:items-end lg:gap-16">
+            <div className="mb-12 grid gap-6 lg:mb-16 lg:grid-cols-[0.8fr_1.2fr] lg:items-end lg:gap-16 ">
               <div>
                 <div className="mb-5 flex items-center gap-3">
                   <span className="h-px w-10 bg-[#D2B87C]" />
@@ -204,7 +203,7 @@ const Page = () => {
                   </span>
                 </div>
 
-                <h2 className="max-w-xl font-serif text-[38px] leading-[1.08] tracking-[-0.03em] text-[#20235A] sm:text-[48px] lg:text-[56px]">
+                <h2 className="max-w-xl font-serif text-[38px]  leading-[1.08] tracking-[-0.03em] text-[#20235A] sm:text-[48px] lg:text-[56px]">
                   About the
                   <span className="block text-[#8F7746]">
                     Department
@@ -217,16 +216,16 @@ const Page = () => {
             <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
               {/* Main Content */}
               <div className="space-y-6">
-                <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                  Electrical Engineering is at the forefront of the newest technology. The discipline has moved beyond wires and circuits into cutting-edge technology. The Department of Electrical & Computer Engineering was established in 2004. Department offers B.Tech. Electrical and Computer Engineering with an intake of 60 plus and M.Tech in Power Electronics and M.Tech in Energy system with an intake of 18 each . The department head has a vast industrial and teaching experience and is ably supported by well qualified vibrant faculties and non-teaching staffs.
+                <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px] ">
+                  Established in 2004, the Department of Electrical & Computer Engineering has evolved alongside advancements in technology and engineering. Formerly known as Triple E, the department has expanded its academic scope and embraced an advanced approach, now known as Electrical & Computer Engineering, integrating electrical engineering principles with computing and emerging technologies. This progressive approach places NCERC among the Top ECE Colleges in Kerala.
                 </p>
 
-                <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                  The academic offering is focused on the theoretical and practical aspects of Electrical Machines, Control Systems, Power Systems, Electrical and Electronic devices & circuits, Instrumentation etc. Electrical & Computer Engineering Department conducts career developing, interpersonal and intrapersonal skills of students. It organizes Seminars, Quiz Programmes, Industrial Visits, Paper Contests, Group Discussions, Guest Lectures, Games etc under its auspices.
+                <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px] ">
+                  The department offers a B.Tech programme in Electrical & Computer Engineering with an intake of 60+ students, along with M.Tech programmes in Power Electronics and Energy Systems, each with an intake of 18. Its curriculum combines theoretical knowledge and practical learning in Electrical Machines, Control Systems, Power Systems, Electrical and Electronic Devices, Circuits and Instrumentation, making it a strong choice for students seeking an Electrical and Computer Engineering College in Thrissur.
                 </p>
 
-                <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                  The students are encouraged to present papers and to participate in seminars conducted in other engineering colleges. Industrial tours are arranged for students to obtain an exposure to industries.
+                <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px] ">
+                  Supported by experienced leadership and qualified faculty, the department promotes student development through seminars, guest lectures, paper presentations, industrial visits and technical competitions. These initiatives strengthen technical knowledge, professional skills and industry awareness, preparing graduates for evolving career opportunities and higher studies. With its commitment to quality education and practical learning, NCERC aspires to be recognised as the Best Electrical and Computer Engineering College in Kerala.
                 </p>
 
               </div>
@@ -604,7 +603,7 @@ const Page = () => {
                     Our Vision Statement
                   </p>
 
-                  <p className="font-serif text-[24px] leading-[1.55] text-[#20235A] sm:text-[28px] lg:text-[32px]">
+                  <p className="font-serif text-[24px] leading-[1.55] text-[#20235A] sm:text-[28px] lg:text-[32px] hyphens-auto">
                     To excel in technical education and research in the field of
                     Electrical &amp; Computer Engineering by imparting innovative
                     engineering theories, concepts and practices to improve the

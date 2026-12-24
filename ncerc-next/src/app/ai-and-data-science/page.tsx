@@ -20,6 +20,7 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
     title: "Best M.Tech Artificial Intelligence and Data Science Colleges in Kerala",
@@ -94,37 +95,37 @@ const page = () => {
     const advantages = [
         {
             number: "01",
-            title: "Ph.D Research Opportunities",
+            title: "Ph.D. Research Opportunities",
             description:
-                "NCERC is an approved Ph.D research centre under APJ Abdul Kalam Technological University, providing opportunities for advanced research and doctoral studies in emerging technologies.",
+                "As an approved Ph.D. Research Centre under APJ Abdul Kalam Technological University, NCERC provides opportunities to explore advanced research and doctoral studies in emerging technologies.",
             icon: GraduationCap,
         },
         {
             number: "02",
             title: "Industry-Relevant Curriculum",
             description:
-                "The programme focuses on modern technologies such as artificial intelligence, machine learning, and big data analytics that are widely used across industries.",
+                "At NCERC, M.Tech AI and Data Science  programme covers Artificial Intelligence, Machine Learning and Big Data Analytics, introducing students to technologies and applications shaping modern industries.",
             icon: BriefcaseBusiness,
         },
         {
             number: "03",
             title: "Research & Innovation Culture",
             description:
-                "Students can participate in research projects, innovation activities, and collaborative research initiatives with faculty members and research scholars.",
+                "Students can engage in research projects, innovation activities and collaborative initiatives with faculty members and research scholars to explore emerging technological challenges.",
             icon: Sparkles,
         },
         {
             number: "04",
             title: "Advanced Laboratories",
             description:
-                "Modern computing laboratories, AI tools, and data analytics platforms support practical and application-oriented learning.",
+                "Computing laboratories, AI tools and data analytics platforms support practical experimentation, technical learning and the application of advanced concepts.",
             icon: Database,
         },
         {
             number: "05",
             title: "Skill-Based Learning",
             description:
-                "The programme emphasizes programming skills, algorithm design, data analysis techniques, and problem-solving using AI technologies.",
+                "Our programme highlights programming, algorithm design, data analysis and AI-based problem-solving, helping students develop the technical and analytical skills needed for professional growth. Explore M.Tech AI and Data Science Admission 2026 at NCERC to take the next step towards advanced learning in intelligent technologies. ",
             icon: Code2,
         },
     ];
@@ -203,22 +204,20 @@ const page = () => {
                                 </h1>
 
                                 <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                                    Developing intelligent systems, advanced analytical
-                                    capabilities, and data-driven solutions for the rapidly
-                                    evolving digital world.
+                                    Focusing on artificial intelligence, machine learning, big data analytics and intelligent computing, the M.Tech Artificial Intelligence & Data Science is an advanced postgraduate programme that prepares students to develop data-driven solutions and explore emerging technologies. Explore M.Tech AI and Data Science in Kerala at NCERC, which opens opportunities for advanced learning, research and innovation.
                                 </p>
 
                                 <div className="mt-10 flex flex-wrap items-center gap-5">
                                     <a
                                         href="#about"
-                                        className="group inline-flex items-center gap-3 bg-[#D2B87C] px-6 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-white"
+                                        className="group inline-flex w-full items-center justify-center gap-3 bg-[#D2B87C] px-6 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-white sm:w-auto"
                                     >
                                         Explore Programme
                                         <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                                     </a>
 
-                                    <div className="flex items-center gap-3 text-sm text-white/55">
-                                        <span className="h-2 w-2 rounded-full bg-[#D2B87C]" />
+                                    <div className="flex w-full items-center justify-center gap-3 text-center text-sm text-white/55 sm:w-auto">
+                                        <span className="h-2 w-2 shrink-0 rounded-full bg-[#D2B87C]" />
                                         Two-Year Postgraduate Programme
                                     </div>
                                 </div>
@@ -227,29 +226,28 @@ const page = () => {
                             {/* Hero Image */}
                             <div className="relative min-h-[430px] overflow-hidden lg:min-h-full">
                                 <Image
-                                    src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1600&q=90"
+                                    src={asset("/images/dpt/Mtech-Ai-Data-Science/M.Tech_Ai_Data_Science.webp")}
                                     alt="Artificial intelligence and data science technology"
                                     className="absolute inset-0 h-full w-full object-cover"
                                     width={1000}
                                     height={750}
                                     sizes="(max-width: 1024px) 100vw, 400px"
                                 />
-
                                 <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/25 to-transparent" />
 
-                                <div className="absolute bottom-8 left-8 right-8 border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7">
+                                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
                                     <div className="flex items-start justify-between gap-5">
                                         <div>
                                             <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
                                                 Programme Focus
                                             </span>
 
-                                            <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
+                                            <p className="mt-3 max-w-sm font-serif text-left text-[23px] leading-tight text-white hyphens-auto">
                                                 Intelligence, data, algorithms & innovation.
                                             </p>
                                         </div>
 
-                                        <BrainCircuit className="mt-1 h-6 w-6 shrink-0 text-[#D2B87C]" />
+                                        <Code2 className="mt-1 h-6 w-6 shrink-0 text-[#D2B87C]" />
                                     </div>
                                 </div>
                             </div>
@@ -291,36 +289,15 @@ const page = () => {
 
                         <div>
                             <h2 className="max-w-4xl font-serif text-[38px] leading-[1.08] tracking-[-0.025em] text-[#20235A] sm:text-[48px] lg:text-[56px]">
-                                Turning data into intelligence and intelligence into
-                                innovation.
+                                Transforming complex data into intelligent solutions and meaningful innovation.
                             </h2>
 
                             <div className="mt-8 space-y-6 text-[16px] leading-8 text-[#1E1917]/65 sm:text-[17px]">
                                 <p>
-                                    Artificial Intelligence and Data Science are among the
-                                    fastest-growing technological domains in the modern digital
-                                    world. The M.Tech in Artificial Intelligence & Data Science
-                                    programme focuses on developing intelligent systems capable
-                                    of learning from data, analyzing complex information, and
-                                    supporting advanced decision-making processes.
+                                    Artificial Intelligence and Data Science have the power to reshape modern computing through intelligent automation, predictive analytics and data-driven decision-making. The M.Tech AI and Data Science in Kerala at Nehru College of Engineering and Research Centre (NCERC) develops advanced knowledge in Artificial Intelligence, Machine Learning, Big Data Analytics and Computational Intelligence. Integrating theoretical foundations with practical applications, the programme prepares students to design intelligent systems and address real-world challenges. NCERC's recognition as an approved PhD. Research Centre under APJ Abdul Kalam Technological University (KTU) further supports research and innovation in emerging technological fields.
                                 </p>
 
-                                <p>
-                                    Offered at Nehru College of Engineering and Research Centre
-                                    (NCERC), this programme is designed to equip students with
-                                    advanced knowledge in artificial intelligence, machine
-                                    learning, big data analytics, and computational intelligence.
-                                    The course blends theoretical foundations with practical
-                                    applications, enabling students to solve real-world
-                                    problems using cutting-edge technologies.
-                                </p>
 
-                                <p>
-                                    NCERC is also recognized as an approved Ph.D Research Centre
-                                    under APJ Abdul Kalam Technological University (KTU),
-                                    providing students with opportunities to pursue research and
-                                    innovation in emerging technological areas.
-                                </p>
                             </div>
                         </div>
                     </div>
@@ -342,13 +319,11 @@ const page = () => {
                                 </div>
 
                                 <h2 className="font-serif text-[40px] leading-[1.06] tracking-[-0.025em] text-[#20235A] sm:text-[52px]">
-                                    What is M.Tech Artificial Intelligence & Data Science?
+                                    Where Artificial Intelligence meets Data Science
                                 </h2>
 
                                 <p className="mt-7 max-w-xl text-[16px] leading-8 text-[#1E1917]/65">
-                                    A two-year postgraduate engineering programme focused on
-                                    building intelligent machines and extracting meaningful
-                                    insights from large volumes of data.
+                                    M.Tech Artificial Intelligence & Data Science is a two-year postgraduate engineering programme that combines intelligent computing, machine learning, statistical modelling and big data analytics.  If you are a student exploring the M.Tech Data Science Course in Kerala, NCERC’s programme is a suitable choice which develops expertise in designing intelligent systems, analysing complex datasets and building data-driven solutions
                                 </p>
 
                                 <div className="mt-9 flex items-center gap-4">
@@ -413,13 +388,11 @@ const page = () => {
                                 </div>
 
                                 <h2 className="mt-6 font-serif text-[40px] leading-[1.05] tracking-[-0.025em] text-[#20235A] sm:text-[50px]">
-                                    Learn the technologies shaping tomorrow.
+                                    Learning Beyond Conventional Computing
                                 </h2>
 
                                 <p className="mt-6 max-w-md text-[15px] leading-8 text-[#1E1917]/60">
-                                    The curriculum brings together advanced computational
-                                    concepts, analytical methods, research practices, and
-                                    emerging AI technologies.
+                                    The M.Tech AI and Data Science curriculum incorporates mathematical foundations, Artificial Intelligence algorithms, Machine Learning, Deep Learning, Big Data Analytics, Natural Language Processing, Computer Vision and Data Mining. This course equips the students to develop the technical expertise to address complex challenges in a rapidly evolving digital landscape, making it a relevant M.Tech Data Science Course in Kerala.
                                 </p>
 
                                 <div className="mt-9 inline-flex items-center gap-3 border border-[#20235A]/15 px-5 py-3">
@@ -471,13 +444,11 @@ const page = () => {
                                 </div>
 
                                 <h2 className="mt-7 max-w-xl font-serif text-[40px] leading-[1.06] tracking-[-0.025em] text-white sm:text-[52px]">
-                                    An environment for learning, research and innovation.
+                                    An Academic Environment for Learning, Research and Innovation.
                                 </h2>
 
                                 <p className="mt-7 max-w-lg text-[16px] leading-8 text-white/60">
-                                    The programme combines advanced academic learning with
-                                    opportunities for practical application, research, and
-                                    professional development.
+                                    NCERC's M.Tech AI and Data Science programme combines advanced academic learning with practical exposure, research opportunities and technical skill development.
                                 </p>
                             </div>
 
@@ -526,13 +497,11 @@ const page = () => {
                             </span>
 
                             <h2 className="mt-6 font-serif text-[38px] leading-[1.06] tracking-[-0.025em] text-[#20235A] sm:text-[48px]">
-                                Skills that translate into real-world capability.
+                                Building practical expertise in AI and Data Science.
                             </h2>
 
                             <p className="mt-6 max-w-lg text-[15px] leading-8 text-[#1E1917]/60">
-                                The programme emphasizes practical capabilities that help
-                                students become industry-ready professionals in AI and data
-                                science.
+                                The M.Tech AI and Data Science in Kerala programme at NCERC emphasises programming proficiency, algorithm design, data analysis, statistical modelling and AI-based problem-solving. By incorporating practical applications and research-oriented learning, students develop the technical and analytical skills required to work with intelligent systems and next-generation AI and data science applications.
                             </p>
                         </div>
 
@@ -567,59 +536,70 @@ const page = () => {
                 {/* =========================================================
             CAREER OPPORTUNITIES
         ========================================================== */}
+
                 <section className="bg-[#F2EFE8]">
                     <div className="mx-auto max-w-[1440px] px-6 py-20 sm:px-10 lg:px-16 lg:py-28">
-                        <div className="grid gap-14 lg:grid-cols-[0.75fr_1.25fr] lg:gap-24">
-                            <div>
-                                <div className="flex items-center gap-3">
-                                    <BriefcaseBusiness className="h-5 w-5 text-[#8F7746]" />
 
-                                    <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
-                                        Career Opportunities
-                                    </span>
-                                </div>
+                        {/* Section Heading */}
+                        <div className="mb-14  lg:mb-16">
+                            <div className="mb-6 flex items-center gap-3">
+                                <BriefcaseBusiness className="h-5 w-5 text-[#8F7746]" />
 
-                                <h2 className="mt-7 font-serif text-[40px] leading-[1.06] tracking-[-0.025em] text-[#20235A] sm:text-[52px]">
-                                    Where AI and data expertise can take you.
-                                </h2>
-
-                                <p className="mt-7 max-w-lg text-[16px] leading-8 text-[#1E1917]/60">
-                                    Graduates can pursue professional roles across technology,
-                                    analytics, research, engineering, and intelligent systems.
-                                </p>
+                                <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
+                                    Career Opportunities
+                                </span>
                             </div>
 
-                            <div>
-                                <p className="mb-7 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
+                            <h2 className="font-serif text-[36px] leading-[1.12] tracking-[-0.025em] text-[#20235A] sm:text-5xl lg:text-[58px]">
+                                Explore career pathways across AI, analytics and intelligent computing.
+                            </h2>
+
+                            <p className="mt-6  text-sm leading-7 text-[#1E1917]/65 sm:text-base sm:leading-8">
+                                If you are a graduate of the M.Tech AI and Data Science programme at NCERC, then you can explore professional opportunities in Artificial Intelligence, Machine Learning, Data Analytics, Software Development and Research. From developing intelligent applications to interpreting complex datasets, the programme prepares students for specialised roles across technology, engineering and data-driven industries.
+                            </p>
+                        </div>
+
+                        {/* Career Roles */}
+                        <div className="border-t border-[#20235A]/15 pt-8">
+                            <div className="mb-8 flex items-center justify-between">
+                                <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
                                     Popular Job Roles
                                 </p>
 
-                                <div className="grid gap-px overflow-hidden border border-[#20235A]/10 bg-[#20235A]/10 sm:grid-cols-2">
-                                    {careerRoles.map((role, index) => (
-                                        <div
-                                            key={role}
-                                            className="flex items-center gap-4 bg-white p-5 sm:p-6"
-                                        >
-                                            <span className="font-serif text-sm text-[#8F7746]">
-                                                {String(index + 1).padStart(2, "0")}
-                                            </span>
+                                <span className="text-xs text-[#20235A]/45">
+                                    Career Pathways
+                                </span>
+                            </div>
 
-                                            <span className="font-serif text-[20px] leading-tight text-[#20235A]">
-                                                {role}
-                                            </span>
-                                        </div>
-                                    ))}
-                                </div>
+                            <div className="grid gap-0 sm:grid-cols-2 lg:grid-cols-3">
+                                {careerRoles.map((role, index) => (
+                                    <div
+                                        key={role}
+                                        className="group flex min-h-[100px] items-center gap-5 border-b border-[#20235A]/15 py-6 sm:pr-6 sm:even:pl-6 lg:pr-8 lg:odd:pl-0 lg:even:pl-8 lg:[&:nth-child(3n+1)]:pl-0 lg:[&:nth-child(3n+2)]:border-l lg:[&:nth-child(3n+2)]:pl-8 lg:[&:nth-child(3n)]:border-l lg:[&:nth-child(3n)]:pl-8"
+                                    >
+                                        <span className="font-serif text-sm text-[#8F7746]/70">
+                                            {String(index + 1).padStart(2, "0")}
+                                        </span>
+
+                                        <span className="flex-1 font-serif text-lg leading-snug text-[#20235A] transition-colors duration-300 group-hover:text-[#8F7746] sm:text-xl">
+                                            {role}
+                                        </span>
+
+                                        <ArrowUpRight className="h-4 w-4 shrink-0 text-[#8F7746] opacity-60 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:opacity-100" />
+                                    </div>
+                                ))}
                             </div>
                         </div>
+
                     </div>
                 </section>
+
 
                 {/* =========================================================
             INDUSTRIES
         ========================================================== */}
                 <section className="mx-auto max-w-[1440px] px-6 py-20 sm:px-10 lg:px-16 lg:py-28">
-                    <div className="mb-14 max-w-3xl">
+                    <div className="mb-14 ">
                         <div className="mb-5 flex items-center gap-3">
                             <span className="h-px w-10 bg-[#8F7746]" />
 
@@ -629,13 +609,11 @@ const page = () => {
                         </div>
 
                         <h2 className="font-serif text-[40px] leading-[1.06] tracking-[-0.025em] text-[#20235A] sm:text-[52px]">
-                            AI and data science across industries.
+                            Applying AI and Data Science to real-world challenges.
                         </h2>
 
                         <p className="mt-6 text-[16px] leading-8 text-[#1E1917]/60">
-                            AI and data-driven technologies are applied across a broad range
-                            of industries, from healthcare and finance to robotics,
-                            cybersecurity, and smart infrastructure.
+                            The M.Tech AI and Data Science programme introduces students to technologies transforming industries through intelligent automation, predictive analytics and data-driven decision-making. AI and data science offer applications across diverse professional sectors, from healthcare diagnostics and financial forecasting to e-commerce, robotics, cybersecurity and smart infrastructure.
                         </p>
                     </div>
 
@@ -685,14 +663,11 @@ const page = () => {
                                 </div>
 
                                 <h2 className="mt-7 max-w-xl font-serif text-[40px] leading-[1.06] tracking-[-0.025em] text-white sm:text-[52px]">
-                                    Preparing for a world powered by intelligent technology.
+                                    Shaping the future through AI and data-driven innovation.
                                 </h2>
 
                                 <p className="mt-7 max-w-lg text-[16px] leading-8 text-white/60">
-                                    Organizations increasingly rely on data-driven insights and
-                                    intelligent automation to improve efficiency and innovation.
-                                    The programme prepares students to engage with these
-                                    evolving technological directions.
+                                    The M.Tech AI and Data Science programme prepares students to explore evolving fields such as intelligent automation, predictive analytics, machine learning and advanced data science applications, opening pathways to research and professional opportunities in a technology-driven world.
                                 </p>
                             </div>
 
@@ -731,81 +706,81 @@ const page = () => {
                 {/* =========================================================
             CLOSING STATEMENT
         ========================================================== */}
-                <section className="mx-auto max-w-[1440px] px-6 py-20 sm:px-10 lg:px-16 lg:py-28">
-                    <div className="grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
-                        {/* Left Column */}
-                        <div>
+
+                <section className="overflow-hidden bg-[#F2EFE8]">
+                    <div className="mx-auto max-w-[1440px] px-6 py-20 sm:px-10 lg:px-16 lg:py-28">
+
+                        {/* Section Label */}
+                        <div className="mb-12 flex items-center gap-4">
+                            <span className="h-px w-10 bg-[#8F7746]" />
                             <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
                                 The NCERC Advantage
                             </span>
+                        </div>
 
-                            <div className="mt-7 h-px w-16 bg-[#D2B87C]" />
+                        {/* Main Content */}
+                        <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
 
-                            {/* AI & Data Science Image */}
-                            <div className="relative mt-8 aspect-[4/5] w-full max-w-md overflow-hidden rounded-2xl">
-                                <Image
-                                    src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1000&q=85"
-                                    alt="Artificial intelligence and data science research"
-                                    fill
-                                    sizes="(max-width: 1024px) 100vw, 35vw"
-                                    className="object-cover object-center transition-transform duration-500 hover:scale-105"
-                                />
+                            {/* Image */}
+                            <div className="relative">
+                                <div className="relative aspect-[5/4] w-full overflow-hidden">
+                                    <Image
+                                        src={asset("/images/dpt/Mtech-Ai-Data-Science/ai_datascience_image.webp")}
+                                        alt="Artificial intelligence and data science research"
+                                        fill
+                                        sizes="(max-width: 1024px) 100vw, 55vw"
+                                        className="object-cover object-center "
+                                    />
+                                </div>
+
+                                {/* Image Accent */}
+                                <div className="absolute -bottom-4 -right-4 -z-10 h-full w-full border border-[#D2B87C]" />
                             </div>
-                        </div>
 
-                        {/* Right Column */}
-                        <div>
-                            <h2 className="font-serif text-[34px] leading-[1.12] tracking-[-0.02em] text-[#20235A] sm:text-[44px] lg:text-[50px]">
-                                A platform for advanced computing, research and data-driven
-                                innovation.
-                            </h2>
-
-                            <p className="mt-7 text-[16px] leading-8 text-[#1E1917]/65">
-                                The M.Tech Artificial Intelligence & Data Science programme at
-                                Nehru College of Engineering and Research Centre provides a
-                                platform for students who wish to build expertise in advanced
-                                computing technologies and data-driven innovation.
-                            </p>
-
-                            <p className="mt-5 text-[16px] leading-8 text-[#1E1917]/65">
-                                With its research-oriented academic environment, modern
-                                infrastructure, and recognition as a Ph.D research centre under
-                                APJ Abdul Kalam Technological University, NCERC provides an
-                                environment for students to pursue higher studies, research,
-                                and careers in the rapidly evolving fields of Artificial
-                                Intelligence and Data Science.
-                            </p>
-                        </div>
-                    </div>
-                </section>
-
-                {/* =========================================================
-            CTA
-        ========================================================== */}
-                <section className="bg-[#F2EFE8]">
-                    <div className="mx-auto max-w-[1440px] px-6 py-20 sm:px-10 lg:px-16 lg:py-24">
-                        <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
-                            <div>
-                                <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
-                                    Explore NCERC
+                            {/* Content */}
+                            <div className="relative lg:py-8">
+                                <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8F7746]">
+                                    Learning Beyond Classrooms
                                 </span>
 
-                                <h2 className="mt-5 max-w-3xl font-serif text-[36px] leading-tight tracking-[-0.025em] text-[#20235A] sm:text-[46px]">
-                                    Discover more about postgraduate education and research at
-                                    NCERC.
+                                <h2 className="mt-6 font-serif text-[36px] leading-[1.12] tracking-[-0.025em] text-[#20235A] sm:text-[46px] lg:text-[52px]">
+                                    Advancing AI knowledge through research, learning and innovation.
                                 </h2>
-                            </div>
 
-                            <Link
-                                href="/"
-                                className="group flex w-fit items-center gap-4 bg-[#20235A] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#171946]"
-                            >
-                                Explore NCERC
-                                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                            </Link>
+                                <div className="my-7 h-px w-16 bg-[#D2B87C]" />
+
+                                <p className="max-w-2xl text-[15px] leading-8 text-[#1E1917]/65 sm:text-base">
+                                    Students exploring M.Tech AI and Data Science in Kerala can consider the postgraduate programme offered by Nehru College of Engineering and Research Centre (NCERC). We offers an academic environment focused on advanced computing, intelligent technologies and data-driven innovation. With modern infrastructure, research-oriented learning and recognition as an approved Ph.D. Research Centre under APJ Abdul Kalam Technological University, NCERC supports students in pursuing higher studies, research and professional opportunities in Artificial Intelligence and Data Science.
+                                </p>
+
+                                {/* Supporting Highlights */}
+                                <div className="mt-9 grid grid-cols-2 gap-6 border-t border-[#20235A]/15 pt-7">
+                                    <div>
+                                        <span className="mb-2 block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
+                                            Academic Focus
+                                        </span>
+                                        <p className="font-serif text-lg text-[#20235A]">
+                                            Advanced Computing
+                                        </p>
+                                    </div>
+
+                                    <div>
+                                        <span className="mb-2 block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
+                                            Research Focus
+                                        </span>
+                                        <p className="font-serif text-lg text-[#20235A]">
+                                            Intelligent Innovation
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </section>
+
+
+              
+          
             </main>
 
             <FooterSection />

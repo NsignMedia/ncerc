@@ -4,6 +4,8 @@ import { ArrowRight, BookOpen, Cpu, GraduationCap, Layers, Wrench } from "lucide
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import Image from "next/image";
+import { asset } from "@/lib/asset";
 
 export const metadata = {
   title: "Best M.Tech VLSI Design in Kerala | M.Tech VLSI Colleges",
@@ -101,110 +103,115 @@ export default function VlsiDesignPage() {
 
       <main className="min-h-screen bg-[#FAF7F2] text-[#1E1917]">
         {/* HERO */}
+
+
+
         <section className="relative overflow-hidden bg-[#20235A] text-white">
-          {/* Decorative circles */}
-          <div className="pointer-events-none absolute -right-32 -top-36 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/10" />
-          <div className="pointer-events-none absolute -right-12 -top-20 h-[340px] w-[340px] rounded-full border border-[#D2B87C]/15" />
-          <div className="pointer-events-none absolute bottom-[-180px] left-[-140px] h-[400px] w-[400px] rounded-full border border-white/5" />
+          <div className="mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-16">
+            <div className="grid min-h-[720px] items-stretch lg:grid-cols-[1fr_0.82fr]">
 
-          <div className="relative mx-auto max-w-[1440px] px-5 py-14 sm:px-8 sm:py-20 lg:px-14 lg:py-24 xl:px-20">
-            <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
               {/* Hero Content */}
-              <div className="relative z-10">
-                <div className="mb-7 flex items-center gap-3">
-                  <span className="h-px w-10 bg-[#D2B87C]" />
+              <div className="flex flex-col justify-center py-20 lg:py-28 lg:pr-16">
+                <div className="mb-8 flex flex-wrap items-center gap-4">
+                  <span className="h-px w-12 bg-[#D2B87C]" />
 
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C] sm:text-xs">
-                    M.Tech.
-                  </p>
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
+                    M.TECH. PROGRAMME
+                  </span>
                 </div>
 
-                <h1 className="max-w-4xl font-serif text-[42px] font-normal leading-[1.06] tracking-[-0.035em] sm:text-[56px] lg:text-[64px] xl:text-[72px]">
+                <h1 className="max-w-4xl font-serif text-[46px] leading-[0.97] tracking-[-0.035em] sm:text-[60px] lg:text-[70px] xl:text-[78px]">
                   VLSI
-                  <br />
-                  <span className="italic text-[#D2B87C]">Design</span>
+                  <span className="block text-[#D2B87C]">
+                    Design
+                  </span>
                 </h1>
 
-                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/70 sm:text-base sm:leading-8">
-                  A postgraduate programme that prepares and trains students in
-                  VLSI circuit design, digital system design, embedded
-                  controllers and fabrication.
+                <p className="mt-5 max-w-xl text-[14px] !text-left font-semibold uppercase tracking-[0.14em] text-white/50">
+                  Integrated Circuits • DIGITAL SYSTEMS • Chip Design
                 </p>
 
-                <div className="mt-9 flex flex-wrap gap-4">
+                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
+                  An advanced postgraduate programme that equips students with the knowledge and practical skills required in VLSI circuit design, digital system design, processor architecture, embedded controllers and IC fabrication. For aspiring professionals exploring M.Tech in VLSI Engineering Kerala, it provides a foundation for advanced learning, innovation and research in VLSI technology.
+                </p>
+
+                <div className="mt-10 flex flex-wrap items-center gap-5">
                   <a
                     href="#about"
-                    className="group inline-flex min-h-12 items-center gap-3 bg-[#D2B87C] px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#20235A] transition-colors duration-300 hover:bg-white"
+                    className="group inline-flex items-center gap-3 bg-[#D2B87C] px-6 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-white"
                   >
-                    Explore Programme
-
-                    <ArrowRight
-                      size={15}
-                      className="transition-transform duration-300 group-hover:translate-x-1"
-                    />
+                    EXPLORE PROGRAMME
+                    <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </a>
 
                   <a
                     href="#programme"
-                    className="inline-flex min-h-12 items-center gap-3 border border-white/25 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:border-[#D2B87C] hover:text-[#D2B87C]"
+                    className="flex items-center gap-3 text-sm text-white/55 transition hover:text-[#D2B87C]"
                   >
+                    <span className="h-2 w-2 rounded-full bg-[#D2B87C]" />
                     Course Topics
                   </a>
                 </div>
 
-                <div className="mt-12 flex items-center gap-3 text-xs text-white/50">
-                  <span>M.Tech.</span>
-
-                  <span className="text-[#D2B87C]">/</span>
-
-                  <span className="text-white/80">VLSI Design</span>
-                </div>
-              </div>
-
-              {/* Hero Panel */}
-              <div className="relative mx-auto w-full max-w-[470px] lg:ml-auto">
-                <div className="absolute -bottom-4 -left-4 right-4 top-4 border border-[#D2B87C]/60 sm:-bottom-5 sm:-left-5 sm:right-5 sm:top-5" />
-
-                <div className="relative overflow-hidden bg-[#30336B] p-8 sm:p-10">
-                  <div className="flex h-14 w-14 items-center justify-center border border-[#D2B87C]/40 text-[#D2B87C]">
-                    <Cpu size={24} strokeWidth={1.5} />
+                {/* Programme Highlight */}
+                <div className="mt-12 flex items-center gap-4 border-t border-white/10 pt-7">
+                  <div className="flex h-12 w-12 items-center justify-center border border-[#D2B87C]/40">
+                    <Cpu className="h-5 w-5 text-[#D2B87C]" />
                   </div>
 
-                  <p className="mt-8 text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C] sm:text-xs">
-                    Programme Focus
-                  </p>
+                  <div>
+                    <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                      M.Tech. VLSI Design
+                    </p>
 
-                  <h2 className="mt-3 font-serif text-3xl leading-tight text-white sm:text-4xl">
-                    From circuit design to fabrication.
-                  </h2>
-
-                  <ul className="mt-8 space-y-4 border-t border-white/10 pt-7">
-                    {heroTopics.map((topic) => (
-                      <li key={topic} className="flex items-center gap-3">
-                        <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D2B87C]" />
-
-                        <span className="text-sm text-white/75">{topic}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {/* Floating badge */}
-                <div className="absolute -right-2 top-8 hidden border border-[#D2B87C]/60 bg-[#20235A] px-4 py-3 sm:-right-4 sm:block sm:px-5 sm:py-4">
-                  <p className="text-[9px] uppercase tracking-[0.2em] text-[#D2B87C]">
-                    M.Tech.
-                  </p>
-
-                  <p className="mt-1 font-serif text-lg text-white">
-                    VLSI Design
-                  </p>
+                    <p className="mt-1 text-sm text-white/55">
+                      From circuit design to semiconductor fabrication
+                    </p>
+                  </div>
                 </div>
               </div>
+
+              {/* Hero Image */}
+              <div className="relative min-h-[450px] overflow-hidden lg:min-h-full">
+                <Image
+                  src={asset("/images/dpt/vlsi-design/Vlsi_hero_section.webp")}
+                  alt="VLSI Design and semiconductor technology"
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 45vw, 100vw"
+                  className="absolute inset-0 h-full w-full object-cover object-center"
+                />
+
+                {/* Image Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/20 to-transparent" />
+
+                {/* Programme Information Card */}
+                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
+                  <div className="flex items-start justify-between gap-5">
+                    <div>
+                      <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
+                        Programme Focus
+                      </span>
+
+                      <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white hyphens-auto">
+                        From circuit design to semiconductor fabrication.
+                      </p>
+                    </div>
+
+                    <Cpu className="mt-1 h-6 w-6 shrink-0 text-[#D2B87C]" />
+                  </div>
+                </div>
+
+              </div>
+
             </div>
           </div>
 
-          <div className="h-1 w-full bg-[#D2B87C]" />
+          <div className="h-px bg-[#D2B87C]/20" />
         </section>
+
+
+
 
         {/* QUICK HIGHLIGHTS */}
         <section className="border-b border-[#20235A]/10 bg-white">
@@ -257,12 +264,13 @@ export default function VlsiDesignPage() {
             <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
               <div>
                 <SectionHeading
-                  eyebrow="About"
+                  eyebrow="About M.Tech. VLSI Design"
                   title={
                     <>
-                      A career that is
+                      A career that&apos;s
+
                       <br />
-                      <span className="italic">rewarding and challenging.</span>
+                      <span className="italic">challenging by design</span>
                     </>
                   }
                 />
@@ -286,31 +294,17 @@ export default function VlsiDesignPage() {
                     <strong className="font-semibold text-[#20235A]">
                       VLSI Integrated circuit (IC)
                     </strong>{" "}
-                    with the latest technology can have a million or more
-                    components in it. Designing the IC, describing the design
-                    at different levels and the details required for
-                    fabrication so that the IC can be tested satisfactorily
-                    are all challenging tasks considering the size and
-                    complexity of ICs at this level. The complexity implies
-                    challenges that demand talent. A career in VLSI is
-                    rewarding as well as challenging.
+                    Very Large Scale Integration (VLSI) technology enables the integration of millions of components into a single integrated circuit, making chip design, architecture development, fabrication and testing increasingly complex. The M.Tech VLSI Design programme at NCERC prepares students to meet these challenges by developing strong foundations in Basic Electronics, Digital Electronics and processor architectures. It equips learners with the technical expertise required to design, optimise and implement advanced integrated circuits.
                   </p>
 
                   <p className="text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">
-                    A VLSI expert wears many a hat. The Job demands sound
-                    footing in basic electronics and digital electronics,
-                    familiarity with different processor architecture,
-                    capability of carving architectures and realizing them
-                    through functional blocks. The M.Tech program in VLSI
-                    Design prepares and trains the students for the above
-                    requirements.
+                    The curriculum covers Advanced Mathematics, Digital Design and Optimisation, Computer-Aided Design of VLSI Circuits, IC Fabrication, Embedded Controllers, Wavelets, Hexagonal Image Processing and Digital System Design. Hands-on exercises in well-equipped VLSI laboratories, along with seminars, minor projects and major projects, provide valuable opportunities to apply theoretical knowledge to practical engineering challenges.
                   </p>
                 </div>
 
                 <div className="mt-9 border-l-2 border-[#D2B87C] bg-white px-5 py-5 sm:px-6">
-                  <p className="font-serif text-xl leading-8 text-[#20235A] sm:text-2xl">
-                    Preparing and training students for the demands of VLSI
-                    design.
+                  <p className="font-serif text-xl leading-8 text-[#20235A] sm:text-2xl hyphens-auto">
+                    For students exploring M.Tech VLSI Colleges in Kerala, the programme offers specialised learning that supports research, innovation and career development in semiconductor and electronics industries. It prepares graduates for the demanding and rewarding opportunities in VLSI engineering.
                   </p>
                 </div>
               </div>
@@ -330,7 +324,7 @@ export default function VlsiDesignPage() {
                 <>
                   Courses, electives
                   <br />
-                  <span className="italic">and projects.</span>
+                  <span className="italic">and hands-on projects.</span>
                 </>
               }
             />
@@ -348,16 +342,9 @@ export default function VlsiDesignPage() {
             </div>
 
             <p className="max-w-4xl text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">
-              The Program contains a number of courses and electives. Course
-              comprises of topics like Advance Mathematics, Digital Design and
-              optimization, Computer aided Design of VLSI circuits, and
-              fabrication of VLSI Circuits, embedded controllers, Wavelets,
-              Hexagonal Image Processing, Digital system Design etc., and
-              hands-on exercises in VLSI Design Laboratories will be an
-              essential part of the program. Students also will present
-              seminars and work on minor and major projects, where they will
-              apply the knowledge gained in class rooms and laboratories to
-              solve problems.
+              The M.Tech VLSI Design programme combines specialised courses, electives and practical projects to develop advanced knowledge and technical expertise in VLSI engineering. The curriculum covers Advanced Mathematics, Digital Design and Optimisation, Computer-Aided Design of VLSI Circuits, VLSI Circuit Fabrication, Embedded Controllers, Wavelets, Hexagonal Image Processing and Digital System Design.
+              <br />
+              This comprehensive programme structure strengthens the technical foundation required for advanced studies and professional opportunities in VLSI design, integrated circuit development and semiconductor technology. It supports the academic and practical learning expected from students pursuing M.Tech in VLSI Engineering Kerala.
             </p>
 
             <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

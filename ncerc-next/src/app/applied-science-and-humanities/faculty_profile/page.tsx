@@ -4,7 +4,7 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../departmentnavigation/DepartmentNavigation";
 import { ArrowUpRight, Users } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 
 
 const FACULTY_BASE =
@@ -12,97 +12,143 @@ const FACULTY_BASE =
 
 const facultyMembers = [
     {
-        id: 1,
-        name: " Ajitha Jimmy",
-        designation: "Assistant Professor",
-        image:
-            "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-        href: `${FACULTY_BASE}/ajitha_jimmy`,
+        id: 8,
+        name: "Dr Jalaja K",
+        designation: "HOD",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/DR+JALAJ+PHOTO.jpg"),
+        href: `${FACULTY_BASE}/jalaja_k`,
     },
     {
-        id: 2,
-        name: "Anila M",
-        designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-        href: `${FACULTY_BASE}/anila_m`,
+        id: 12,
+        name: "Dr Jojo George",
+        designation: "Professor",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/Dr Jojo George.jpg"),
+        href: `${FACULTY_BASE}/jojo_george`,
     },
     {
         id: 3,
-        name: "Deepamol",
+        name: "Ms Deepamol MS",
         designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/Deepamol.jpg"),
         href: `${FACULTY_BASE}/deepamol`,
     },
     {
+        id: 5,
+        name: "Ms Thushara K M",
+        designation: "Assistant Professor",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/Thushara K M.jpg"),
+        href: `${FACULTY_BASE}/thushara_k_m`,
+    },
+    {
         id: 4,
-        name: "Jithin Mohandas N P",
+        name: "Mr Jithin Mohandas",
         designation: "Assistant Professor",
         image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
         href: `${FACULTY_BASE}/jithin_mohandas`,
     },
-    {
-        id: 5,
-        name: "Thushara K M",
-        designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-        href: `${FACULTY_BASE}/thushara_k_m`,
-    },
-    {
-        id: 6,
-        name: "Haritha M C",
-        designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-        href: `${FACULTY_BASE}/haritha_m_c`,
-    },
+
     {
         id: 7,
-        name: "Anitha P",
+        name: "Ms Anitha P",
         designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/Anitha P.jpg"),
         href: `${FACULTY_BASE}/anitha_p`,
     },
-    {
-        id: 8,
-        name: "Jalaja K",
-        designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-        href: `${FACULTY_BASE}/jalaja_k`,
-    },
+
     {
         id: 9,
-        name: "Sreelekha.T.G",
+        name: "Ms Sreelekha TG",
         designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/Sreelekha T G.jpg"),
         href: `${FACULTY_BASE}/sreelekha_t_g`,
     },
+
     {
-        id: 10,
-        name: "Haritha P H",
+        id: 14,
+        name: "Ms Aiswrya Ramesh",
         designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-        href: `${FACULTY_BASE}/haritha_p_h`,
-    },
-    {
-        id: 11,
-        name: "Greeshma K P",
-        designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-        href: `${FACULTY_BASE}/greeshma_k_p`,
-    },
-    {
-        id: 12,
-        name: "Jojo George",
-        designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-        href: `${FACULTY_BASE}/jojo_george`,
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/Aiswarya Ramesh.jpg"),
+        href: '#',
     },
     {
         id: 13,
-        name: "Vismaya V",
+        name: "Ms Vismaya V",
         designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/VismayaV_Photo.jpg"),
         href: `${FACULTY_BASE}/vismaya_v`,
     },
+    {
+        id: 15,
+        name: "Ms. Rugma C H",
+        designation: "Assistant Professor",
+        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        href: "#",
+    },
+    {
+        id: 1,
+        name: "Mrs. Ajitha Jimmy",
+        designation: "Assistant Professor",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/AjithaJimmy_photo.jpg"),
+        href: `${FACULTY_BASE}/ajitha_jimmy`,
+    },
+    {
+        id: 16,
+        name: "Ms. Krishnaveni K R",
+        designation: "Assistant Professor",
+        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        href: "#",
+    },
+    {
+        id: 6,
+        name: "Ms. Haritha M C",
+        designation: "Assistant Professor",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/harithamc_photo.jpg"),
+        href: `${FACULTY_BASE}/haritha_m_c`,
+    },
+    {
+        id: 10,
+        name: "Ms. Haritha P H",
+        designation: "Assistant Professor",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/HarithaPH_Photo.jpg"),
+        href: `${FACULTY_BASE}/haritha_p_h`,
+    },
+    {
+        id: 17,
+        name: "Ms. Madhunisha M",
+        designation: "Assistant Professor(Maths )",
+        image: asset("/images/dpt/applied_science_and_humanities/faculties/MadhunishaM_Photo.jpg"),
+        href: '#',
+    },
+    {
+        id: 18,
+        name: "Mr Lohithakshan",
+        designation: "Gym Instructor",
+        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        href: '#',
+    },
+
+    // {
+    //     id: 2,
+    //     name: "Anila M",
+    //     designation: "Assistant Professor",
+    //     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    //     href: `${FACULTY_BASE}/anila_m`,
+    // },
+
+
+
+
+
+
+    // {
+    //     id: 11,
+    //     name: "Greeshma K P",
+    //     designation: "Assistant Professor",
+    //     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    //     href: `${FACULTY_BASE}/greeshma_k_p`,
+    // },
+
+
 ];
 
 export default function FacultyDetailsPage() {

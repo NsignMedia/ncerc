@@ -11,64 +11,87 @@ const FACULTY_BASE =
   "/mechanical-engineering-industry-integrated/faculty-details/faculty-list";
 
 const facultyMembers = [
-  {
-    id: 1,
-    name: "Benny Paul",
-    designation: "Professor & Head",
-    image:
-      "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/benny-paul`,
-  },
-  {
-    id: 2,
-    name: "Deepu T",
-    designation: "Assistant Professor",
-    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-    href: `${FACULTY_BASE}/deepu-t`,
-  },
+  // {
+  //   id: 1,
+  //   name: "Mr. Benny Paul",
+  //   designation: "Professor & Head",
+  //   image:
+  //     "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+  //   href: `${FACULTY_BASE}/benny-paul`,
+  // },
   {
     id: 3,
-    name: "Appadurai M",
+    name: "Dr. Appadurai M",
     designation: "Assistant Professor",
     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
     href: `${FACULTY_BASE}/appadurai-m`,
   },
+  // {
+  //   id: 2,
+  //   name: "Mr. Deepu T",
+  //   designation: "Assistant Professor",
+  //   image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+  //   href: `${FACULTY_BASE}/deepu-t`,
+  // },
+
   {
     id: 4,
-    name: "Sanoj T",
+    name: "Mr. Sanoj T",
     designation: "Assistant Professor",
     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
     href: `${FACULTY_BASE}/sanoj-t`,
   },
   {
     id: 5,
-    name: "Manuraj K R",
+    name: "Mr. Manuraj K R",
     designation: "Assistant Professor",
     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
     href: `${FACULTY_BASE}/manuraj-kr`,
   },
   {
     id: 6,
-    name: "Ragesh P R",
+    name: "Mr. Rakesh P R",
     designation: "Assistant Professor",
     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
     href: `${FACULTY_BASE}/ragesh-pr`,
   },
   {
     id: 7,
-    name: "Rahul R",
+    name: "Mr. Rahul R",
     designation: "Assistant Professor",
     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
     href: `${FACULTY_BASE}/rahul-r`,
   },
   {
     id: 8,
-    name: "Sudeesh S",
+    name: "Mr. Sudeesh S",
     designation: "Assistant Professor",
     image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
     href: `${FACULTY_BASE}/sudeesh-s`,
   },
+  {
+    id: 9,
+    name: "Mr. Vimal MN",
+    designation: "Assistant Professor",
+    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
+  {
+    id: 10,
+    name: "Mr Baisel Paul",
+    designation: "Assistant Professor",
+    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
 
+];
+
+const labFacultyMembers = [
+  { id: 1, name: "Mr Savin Babu K S", designation: "Lab Instructor" },
+  { id: 2, name: "Mr Sumesh M", designation: "Lab Assistant" },
+  { id: 3, name: "Mr Sudheesh V K T", designation: "Lab Assistant" },
+  { id: 4, name: "Mr Rajeev KT", designation: "W/SP Instructor" },
+  { id: 5, name: "Mr Anilkumar", designation: "W/SP Instructor" },
 ];
 
 export default function FacultyDetailsPage() {
@@ -248,6 +271,74 @@ export default function FacultyDetailsPage() {
           </div>
         </section>
       </main>
+      {/* =========================================================
+    LAB FACULTY SECTION
+========================================================= */}
+
+      <section className="bg-[#faf7f2] px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+
+          <div className="mb-10 text-center">
+            <span className="mb-3 inline-block text-xs font-semibold uppercase tracking-[0.25em] text-[#a58b52]">
+              Department Team
+            </span>
+
+            <h2 className="font-display text-3xl font-semibold text-[#20235A] sm:text-4xl">
+              Lab Faculty
+            </h2>
+
+            <div className="mx-auto mt-4 h-[2px] w-16 bg-[#D2B87C]" />
+
+            <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-600">
+              Meet the dedicated laboratory staff supporting practical training
+              and hands-on learning activities in the department.
+            </p>
+          </div>
+
+          <div className="overflow-hidden rounded-xl border border-[#20235A]/10 bg-white shadow-sm">
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[600px] border-collapse text-left">
+                <thead>
+                  <tr className="bg-[#20235A] text-white">
+                    <th className="w-24 px-6 py-5 text-center text-xs font-semibold uppercase tracking-wider">
+                      SI No
+                    </th>
+                    <th className="px-6 py-5 text-xs font-semibold uppercase tracking-wider">
+                      Name
+                    </th>
+                    <th className="px-6 py-5 text-xs font-semibold uppercase tracking-wider">
+                      Designation
+                    </th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  {labFacultyMembers.map((faculty, index) => (
+                    <tr
+                      key={faculty.id}
+                      className={`border-b border-gray-100 transition-colors last:border-0 hover:bg-[#faf7f2] ${index % 2 === 0 ? "bg-white" : "bg-gray-50/50"
+                        }`}
+                    >
+                      <td className="px-6 py-4 text-center text-sm font-medium text-[#20235A]">
+                        {String(faculty.id).padStart(2, "0")}
+                      </td>
+
+                      <td className="px-6 py-4 text-sm font-semibold text-gray-800">
+                        {faculty.name}
+                      </td>
+
+                      <td className="px-6 py-4 text-sm text-gray-600">
+                        {faculty.designation}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </section>
 
       <FooterSection />
     </>

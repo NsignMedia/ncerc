@@ -7,12 +7,13 @@ import {
     ArrowRight,
     BrainCircuit,
     GraduationCap,
-    Sparkles,
+    Sparkles, Users, BadgeCheck, Code2
 } from "lucide-react";
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNav from "./DepartmentNav/DepartmentNavigation";
+import { asset } from "@/lib/asset";
 export const metadata: Metadata = {
     title:
         "B.Tech CSE AI ML Colleges in Kerala | Best CSE Colleges in Kerala",
@@ -75,6 +76,30 @@ export const metadata: Metadata = {
     },
 };
 
+const quickHighlights = [
+    {
+        number: "01",
+        title: "Established 2002",
+        description:
+            "Building on over two decades of engineering education, strengthening its position among the Best CSE Colleges in Kerala",
+        icon: Code2,
+    },
+    {
+        number: "02",
+        title: "AI & ML Specialisation",
+        description:
+            "Offering industry-relevant learning in Artificial Intelligence, Machine Learning, data science and software development through Computer Science & Engineering (AI & ML).",
+        icon: BadgeCheck,
+    },
+    {
+        number: "03",
+        title: "Industry-Relevant Learning",
+        description:
+            "Combining theoretical knowledge and practical skills to prepare students for emerging technology careers at a leading CSE college in Kerala.",
+        icon: Users,
+    },
+];
+
 const page = () => {
     return (
         <>
@@ -102,20 +127,17 @@ const page = () => {
                                 </div>
 
                                 <h1 className="max-w-4xl font-serif text-[46px] leading-[0.97] tracking-[-0.035em] text-white sm:text-[60px] lg:text-[70px] xl:text-[78px]">
-                                    Computer Science
+                                    Computer Science Engineering
                                     <span className="block text-[#D2B87C]">
-                                        &amp; Engineering
+                                        (AI &amp; ML)
                                     </span>
-                                    <span className="mt-4 block max-w-[620px] font-sans text-[11px] font-medium uppercase leading-relaxed tracking-[0.2em] text-white/65 sm:text-[13px] lg:text-[14px]">
-                                        Artificial Intelligence &amp; Machine Learning
+                                    <span className="mt-4 !text-left block max-w-[620px] font-sans text-[11px] font-medium uppercase leading-relaxed tracking-[0.2em] text-white/65 sm:text-[13px] lg:text-[14px]">
+                                        Artificial Intelligence • Machine Learning • Data Science
                                     </span>
                                 </h1>
 
-                                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                                    Explore the world of intelligent computing, machine
-                                    learning, research and emerging technologies through
-                                    the Computer Science and Engineering (AI &amp; ML)
-                                    department at NCERC.
+                                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
+                                    Developing skilled, innovative and ethical computing professionals with expertise in AI, machine learning, software development and data analytics, setting benchmarks among the B.Tech CSE AI ML Colleges in Kerala.
                                 </p>
 
                                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -129,7 +151,7 @@ const page = () => {
                                     </a>
 
                                     <a
-                                        href="#hod-message"
+                                        href="#"
                                         className="flex items-center gap-3 text-sm text-white/55 transition-colors duration-300 hover:text-[#D2B87C]"
                                     >
                                         <span className="h-2 w-2 rounded-full bg-[#D2B87C]" />
@@ -149,7 +171,7 @@ const page = () => {
                                         </p>
 
                                         <p className="mt-1 text-sm text-white/55">
-                                            Artificial Intelligence, Machine Learning and Intelligent Computing
+                                            Artificial Intelligence, machine learning, data science and intelligent computing.
                                         </p>
                                     </div>
                                 </div>
@@ -159,7 +181,7 @@ const page = () => {
                             <div className="relative min-h-[450px] overflow-hidden lg:min-h-full">
 
                                 <Image
-                                    src="\images\dpt\cse_ai_ml\CSEAi_Ml_Hero_Img.webp"
+                                    src={asset("/images/dpt/cse_ai_ml/CSEAi_Ml_Hero_Img.webp")}
                                     alt="Artificial Intelligence and Machine Learning Technology"
                                     fill
                                     priority
@@ -172,26 +194,25 @@ const page = () => {
                                 <div className="absolute inset-0 bg-gradient-to-t from-[#20235A]/80 via-transparent to-transparent" />
 
                                 {/* Floating Information Panel */}
-                                <div className="absolute bottom-8 left-8 right-8 border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7">
-
+                                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
                                     <div className="flex items-start justify-between gap-5">
                                         <div>
                                             <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
-                                                Artificial Intelligence &amp; Machine Learning
+                                                Computer Science + AI &apos; ML
                                             </span>
 
-                                            <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
-                                                Intelligence that drives innovation and shapes the future of computing.
+                                            <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white ">
+                                                Developing intelligent solutions, advancing digital innovation and shaping the future through AI-driven technologies.
                                             </p>
                                         </div>
 
-                                        <BrainCircuit className="mt-1 h-6 w-6 shrink-0 text-[#D2B87C]" />
+                                        <BrainCircuit
+                                            className="mt-1 h-6 w-6 shrink-0 text-[#D2B87C]" />
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
                     <div className="h-px bg-[#D2B87C]/20" />
                 </section>
 
@@ -200,6 +221,49 @@ const page = () => {
                     DEPARTMENT NAVIGATION
                 ========================================================= */}
                 <DepartmentNav activeTab="About" />
+
+                {/* QUICK HIGHLIGHTS */}
+                <section className="border-b border-[#20235A]/10 bg-white">
+                    <div className="mx-auto grid max-w-[1440px] grid-cols-1 px-5 sm:px-8 md:grid-cols-3 lg:px-14 xl:px-20">
+                        {quickHighlights.map((item, index) => {
+                            const Icon = item.icon;
+
+                            return (
+                                <div
+                                    key={item.number}
+                                    className={`flex items-start gap-4 py-7 md:py-8 ${index !== quickHighlights.length - 1
+                                        ? "border-b border-[#20235A]/10 md:border-b-0 md:border-r"
+                                        : ""
+                                        } ${index === 1
+                                            ? "md:px-8"
+                                            : index === 2
+                                                ? "md:pl-8"
+                                                : "md:pr-8"
+                                        }`}
+                                >
+                                    <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#F2EFE8] text-[#8F7746]">
+                                        <Icon size={21} strokeWidth={1.5} />
+                                    </div>
+
+                                    <div>
+                                        <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
+                                            {item.number}
+                                        </p>
+
+                                        <p className="mt-1 font-serif text-lg text-[#20235A]">
+                                            {item.title}
+                                        </p>
+
+                                        <p className="mt-1 text-xs leading-5 text-[#1E1917]/55">
+                                            {item.description}
+                                        </p>
+                                    </div>
+                                </div>
+                            );
+                        })}
+                    </div>
+                </section>
+
 
                 {/* =========================================================
                     ABOUT THE DEPARTMENT

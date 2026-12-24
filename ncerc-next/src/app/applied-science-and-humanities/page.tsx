@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import {
     ArrowDown,
@@ -20,6 +21,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "./departmentnavigation/DepartmentNavigation";
+import type { ReactNode } from "react";
 export const metadata: Metadata = {
     title: "Best colleges for applied science and humanities in Kerala | NCERC",
     description:
@@ -123,7 +125,40 @@ const departmentLinks = [
     },
 ];
 
+function SectionHeading({
+    eyebrow,
+    title,
+    description,
+}: {
+    eyebrow: string;
+    title: ReactNode;
+    description?: string;
+}) {
+    return (
+        <div className="mb-10">
+            <div className="mb-5 flex items-center gap-3">
+                <span className="h-px w-9 bg-[#8F7746]" />
+
+                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#8F7746] sm:text-xs">
+                    {eyebrow}
+                </p>
+            </div>
+
+            <h2 className="font-serif text-4xl font-normal leading-[1.12] tracking-[-0.025em] text-[#20235A] sm:text-5xl lg:text-[52px]">
+                {title}
+            </h2>
+
+            {description && (
+                <p className="mt-5 max-w-2xl text-sm leading-7 text-[#1E1917]/65 sm:text-base sm:leading-8">
+                    {description}
+                </p>
+            )}
+        </div>
+    );
+}
+
 export default function Page() {
+
     return (
         <>
             <SiteHeader />
@@ -153,14 +188,12 @@ export default function Page() {
                                     </span>
                                 </h1>
 
-                                <p className="mt-5 max-w-xl text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
+                                <p className="mt-5 max-w-xl text-[14px] !text-left font-semibold uppercase tracking-[0.14em] text-white/50">
                                     Science • Mathematics • Communication
                                 </p>
 
                                 <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                                    Building strong foundations for future engineers through
-                                    scientific understanding, mathematical reasoning, effective
-                                    communication and practical learning.
+                                    The Applied Science and Humanities Department at NCERC builds a strong foundation for future engineers through Mathematics, Engineering Physics, Engineering Chemistry and Communication Skills. With experienced faculty, well-equipped laboratories, and a balanced approach to theory and practice, we nurture analytical thinking, scientific understanding, and the essential skills for successful engineering careers.
                                 </p>
 
                                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -194,7 +227,7 @@ export default function Page() {
                             {/* Hero Image */}
                             <div className="relative min-h-[450px] overflow-hidden lg:min-h-full">
                                 <Image
-                                    src="\images\dpt\applied_science_and_humanities\Applied_Science_And_Humanities_Hero_Img.webp"
+                                    src={asset("/images/dpt/applied_science_and_humanities/Applied_Science_And_Humanities_Hero_Img.webp")}
                                     alt="Scientific research and laboratory learning"
                                     fill
                                     sizes="(min-width: 1024px) 45vw, 100vw"
@@ -203,14 +236,14 @@ export default function Page() {
 
                                 <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/20 to-transparent" />
 
-                                <div className="absolute bottom-8 left-8 right-8 border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7">
+                                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
                                     <div className="flex items-start justify-between gap-5">
                                         <div>
                                             <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
                                                 The Science of Discovery
                                             </span>
 
-                                            <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
+                                            <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white hyphens-auto">
                                                 Knowledge that builds possibilities.
                                             </p>
                                         </div>
@@ -255,6 +288,55 @@ export default function Page() {
                 </section> */}
 
                 <DepartmentNavigation />
+
+                <section
+                    id="about"
+                    className="scroll-mt-24 bg-[#FAF7F2] px-5 py-16 sm:px-8 sm:py-24 lg:px-14 lg:py-28 xl:px-20"
+                >
+                    <div className="mx-auto max-w-[1200px]">
+                        <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
+                            <div>
+                                <SectionHeading
+                                    eyebrow="About The Department "
+                                    title={
+                                        <>
+                                            Department of Applied
+                                            <br />
+                                            <span className="italic">Science &amp; Humanities</span>
+                                        </>
+                                    }
+                                />
+                            </div>
+
+                            <div className="relative">
+                                <div className="mb-7 flex items-center gap-3">
+                                    <BookOpen
+                                        size={20}
+                                        strokeWidth={1.5}
+                                        className="text-[#8F7746]"
+                                    />
+
+                                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8F7746]">
+                                        Applied Science &amp; Humanities
+                                    </p>
+                                </div>
+
+                                <p className="text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">
+                                    The Department of Applied Science & Humanities at NCERC provides a strong academic foundation for aspiring engineers through Mathematics, Engineering Physics, Engineering Chemistry and Communication Skills. As an integral Applied Science and Humanities Department, it prepares students for advanced engineering studies by strengthening their scientific knowledge, mathematical reasoning, and essential engineering skills.
+                                </p>
+                                <p className="text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">
+                                    Supported by highly qualified and experienced faculty, the department encourages analytical thinking, critical reasoning and problem-solving abilities. Its well-equipped Engineering Physics and Engineering Chemistry laboratories offer valuable hands-on experience, while the English Language Laboratory helps students develop effective communication skills. These facilities strengthen its role as an Applied Science Department in Thrissur.
+                                </p>
+                                <p className="text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">
+                                    The department follows an engaging teaching approach that balances theoretical knowledge with practical learning. Through innovative classroom strategies, comprehensive lectures, regular assignments, projects and individual counselling sessions, students stay connected with emerging developments and build confidence for their future careers. As an important Engineering Science Department, NCERC focuses on developing well-rounded graduates equipped with strong technical fundamentals and essential life skills.
+                                </p>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
 
                 {/* =========================================================
             ABOUT THE DEPARTMENT

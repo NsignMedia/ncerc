@@ -6,68 +6,116 @@ import { ArrowUpRight, Users } from "lucide-react";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
+import { asset } from "@/lib/asset";
 
 const FACULTY_BASE =
   "/electronics-and-communication-engineering/faculty-details/faculties-list";
 
 const facultyMembers = [
   {
-    id: 1,
-    name: "Anooja B",
-    designation: "Assistant Professor",
-    image:
-      "/images/dpt/electronics-and-communication-engineering/faculty/Faculty_anooja_assistant_professor.webp",
-    href: `${FACULTY_BASE}/anooja-faculty`,
+    id: 4,
+    name: "Dr. Mredhula. L                       ",
+    designation: "Professor & HOD",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Mredhula.webp"),
+    href: `${FACULTY_BASE}/mredhula`,
   },
   {
-    id: 2,
-    name: "Ms. Jisha K V            ",
+    id: 9,
+    name: "Dr. Rajkumar S                       ",
+    designation: "Professor",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Rajkumar S photo.jpg"),
+    href: '#',
+  },
+  {
+    id: 10,
+    name: "Dr. Sreejith Rajan                       ",
+    designation: "Associate Professor",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Sreejith_PHOTO.webp"),
+    href: '#',
+  },
+  {
+    id: 11,
+    name: "Mr. Rajkumar P                      ",
+    designation: "Professor",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/rajkumar p photo.webp"),
+    href: '#',
+  },
+  {
+    id: 5,
+    name: "Mr. Nithin Joe",
     designation: "Assistant Professor",
-    image: "/images/dpt/electronics-and-communication-engineering/faculty/Jisha_ECE_Assistant_Professor.webp",
-    href: `${FACULTY_BASE}/jisha-faculty`,
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Nithin-Joe.webp"),
+    href: `${FACULTY_BASE}/nithin-joe`,
   },
   {
     id: 3,
     name: "Mr. Vysak Valsan",
     designation: "Assistant Professor",
-    image: "/images/dpt/electronics-and-communication-engineering/faculty/Faculty_vysak_valsan_assistant_professor.webp",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Faculty_vysak_valsan_assistant_professor.webp"),
     href: `${FACULTY_BASE}/vysak-valsan`,
   },
   {
-    id: 4,
-    name: "Dr. Mredhula. L                       ",
+    id: 1,
+    name: "Ms. Anooja B",
     designation: "Assistant Professor",
-    image: "/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Mredhula.webp",
-    href: `${FACULTY_BASE}/mredhula`,
-  },
-  {
-    id: 5,
-    name: "Nithin Joe",
-    designation: "Assistant Professor",
-    image: "/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Nithin-Joe.webp",
-    href: `${FACULTY_BASE}/nithin-joe`,
-  },
-  {
-    id: 6,
-    name: "Shilja A S",
-    designation: "Assistant Professor",
-    image: "/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Shilja.webp",
-    href: `${FACULTY_BASE}/shilja`,
-  },
-  {
-    id: 7,
-    name: "Sree Sankar",
-    designation: "Assistant Professor",
-    image: "/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Sree-sankar.webp",
-    href: `${FACULTY_BASE}/sree-sankar`,
+    image:
+      asset("/images/dpt/electronics-and-communication-engineering/faculty/Faculty_anooja_assistant_professor.webp"),
+    href: `${FACULTY_BASE}/anooja-faculty`,
   },
   {
     id: 8,
-    name: "Suresh P",
+    name: "Mr. Suresh P",
     designation: "Assistant Professor",
-    image: "/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Suresh-P.webp",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Suresh-P.webp"),
     href: `${FACULTY_BASE}/suresh`,
   },
+  {
+    id: 12,
+    name: "Ms. Saranya Nair",
+    designation: "Assistant Professor",
+    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
+  {
+    id: 6,
+    name: "Ms. Shilja A S",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Shilja.webp"),
+    href: `${FACULTY_BASE}/shilja`,
+  },
+  {
+    id: 13,
+    name: "Dr. Aswani K",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Dr Aswani K_Photo.webp"),
+    href: '#',
+  },
+  {
+    id: 2,
+    name: "Ms. Jisha K V            ",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Jisha_ECE_Assistant_Professor.webp"),
+    href: `${FACULTY_BASE}/jisha-faculty`,
+  },
+
+
+
+
+  {
+    id: 7,
+    name: "Mr. SreeSankar J",
+    designation: "Assistant Professor",
+    image: asset("/images/dpt/electronics-and-communication-engineering/faculty/Faculty-Sree-sankar.webp"),
+    href: `${FACULTY_BASE}/sree-sankar`,
+  },
+  {
+    id: 14,
+    name: "Ms. Niji Kuriakose",
+    designation: "Assistant Professor",
+    image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+    href: '#',
+  },
+
 
 ];
 

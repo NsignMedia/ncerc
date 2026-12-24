@@ -85,28 +85,29 @@ export const metadata: Metadata = {
   },
 };
 
-const hero = { image: "/images/dpt/computer-science-and-engineering/hero.jpg" }
-
+const hero = {
+  image: asset("/images/dpt/computer-science-and-engineering/hero.webp"),
+};
 const quickHighlights = [
   {
     number: "01",
     title: "Established 2002",
     description:
-      "Started with a single B.Tech batch of 60 students and grown to an intake of 120 since 2014.",
+      "Beginning with 60 students, the department expanded to 120 students across two batches in 2014, building its presence among the Best computer science engineering colleges in Kerala.",
     icon: Code2,
   },
   {
     number: "02",
     title: "NBA Accredited",
     description:
-      "The department has been accredited by NBA since 2022.",
+      "NBA accreditation since 2022 strengthens the department’s academic foundation as a computer science engineering college in thrissur.",
     icon: BadgeCheck,
   },
   {
     number: "03",
     title: "Inclusive Education",
     description:
-      "Educating students from all over India, including rural areas, to build better futures.",
+      "Welcoming students from across India, including rural communities, with opportunities that support its vision of becoming the Best CSE college in Kerala.",
     icon: Users,
   },
 ];
@@ -351,7 +352,11 @@ export default function ComputerScienceAndEngineeringPage() {
                   <span className="h-px w-12 bg-[#D2B87C]" />
 
                   <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                    NBA Accredited Department
+                    Computer Science and Engineering
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D2B87C]/50 bg-[#D2B87C]/10 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.16em] text-[#E7CD91] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D2B87C]/20 hover:shadow-md">
+                    <ShieldCheck className="h-3 w-3" />
+                    NBA Accredited
                   </span>
                 </div>
 
@@ -362,14 +367,12 @@ export default function ComputerScienceAndEngineeringPage() {
                   </span>
                 </h1>
 
-                <p className="mt-5 max-w-xl text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
-                  Computing • Software • Emerging Technologies
+                <p className="mt-5 max-w-xl text-[14px] !text-left font-semibold uppercase tracking-[0.14em] text-white/50">
+                  Programming  • AI  •  Software Development
                 </p>
 
                 <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                  Producing competent, innovative and ethical computer
-                  professionals for software, web services, data analytics and
-                  emerging technologies.
+                  Shaping future-ready professionals at one of the Best CSE Colleges in Thrissur, with a strong foundation in computing, software development, networking and emerging technologies.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -403,7 +406,7 @@ export default function ComputerScienceAndEngineeringPage() {
                     </p>
 
                     <p className="mt-1 text-sm text-white/55">
-                      Software development, computing and emerging technologies
+                      Software development • Computing • Emerging Technologies
                     </p>
                   </div>
                 </div>
@@ -425,16 +428,15 @@ export default function ComputerScienceAndEngineeringPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#20235A]/80 via-transparent to-transparent" />
 
                 {/* Floating Information Panel */}
-                <div className="absolute bottom-8 left-8 right-8 border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7">
+                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
                   <div className="flex items-start justify-between gap-5">
                     <div>
                       <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
                         Computer Science + Engineering
                       </span>
 
-                      <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
-                        Advancing digital innovation, building intelligent
-                        solutions and shaping the future of technology.
+                      <p className="mt-3  font-serif text-[23px] leading-tight text-white hyphens-auto">
+                        Driving digital innovation through programming, algorithms, networking and intelligent solutions, preparing students for the evolving technology landscape at a leading Computer Science Engineering College in Thrissur.
                       </p>
                     </div>
 

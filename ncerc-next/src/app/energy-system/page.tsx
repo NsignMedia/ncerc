@@ -6,9 +6,10 @@ import {
   GraduationCap,
   Leaf,
   Sun,
-  Zap,
+  Zap, Cpu
 } from "lucide-react";
-
+import Image from "next/image";
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
@@ -178,110 +179,111 @@ export default function EnergySystemPage() {
 
       <main className="min-h-screen bg-[#FAF7F2] text-[#1E1917]">
         {/* HERO */}
+
         <section className="relative overflow-hidden bg-[#20235A] text-white">
-          {/* Decorative circles */}
-          <div className="pointer-events-none absolute -right-32 -top-36 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/10" />
-          <div className="pointer-events-none absolute -right-12 -top-20 h-[340px] w-[340px] rounded-full border border-[#D2B87C]/15" />
-          <div className="pointer-events-none absolute bottom-[-180px] left-[-140px] h-[400px] w-[400px] rounded-full border border-white/5" />
+          <div className="mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-16">
+            <div className="grid min-h-[720px] items-stretch lg:grid-cols-[1fr_0.82fr]">
 
-          <div className="relative mx-auto max-w-[1440px] px-5 py-14 sm:px-8 sm:py-20 lg:px-14 lg:py-24 xl:px-20">
-            <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
               {/* Hero Content */}
-              <div className="relative z-10">
-                <div className="mb-7 flex items-center gap-3">
-                  <span className="h-px w-10 bg-[#D2B87C]" />
+              <div className="flex flex-col justify-center py-20 lg:py-28 lg:pr-16">
+                <div className="mb-8 flex flex-wrap items-center gap-4">
+                  <span className="h-px w-12 bg-[#D2B87C]" />
 
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C] sm:text-xs">
-                    Departments
-                  </p>
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
+                    M.Tech. in Energy Systems
+                  </span>
                 </div>
 
-                <h1 className="max-w-4xl font-serif text-[42px] font-normal leading-[1.06] tracking-[-0.035em] sm:text-[56px] lg:text-[64px] xl:text-[72px]">
-                  M.Tech.
-                  <br />
-                  <span className="italic text-[#D2B87C]">Energy Systems</span>
+                <h1 className="max-w-4xl font-serif text-[46px] leading-[0.97] tracking-[-0.035em] sm:text-[60px] lg:text-[70px] xl:text-[78px]">
+                  Energy
+                  <span className="block text-[#D2B87C]">
+                    Systems
+                  </span>
                 </h1>
 
-                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/70 sm:text-base sm:leading-8">
-                  A post graduate programme developing the human resources
-                  needed for studies, research and development in the
-                  important field of energy.
+                <p className="mt-5 max-w-xl !text-left text-[14px] !text-left font-semibold uppercase tracking-[0.14em] text-white/50">
+                  Energy • Engineering  • Research & Development
                 </p>
 
-                <div className="mt-9 flex flex-wrap gap-4">
+                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
+                  An advanced postgraduate programme designed to develop skilled professionals for the evolving energy sector. The M.Tech in Energy Systems equips learners with the knowledge and technical foundation to pursue advanced studies, research and development in energy engineering, preparing them to contribute to emerging energy technologies and sustainable energy solutions.
+                </p>
+
+                <div className="mt-10 flex flex-wrap items-center gap-5">
                   <a
                     href="#about"
-                    className="group inline-flex min-h-12 items-center gap-3 bg-[#D2B87C] px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#20235A] transition-colors duration-300 hover:bg-white"
+                    className="group inline-flex items-center gap-3 bg-[#D2B87C] px-6 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-white"
                   >
-                    Explore Programme
-
-                    <ArrowRight
-                      size={15}
-                      className="transition-transform duration-300 group-hover:translate-x-1"
-                    />
+                    EXPLORE PROGRAMME
+                    <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </a>
 
                   <a
-                    href="#course-content"
-                    className="inline-flex min-h-12 items-center gap-3 border border-white/25 px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors duration-300 hover:border-[#D2B87C] hover:text-[#D2B87C]"
+                    href="#programme"
+                    className="flex items-center gap-3 text-sm text-white/55 transition hover:text-[#D2B87C]"
                   >
-                    Course Content
+                    <span className="h-2 w-2 rounded-full bg-[#D2B87C]" />
+                    Course Topics
                   </a>
                 </div>
 
-                <div className="mt-12 flex items-center gap-3 text-xs text-white/50">
-                  <span>Departments</span>
-
-                  <span className="text-[#D2B87C]">/</span>
-
-                  <span className="text-white/80">M.Tech. Energy Systems</span>
-                </div>
-              </div>
-
-              {/* Hero Panel */}
-              <div className="relative mx-auto w-full max-w-[470px] lg:ml-auto">
-                <div className="absolute -bottom-4 -left-4 right-4 top-4 border border-[#D2B87C]/60 sm:-bottom-5 sm:-left-5 sm:right-5 sm:top-5" />
-
-                <div className="relative overflow-hidden bg-[#30336B] p-8 sm:p-10">
-                  <div className="flex h-14 w-14 items-center justify-center border border-[#D2B87C]/40 text-[#D2B87C]">
-                    <Zap size={24} strokeWidth={1.5} />
+                {/* Programme Highlight */}
+                <div className="mt-12 flex items-center gap-4 border-t border-white/10 pt-7">
+                  <div className="flex h-12 w-12 items-center justify-center border border-[#D2B87C]/40">
+                    <Cpu className="h-5 w-5 text-[#D2B87C]" />
                   </div>
 
-                  <p className="mt-8 text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C] sm:text-xs">
-                    Programme Focus
-                  </p>
+                  <div>
+                    <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                      M.Tech. in Energy Systems
+                    </p>
 
-                  <h2 className="mt-3 font-serif text-3xl leading-tight text-white sm:text-4xl">
-                    Energy for a sustainable future.
-                  </h2>
-
-                  <ul className="mt-8 space-y-4 border-t border-white/10 pt-7">
-                    {heroTopics.map((topic) => (
-                      <li key={topic} className="flex items-center gap-3">
-                        <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D2B87C]" />
-
-                        <span className="text-sm text-white/75">{topic}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {/* Floating badge */}
-                <div className="absolute -right-2 top-8 hidden border border-[#D2B87C]/60 bg-[#20235A] px-4 py-3 sm:-right-4 sm:block sm:px-5 sm:py-4">
-                  <p className="text-[9px] uppercase tracking-[0.2em] text-[#D2B87C]">
-                    M.Tech.
-                  </p>
-
-                  <p className="mt-1 font-serif text-lg text-white">
-                    Energy Systems
-                  </p>
+                    <p className="mt-1 text-sm text-white/55">
+                      From energy generation to sustainable power solutions.
+                    </p>
+                  </div>
                 </div>
               </div>
+
+              {/* Hero Image */}
+              <div className="relative min-h-[450px] overflow-hidden lg:min-h-full">
+                <Image
+                  src={asset("/images/dpt/mtech-energy-systems/Energy_Systems_hero_section.webp")}
+                  alt="VLSI Design and semiconductor technology"
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 45vw, 100vw"
+                  className="absolute inset-0 h-full w-full object-cover object-center"
+                />
+
+                {/* Image Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/20 to-transparent" />
+
+                {/* Programme Information Card */}
+                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
+                  <div className="flex items-start justify-between gap-5">
+                    <div>
+                      <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
+                        Programme Focus
+                      </span>
+
+                      <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white hyphens-auto">
+                        From circuit design to semiconductor fabrication.
+                      </p>
+                    </div>
+
+                    <Cpu className="mt-1 h-6 w-6 shrink-0 text-[#D2B87C]" />
+                  </div>
+                </div>
+
+              </div>
+
             </div>
           </div>
 
-          <div className="h-1 w-full bg-[#D2B87C]" />
+          <div className="h-px bg-[#D2B87C]/20" />
         </section>
+
 
         {/* QUICK HIGHLIGHTS */}
         <section className="border-b border-[#20235A]/10 bg-white">
@@ -334,12 +336,12 @@ export default function EnergySystemPage() {
             <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
               <div>
                 <SectionHeading
-                  eyebrow="About"
+                  eyebrow="About M.Tech. Energy Systems"
                   title={
                     <>
                       Powering
                       <br />
-                      <span className="italic">tomorrow.</span>
+                      <span className="italic">Tomorrow.</span>
                     </>
                   }
                 />
@@ -359,23 +361,12 @@ export default function EnergySystemPage() {
                 </div>
 
                 <p className="text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">
-                  The Standards of living of a country is related to the
-                  percapita electrical energy consumption. There is a growing
-                  need to increase this figure in our country. The various
-                  energy resources have to be exploited and also consideration
-                  is to be given to the environmental consequences of energy
-                  production. Energy management also is an important
-                  criterion. This post graduate programme will concentrate on
-                  the development of human resources needed in this very
-                  important field of studies, research and development.
+                  Energy plays a vital role in a country's economic growth, industrial development and standard of living. With increasing per capita energy consumption and growing power demands, the need for efficient energy utilisation, sustainable resource management and environmentally responsible energy production has become more important than ever. The M.Tech in Energy Systems programme focuses on developing skilled professionals equipped to address the evolving challenges of the energy sector.
+                  <br />
+                  The programme highlights the effective utilisation of diverse energy resources, energy conservation, management and the environmental implications of energy production. It also provides a foundation for advanced studies, research and development in emerging energy technologies and sustainable energy solutions. For students exploring M.Tech Energy Systems in Kerala, the programme offers an opportunity to develop specialised knowledge and contribute to the future of energy engineering. As a specialised offering among M.Tech Colleges for Energy Systems, it aims to nurture competent professionals capable of supporting the growing energy needs of society through innovation, technical expertise and responsible resource management.
                 </p>
 
-                <div className="mt-9 border-l-2 border-[#D2B87C] bg-white px-5 py-5 sm:px-6">
-                  <p className="font-serif text-xl leading-8 text-[#20235A] sm:text-2xl">
-                    Developing the human resources for studies, research and
-                    development in energy.
-                  </p>
-                </div>
+              
               </div>
             </div>
           </div>

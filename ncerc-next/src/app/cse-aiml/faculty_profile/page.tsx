@@ -4,43 +4,98 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNavigation";
 import { ArrowUpRight, Users } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 
 
 const FACULTY_BASE =
     "/cse-aiml/faculty_profile/faculty_details";
 
+
 const facultyMembers = [
     {
-        id: 1,
-        name: " Aneesha M H",
-        designation: "Assistant Professor",
-        image:
-            "/images/dpt/cse_ai_ml/faculty_details/CSE_AI_Ml_Faculty_Aneesha_MH.webp",
-        href: `${FACULTY_BASE}/aneesha_mh`,
-    },
-    {
         id: 2,
-        name: "Anuja K ",
-        designation: "Assistant Professor",
+        name: "Ms. Anuja K",
+        designation: "HOD, Assistant Professor",
         image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
         href: `${FACULTY_BASE}/anuja_k`,
     },
     {
+        id: 1,
+        name: "Ms. Aneesha M H",
+        designation: "Assistant Professor",
+        image:
+            asset("/images/dpt/cse_ai_ml/faculty_details/CSE_AI_Ml_Faculty_Aneesha_MH.webp"),
+        href: `${FACULTY_BASE}/aneesha_mh`,
+    },
+
+    {
         id: 3,
-        name: "Denna Paul",
+        name: "Ms. Denna Paul",
         designation: "Assistant Professor",
         image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
         href: `${FACULTY_BASE}/denna_paul`,
     },
     {
+        id: 5,
+        name: "Ms. Minu Augustine",
+        designation: "Assistant Professor",
+        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        href: '#',
+    },
+    {
+        id: 6,
+        name: "Mr. Rakesh K",
+        designation: "Assistant Professor",
+        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        href: '#',
+    },
+    {
         id: 4,
-        name: "Roshan Sanu Y",
+        name: "Mr. Roshan Sanu Y",
         designation: "Assistant Professor",
         image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
         href: `${FACULTY_BASE}/roshan_sanu`,
     },
+    {
+        id: 7,
+        name: "Mr. Santhosh B",
+        designation: "Assistant Professor",
+        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        href: '#',
+    },
+    {
+        id: 8,
+        name: "Ms. Sreeji S",
+        designation: "Assistant Professor",
+        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        href: '#',
+    },
+    {
+        id: 9,
+        name: "Mr. Thejus K.J",
+        designation: "Assistant Professor",
+        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        href: '#',
+    },
+    {
+        id: 10,
+        name: "Mr. Vipin Kummil Mullappulli Mana",
+        designation: "Assistant Professor",
+        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        href: '#',
+    },
+];
 
+const labFacultyMembers = [
+    { id: 1, name: "Mr Sajesh D", designation: "System Admin" },
+    { id: 2, name: "Mr Vimoj MV", designation: "Lab Assistant" },
+    { id: 3, name: "Ms Monica", designation: "Lab Assistant" },
+    { id: 4, name: "Mr Ajith P", designation: "Lab Assistant" },
+    { id: 5, name: "Ms Ranjusha TR", designation: "Lab Assistant" },
+    { id: 6, name: "Mr Sujith KP", designation: "Lab Assistant" },
+    { id: 7, name: "Ms Rohitha KR", designation: "Lab Assistant" },
+    { id: 8, name: "Shakeena P S", designation: "Lab Assistant" },
+    { id: 9, name: "Mr. Devan M P", designation: "Lab Assistant" },
 ];
 
 export default function FacultyDetailsPage() {
@@ -212,12 +267,86 @@ export default function FacultyDetailsPage() {
                             </p>
 
                             <span className="text-[9px] font-semibold uppercase tracking-[0.18em] text-[#927B4D]">
-                                Department of ECE
+                                Department of AI &apos; ML
                             </span>
                         </div>
                     </div>
                 </section>
             </main>
+            {/* =========================================================
+    LAB FACULTY SECTION
+========================================================= */}
+
+            <section className="bg-[#faf7f2] px-4 py-16 sm:px-6 lg:px-8">
+                <div className="mx-auto max-w-7xl">
+
+                    {/* Section Heading */}
+                    <div className="mb-10 text-center">
+                        <span className="mb-3 inline-block text-xs font-semibold uppercase tracking-[0.25em] text-[#a58b52]">
+                            Department Team
+                        </span>
+
+                        <h2 className="font-display text-3xl font-semibold text-[#20235A] sm:text-4xl">
+                            Laboratory Staff
+                        </h2>
+
+                        <div className="mx-auto mt-4 h-[2px] w-16 bg-[#D2B87C]" />
+
+                        <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-600">
+                            Meet the dedicated laboratory staff who support the department's
+                            practical learning and laboratory activities.
+                        </p>
+                    </div>
+
+                    {/* Lab Faculty Table */}
+                    <div className="overflow-hidden rounded-xl border border-[#20235A]/10 bg-white shadow-sm">
+
+                        {/* Desktop Table */}
+                        <div className="overflow-x-auto">
+                            <table className="w-full min-w-[600px] border-collapse text-left">
+                                <thead>
+                                    <tr className="bg-[#20235A] text-white">
+                                        <th className="w-24 px-6 py-5 text-center text-xs font-semibold uppercase tracking-wider">
+                                            SI No
+                                        </th>
+
+                                        <th className="px-6 py-5 text-xs font-semibold uppercase tracking-wider">
+                                            Name
+                                        </th>
+
+                                        <th className="px-6 py-5 text-xs font-semibold uppercase tracking-wider">
+                                            Designation
+                                        </th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    {labFacultyMembers.map((faculty, index) => (
+                                        <tr
+                                            key={faculty.id}
+                                            className={`border-b border-gray-100 transition-colors last:border-0 hover:bg-[#faf7f2] ${index % 2 === 0 ? "bg-white" : "bg-gray-50/50"
+                                                }`}
+                                        >
+                                            <td className="px-6 py-4 text-center text-sm font-medium text-[#20235A]">
+                                                {String(faculty.id).padStart(2, "0")}
+                                            </td>
+
+                                            <td className="px-6 py-4 text-sm font-semibold text-gray-800">
+                                                {faculty.name}
+                                            </td>
+
+                                            <td className="px-6 py-4 text-sm text-gray-600">
+                                                {faculty.designation}
+                                            </td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
 
             <FooterSection />
         </>
