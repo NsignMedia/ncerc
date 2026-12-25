@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import McaNavigation from "./mcanavigation/mcanavigation";
 import Image from "next/image";
-
+import { asset } from "@/lib/asset";
 export const metadata: Metadata = {
     title: "Best MCA Colleges in Kerala | MCA Colleges in Kerala, Thrissur",
 
@@ -137,29 +137,31 @@ const Page = () => {
                         {/* Hero Image */}
                         <div className="relative min-h-[450px] overflow-hidden lg:min-h-full">
                             <Image
-                                src="https://i.pinimg.com/1200x/56/f0/94/56f0948a321f717f084a768fc5a888d2.jpg"
-                                alt="Students working with computers"
+                                src={asset("/images/dpt/mca/Mca_Hero_img.webp")}
+                                alt="Advanced computer science and technology"
                                 fill
                                 priority
-                                sizes="(min-width: 1024px) 45vw, 100vw"
-                                className="absolute inset-0 h-full w-full object-cover object-center"
+                                sizes="(max-width: 1024px) 100vw, 45vw"
+                                className="object-cover"
                             />
 
                             <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/20 to-transparent" />
 
                             <div className="absolute bottom-8 left-8 right-8 border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7">
-                                <div className="flex items-start justify-between gap-5">
-                                    <div>
-                                        <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
-                                            Computing Education
-                                        </span>
+                                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
+                                    <div className="flex items-start justify-between gap-5">
+                                        <div>
+                                            <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
+                                                Computing Education
+                                            </span>
 
-                                        <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
-                                            Knowledge, innovation and technology for tomorrow.
-                                        </p>
+                                            <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white text-left">
+                                                Knowledge, innovation and technology for tomorrow.
+                                            </p>
+                                        </div>
+
+                                        <Laptop className="mt-1 h-6 w-6 shrink-0 text-[#D2B87C]" />
                                     </div>
-
-                                    <Laptop className="mt-1 h-6 w-6 shrink-0 text-[#D2B87C]" />
                                 </div>
                             </div>
                         </div>
@@ -293,7 +295,7 @@ const Page = () => {
                                 <div className="mx-auto max-w-[340px] overflow-hidden border border-[#D2B87C]/40 bg-white p-3 shadow-xl lg:mx-0">
                                     <div className="relative aspect-[4/5] overflow-hidden bg-[#EAE6DE]">
                                         <Image
-                                            src="/images/dpt/mca/faculty/SSM.jpg"
+                                            src={asset("/images/dpt/mca/Hod_mca.webp")}
                                             alt="Dr. Sudheer Sankara Marar, Professor and Head of MCA"
                                             fill
                                             sizes="(max-width: 1024px) 80vw, 340px"

@@ -7,55 +7,62 @@ import FooterSection from "@/components/home/FooterSection";
 import McaNavigation from "../mcanavigation/mcanavigation";
 import {
     ArrowUpRight,
-
-    Users
+    Download,
+    Users, FileText
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 const FACULTY_BASE =
     "/mca/faculty-profile/faculty_details";
 
 const facultyMembers = [
     {
+        id: 7,
+        name: "Dr. Sudheer S Marar",
+        designation: "Professor and HOD",
+        image: asset("/images/dpt/mca/Hod_mca.webp"),
+        href: '#',
+    },
+    {
+        id: 4,
+        name: "Dr. Pramod K",
+        designation: "Senior Assistant Professor",
+        image: asset("/images/dpt/mca/faculty/Dr. Promod.png"),
+        href: `${FACULTY_BASE}/pramod_k`,
+    },
+    {
         id: 1,
-        name: "Aparna A",
+        name: "Ms. Aparna A",
         designation: "Assistant Professor",
-        image:
-            "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        image: asset("/images/dpt/mca/faculty/Ms.+Aparna.png"),
         href: `${FACULTY_BASE}/aparna_a`,
     },
     {
         id: 2,
-        name: "Divya P",
+        name: "Ms. Divya P",
         designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        image: asset("/images/dpt/mca/faculty/Ms. Divya.png"),
         href: `${FACULTY_BASE}/divya_p`,
     },
     {
         id: 3,
-        name: "Ashish L",
+        name: "Mr. Ashish L",
         designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        image: asset("/images/dpt/mca/faculty/Mr. Ashish.png"),
         href: `${FACULTY_BASE}/ashish_l`,
     },
-    {
-        id: 4,
-        name: "Pramod K",
-        designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
-        href: `${FACULTY_BASE}/pramod_k`,
-    },
+
     {
         id: 5,
-        name: "Sumi M",
+        name: "Ms Sumi M",
         designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        image: asset("/images/dpt/mca/faculty/Ms. Sumi.png"),
         href: `${FACULTY_BASE}/sumi_m`,
     },
     {
         id: 6,
-        name: "Sreeji K B",
+        name: "Ms Sreeji K B",
         designation: "Assistant Professor",
-        image: "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg",
+        image: asset("/images/dpt/mca/faculty/Ms. Sreeji.png"),
         href: `${FACULTY_BASE}/sreeji_k_b`,
     },
 
@@ -236,6 +243,72 @@ export default function Page() {
                             <span className="text-[9px] font-semibold uppercase tracking-[0.18em] text-[#927B4D]">
                                 Department of ASH
                             </span>
+                        </div>
+                    </div>
+                </section>
+
+
+                {/* Faculty Document */}
+                <section className="bg-[#FAF7F2] px-5 pb-16 sm:px-8 lg:px-12 lg:pb-20">
+                    <div className="mx-auto max-w-7xl">
+
+                        <div className="border-t border-[#DED7C9] pt-10">
+
+                            {/* Section Label */}
+                            <div className="mb-6 flex items-center gap-3">
+                                <span className="text-[11px] font-semibold tracking-[0.2em] text-[#927B4D]">
+                                    02
+                                </span>
+                                <span className="h-px w-8 bg-[#D2B87C]" />
+                                <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#927B4D]">
+                                    Faculty Documentation
+                                </span>
+                            </div>
+
+                            {/* Document Card */}
+                            <div className="flex flex-col gap-6 border border-[#E5DED1] bg-white p-5 transition-colors duration-300 hover:border-[#C9AD70] sm:flex-row sm:items-center sm:justify-between sm:p-7">
+
+                                <div className="flex items-center gap-5">
+                                    {/* Document Icon */}
+                                    <div className="flex h-14 w-14 shrink-0 items-center justify-center bg-[#20235A]">
+                                        <FileText
+                                            className="h-6 w-6 text-[#D2B87C]"
+                                            strokeWidth={1.4}
+                                        />
+                                    </div>
+
+                                    {/* Document Details */}
+                                    <div>
+                                        <span className="text-[9px] font-semibold uppercase tracking-[0.18em] text-[#927B4D]">
+                                            Official Document
+                                        </span>
+
+                                        <h3 className="mt-1 font-serif text-xl leading-snug text-[#20235A] sm:text-2xl">
+                                            Faculty List of Past 3 Years
+                                        </h3>
+
+                                        <p className="mt-2 text-xs leading-5 text-[#77747A]">
+                                            Faculty details and academic records · PDF
+                                        </p>
+                                    </div>
+                                </div>
+
+                                {/* Download Action */}
+                                <a
+                                    href={asset("/documents/dept/Mca/Faculty-List-of-past-3-years.pdf")}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="group inline-flex w-full shrink-0 items-center justify-center gap-3 border border-[#20235A] bg-[#20235A] px-6 py-4 text-xs font-semibold uppercase tracking-[0.13em] text-white transition-all duration-300 hover:border-[#927B4D] hover:bg-[#927B4D] sm:w-auto"
+                                >
+                                    View Document
+
+                                    <Download
+                                        className="h-4 w-4 transition-transform duration-300 group-hover:translate-y-0.5"
+                                        strokeWidth={1.7}
+                                    />
+                                </a>
+
+                            </div>
                         </div>
                     </div>
                 </section>

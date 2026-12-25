@@ -15,7 +15,7 @@ import {
     Search,
 } from "lucide-react";
 import React from "react";
-
+import { asset } from "@/lib/asset";
 export const metadata: Metadata = {
     title: "Best CSE Colleges in Kerala | M.Tech CSE Colleges in Kerala",
 
@@ -140,10 +140,8 @@ const MTechCSEPage = () => {
                                     <span className="block">& Engineering</span>
                                 </h1>
 
-                                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
-                                    An advanced postgraduate programme focused on efficient
-                                    computing, resource optimisation, emerging technologies,
-                                    advanced systems, and research-driven problem solving.
+                                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
+                                    An advanced-level postgraduate programme designed to develop expertise in efficient computing, resource optimisation, advanced computer systems and emerging technologies. Established in 2011, the programme prepares students for research-driven problem-solving, making NCERC a choice to consider among M.Tech CSE colleges in Kerala.
                                 </p>
 
                                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -165,7 +163,7 @@ const MTechCSEPage = () => {
                             {/* Hero Image */}
                             <div className="relative min-h-[430px] w-full overflow-hidden lg:min-h-full">
                                 <Image
-                                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=90"
+                                    src={asset("/images/dpt/Mtech-Cse/Mtech_Cse_Hero_Img.webp")}
                                     alt="Advanced computer science and technology"
                                     fill
                                     priority
@@ -175,14 +173,14 @@ const MTechCSEPage = () => {
 
                                 <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/30 to-transparent lg:from-[#20235A] lg:via-[#20235A]/10 lg:to-transparent" />
 
-                                <div className="absolute bottom-8 left-8 right-8 border border-white/20 bg-[#20235A]/70 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7">
+                                <div className="absolute bottom-8 left-8 right-8 hidden border border-white/20 bg-[#20235A]/75 p-6 backdrop-blur-md sm:left-10 sm:right-10 sm:p-7 lg:block">
                                     <div className="flex items-start justify-between gap-5">
                                         <div>
                                             <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
                                                 Programme Focus
                                             </span>
 
-                                            <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white">
+                                            <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white text-left">
                                                 Advanced computing, systems, algorithms & research.
                                             </p>
                                         </div>
@@ -232,20 +230,14 @@ const MTechCSEPage = () => {
                                 Building deeper expertise for the next generation of computing.
                             </h2>
 
-                            <div className="mt-8 space-y-6 text-[16px] leading-8 text-[#1E1917]/65 sm:text-[17px]">
+                            <div className="mt-8 space-y-6 text-[16px] leading-8 text-[#1E1917]/65 sm:text-[17px] ">
                                 <p>
-                                    Department of Computer Science and Engineering has started
-                                    this PG Programme from the year 2011. In the current scenario
-                                    of various computing devices, the importance of efficient
-                                    computing with resource optimization is becoming more and
-                                    more relevant.
+                                    The Department of Computer Science and Engineering at NCERC offers an M.Tech programme, making it a notable option for students exploring an M.Tech Computer Science College in Thrissur. Established in 2011, the programme focuses on efficient computing, resource optimisation and emerging technologies.
                                 </p>
 
                                 <p>
-                                    The need for advancements in architecture and integrating
-                                    computer hardware, software, algorithms, data management,
-                                    simulation etc., is being increasingly felt. It is in this
-                                    context that this programme assumes relevance.
+                                    Its curriculum integrates computer hardware, software, algorithms, data management and simulation, while providing research opportunities in Natural Language Processing, Data Mining, Image Processing and High-Performance Computing.
+
                                 </p>
                             </div>
                         </div>
@@ -268,13 +260,11 @@ const MTechCSEPage = () => {
                                 </div>
 
                                 <h2 className="max-w-2xl font-serif text-[40px] leading-[1.06] tracking-[-0.025em] text-[#20235A] sm:text-[52px]">
-                                    From computing fundamentals to advanced systems.
+                                    From advanced algorithms to high-performance computing.
                                 </h2>
 
                                 <p className="mt-7 max-w-xl text-[16px] leading-8 text-[#1E1917]/65">
-                                    The curriculum is designed to develop advanced understanding
-                                    across operating systems, databases, algorithms,
-                                    architectures, networks, and computer systems performance.
+                                    The M.Tech CSE curriculum combines theoretical knowledge with hands-on learning in Advanced Operating Systems, DBMS, Computer Architecture, Algorithms, Computer Networks and Systems Performance Analysis. Designed for students exploring an M.Tech CSE College in Kerala, the programme builds expertise in resource optimisation, efficient computing and emerging technologies.
                                 </p>
                             </div>
 
@@ -339,13 +329,11 @@ const MTechCSEPage = () => {
                                 </div>
 
                                 <h2 className="mt-6 font-serif text-[40px] leading-[1.05] tracking-[-0.025em] text-[#20235A] sm:text-[50px]">
-                                    Areas of advanced study.
+                                    Advanced Computing and Specialised Learning
                                 </h2>
 
                                 <p className="mt-6 max-w-md text-[15px] leading-8 text-[#1E1917]/60">
-                                    The programme brings together theoretical foundations and
-                                    hands-on learning across key areas of modern computer
-                                    science.
+                                    As part of the M.Tech CSE programme at an emerging M.Tech CSE College in Kerala, students gain theoretical and practical expertise in Advanced Operating Systems, DBMS, Algorithms, Computer Architecture, Computer Networks, Optical Networks and Computer Systems Performance Analysis.
                                 </p>
 
                                 <div className="mt-9 inline-flex items-center gap-3 border border-[#20235A]/15 px-5 py-3">
@@ -384,11 +372,18 @@ const MTechCSEPage = () => {
                 {/* =========================================================
             RESEARCH
         ========================================================== */}
-                <section className="bg-[#20235A]">
-                    <div className="mx-auto max-w-[1440px] px-6 py-20 sm:px-10 lg:px-16 lg:py-28">
-                        <div className="grid gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
+
+                <section className="relative overflow-hidden bg-[#20235A]">
+                    <div className="pointer-events-none absolute -right-32 -top-32 h-[450px] w-[450px] rounded-full border border-white/[0.06]" />
+                    <div className="pointer-events-none absolute -right-20 -top-20 h-[330px] w-[330px] rounded-full border border-white/[0.06]" />
+
+                    <div className="relative mx-auto max-w-[1440px] px-6 py-20 sm:px-10 lg:px-16 lg:py-28">
+
+                        {/* Heading */}
+                        <div className="grid gap-8 border-b border-white/15 pb-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-20 lg:pb-16">
+
                             <div>
-                                <div className="flex items-center gap-3">
+                                <div className="mb-7 flex items-center gap-3">
                                     <span className="h-px w-10 bg-[#D2B87C]" />
 
                                     <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
@@ -396,49 +391,64 @@ const MTechCSEPage = () => {
                                     </span>
                                 </div>
 
-                                <h2 className="mt-7 max-w-xl font-serif text-[40px] leading-[1.06] tracking-[-0.025em] text-white sm:text-[52px]">
-                                    Research that explores what computing can become.
+                                <h2 className="max-w-3xl font-serif text-[38px] font-normal leading-[1.1] tracking-[-0.025em] text-white sm:text-5xl lg:text-[60px]">
+                                    Exploring the Frontiers of
+                                    <span className="text-[#D2B87C]"> Computer Science.</span>
                                 </h2>
-
-                                <p className="mt-7 max-w-lg text-[16px] leading-8 text-white/60">
-                                    Students will get an opportunity to participate in projects
-                                    related to emerging and advanced areas of computer science,
-                                    creating opportunities to explore research-driven
-                                    applications and technologies.
-                                </p>
                             </div>
 
-                            <div className="grid gap-px overflow-hidden border border-white/10 bg-white/10 sm:grid-cols-2">
-                                {researchAreas.map((area, index) => {
-                                    const Icon = area.icon;
+                            <div className="lg:pb-2">
+                                <p className="max-w-xl text-[14px] leading-7 text-white/65 sm:text-base sm:leading-8">
+                                    At an M.Tech Computer Science College in Thrissur, research opportunities help students explore emerging fields such as Natural Language Processing, Data Mining and Business Intelligence, Image Processing, Clustering, Multi-core Processing and High-Performance Computing through practical projects and research-driven applications.
+                                </p>
+                            </div>
+                        </div>
 
-                                    return (
-                                        <div
-                                            key={area.title}
-                                            className="group bg-[#20235A] p-7 transition-colors duration-300 hover:bg-[#292c69] sm:p-8"
-                                        >
-                                            <div className="flex items-start justify-between gap-4">
-                                                <div className="flex h-11 w-11 items-center justify-center border border-[#D2B87C]/30">
-                                                    <Icon className="h-5 w-5 text-[#D2B87C]" />
-                                                </div>
+                        {/* Research Areas */}
+                        <div className="grid gap-0 sm:grid-cols-2 lg:grid-cols-3">
+                            {researchAreas.map((area, index) => {
+                                const Icon = area.icon;
 
-                                                <span className="font-serif text-sm text-white/25">
-                                                    {String(index + 1).padStart(2, "0")}
-                                                </span>
+                                return (
+                                    <div
+                                        key={area.title}
+                                        className="group relative flex min-h-[220px] flex-col justify-between border-b border-white/15 py-8 sm:px-7 sm:py-9 lg:min-h-[245px] lg:px-9 lg:py-10 lg:[&:nth-child(3n+1)]:pl-0 lg:[&:nth-child(3n)]:pr-0 lg:[&:nth-child(3n+2)]:border-l lg:[&:nth-child(3n+2)]:border-white/15 lg:[&:nth-child(3n+2)]:pl-9 lg:[&:nth-child(3n)]:border-l lg:[&:nth-child(3n)]:border-white/15"
+                                    >
+                                        <div className="flex items-start justify-between">
+                                            <div className="flex h-12 w-12 items-center justify-center border border-[#D2B87C]/35 transition-colors duration-300 group-hover:bg-[#D2B87C]">
+                                                <Icon className="h-5 w-5 text-[#D2B87C] transition-colors duration-300 group-hover:text-[#20235A]" />
                                             </div>
 
-                                            <h3 className="mt-9 max-w-xs font-serif text-[25px] leading-tight text-white">
+                                            <span className="font-serif text-[30px] text-white/20 transition-colors duration-300 group-hover:text-[#D2B87C]">
+                                                {String(index + 1).padStart(2, "0")}
+                                            </span>
+                                        </div>
+
+                                        <div className="mt-10">
+                                            <h3 className="max-w-sm font-serif text-[23px] leading-snug text-white transition-colors duration-300 group-hover:text-[#D2B87C] sm:text-[25px]">
                                                 {area.title}
                                             </h3>
 
-                                            <div className="mt-7 h-px w-8 bg-[#D2B87C]/50 transition-all duration-300 group-hover:w-14" />
+                                            <div className="mt-5 h-px w-8 bg-[#D2B87C]/50 transition-all duration-300 group-hover:w-16" />
                                         </div>
-                                    );
-                                })}
-                            </div>
+                                    </div>
+                                );
+                            })}
+                        </div>
+
+                        {/* Bottom Accent */}
+                        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/15 pt-7">
+                            <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/40">
+                                Research · Innovation · Advanced Computing
+                            </span>
+
+                            <span className="text-xs text-[#D2B87C]">
+                                M.Tech Computer Science
+                            </span>
                         </div>
                     </div>
                 </section>
+
 
                 {/* =========================================================
             RESEARCH STATEMENT
@@ -469,32 +479,8 @@ const MTechCSEPage = () => {
                     </div>
                 </section>
 
-                {/* =========================================================
-            CTA
-        ========================================================== */}
-                <section className="bg-[#F2EFE8]">
-                    <div className="mx-auto max-w-[1440px] px-6 py-20 sm:px-10 lg:px-16 lg:py-24">
-                        <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
-                            <div>
-                                <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
-                                    Explore NCERC
-                                </span>
 
-                                <h2 className="mt-5 max-w-3xl font-serif text-[36px] leading-tight tracking-[-0.025em] text-[#20235A] sm:text-[46px]">
-                                    Discover more about postgraduate education at NCERC.
-                                </h2>
-                            </div>
 
-                            <Link
-                                href="/"
-                                className="group flex w-fit items-center gap-4 bg-[#20235A] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#171946]"
-                            >
-                                Explore NCERC
-                                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                            </Link>
-                        </div>
-                    </div>
-                </section>
             </main>
 
             <FooterSection />

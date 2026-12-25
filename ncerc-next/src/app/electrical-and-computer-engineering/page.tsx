@@ -361,109 +361,78 @@ const Page = () => {
         >
           <div className="mx-auto max-w-[1440px]">
             {/* Section Heading */}
-            <div className="mb-12 flex items-center gap-4 sm:mb-16">
+            <div className="mb-10 flex items-center gap-4 sm:mb-14">
               <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
               <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
                 Leadership &amp; Vision
               </p>
             </div>
 
-            <div className="grid items-start gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
-              {/* HOD Profile */}
-              <aside className="h-fit bg-[#20235A] p-6 text-white sm:p-9 lg:sticky lg:top-28">
-                {/* HOD Photograph */}
-                <div className="relative mx-auto aspect-[4/5] w-full max-w-[360px] overflow-hidden border border-[#D2B87C]/30 bg-white/5">
-                  <Image
-                    src="\images\dpt\electrical-and-electronics-engineering\img\faculty\drjohnson.webp"
-                    alt="Dr. Johnson Y, Professor and Head of the Department of Electrical and Computer Engineering"
-                    fill
-                    sizes="(min-width: 1024px) 30vw, (min-width: 640px) 60vw, 90vw"
-                    className="object-cover object-top"
-                  />
-
-                  {/* Subtle Image Overlay */}
-                  <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-[#20235A]/50 to-transparent" />
-                </div>
-
-                {/* Profile Details */}
-                <div className="mt-8">
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
-                    Head of Department
-                  </p>
-
-                  <h2 className="mt-3 font-serif text-[32px] leading-tight tracking-[-0.02em] sm:text-[38px]">
-                    Dr. Johnson Y
-                  </h2>
-
-                  <p className="mt-3 text-sm font-medium text-white/75">
-                    Professor and Head
-                  </p>
-
-                  <div className="my-6 h-px bg-white/15" />
-
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                    Qualifications
-                  </p>
-
-                  <p className="mt-3 text-[14px] leading-7 text-white/75">
-                    Postdoc, PhD, M. Tech, B. Tech, DIM, MCP, MIE
-                  </p>
-                </div>
-
-                {/* Highlighted Quote */}
-                <div className="mt-8 border-l-2 border-[#D2B87C] pl-5">
-                  <p className="font-serif text-[20px] italic leading-relaxed text-white/90">
-                    “We strongly encourage innovation in research and in teaching.”
-                  </p>
-                </div>
-
-                <div className="mt-8 flex items-center gap-3 border-t border-white/15 pt-6">
-                  <span className="h-2 w-2 shrink-0 rounded-full bg-[#D2B87C]" />
-                  <span className="text-[10px] font-medium uppercase tracking-[0.14em] text-white/50">
-                    Electrical &amp; Computer Engineering
-                  </span>
-                </div>
-              </aside>
-
-              {/* HOD Message */}
-              <div className="min-w-0">
+            <div className="mx-auto max-w-5xl">
+              {/* Message Introduction */}
+              <div className="max-w-4xl">
                 <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
                   A Message to Our Students
                 </span>
 
-                <h3 className="mt-5 max-w-3xl font-serif text-[32px] leading-[1.15] tracking-[-0.025em] text-[#20235A] sm:text-[42px] lg:text-[48px]">
+                <h2 className="mt-5 font-serif text-[34px] leading-[1.15] tracking-[-0.025em] text-[#20235A] sm:text-[44px] lg:text-[52px]">
                   Welcome to the Department of Electrical and Computer Engineering
                   <span className="text-[#8F7746]">, NCERC.</span>
-                </h3>
+                </h2>
 
                 <div className="mt-8 h-px w-20 bg-[#D2B87C]" />
+              </div>
 
-                <div className="mt-8 space-y-6">
-                  <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                    Our department is committed to nurturing talented engineers by providing a strong academic foundation in electrical engineering.  From the very beginning, we strive to create a dynamic learning environment that encourages innovation, research and technical excellence while maintaining strong collaborations with industry. The department is equipped with excellent infrastructure, modern laboratories, and a team of highly qualified and dedicated faculty members. Our faculty members actively guide and mentor students, ensuring a supportive learning environment through regular interaction among students, parents, and staff. With the assistance of our Training and Placement Cell, we work continuously to enhance the employability and career prospects of our students.
+              {/* HOD Message */}
+              <div className="mt-9 space-y-6 sm:mt-11">
+                <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px] sm:leading-9">
+                  Our department is committed to nurturing talented engineers by
+                  providing a strong academic foundation in electrical engineering.
+                  From the very beginning, we strive to create a dynamic learning
+                  environment that encourages innovation, research and technical
+                  excellence while maintaining strong collaborations with industry.
+                  The department is equipped with excellent infrastructure, modern
+                  laboratories, and a team of highly qualified and dedicated faculty
+                  members. Our faculty members actively guide and mentor students,
+                  ensuring a supportive learning environment through regular
+                  interaction among students, parents, and staff. With the assistance
+                  of our Training and Placement Cell, we work continuously to enhance
+                  the employability and career prospects of our students.
+                </p>
+
+                <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px] sm:leading-9">
+                  I wish to appreciate the team of faculty members and the students
+                  for their brilliant and tireless efforts. Students in the Electrical
+                  and Computer Engineering program are exposed to a wide range of
+                  areas such as Power Systems, Electrical Machines, Control Systems
+                  etc. We give special focus to the link between electrical
+                  technologies and the AI &amp; ML related technologies by conducting
+                  appropriate workshops, seminars etc so that the student can enter
+                  the modern industrial world with more confidence. Depending on
+                  their interests, students may pursue higher studies or explore
+                  career opportunities in research and development, software and
+                  hardware design, system development, automation, data-driven
+                  technologies, and advanced computing applications. We strongly
+                  encourage innovation in research and in teaching.
+                </p>
+
+                <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px] sm:leading-9">
+                  I extend my sincere wishes to all students and faculty members for
+                  a successful and enriching academic journey.
+                </p>
+              </div>
+
+              {/* Closing Signature */}
+              <div className="mt-12 flex items-center gap-4 border-t border-[#20235A]/15 pt-7 sm:mt-14">
+                <div className="h-12 w-1 shrink-0 bg-[#D2B87C]" />
+
+                <div>
+                  <p className="font-serif text-[22px] text-[#20235A]">
+                    Dr. Sobha Manakkal
                   </p>
-
-                  <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                    I wish to appreciate the team of faculty members and the students for their brilliant and tireless efforts. Students in the Electrical and Computer Engineering program are exposed to a wide range of areas such as Power Systems, Electrical Machines, Control Systems etc. We give special focus to the link between electrical technologies and the AI &amp; ML related technologies by conducting appropriate workshops, seminars etc so that the student can enter the modern industrial world with more confidence. Depending on their interests, students may pursue higher studies or explore career opportunities in research and development, software and hardware design, system development, automation, data-driven technologies, and advanced computing applications. We strongly encourage innovation in research and in teaching.
-
+                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8F7746]">
+                    Professor and Head · ECE
                   </p>
-
-                  <p className="text-[15px] leading-8 text-[#1E1917]/75 sm:text-[16px]">
-                    I extend my sincere wishes to all students and faculty members for a successful and enriching academic journey.
-                  </p>
-                </div>
-
-                {/* Closing Signature */}
-                <div className="mt-10 flex items-center gap-4 border-t border-[#20235A]/15 pt-7">
-                  <div className="h-12 w-1 shrink-0 bg-[#D2B87C]" />
-                  <div>
-                    <p className="font-serif text-[20px] text-[#20235A]">
-                      Dr. Johnson Y
-                    </p>
-                    <p className="mt-1 text-[11px] font-medium uppercase tracking-[0.15em] text-[#8F7746]">
-                      Professor and Head · ECE
-                    </p>
-                  </div>
                 </div>
               </div>
             </div>

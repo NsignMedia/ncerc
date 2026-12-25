@@ -331,6 +331,118 @@ export default function FacultyDetailsPage() {
                 </section>
             </main>
 
+            {/* Lab Faculty Section */}
+            <section
+                id="lab-faculty"
+                className="border-t border-[#DED7C9] bg-white px-5 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24"
+            >
+                <div className="mx-auto max-w-[1440px]">
+                    {/* Section Heading */}
+                    <div className="mb-10 flex flex-col justify-between gap-5 sm:mb-12 sm:flex-row sm:items-end">
+                        <div>
+                            <div className="mb-5 flex items-center gap-3">
+                                <span className="h-px w-9 bg-[#8F7746]" />
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8F7746]">
+                                    Technical Support Team
+                                </p>
+                            </div>
+
+                            <h2 className="font-serif text-3xl leading-tight tracking-tight text-[#20235A] sm:text-4xl lg:text-[42px]">
+                                Lab Faculty
+                            </h2>
+
+                            <p className="mt-3 max-w-xl text-sm leading-7 text-[#1E1917]/65">
+                                Meet the laboratory support staff contributing to practical
+                                learning and the smooth functioning of departmental laboratories.
+                            </p>
+                        </div>
+
+                        {/* Faculty Count */}
+                        <div className="flex items-center gap-3 border-l-2 border-[#D2B87C] pl-4">
+                            <p className="font-serif text-3xl text-[#20235A]">03</p>
+                            <p className="text-[10px] font-semibold uppercase leading-5 tracking-[0.15em] text-[#8F7746]">
+                                Laboratory
+                                <br />
+                                Staff Members
+                            </p>
+                        </div>
+                    </div>
+
+                    {/* Lab Faculty Table */}
+                    <div className="overflow-hidden border border-[#DED7C9]">
+                        <div className="overflow-x-auto">
+                            <table className="w-full min-w-[600px] border-collapse text-left">
+                                <thead>
+                                    <tr className="bg-[#20235A]">
+                                        <th className="w-[120px] px-6 py-5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                                            Sl. No.
+                                        </th>
+                                        <th className="px-6 py-5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                                            Name
+                                        </th>
+                                        <th className="px-6 py-5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                                            Designation
+                                        </th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    {[
+                                        {
+                                            id: "01",
+                                            name: "Ms Anila M",
+                                            designation: "Lab Assistant",
+                                        },
+                                        {
+                                            id: "02",
+                                            name: "Mr. Arun Raj C R",
+                                            designation: "Lab Assistant (Physics)",
+                                        },
+                                        {
+                                            id: "03",
+                                            name: "Ms. Renjini K P",
+                                            designation: "Lab Assistant (Physics)",
+                                        },
+                                    ].map((staff, index) => (
+                                        <tr
+                                            key={staff.id}
+                                            className={`border-t border-[#DED7C9] transition-colors hover:bg-[#F2EFE8] ${index % 2 === 0 ? "bg-white" : "bg-[#FAF8F4]"
+                                                }`}
+                                        >
+                                            <td className="px-6 py-6 font-serif text-lg text-[#8F7746]">
+                                                {staff.id}
+                                            </td>
+
+                                            <td className="px-6 py-6 text-sm font-semibold text-[#20235A]">
+                                                {staff.name}
+                                            </td>
+
+                                            <td className="px-6 py-6">
+                                                <span className="inline-flex items-center border border-[#D2B87C]/50 bg-[#F2EFE8] px-3 py-1.5 text-[11px] font-medium text-[#6F5B35]">
+                                                    {staff.designation}
+                                                </span>
+                                            </td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    {/* Footer Note */}
+                    <div className="mt-5 flex items-center justify-between gap-4">
+                        <p className="text-[11px] leading-6 text-[#1E1917]/50">
+                            Laboratory staff supporting practical sessions and departmental
+                            academic activities.
+                        </p>
+
+                        <span className="hidden shrink-0 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8F7746] sm:block">
+                            Laboratory Team
+                        </span>
+                    </div>
+                </div>
+            </section>
+
             <FooterSection />
         </>
     );
