@@ -15,6 +15,7 @@ import {
 import SiteHeader from '@/components/header/SiteHeader';
 import FooterSection from '@/components/home/FooterSection';
 import React from 'react';
+import { asset } from "@/lib/asset";
 
 const objectives = [
     "To facilitate interaction between Alumni and Departments of Nehru College of Engineering and Research Centre.",
@@ -42,19 +43,19 @@ const additionalObjectives = [
 
 const galleryImages = [
     {
-        src: "https://ncerc.ac.in/images/alumni/1.jpg",
+        src: asset("images/alumins/1.jpg"),
         alt: "NCERC Alumni Meet",
     },
     {
-        src: "https://ncerc.ac.in/images/alumni/2.jpg",
+        src: asset("images/alumins/2.jpg"),
         alt: "NCERC Alumni Meet",
     },
     {
-        src: "https://ncerc.ac.in/images/alumni/3.jpg",
+        src: asset("images/alumins/3.jpg"),
         alt: "NCERC Alumni Meet",
     },
     {
-        src: "https://ncerc.ac.in/images/alumni/alumni2022.jpeg",
+        src: asset("images/alumins/alumni2022.jpeg"),
         alt: "NCERC Alumni Meet 2022",
     },
 ];
@@ -455,7 +456,7 @@ const Page = () => {
                             </div>
 
                             <a
-                                href="https://ncerc.ac.in/gallerydetails.php?id=63"
+                                href="https://newdemo.ncerc.ac.in/gallerydetails.php?id=63"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="
