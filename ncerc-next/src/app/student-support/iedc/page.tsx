@@ -17,7 +17,7 @@ import {
     Target,
     Users,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import Iedcnavigation from "../../student-support/iedc/Iedcnavigation/navigation"
@@ -93,73 +93,73 @@ const executiveCommittee = [
         name: "Baisel Paul",
         role: "Nodal Officer I",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/baisel_paul_nodal_officer_I.jpg",
+            asset("images/iedc/baisel_paul_nodal_officer_I.jpg"),
     },
     {
         name: "Smita Unnikrishnan",
         role: "Nodal Officer II",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/smita_unnikrishnan_nodal_officer_II.jpg",
+            asset("images/iedc/smita_unnikrishnan_nodal_officer_II.jpg"),
     },
     {
         name: "Abhinav Babu",
         role: "Student Lead I",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/abhinav_babu_student_lead_I.jpg",
+            asset("images/iedc/abhinav_babu_student_lead_I.jpg"),
     },
     {
         name: "Anitta Valsan",
         role: "Student Lead II",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/anitta_valsan_student_lead_II.jpg",
+            asset("images/iedc/anitta_valsan_student_lead_II.jpg"),
     },
     {
         name: "Abhijith Vinu",
         role: "Quality and Operations Lead",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/abhijith_vinu_COO.jpg",
+            asset("images/iedc/abhijith_vinu_COO.jpg"),
     },
     {
         name: "Anirudh Babu",
         role: "Creative and Innovation Lead",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/anirudh_babu_creative_lead.jpg",
+            asset("images/iedc/anirudh_babu_creative_lead.jpg"),
     },
     {
         name: "Dazzal David",
         role: "Community Lead",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/dazzal_david_cd_community_lead.jpg",
+            asset("images/iedc/dazzal_david_cd_community_lead.jpg"),
     },
     {
         name: "Abhijith K",
         role: "Technology Lead",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/abhijith_k_technology_lead.jpg",
+            asset("images/iedc/abhijith_k_technology_lead.jpg"),
     },
     {
         name: "Arya K R",
         role: "Finance Lead",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/arya_kr_finance_lead.jpg",
+            asset("images/iedc/arya_kr_finance_lead.jpg"),
     },
     {
         name: "Ajith T U",
         role: "Branding and Marketing Lead",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/ajith_tu_branding_marketing_lead.jpg",
+            asset("images/iedc/ajith_tu_branding_marketing_lead.jpg"),
     },
     {
         name: "Nawal Akber",
         role: "Women Entrepreneurship Lead",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/nawal_akber_women_lead.jpg",
+            asset("images/iedc/nawal_akber_women_lead.jpg"),
     },
     {
         name: "Abhinav Shaji",
         role: "IPR and Research Lead",
         image:
-            "https://ncerc.ac.in/images/dpt/iedc/about/2024/abhinav_shaji_ipr_research_lead.jpg",
+            asset("images/iedc/abhinav_shaji_ipr_research_lead.jpg"),
     },
 ];
 

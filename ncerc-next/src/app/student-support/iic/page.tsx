@@ -13,14 +13,15 @@ import {
 } from "lucide-react";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
 const initiatives = [
     {
         number: "01",
         title: "VIKSIT BHARATH @ 2047",
         category: "IIC Initiative",
-        image: "https://ncerc.ac.in/images/iic/poster.jpg",
-        href: "https://ncerc.ac.in/iic.php#",
+        image: asset("images/iic/poster.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iic",
         description:
             "An initiative encouraging students to engage with the vision of a developed India and think about their role in shaping the nation's future.",
     },
@@ -28,8 +29,8 @@ const initiatives = [
         number: "02",
         title: "IIC REGIONAL MEET",
         category: "Regional Collaboration",
-        image: "https://ncerc.ac.in/images/iic/reg%20meet%2024.jpg",
-        href: "https://ncerc.ac.in/iic.php#",
+        image: asset("images/iic/reg meet 24.jpg"),
+        href: "https://ncerc.ac.in/iic#",
         description:
             "A regional platform that brings together innovation communities to exchange ideas, perspectives and experiences.",
     },
@@ -198,7 +199,7 @@ const page = () => {
 
                             <div className="flex items-center justify-center overflow-hidden rounded-xl bg-white px-2 py-6 sm:px-6 sm:py-8 lg:px-10 lg:py-10">
                                 <Image
-                                    src="https://ncerc.ac.in/images/iic/IIC_NCERC_NGI_Page_Header.png"
+                                    src={asset("images/iic/IIC-LOGO.png")}
                                     alt="Institution's Innovation Council - NCERC"
                                     width={1000}
                                     height={173}

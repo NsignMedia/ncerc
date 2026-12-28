@@ -11,7 +11,7 @@ import {
     Star,
     Users,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
@@ -21,7 +21,7 @@ const activities = [
         title: "JUL 26_KARGIL VIJAY DIWAS",
         date: "July 26, 2023",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1690357339.jpg",
+            asset("images/ncc/1690357339.jpeg"),
         link: "https://ncerc.ac.in/news/588",
     },
     {
@@ -29,7 +29,7 @@ const activities = [
         title: "JULY 17_WORLD DAY OF INTERNATIONAL JUSTICE",
         date: "July 17, 2023",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1689766142.jpg",
+            asset("images/ncc/1689766142.jpg"),
         link: "https://ncerc.ac.in/news/587",
     },
     {
@@ -37,7 +37,7 @@ const activities = [
         title: "Yoga Day 2023",
         date: "June 21, 2023",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/2023-JUN%2021_YOGA%20DAY.jpg",
+            asset("images/ncc/2023-JUN 21_YOGA DAY.jpg"),
         link: "https://ncerc.ac.in/news/560",
     },
     {
@@ -45,7 +45,7 @@ const activities = [
         title: "74th Republic Day Celebration",
         date: "January 26, 2023",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1675846635.jpeg",
+            asset("images/ncc/1675846635.jpeg"),
         link: "https://ncerc.ac.in/news/490",
     },
     {
@@ -54,7 +54,7 @@ const activities = [
             "Awareness Programs _ Anti Drugs Awareness Rally # NSS UNIT 209 _ NCC 23k Bn",
         date: "October 03, 2022",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1665462519.jpeg",
+            asset("images/ncc/1665462519.jpeg"),
         link: "https://ncerc.ac.in/news/418",
     },
 ];

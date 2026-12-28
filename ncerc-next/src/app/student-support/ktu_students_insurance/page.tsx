@@ -12,7 +12,7 @@ import {
     Users,
     WalletCards,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
@@ -72,13 +72,13 @@ const documents = [
         title: "KTU User Guide",
         description:
             "User manual explaining the Suraksha claim procedure for students.",
-        href: "https://ncerc.ac.in/documents/KTU%20Student%20Insurance/KTU%20User%20Manual%20Suraksha%20Claim%20for%20student%20v1.06082026.pdf",
+        href: asset("documents/circular/KTU User Manual Suraksha Claim for student v1.06082026.pdf"),
     },
     {
         title: "Circular",
         description:
             "Official circular related to the KTU Student Insurance scheme.",
-        href: "https://ncerc.ac.in/documents/KTU%20Student%20Insurance/Circular%20-%20KTU-SO_IN_CHARGE%28STUDENT_AFFAIRS%29-2583-2024.pdf",
+        href: asset("documents/circular/Circular - KTU-SO_IN_CHARGE(STUDENT_AFFAIRS)-2583-2024.pdf"),
     },
 ];
 

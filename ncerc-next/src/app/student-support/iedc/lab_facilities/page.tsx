@@ -14,7 +14,7 @@ import {
     Sparkles,
     Wrench,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import Iedcnavigation from "../../../student-support/iedc/Iedcnavigation/navigation"
@@ -26,8 +26,8 @@ const labFacilities = [
         title: "Lab and Equipment’s installed",
         description:
             "The IEDC laboratory provides students with dedicated equipment and facilities that support practical experimentation, innovation and prototype development.",
-        image: "https://ncerc.ac.in/images/dpt/iedc/lab/1.jpg",
-        href: "https://ncerc.ac.in/iedc/lab-news1",
+        image: asset("images/iedc/lab/1.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/lab-news1",
         icon: Settings2,
     },
     {
@@ -35,8 +35,8 @@ const labFacilities = [
         title: "Technical Training were given to the students",
         description:
             "Students receive technical training that helps them understand the available tools and equipment while developing practical skills for innovation and project work.",
-        image: "https://ncerc.ac.in/images/dpt/iedc/lab/2.jpg",
-        href: "https://ncerc.ac.in/iedc/lab-news2",
+        image: asset("images/iedc/lab/2.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/lab-news2",
         icon: Wrench,
     },
     {
@@ -44,8 +44,8 @@ const labFacilities = [
         title: "3D Printer is installed for the students",
         description:
             "A 3D printer is available for students to explore rapid prototyping and turn their ideas and concepts into tangible models.",
-        image: "https://ncerc.ac.in/images/dpt/iedc/lab/3.jpg",
-        href: "https://ncerc.ac.in/iedc/lab-news3",
+        image: asset("images/iedc/lab/3.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/lab-news3",
         icon: Printer,
     },
 ];

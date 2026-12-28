@@ -16,7 +16,7 @@ import {
     Sparkles,
     Trophy,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import Iedcnavigation from "../../../student-support/iedc/Iedcnavigation/navigation"
@@ -110,70 +110,70 @@ const patents = [
 const recognitionItems = [
     {
         number: "01",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/1.jpg",
+        image: asset("images/iedc/achievements/1.jpg"),
         title:
             "Mr. Rajkumar G become a member in Technical Evaluation Panel in the Competition and Received an award",
         href: "https://ncerc.ac.in/iedc/achivement-news1",
     },
     {
         number: "02",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/2.jpg",
+        image: asset("images/iedc/achievements/2.jpg"),
         title: "IICDC 2019 : TECHNICAL EVAUATION PANEL",
         href: "https://ncerc.ac.in/iedc/achivement-news2",
     },
     {
         number: "03",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/3.jpg",
+        image: asset("images/iedc/achievements/3.jpg"),
         title: "Certificate of Appreciation",
         href: "https://ncerc.ac.in/iedc/achivement-news3",
     },
     {
         number: "04",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/4.jpg",
+        image: asset("images/iedc/achievements/4.jpg"),
         title:
             "Ashish D - His project Mask & Gloves Incinerator is selected by KSUM (Kerala Start-Up Mission).",
         href: "https://ncerc.ac.in/iedc/achivement-news4",
     },
     {
         number: "05",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/5.jpg",
+        image: asset("images/iedc/achievements/5.jpg"),
         title: "Manufacturing and marketing 11 Automatic Hand sanitizer Dispenser",
         href: "https://ncerc.ac.in/iedc/achivement-news5",
     },
     {
         number: "06",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/6.jpg",
+        image: asset("images/iedc/achievements/6.jpg"),
         title: "Team Plasma for manufaturing waste incinerator box",
         href: "https://ncerc.ac.in/iedc/achivement-news6",
     },
     {
         number: "07",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/7.jpg",
+        image: asset("images/iedc/achievements/7.jpg"),
         title: "Young Entrepreneurs for starting your own Company",
         href: "https://ncerc.ac.in/iedc/achivement-news7",
     },
     {
         number: "08",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/8.jpg",
+        image: asset("images/iedc/achievements/8.jpg"),
         title: "Automatic Hand Sanitizer",
         href: "https://ncerc.ac.in/iedc/achivement-news8",
     },
     {
         number: "09",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/9.jpg",
+        image: asset("images/iedc/achievements/9.jpg"),
         title:
             "Team Shri Chakra received second place in AICTE Chattra Viswakarma Award by AICTE",
         href: "https://ncerc.ac.in/iedc/achivement-news9",
     },
     {
         number: "10",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/10.jpg",
+        image: asset("images/iedc/achievements/10.jpg"),
         title: "Second Position in AICTE - Chhatra Vishwakarama Awards 2020",
         href: "https://ncerc.ac.in/iedc/achivement-news10",
     },
     {
         number: "11",
-        image: "https://ncerc.ac.in/images/dpt/iedc/achivement/11.jpg",
+        image: asset("images/iedc/achievements/11.jpg"),
         title:
             "Kalpa Award (Best Researcher Award) From Bharat Education Excellence Awards",
         href: "https://ncerc.ac.in/iedc/achivement-news11",
@@ -538,7 +538,7 @@ const page = () => {
                             </div>
 
                             <Link
-                                 href="/student-support/iedc/startups"
+                                href="/student-support/iedc/startups"
                                 className="group inline-flex w-fit items-center gap-3 rounded-full bg-[#20235A] px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#171a48]"
                             >
                                 Explore Startups

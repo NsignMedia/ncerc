@@ -1,5 +1,4 @@
 "use client";
-
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -12,30 +11,31 @@ import {
 } from "lucide-react";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
+import { asset } from "@/lib/asset";
 
 const sportsActivities = [
     {
         number: "01",
         title: "Throwball Match by S2 MBA",
         date: "January 12, 2024",
-        image: "https://ncerc.ac.in/globalpannel/public/images/1711179074.jpeg",
-        href: "https://ncerc.ac.in/news/764",
+        image: asset("images/sports/1711179074.jpeg"),
+        href: "https://newdemo.ncerc.ac.in/news/764",
         category: "Throwball",
     },
     {
         number: "02",
         title: "FOOTBALL MATCH FIRST YEAR VS FINAL YEAR",
         date: "November 03, 2023",
-        image: "https://ncerc.ac.in/globalpannel/public/images/1711178489.jpg",
-        href: "https://ncerc.ac.in/news/763",
+        image: asset("images/sports/1711177783.jpeg"),
+        href: "https://newdemo.ncerc.ac.in/news/763",
         category: "Football",
     },
     {
         number: "03",
         title: "INTRA FOOTBALL MATCH MBA",
         date: "September 14, 2023",
-        image: "https://ncerc.ac.in/globalpannel/public/images/1711177783.jpeg",
-        href: "https://ncerc.ac.in/news/762",
+        image: asset("images/sports/1711178489.jpg"),
+        href: "https://newdemo.ncerc.ac.in/news/762",
         category: "Football",
     },
 ];

@@ -16,7 +16,7 @@ const magazine = {
     title: "NCERC MUSHROOMS 2023",
     year: "2023",
     type: "Institutional Magazine",
-    pdf: "https://ncerc.ac.in/downloads/magazine/Mushrooms%202023.pdf",
+    pdf: "https://newdemo.ncerc.ac.in/downloads/magazine/Mushrooms%202023.pdf",
 };
 
 const page = () => {

@@ -16,63 +16,62 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import Iedcnavigation from "../../../student-support/iedc/Iedcnavigation/navigation"
-
-
+import { asset } from "@/lib/asset";
 const startups = [
     {
         number: "01",
         title: "A Start-up named Prove was started by our Students with funding from KSUM",
-        image: "https://ncerc.ac.in/images/dpt/iedc/startup/1.jpg",
-        href: "https://ncerc.ac.in/iedc/startups-news1",
+        image: asset("images/iedc/startup/1.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/startups-news1",
         category: "Student Startup",
     },
     {
         number: "02",
         title: "Some Funded Projects completed during the academic year with a fund of Rs. 2.5 Lakhs/team in total five projects funded by NewGen-IEDC NSTEDB.",
-        image: "https://ncerc.ac.in/images/dpt/iedc/startup/2.jpg",
-        href: "https://ncerc.ac.in/iedc/startups-news2",
+        image: asset("images/iedc/startup/2.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/startups-news2",
         category: "Funded Projects",
     },
     {
         number: "03",
         title: "Soap Water Filtering System(SOWAFIS)",
-        image: "https://ncerc.ac.in/images/dpt/iedc/startup/4.jpg",
-        href: "https://ncerc.ac.in/iedc/startups-news4",
+        image: asset("images/iedc/startup/4.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/startups-news4",
         category: "Innovation",
     },
     {
         number: "04",
         title: "Portable Dual Screen attachments for Laptops",
-        image: "https://ncerc.ac.in/images/dpt/iedc/startup/10.jpg",
-        href: "https://ncerc.ac.in/iedc/startups-news10",
+        image: asset("images/iedc/startup/10.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/startups-news10",
         category: "Product Innovation",
     },
     {
         number: "05",
         title: "Automated and Portable Vertical Solar Stacker (APVSS)",
-        image: "https://ncerc.ac.in/images/dpt/iedc/startup/14.jpg",
-        href: "https://ncerc.ac.in/iedc/startups-news14",
+        image: asset("images/iedc/startup/14.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/startups-news14",
         category: "Solar Technology",
     },
     {
         number: "06",
         title: "PCB printing without etching",
-        image: "https://ncerc.ac.in/images/dpt/iedc/startup/16.jpg",
-        href: "https://ncerc.ac.in/iedc/startups-news16",
+        image: asset("images/iedc/startup/16.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/startups-news16",
         category: "Electronics",
     },
     {
         number: "07",
         title: "PLASMA - MASK AND GLOVES INCINERATOR",
-        image: "https://ncerc.ac.in/images/dpt/iedc/startup/21.jpg",
-        href: "https://ncerc.ac.in/iedc/startups-news21",
+        image: asset("images/iedc/startup/21.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/startups-news21",
         category: "Healthcare Innovation",
     },
     {
         number: "08",
         title: "WASTE INCINERATOR BOX",
-        image: "https://ncerc.ac.in/images/dpt/iedc/startup/24.jpg",
-        href: "https://ncerc.ac.in/iedc/startups-news24",
+        image: asset("images/iedc/startup/24.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/startups-news24",
         category: "Waste Management",
     },
 ];

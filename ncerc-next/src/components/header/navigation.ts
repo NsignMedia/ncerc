@@ -285,12 +285,12 @@ export const utilityNavigation: NavItem[] = [
       },
       {
         label: "ICC Cell Information",
-        href: "/alumni/alumni-feedback",
+        href: "/student-support/icetssi",
       },
-      {
-        label: "ICC Annual Report",
-        href: "/alumni/alumni-feedback",
-      },
+      // {
+      //   label: "ICC Annual Report",
+      //   href: "/alumni/alumni-feedback",
+      // },
 
     ],
   },

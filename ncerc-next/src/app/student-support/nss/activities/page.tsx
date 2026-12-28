@@ -10,6 +10,7 @@ import {
     CalendarDays,
     HeartHandshake,
 } from "lucide-react";
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 const activities = [
@@ -18,7 +19,7 @@ const activities = [
         title: "HAIR DONATION_ CERTIFICATE OF APPRECIATION",
         date: "August 31, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1725511045.jpeg",
+            asset("images/nss/1725511045.jpeg"),
         link: "https://ncerc.ac.in/nss/news/813",
     },
     {
@@ -26,7 +27,7 @@ const activities = [
         title: "RUDRASENA ORIENTATION",
         date: "August 24, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1725510735.jpeg",
+            asset("images/nss/1725510735.jpeg"),
         link: "https://ncerc.ac.in/nss/news/811",
     },
     {
@@ -34,7 +35,7 @@ const activities = [
         title: "ORIENTATION",
         date: "August 24, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1725510829.jpeg",
+            asset("images/nss/1725510829.jpeg"),
         link: "https://ncerc.ac.in/nss/news/812",
     },
     {
@@ -42,7 +43,7 @@ const activities = [
         title: "Special Appreciation Award_ most blood donation camps",
         date: "August 21, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1724395019.jpeg",
+            asset("images/nss/1724395019.jpeg"),
         link: "https://ncerc.ac.in/nss/news/806",
     },
     {
@@ -50,7 +51,7 @@ const activities = [
         title: "World Mosquito Day",
         date: "August 20, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1725510579.jpeg",
+            asset("images/nss/1725510579.jpeg"),
         link: "https://ncerc.ac.in/nss/news/810",
     },
     {
@@ -58,7 +59,7 @@ const activities = [
         title: "78th Independence Day celebration",
         date: "August 15, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1724394514.jpeg",
+            asset("images/nss/1724394514.jpeg"),
         link: "https://ncerc.ac.in/nss/news/803",
     },
     {
@@ -66,7 +67,7 @@ const activities = [
         title: "ANTI-DRUG PLEDGE",
         date: "August 12, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1724394397.jpeg",
+            asset("images/nss/1724394397.jpeg"),
         link: "https://ncerc.ac.in/nss/news/802",
     },
     {
@@ -74,7 +75,7 @@ const activities = [
         title: "DIGI KERALAM",
         date: "August 10, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1724394330.jpeg",
+            asset("images/nss/1724394330.jpeg"),
         link: "https://ncerc.ac.in/nss/news/801",
     },
     {
@@ -82,7 +83,7 @@ const activities = [
         title: "AUG 09 _ Hiroshima and Nagasaki Day",
         date: "August 09, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1724394293.jpeg",
+            asset("images/nss/1724394293.jpeg"),
         link: "https://ncerc.ac.in/nss/news/800",
     },
     {
@@ -90,7 +91,7 @@ const activities = [
         title: "Digi Kerala App",
         date: "August 08, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1724394243.jpeg",
+            asset("images/nss/1724394243.jpeg"),
         link: "https://ncerc.ac.in/nss/news/799",
     },
     {
@@ -98,7 +99,7 @@ const activities = [
         title: "State Level Award _Most Number of Blood Donation Camps",
         date: "July 11, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1724394667.jpg",
+            asset("images/nss/1724394667.jpg"),
         link: "https://ncerc.ac.in/nss/news/804",
     },
     {
@@ -106,7 +107,7 @@ const activities = [
         title: "AJIN RAJU T _ RUDHIRASENA State Award 2023-24",
         date: "July 11, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1724394931.jpg",
+            asset("images/nss/1724394931.jpg"),
         link: "https://ncerc.ac.in/nss/news/805",
     },
     {
@@ -114,7 +115,7 @@ const activities = [
         title: "MAY 12 _ Mother's Day",
         date: "May 12, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1715760796.jpeg",
+            asset("images/nss/1715760796.jpeg"),
         link: "https://ncerc.ac.in/nss/news/777",
     },
     {
@@ -122,7 +123,7 @@ const activities = [
         title: "May 12 _ Mathruthwathinte Thanal - Mother's day",
         date: "May 12, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1715760860.jpeg",
+            asset("images/nss/1715760860.jpeg"),
         link: "https://ncerc.ac.in/nss/news/778",
     },
     {
@@ -130,7 +131,7 @@ const activities = [
         title: "MAY 12 _ International Nurses Day",
         date: "May 12, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1715760897.jpeg",
+            asset("images/nss/1715760897.jpeg"),
         link: "https://ncerc.ac.in/nss/news/779",
     },
     {
@@ -138,7 +139,7 @@ const activities = [
         title: "MAY 01_ HAPPY LABOURS DAY",
         date: "May 01, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1715760761.jpeg",
+            asset("images/nss/1715760761.jpeg"),
         link: "https://ncerc.ac.in/nss/news/776",
     },
     {
@@ -147,7 +148,7 @@ const activities = [
             '"Drug Laws and Punishment" and "Psychosocial Interventions for the Prevention of Drug Abuse"',
         date: "April 29, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1715760549.jpeg",
+            asset("images/nss/1715760549.jpeg"),
         link: "https://ncerc.ac.in/nss/news/775",
     },
     {
@@ -155,14 +156,14 @@ const activities = [
         title: "APR 22 _ World Earth Day",
         date: "April 22, 2024",
         image:
-            "https://ncerc.ac.in/globalpannel/public/images/1715760510.jpeg",
+            asset("images/nss/1715760510.jpeg"),
         link: "https://ncerc.ac.in/nss/news/774",
     },
 ];
 
 const ITEMS_PER_PAGE = 6;
 
-export default function Page(){
+export default function Page() {
     const [currentPage, setCurrentPage] = useState(1);
 
     const totalPages = Math.ceil(activities.length / ITEMS_PER_PAGE);
@@ -511,8 +512,8 @@ export default function Page(){
                                                     : undefined
                                             }
                                             className={`flex h-10 min-w-10 items-center justify-center rounded-full border px-3 text-xs font-semibold transition-all duration-300 ${currentPage === pageNumber
-                                                    ? "border-[#20235A] bg-[#20235A] text-white"
-                                                    : "border-[#20235A]/10 bg-white text-[#20235A] hover:border-[#D2B87C] hover:bg-[#D2B87C]"
+                                                ? "border-[#20235A] bg-[#20235A] text-white"
+                                                : "border-[#20235A]/10 bg-white text-[#20235A] hover:border-[#D2B87C] hover:bg-[#D2B87C]"
                                                 }`}
                                         >
                                             {String(pageNumber).padStart(2, "0")}

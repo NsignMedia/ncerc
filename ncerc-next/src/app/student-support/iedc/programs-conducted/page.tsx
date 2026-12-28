@@ -15,6 +15,7 @@ import {
     Wrench,
     Zap,
 } from "lucide-react";
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import Iedcnavigation from "../../../student-support/iedc/Iedcnavigation/navigation"
@@ -24,8 +25,8 @@ const programs = [
     {
         number: "01",
         title: "WORKSHOP",
-        image: "https://ncerc.ac.in/images/dpt/iedc/pc/2023/workshop.jpg",
-        href: "https://ncerc.ac.in/iedc/pc-news-nov-3.php",
+        image: asset("images/iedc/pc/2023/workshop.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/pc-news-nov-3.php",
         category: "Workshop",
         description:
             "Interactive learning experiences designed to introduce students to practical ideas, tools and innovation.",
@@ -33,8 +34,8 @@ const programs = [
     {
         number: "02",
         title: "IEDC SUMMIT 2023",
-        image: "https://ncerc.ac.in/images/dpt/iedc/pc/2023/iedc_summit_2023.jpg",
-        href: "https://ncerc.ac.in/iedc/pc-news-nov-2.php",
+        image: asset("images/iedc/pc/2023/iedc_summit_2023.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/pc-news-nov-2.php",
         category: "Summit",
         description:
             "A platform bringing together students and the wider innovation ecosystem.",
@@ -42,8 +43,8 @@ const programs = [
     {
         number: "03",
         title: "CREATIVITY AND INNOVATION LEADING TO PATENTS",
-        image: "https://ncerc.ac.in/images/dpt/iedc/pc/2023/1.jpg",
-        href: "https://ncerc.ac.in/iedc/pc-news-nov-1.php",
+        image: asset("images/iedc/pc/2023/1.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/pc-news-nov-1.php",
         category: "Innovation",
         description:
             "Encouraging students to transform creative thinking into ideas with intellectual property potential.",
@@ -52,8 +53,8 @@ const programs = [
         number: "04",
         title:
             "Group photo of EAC-3 with Shri Baiju.K, Assistant District Industries Officer, Govt.of Kerala",
-        image: "https://ncerc.ac.in/images/dpt/iedc/pc/3.jpg",
-        href: "https://ncerc.ac.in/iedc/pc-news3",
+        image: asset("images/iedc/pc/3.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/pc-news3",
         category: "Industry Interaction",
         description:
             "An opportunity for students to connect with professionals from the entrepreneurship ecosystem.",
@@ -62,8 +63,8 @@ const programs = [
         number: "05",
         title:
             "Shri.Edwin Andrews,CEO,Spartez Technology addressing the students gathering",
-        image: "https://ncerc.ac.in/images/dpt/iedc/pc/5.jpg",
-        href: "https://ncerc.ac.in/iedc/pc-news5",
+        image: asset("images/iedc/pc/5.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/pc-news5",
         category: "Expert Session",
         description:
             "Industry perspectives that help students understand technology, entrepreneurship and professional opportunities.",
@@ -71,8 +72,8 @@ const programs = [
     {
         number: "06",
         title: "Internet of Things(IoT) workshop",
-        image: "https://ncerc.ac.in/images/dpt/iedc/pc/8.jpg",
-        href: "https://ncerc.ac.in/iedc/pc-news8",
+        image: asset("images/iedc/pc/8.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/pc-news8",
         category: "Technical Workshop",
         description:
             "Hands-on exposure to emerging technologies and the possibilities created by connected systems.",
@@ -80,8 +81,8 @@ const programs = [
     {
         number: "07",
         title: "Participation in IEDC 2019 Summit",
-        image: "https://ncerc.ac.in/images/dpt/iedc/pc/9.jpg",
-        href: "https://ncerc.ac.in/iedc/pc-news9",
+        image: asset("images/iedc/pc/9.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/pc-news9",
         category: "IEDC Summit",
         description:
             "Student participation in a larger platform dedicated to innovation and entrepreneurship.",
@@ -89,8 +90,8 @@ const programs = [
     {
         number: "08",
         title: "“Power Quiz ” is organised in association wih KSEB",
-        image: "https://ncerc.ac.in/images/dpt/iedc/pc/10.jpg",
-        href: "https://ncerc.ac.in/iedc/pc-news10",
+        image: asset("images/iedc/pc/10.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/pc-news10",
         category: "Quiz",
         description:
             "An engaging knowledge-focused initiative organised in association with KSEB.",
@@ -99,8 +100,8 @@ const programs = [
         number: "09",
         title:
             "A National Level Awareness Program is organised in Association with MHRD",
-        image: "https://ncerc.ac.in/images/dpt/iedc/pc/12.jpg",
-        href: "https://ncerc.ac.in/iedc/pc-news12",
+        image: asset("images/iedc/pc/12.jpg"),
+        href: "https://newdemo.ncerc.ac.in/iedc/pc-news12",
         category: "Awareness Program",
         description:
             "A national-level initiative focused on awareness, participation and student engagement.",
