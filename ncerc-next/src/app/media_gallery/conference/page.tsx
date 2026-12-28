@@ -13,7 +13,7 @@ import {
     Microscope,
     Users,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 
@@ -168,35 +168,25 @@ const Page = () => {
                                                 Hybrid Conference
                                             </span>
                                         </div>
-
                                     </div>
-
                                 </div>
-
                             </div>
-
 
                             {/* Conference image */}
                             <div className="relative">
 
                                 <div className="relative overflow-hidden border border-white/10 bg-white/5">
-
-                                    <div className="aspect-[4/3] relative">
-
+                                    <div className="relative aspect-[3/4] w-full">
                                         <Image
-                                            src="https://ncerc.ac.in/content/img/ncetse/NCETSE-Front.png"
+                                            src={asset("/images/NCETSE-Front.png")}
                                             alt="NCETSE 2025"
                                             fill
                                             priority
-                                            className="object-cover"
+                                            className="object-contain"
                                             sizes="(max-width: 1024px) 100vw, 420px"
                                         />
-
                                     </div>
-
                                 </div>
-
-
                                 <div className="absolute -bottom-5 -left-5 hidden border border-[#D2B87C]/30 bg-[#20235A] px-5 py-4 sm:block">
 
                                     <span className="block text-[9px] uppercase tracking-[0.2em] text-[#D2B87C]">

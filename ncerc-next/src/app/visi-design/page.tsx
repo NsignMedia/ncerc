@@ -116,7 +116,7 @@ export default function VlsiDesignPage() {
                   <span className="h-px w-12 bg-[#D2B87C]" />
 
                   <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                    M.TECH. PROGRAMME
+                    M.Tech. in VLSI Design
                   </span>
                 </div>
 
@@ -132,7 +132,9 @@ export default function VlsiDesignPage() {
                 </p>
 
                 <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
-                  An advanced postgraduate programme that equips students with the knowledge and practical skills required in VLSI circuit design, digital system design, processor architecture, embedded controllers and IC fabrication. For aspiring professionals exploring M.Tech in VLSI Engineering Kerala, it provides a foundation for advanced learning, innovation and research in VLSI technology.
+                  An advanced postgraduate programme that equips students with the knowledge and practical skills required in VLSI circuit design,
+                  digital system design, processor architecture, embedded controllers and IC fabrication. For aspiring professionals exploring M.Tech in VLSI Engineering Kerala,
+                  it provides a foundation for advanced learning, innovation and research in VLSI technology.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -292,9 +294,9 @@ export default function VlsiDesignPage() {
                 <div className="space-y-6">
                   <p className="text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">
                     <strong className="font-semibold text-[#20235A]">
-                      VLSI Integrated circuit (IC)
+                      Very Large Scale Integration (VLSI)
                     </strong>{" "}
-                    Very Large Scale Integration (VLSI) technology enables the integration of millions of components into a single integrated circuit, making chip design, architecture development, fabrication and testing increasingly complex. The M.Tech VLSI Design programme at NCERC prepares students to meet these challenges by developing strong foundations in Basic Electronics, Digital Electronics and processor architectures. It equips learners with the technical expertise required to design, optimise and implement advanced integrated circuits.
+                    technology enables the integration of millions of components into a single integrated circuit, making chip design, architecture development, fabrication and testing increasingly complex. The M.Tech VLSI Design programme at NCERC prepares students to meet these challenges by developing strong foundations in Basic Electronics, Digital Electronics and processor architectures. It equips learners with the technical expertise required to design, optimise and implement advanced integrated circuits.
                   </p>
 
                   <p className="text-justify text-[15px] leading-[2] text-[#1E1917]/75 sm:text-base sm:leading-[2.05]">

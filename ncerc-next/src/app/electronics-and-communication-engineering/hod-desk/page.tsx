@@ -11,7 +11,7 @@ import {
     Target,
     Telescope,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
@@ -146,7 +146,7 @@ export default function HODDeskPage() {
 
                                     <div className="relative aspect-[4/5] overflow-hidden bg-[#E8E1D4]">
                                         <Image
-                                            src="\images\dpt\electronics-and-communication-engineering\hod\ECE_HoD.webp"
+                                            src={asset("images/dpt/electronics-and-communication-engineering/hod/ECE_HoD.webp")}
                                             alt="Head of Department, Electronics and Communication Engineering"
                                             fill
                                             priority
