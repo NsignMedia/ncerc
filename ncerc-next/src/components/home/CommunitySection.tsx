@@ -78,7 +78,7 @@ export default function CommunitySection() {
                     {/* Heading */}
 
                     <h2 className="mt-4 font-display text-4xl font-semibold leading-tight text-navy-950 sm:text-5xl">
-                        A Community That Inspires, Connects &amp; Grows
+                        Together We Learn, Together We Grow
                     </h2>
 
                     {/* Gold Divider */}
@@ -88,11 +88,11 @@ export default function CommunitySection() {
                     {/* Description */}
 
                     <p className="max-w-xl text-base leading-relaxed text-slate-600">
-                        At NCERC, you&apos;ll find more than just a college &mdash;
-                        you&apos;ll find a vibrant community of learners, dreamers and
-                        doers. Our students, faculty, and alumni come together to learn,
-                        collaborate, innovate and build lasting connections that shape
-                        brighter futures.
+                        Here at NCERC, being one of the best engineering colleges in Kerala,
+                        community means more than belonging. We create a collaborative environment
+                        with fellow students, faculty, and alumni that encourages learning, innovation,
+                        and lifelong connections, making us a preferred choice among the top engineering
+                        colleges in Thrissur.
                     </p>
 
                     {/* ====================================================
@@ -219,17 +219,17 @@ export default function CommunitySection() {
                                 color: "#d9a441",
                             }}
                         />
-{/* Image */}
-<div className="relative ml-auto mt-4 h-80 w-full overflow-hidden rounded-2xl shadow-xl sm:mt-5 sm:h-96 lg:mt-6 lg:h-[480px] lg:w-[110%] xl:h-[520px]">
-    <Image
-        src={CampusStudents}
-        alt="Students collaborating on the NCERC campus"
-        fill
-        sizes="(min-width: 1280px) 55vw, (min-width: 1024px) 50vw, 100vw"
-        className="object-cover object-center"
-        priority
-    />
-</div>
+                        {/* Image */}
+                        <div className="relative ml-auto mt-4 h-80 w-full overflow-hidden rounded-2xl shadow-xl sm:mt-5 sm:h-96 lg:mt-6 lg:h-[480px] lg:w-[110%] xl:h-[520px]">
+                            <Image
+                                src={CampusStudents}
+                                alt="Students collaborating on the NCERC campus"
+                                fill
+                                sizes="(min-width: 1280px) 55vw, (min-width: 1024px) 50vw, 100vw"
+                                className="object-cover object-center"
+                                priority
+                            />
+                        </div>
                     </div>
                 </div>
             </div>

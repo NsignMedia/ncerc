@@ -10,7 +10,7 @@ import {
     Radio,
     Zap,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
@@ -22,7 +22,7 @@ const laboratories = [
         description:
             "A practical learning space for understanding electrical circuits, network analysis and fundamental circuit principles.",
         image:
-            "/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities1.webp",
+            asset("/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities1.webp"),
         alt: "Electrical circuits laboratory",
         icon: CircuitBoard,
         tag: "Circuit Analysis",
@@ -33,7 +33,7 @@ const laboratories = [
         description:
             "Explore electrical machines and understand their operating principles through practical laboratory work.",
         image:
-            "/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities2.webp",
+            asset("/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities2.webp"),
         alt: "Electrical machines laboratory",
         icon: Gauge,
         tag: "Machines & Systems",
@@ -44,7 +44,7 @@ const laboratories = [
         description:
             "Develop a strong foundation in electrical measurements, basic experiments and essential electrical concepts.",
         image:
-            "/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities3.webp",
+            asset("/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities3.webp"),
         alt: "Basic electrical laboratory",
         icon: Zap,
         tag: "Electrical Fundamentals",
@@ -55,7 +55,7 @@ const laboratories = [
         description:
             "Gain practical exposure to power electronic circuits, switching devices and electrical power conversion.",
         image:
-            "/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities4.webp",
+            asset("/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities4.webp"),
         alt: "Power electronics laboratory",
         icon: Radio,
         tag: "Power Conversion",
@@ -66,7 +66,7 @@ const laboratories = [
         description:
             "Understand digital logic, electronic components and the fundamental principles behind digital systems.",
         image:
-            "/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities5.webp",
+            asset("/images/dpt/electrical-and-electronics-engineering/facilites/laboratories/facilities5.webp"),
         alt: "Digital electronics laboratory",
         icon: Cpu,
         tag: "Digital Systems",

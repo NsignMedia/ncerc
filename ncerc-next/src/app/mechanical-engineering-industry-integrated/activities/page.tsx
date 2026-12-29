@@ -18,9 +18,8 @@ import {
   ChevronRight,
   Maximize2,
   X,
-
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
@@ -34,7 +33,7 @@ const machines = [
       "A moulding machine is used in foundries to prepare moulds by compacting sand around a pattern. It ensures that the mould cavity is strong, accurate, and capable of withstanding the pouring of molten metal during casting.",
     icon: Settings2,
     imageAlt: "Moulding machine",
-    image: "/images/department/mechanical-engineering/activities/activity6.webp",
+    image: asset("/images/department/mechanical-engineering/activities/activity6.webp"),
   },
   {
     number: "02",
@@ -44,7 +43,7 @@ const machines = [
       "A shot blasting machine is a surface treatment equipment used in industries to clean, strengthen, and prepare metal surfaces by bombarding them with high-velocity abrasive materials (shots). It removes impurities such as rust, scale, and welding slag, leaving the surface smooth and ready for further processing like painting, coating, or galvanizing.",
     icon: Wrench,
     imageAlt: "Shot blasting machine",
-    image: "/images/department/mechanical-engineering/activities/activity7.webp",
+    image: asset("/images/department/mechanical-engineering/activities/activity7.webp"),
   },
   {
     number: "03",
@@ -55,7 +54,7 @@ const machines = [
     icon: Factory,
     imageAlt: "Induction furnace",
     image:
-      "/images/department/mechanical-engineering/activities/activity3.webp",
+      asset("/images/department/mechanical-engineering/activities/activity3.webp"),
   },
 ];
 
@@ -123,39 +122,39 @@ const amanaVisitPoints = [
 
 const summitPhotos = [
   {
-    src: "/images/department/mechanical-engineering/activities/summit1.webp",
+    src: asset("/images/department/mechanical-engineering/activities/summit1.webp"),
     alt: "Industria Mech Summit 2026 - Photograph 1",
   },
   {
-    src: "/images/department/mechanical-engineering/activities/summit2.webp",
+    src: asset("/images/department/mechanical-engineering/activities/summit2.webp"),
     alt: "Industria Mech Summit 2026 - Photograph 2",
   },
   {
-    src: "/images/department/mechanical-engineering/activities/summit3.webp",
+    src: asset("/images/department/mechanical-engineering/activities/summit3.webp"),
     alt: "Industria Mech Summit 2026 - Photograph 3",
   },
   {
-    src: "/images/department/mechanical-engineering/activities/summit4.webp",
+    src: asset("/images/department/mechanical-engineering/activities/summit4.webp"),
     alt: "Industria Mech Summit 2026 - Photograph 4",
   },
   {
-    src: "/images/department/mechanical-engineering/activities/summit5.webp",
+    src: asset("/images/department/mechanical-engineering/activities/summit5.webp"),
     alt: "Industria Mech Summit 2026 - Photograph 5",
   },
   {
-    src: "/images/department/mechanical-engineering/activities/summit6.webp",
+    src: asset("/images/department/mechanical-engineering/activities/summit6.webp"),
     alt: "Industria Mech Summit 2026 - Photograph 6",
   },
   {
-    src: "/images/department/mechanical-engineering/activities/summit7.webp",
+    src: asset("/images/department/mechanical-engineering/activities/summit7.webp"),
     alt: "Industria Mech Summit 2026 - Photograph 7",
   },
   {
-    src: "/images/department/mechanical-engineering/activities/summit8.webp",
+    src: asset("/images/department/mechanical-engineering/activities/summit8.webp"),
     alt: "Industria Mech Summit 2026 - Photograph 8",
   },
   {
-    src: "/images/department/mechanical-engineering/activities/summit9.webp",
+    src: asset("/images/department/mechanical-engineering/activities/summit9.webp"),
     alt: "Industria Mech Summit 2026 - Photograph 9",
   },
 ];

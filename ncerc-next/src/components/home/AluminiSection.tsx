@@ -108,9 +108,9 @@ export default function AluminiSection() {
           </div>
 
           <p className="m-0 text-base leading-relaxed text-slate-600">
-            At NCERC, we take immense pride in our global community of alumni,
-            who are driving positive change and innovation in diverse fields.
-            Their achievements are a testament to our academic excellence.
+            As one of the best engineering colleges in Kerala, NCERC takes pride in its accomplished
+            alumni community, whose achievements across diverse fields reflect our commitment to
+            academic excellence, innovation and shaping future leaders.
           </p>
         </div>
 

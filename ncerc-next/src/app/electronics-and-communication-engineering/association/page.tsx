@@ -13,7 +13,7 @@ import {
     MapPin,
     CheckCircle2,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
@@ -22,19 +22,19 @@ const IMAGE_BASE = "/images/dpt/electronics-and-communication-engineering/associ
 
 const fdpScreenshots = [
     {
-        src: `${IMAGE_BASE}/Ece_Fdp_img2.webp`,
+        src: asset(`${IMAGE_BASE}/Ece_Fdp_img2.webp`),
         alt: "Online FDP session screenshot 1",
     },
     {
-        src: `${IMAGE_BASE}/Ece_Fdp_img3.webp`,
+        src: asset(`${IMAGE_BASE}/Ece_Fdp_img3.webp`),
         alt: "Online FDP session screenshot 2",
     },
     {
-        src: `${IMAGE_BASE}/Ece_Fdp_img4.webp`,
+        src: asset(`${IMAGE_BASE}/Ece_Fdp_img4.webp`),
         alt: "Online FDP session screenshot 3",
     },
     {
-        src: `${IMAGE_BASE}/Ece_Fdp_img5.webp`,
+        src: asset(`${IMAGE_BASE}/Ece_Fdp_img5.webp`),
         alt: "Online FDP session screenshot 4",
     },
 ];
@@ -283,23 +283,23 @@ const sixDayFdpSchedule = [
 
 const sixDayFdpScreenshots = [
     {
-        src: `${IMAGE_BASE}/Ece_Fdp_img9.webp`,
+        src: asset(`${IMAGE_BASE}/Ece_Fdp_img9.webp`),
         alt: "Six-Day FDP online session screenshot 1",
     },
     {
-        src: `${IMAGE_BASE}/Ece_Fdp_img10.webp`,
+        src: asset(`${IMAGE_BASE}/Ece_Fdp_img10.webp`),
         alt: "Six-Day FDP online session screenshot 2",
     },
     {
-        src: `${IMAGE_BASE}/Ece_Fdp_img11.webp`,
+        src: asset(`${IMAGE_BASE}/Ece_Fdp_img11.webp`),
         alt: "Six-Day FDP online session screenshot 3",
     },
     {
-        src: `${IMAGE_BASE}/Ece_Fdp_img12.webp`,
+        src: asset(`${IMAGE_BASE}/Ece_Fdp_img12.webp`),
         alt: "Six-Day FDP online session screenshot 4",
     },
     {
-        src: `${IMAGE_BASE}/Ece_Fdp_img13.webp`,
+        src: asset(`${IMAGE_BASE}/Ece_Fdp_img13.webp`),
         alt: "Six-Day FDP online session screenshot 5",
     },
 ];
@@ -669,7 +669,7 @@ export default function AssociationPage() {
 
                         <div className="relative mt-8 aspect-[16/9] w-full overflow-hidden bg-[#F0ECE3]">
                             <Image
-                                src={`${IMAGE_BASE}/Ece_Fdp_img1.webp`}
+                                src={asset(`${IMAGE_BASE}/Ece_Fdp_img1.webp`)}
                                 alt="Faculty Development Programme on Remote Sensing and Hyperspectral Technologies"
                                 fill
                                 priority={false}
@@ -739,7 +739,7 @@ export default function AssociationPage() {
                         <div className="mt-8 flex justify-center border border-[#D2B87C]/50 bg-[#F2EFE8] p-4 sm:p-8">
                             <div className="relative aspect-[1.414/1] w-full max-w-[850px] overflow-hidden bg-white">
                                 <Image
-                                    src={`${IMAGE_BASE}/Ece_Fdp_img6.webp`}
+                                    src={asset(`${IMAGE_BASE}/Ece_Fdp_img6.webp`)}
                                     alt="Sample certificate of the Faculty Development Programme"
                                     fill
                                     sizes="(max-width: 768px) 100vw, 850px"
@@ -809,7 +809,7 @@ export default function AssociationPage() {
 
                             <div className="relative aspect-[4/3] overflow-hidden bg-[#F2EFE8]">
                                 <Image
-                                    src={`${IMAGE_BASE}/Ece_Fdp_img1.webp`}
+                                    src={asset(`${IMAGE_BASE}/Ece_Fdp_img1.webp`)}
                                     alt="Faculty Development Programme on Remote Sensing and Hyperspectral Technologies"
                                     fill
                                     priority
@@ -839,7 +839,7 @@ export default function AssociationPage() {
 
                         {/* Background Poster Image */}
                         <Image
-                            src={`${IMAGE_BASE}/Ece_Fdp_img7.webp`}
+                            src={asset(`${IMAGE_BASE}/Ece_Fdp_img7.webp`)}
                             alt="Transforming Engineering Through AI, IoT, and Intelligent Automation"
                             fill
                             className="object-contain"
@@ -1041,7 +1041,7 @@ export default function AssociationPage() {
                     <div className="mx-auto max-w-[1440px]">
                         <div className="relative aspect-[16/7] min-h-[260px] overflow-hidden bg-[#F2EFE8] sm:min-h-[360px] lg:min-h-[440px]">
                             <Image
-                                src={`${IMAGE_BASE}/Ece_Fdp_img8.webp`}
+                                src={asset(`${IMAGE_BASE}/Ece_Fdp_img8.webp`)}
                                 alt="Six-Day Faculty Development Programme on Bridging Electronics and Biomedical Engineering"
                                 fill
                                 className="object-contain"
@@ -1275,7 +1275,7 @@ export default function AssociationPage() {
                                             }`}
                                     >
                                         <Image
-                                            src={image.src}
+                                            src={asset(image.src)}
                                             alt={image.alt}
                                             fill
                                             className="object-contain"
@@ -1324,7 +1324,7 @@ export default function AssociationPage() {
                         <div className="relative border border-[#D2B87C]/30 bg-white p-3 sm:p-5">
                             <div className="relative aspect-[1.414/1] w-full bg-[#F2EFE8]">
                                 <Image
-                                    src={`${IMAGE_BASE}/Ece_Fdp_img14.webp`}
+                                    src={asset(`${IMAGE_BASE}/Ece_Fdp_img14.webp`)}
                                     alt="Sample certificate of the Six-Day Faculty Development Programme"
                                     fill
                                     className="object-contain"
@@ -1415,7 +1415,7 @@ export default function AssociationPage() {
                             <div className="relative overflow-hidden border border-[#20235A]/10 bg-white p-2 sm:p-3">
                                 <div className="relative aspect-[3/4] w-full bg-[#F2EFE8]">
                                     <Image
-                                        src={`${IMAGE_BASE}/Ece_Fdp_img8.webp`}
+                                        src={asset(`${IMAGE_BASE}/Ece_Fdp_img8.webp`)}
                                         alt="Six-Day FDP poster on Bridging Electronics and Biomedical Engineering"
                                         fill
                                         priority
@@ -1777,7 +1777,7 @@ export default function AssociationPage() {
 
                                 <div className="relative mt-8 aspect-[16/9] w-full overflow-hidden bg-[#F0ECE3]">
                                     <Image
-                                        src={`${IMAGE_BASE}/Ece_Fdp_img15.webp`}
+                                        src={asset(`${IMAGE_BASE}/Ece_Fdp_img15.webp`)}
                                         alt="Hands-on workshop on digital communication systems using MATLAB and Simulink"
                                         fill
                                         sizes="(max-width: 768px) 100vw, 1200px"
@@ -1799,7 +1799,7 @@ export default function AssociationPage() {
 
                                 <div className="relative mt-8 aspect-[16/9] w-full overflow-hidden bg-[#F0ECE3]">
                                     <Image
-                                        src={`${IMAGE_BASE}/Ece_Fdp_img16.webp`}
+                                        src={asset(`${IMAGE_BASE}/Ece_Fdp_img16.webp`)}
                                         alt="Students participating in the MATLAB Simulink workshop"
                                         fill
                                         sizes="(max-width: 768px) 100vw, 1200px"
@@ -1870,7 +1870,7 @@ export default function AssociationPage() {
                                 <div className="relative mx-auto w-full max-w-[480px]">
                                     <div className="relative overflow-hidden border border-[#D2B87C]/40 bg-[#F2EFE8]">
                                         <Image
-                                            src={`${IMAGE_BASE}/Ece_Fdp_img15.webp`}
+                                            src={asset(`${IMAGE_BASE}/Ece_Fdp_img15.webp`)}
                                             alt="Poster of the MATLAB–Simulink hands-on workshop on digital communication systems"
                                             width={900}
                                             height={1200}
@@ -2013,7 +2013,7 @@ export default function AssociationPage() {
                                 <div className="relative mx-auto w-full max-w-[480px]">
                                     <div className="relative overflow-hidden border border-[#D2B87C]/40 bg-[#F2EFE8]">
                                         <Image
-                                            src={`${IMAGE_BASE}/Ece_Fdp_img17.webp`}
+                                            src={asset(`${IMAGE_BASE}/Ece_Fdp_img17.webp`)}
                                             alt="Poster of the Hyperspectral Image Processing and Analysis workshop"
                                             width={900}
                                             height={1200}
@@ -2031,8 +2031,8 @@ export default function AssociationPage() {
                         </div>
 
 
-                    
-                     
+
+
                     </details>
                 </div>
             </section>

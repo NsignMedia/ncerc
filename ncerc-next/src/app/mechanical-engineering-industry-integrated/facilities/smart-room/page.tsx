@@ -1,13 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import { MonitorPlay, Presentation, Wifi, Users } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
 
 const SMART_ROOM_IMAGE =
-  "/images/dpt/mechanical-engineering/facilities/smartclassroom/smartclassroom.png";
+  asset("/images/dpt/mechanical-engineering/facilities/smartclassroom/smartclassroom.png");
 
 const smartRoomPoints = [
   "Besides traditional classrooms with a blackboard, few of the classrooms in the department are equipped with Interactive panel and internet connectivity.",
@@ -163,8 +163,8 @@ export default function SmartRoomPage() {
                   <div
                     key={point}
                     className={`flex gap-6 ${index > 0
-                        ? "mt-8 border-t border-[#20235A]/10 pt-8"
-                        : ""
+                      ? "mt-8 border-t border-[#20235A]/10 pt-8"
+                      : ""
                       }`}
                   >
                     <span className="shrink-0 pt-1 font-display text-xl font-semibold text-[#8F7746]">

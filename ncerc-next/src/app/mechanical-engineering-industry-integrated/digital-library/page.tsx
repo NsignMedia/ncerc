@@ -170,6 +170,8 @@ export default function DigitalLibraryPage() {
                 <Link
                   key={card.title}
                   href={card.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group relative flex min-h-[190px] items-center justify-between overflow-hidden border border-[#D8D1C7] bg-[#FAF7F2] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#20235A] hover:bg-white hover:shadow-[0_15px_40px_rgba(32,35,90,0.08)] sm:p-9"
                 >
                   {/* Number */}

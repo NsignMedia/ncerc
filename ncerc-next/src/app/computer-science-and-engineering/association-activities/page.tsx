@@ -9,47 +9,41 @@ import {
   ChevronRight,
   Maximize2,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNavigation";
 
-
-
 const DEPARTMENT_PATH = "/computer-science-and-engineering";
-
 const achievementImages = [
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_1.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_2.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_3.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_4.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_5.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_6.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_8.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_9.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_10.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_11.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_12.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_13.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_14.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_15.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_16.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_17.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_18.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_19.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_20.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_21.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_22.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_23.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_24.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_25.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_26.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_27.webp",
-  "/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_28.webp",
-
-
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_1.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_2.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_3.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_4.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_5.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_6.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_8.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_9.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_10.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_11.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_12.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_13.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_14.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_15.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_16.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_17.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_18.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_19.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_20.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_21.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_22.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_23.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_24.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_25.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_26.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_27.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities/activities/association_activities_img_28.webp"),
 ];
-
 export default function AssociationActivitiesPage() {
 
   const [selectedAchievement, setSelectedAchievement] = useState<number | null>(

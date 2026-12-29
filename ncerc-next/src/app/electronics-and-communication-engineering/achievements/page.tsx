@@ -15,38 +15,38 @@ import {
   ChevronRight,
   Maximize2,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
 
 const achievementImages = [
   {
-    src: "/images/dpt/electronics-and-communication-engineering/achievements/eceachi1.webp",
+    src: asset("/images/dpt/electronics-and-communication-engineering/achievements/eceachi1.webp"),
     alt: "Department achievement 1",
     title: "Achievement Highlight",
     category: "Department Achievement",
   },
   {
-    src: "/images/dpt/electronics-and-communication-engineering/achievements/eceachi2.webp",
+    src: asset("/images/dpt/electronics-and-communication-engineering/achievements/eceachi2.webp"),
     alt: "Department achievement 2",
     title: "Student Achievement",
     category: "Student Recognition",
   },
   {
-    src: "/images/dpt/electronics-and-communication-engineering/achievements/eceachi3.webp",
+    src: asset("/images/dpt/electronics-and-communication-engineering/achievements/eceachi3.webp"),
     alt: "Department achievement 3",
     title: "Academic Recognition",
     category: "Academic Excellence",
   },
   {
-    src: "/images/dpt/electronics-and-communication-engineering/achievements/eceachi4.webp",
+    src: asset("/images/dpt/electronics-and-communication-engineering/achievements/eceachi4.webp"),
     alt: "Department achievement 4",
     title: "Technical Achievement",
     category: "Innovation & Technology",
   },
   {
-    src: "/images/dpt/electronics-and-communication-engineering/achievements/eceachi5.webp",
+    src: asset("/images/dpt/electronics-and-communication-engineering/achievements/eceachi5.webp"),
     alt: "Department achievement 5",
     title: "Department Milestone",
     category: "Department Recognition",

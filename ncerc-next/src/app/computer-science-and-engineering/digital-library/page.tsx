@@ -14,7 +14,7 @@ import {
   ExternalLink,
   ArrowUpRight,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNavigation";
@@ -47,28 +47,28 @@ const ebookResources: ResourceDocument[] = [
   {
     title: "Abraham-Silberschatz-Operating-System-Concepts-10th-2018",
     description: "Free e-book access and academic reference materials.",
-    href: "/documents/dept/CSE/e-resources/e-books/Operating_System_Concepts_10th_Edition.pdf",
+    href: asset("/documents/dept/CSE/e-resources/e-books/Operating_System_Concepts_10th_Edition.pdf"),
   },
   {
     title: "data-structures-by-d-samantha",
     description: "Free e-book access and academic reference materials.",
-    href: "/documents/dept/CSE/e-resources/e-books/Data_Structures_D_Samantha.pdf",
+    href: asset("/documents/dept/CSE/e-resources/e-books/Data_Structures_D_Samantha.pdf"),
   },
   {
     title:
       "Distributed computing_Ajay D Kshemakalyanikalyani, Mukesh singhal",
     description: "Free e-book access and academic reference materials.",
-    href: "/documents/dept/CSE/e-resources/e-books/Distributed_Computing_Ajay_Kshemakalyani_Mukesh_Singhal.pdf",
+    href: asset("/documents/dept/CSE/e-resources/e-books/Distributed_Computing_Ajay_Kshemakalyani_Mukesh_Singhal.pdf"),
   },
   {
     title: "Fundamentals_of_Database Systems_6th_Edition-1",
     description: "Free e-book access and academic reference materials.",
-    href: "/documents/dept/CSE/e-resources/e-books/Database_Systems_6th_Edition.pdf",
+    href: asset("/documents/dept/CSE/e-resources/e-books/Database_Systems_6th_Edition.pdf"),
   },
   {
     title: "CSE_Free_Ebooks",
     description: "Free e-book access and academic reference materials.",
-    href: "/documents/dept/CSE/e-resources/e-books/CSE_Free_Ebooks.pdf",
+    href: asset("/documents/dept/CSE/e-resources/e-books/CSE_Free_Ebooks.pdf"),
   },
 ];
 
@@ -85,7 +85,7 @@ const labManualResources: {
         {
           title: "S3 Lab Manual",
           description: "Laboratory manual for S3 students.",
-          href: "/documents/dept/CSE/e-resources/lab-manuals/Data_Structures_Lab_Manual.pdf",
+          href: asset("/documents/dept/CSE/e-resources/lab-manuals/Data_Structures_Lab_Manual.pdf"),
         },
       ],
     },

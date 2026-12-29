@@ -8,7 +8,7 @@ import {
   GraduationCap,
   Trophy,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
@@ -262,7 +262,7 @@ export default function AchievementsPage() {
               {/* Kalpa Award Image */}
               <div className="relative min-h-[300px] overflow-hidden border border-[#20235A]/10 bg-[#F2EFE8] sm:min-h-[400px] lg:min-h-[480px]">
                 <Image
-                  src="/images/dpt/electrical-and-electronics-engineering/achievements/achievements1.webp"
+                  src={asset("/images/dpt/electrical-and-electronics-engineering/achievements/achievements1.webp")}
                   alt="Kalpa Award for Best Researcher Award received by Mr. Rajkumar G"
                   fill
                   priority
@@ -459,7 +459,7 @@ export default function AchievementsPage() {
               {/* AICTE Award Image — Right */}
               <div className="relative min-h-[320px] overflow-hidden border border-[#20235A]/10 bg-[#F2EFE8] sm:min-h-[420px] lg:min-h-[560px]">
                 <Image
-                  src="/images/dpt/electrical-and-electronics-engineering/achievements/achievements2.webp"
+                  src={asset("/images/dpt/electrical-and-electronics-engineering/achievements/achievements2.webp")}
                   alt="AICTE National Level Chhatra Vishwakarma Awards 2020 recognition for Team SHRI CHAKRA"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"

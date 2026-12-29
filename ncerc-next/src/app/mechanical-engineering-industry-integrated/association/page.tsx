@@ -2,6 +2,7 @@ import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
+import { asset } from "@/lib/asset";
 import { CalendarDays, GraduationCap } from "lucide-react";
 export const metadata = {
   title: "Mechanical Engineering Association | NCERC",
@@ -274,7 +275,7 @@ export default function AssociationPage() {
                 <div className="border border-[#D8D0C3] p-2 sm:p-3">
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E3D8]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association1.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association1.webp")}
                       alt="Mechanical Engineering Association inauguration for the academic year 2025–26 at NCERC Auditorium"
                       fill
                       sizes="(min-width: 1024px) 44vw, 100vw"
@@ -501,7 +502,7 @@ export default function AssociationPage() {
                   {/* Gallery image 3 */}
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E3D8]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association4.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association4.webp")}
                       alt="Hybrid electric vehicle demonstration event at NCERC, photograph 3"
                       fill
                       sizes="(min-width: 1024px) 25vw, 50vw"
@@ -512,7 +513,7 @@ export default function AssociationPage() {
                   {/* Gallery image 4 */}
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E3D8]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association5.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association5.webp")}
                       alt="Hybrid electric vehicle demonstration event at NCERC, photograph 4"
                       fill
                       sizes="(min-width: 1024px) 25vw, 50vw"
@@ -523,7 +524,7 @@ export default function AssociationPage() {
                   {/* Gallery image 5 */}
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E3D8]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association6.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association6.webp")}
                       alt="Hybrid electric vehicle demonstration event at NCERC, photograph 5"
                       fill
                       sizes="(min-width: 1024px) 25vw, 50vw"
@@ -602,7 +603,7 @@ export default function AssociationPage() {
                 <div className="relative">
                   <div className="relative aspect-[4/3] w-full overflow-hidden border border-white/15 bg-white/5">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association7.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association7.webp")}
                       alt="Faculty Development Programme by Dr. Binoy A. Mattamana"
                       fill
                       sizes="(min-width: 1024px) 42vw, 100vw"
@@ -748,7 +749,7 @@ export default function AssociationPage() {
                 <div className="flex flex-col gap-6">
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F0ECE3]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association8.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association8.webp")}
                       alt="Tech Talk by Dr. Binoy Alias Mattamana"
                       fill
                       sizes="(min-width: 1024px) 42vw, 100vw"
@@ -863,7 +864,7 @@ export default function AssociationPage() {
 
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3]">
                   <Image
-                    src="/images/department/mechanical-engineering/association/association9.webp"
+                    src={asset("/images/department/mechanical-engineering/association/association9.webp")}
                     alt="NSITE Mechanical Engineering students' work before"
                     fill
                     sizes="(min-width: 1024px) 45vw, 100vw"
@@ -897,7 +898,7 @@ export default function AssociationPage() {
                 <div className="grid grid-cols-2 gap-3">
                   <div className="relative aspect-[3/4] overflow-hidden bg-[#F0ECE3]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association10.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association10.webp")}
                       alt="NSITE Mechanical Engineering students' work after, view one"
                       fill
                       sizes="(min-width: 1024px) 22vw, 50vw"
@@ -907,7 +908,7 @@ export default function AssociationPage() {
 
                   <div className="relative aspect-[3/4] overflow-hidden bg-[#F0ECE3]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association11.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association11.webp")}
                       alt="NSITE Mechanical Engineering students' work after, view two"
                       fill
                       sizes="(min-width: 1024px) 22vw, 50vw"
@@ -1006,7 +1007,7 @@ export default function AssociationPage() {
                   {/* Photo 1 */}
                   <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association12.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association12.webp")}
                       alt="Embedded Systems with IoT workshop at NCERC"
                       fill
                       sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
@@ -1017,7 +1018,7 @@ export default function AssociationPage() {
                   {/* Photo 2 */}
                   <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association13.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association13.webp")}
                       alt="Workshop session on Embedded Systems with IoT"
                       fill
                       sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
@@ -1028,7 +1029,7 @@ export default function AssociationPage() {
                   {/* Photo 3 */}
                   <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:col-span-2 sm:aspect-[16/7] lg:col-span-1 lg:aspect-[4/3]">
                     <Image
-                      src="/images/department/mechanical-engineering/association/association14.webp"
+                      src={asset("/images/department/mechanical-engineering/association/association14.webp")}
                       alt="Participants during the Embedded Systems with IoT workshop"
                       fill
                       sizes="(min-width: 1024px) 33vw, (min-width: 640px) 100vw, 100vw"
@@ -1170,7 +1171,7 @@ export default function AssociationPage() {
                 {/* Image 1 */}
                 <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:col-span-2 lg:col-span-3 lg:aspect-[16/9]">
                   <Image
-                    src="/images/department/mechanical-engineering/association/association15.webp"
+                    src={asset("/images/department/mechanical-engineering/association/association15.webp")}
                     alt="SAE Chapter Enrolment awareness session"
                     fill
                     loading="lazy"
@@ -1182,7 +1183,7 @@ export default function AssociationPage() {
                 {/* Image 2 */}
                 <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:col-span-1 lg:col-span-3 lg:aspect-[16/9]">
                   <Image
-                    src="/images/department/mechanical-engineering/association/association16.webp"
+                    src={asset("/images/department/mechanical-engineering/association/association16.webp")}
                     alt="Speaker presenting during the SAE awareness session"
                     fill
                     loading="lazy"
@@ -1194,7 +1195,7 @@ export default function AssociationPage() {
                 {/* Image 3 */}
                 <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:col-span-1 lg:col-span-2">
                   <Image
-                    src="/images/department/mechanical-engineering/association/association17.webp"
+                    src={asset("/images/department/mechanical-engineering/association/association17.webp")}
                     alt="Students attending the SAE chapter enrolment session"
                     fill
                     loading="lazy"
@@ -1206,7 +1207,7 @@ export default function AssociationPage() {
                 {/* Image 4 */}
                 <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:col-span-1 lg:col-span-2">
                   <Image
-                    src="/images/department/mechanical-engineering/association/association18.webp"
+                    src={asset("/images/department/mechanical-engineering/association/association18.webp")}
                     alt="Highlights from the SAEINDIA student membership presentation"
                     fill
                     loading="lazy"
@@ -1218,7 +1219,7 @@ export default function AssociationPage() {
                 {/* Image 5 */}
                 <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:col-span-2 lg:col-span-2">
                   <Image
-                    src="/images/department/mechanical-engineering/association/association19.webp"
+                    src={asset("/images/department/mechanical-engineering/association/association19.webp")}
                     alt="Participants at the SAE Chapter Enrolment awareness programme"
                     fill
                     loading="lazy"
@@ -1332,7 +1333,7 @@ export default function AssociationPage() {
                 {/* Image 1 */}
                 <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3]">
                   <Image
-                    src="/images/department/mechanical-engineering/association/association20.webp"
+                    src={asset("/images/department/mechanical-engineering/association/association20.webp")}
                     alt="MATLAB and Simulink training for first-year Mechanical Engineering students"
                     fill
                     loading="lazy"
@@ -1344,7 +1345,7 @@ export default function AssociationPage() {
                 {/* Image 2 */}
                 <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3]">
                   <Image
-                    src="/images/department/mechanical-engineering/association/association21.webp"
+                    src={asset("/images/department/mechanical-engineering/association/association21.webp")}
                     alt="Students participating in the MATLAB and Simulink training programme"
                     fill
                     loading="lazy"
@@ -1443,7 +1444,7 @@ export default function AssociationPage() {
               {/* Event Image */}
               <div className="group relative aspect-[4/3] overflow-hidden bg-[#F0ECE3]">
                 <Image
-                  src="/images/department/mechanical-engineering/association/association22.webp"
+                  src={asset("/images/department/mechanical-engineering/association/association22.webp")}
                   alt="Mr. Sanil, Mechanical Engineering alumnus from the 2007–2011 batch, interacting with S3 students"
                   fill
                   loading="lazy"

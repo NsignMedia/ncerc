@@ -13,41 +13,42 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
+import { asset } from "@/lib/asset";
 
 const placedStudents = [
   {
     id: "01",
     name: "Placed Student 01",
     image:
-      "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement1.webp",
+      asset("/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement1.webp"),
     alt: "ECE student placement achievement",
   },
   {
     id: "02",
     name: "Placed Student 02",
     image:
-      "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement2.webp",
+      asset("/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement2.webp"),
     alt: "ECE student placement achievement",
   },
   {
     id: "03",
     name: "Placed Student 03",
     image:
-      "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement3.webp",
+      asset("/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement3.webp"),
     alt: "ECE student placement achievement",
   },
   {
     id: "04",
     name: "Placed Student 04",
     image:
-      "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement4.webp",
+      asset("/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement4.webp"),
     alt: "ECE student placement achievement",
   },
   {
     id: "05",
     name: "Placed Student 05",
     image:
-      "/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement5.webp",
+      asset("/images/dpt/electrical-and-electronics-engineering/placement/eeeplacement5.webp"),
     alt: "ECE student placement achievement",
   },
 ];

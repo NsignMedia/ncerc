@@ -10,28 +10,22 @@ import {
   ChevronRight,
   Maximize2,
 } from "lucide-react";
-
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNavigation";
-
-
-
 const DEPARTMENT_PATH = "/computer-science-and-engineering";
-
 const achievementImages = [
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img1.webp",
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img2.webp",
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img3.webp",
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img4.webp",
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img5.webp",
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img6.webp",
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img7.webp",
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img8.webp",
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img9.webp",
-  "/images/dpt/computer-science-and-engineering/activities-images/Activities_Img10.webp",
-
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img1.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img2.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img3.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img4.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img5.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img6.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img7.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img8.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img9.webp"),
+  asset("/images/dpt/computer-science-and-engineering/activities-images/Activities_Img10.webp"),
 ];
 
 export default function ActivitiesPage() {

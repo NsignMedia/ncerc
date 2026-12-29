@@ -236,6 +236,8 @@ export default function DigitalLibraryPage() {
                 <Link
                   key={card.title}
                   href={card.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group"
                 >
                   <article className="relative h-full overflow-hidden rounded-[2rem] border border-[#1E1917]/10 bg-[#FAF7F2] transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C]/70 hover:shadow-xl">

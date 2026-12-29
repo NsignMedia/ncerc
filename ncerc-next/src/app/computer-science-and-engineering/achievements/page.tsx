@@ -10,7 +10,7 @@ import {
   ChevronRight,
   Maximize2,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNavigation";
@@ -18,17 +18,17 @@ import InnerHeader from "../DepartmentNav/DepartmentNavigation";
 const DEPARTMENT_PATH = "/computer-science-and-engineering";
 
 const achievementImages = [
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img1.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img2.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img3.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img4.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img5.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img6.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img7.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img8.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img9.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img10.webp",
-  "/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img11.webp",
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img1.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img2.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img3.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img4.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img5.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img6.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img7.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img8.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img9.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img10.webp"),
+  asset("/images/dpt/computer-science-and-engineering/achievements/achievements/achievements_img11.webp"),
 ];
 
 export default function AchievementsPage() {

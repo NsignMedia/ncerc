@@ -6,7 +6,6 @@ import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import {
-    ArrowDown,
     ArrowUpRight,
     Award,
     BookOpen,
@@ -16,11 +15,7 @@ import {
     Star,
     Trophy,
 } from "lucide-react";
-
-/* =========================================================
-   DEPARTMENT TOPPERS DATA
-   Replace sample names, images and details with official data.
-========================================================= */
+import { asset } from "@/lib/asset";
 
 const academicFacts = [
     {
@@ -246,7 +241,7 @@ export default function DepartmentToppers() {
                     {/* Single Poster Image */}
                     <div className="relative mx-auto w-full max-w-[1100px] overflow-hidden border border-[#20235A]/10 bg-white p-2 sm:p-3 lg:max-w-[672px] lg:p-4">
                         <Image
-                            src="/images/department/ME.webp"
+                            src={asset("/images/department/ME.webp")}
                             alt="MCA Department Toppers"
                             width={1000}
                             height={900}

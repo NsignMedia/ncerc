@@ -198,7 +198,7 @@ const page = () => {
                                     <div className="flex items-start justify-between gap-5">
                                         <div>
                                             <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C]">
-                                                Computer Science + AI &apos; ML
+                                                Computer Science + AI &amp; ML
                                             </span>
 
                                             <p className="mt-3 max-w-sm font-serif text-[23px] leading-tight text-white ">

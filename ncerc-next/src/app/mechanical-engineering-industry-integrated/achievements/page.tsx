@@ -17,7 +17,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
 import FooterSection from "@/components/home/FooterSection";
-
+import { asset } from "@/lib/asset";
 
 type Achievement = {
   id: string;
@@ -49,7 +49,7 @@ const achievements: Achievement[] = [
     imageLabel: "IPTIF AGNI UG Fellowship",
     imageHint: "Fellowship and student project photograph",
     image:
-      "/images/department/mechanical-engineering/achievements/iptif.webp",
+      asset("images/dpt/mechanical-engineering/achievements/iptif.webp"),
     details: [
       {
         label: "Funding",
@@ -84,7 +84,7 @@ const achievements: Achievement[] = [
     imageLabel: "NCERC – SILK MoU",
     imageHint: "Add the MoU signing ceremony photograph here",
     image:
-      "/images/department/mechanical-engineering/achievements/mou1.webp",
+      asset("/images/department/mechanical-engineering/achievements/mou1.webp"),
     details: [
       {
         label: "Industry Partner",
@@ -119,7 +119,7 @@ const achievements: Achievement[] = [
     imageLabel: "Industrial Consultancy at SILK",
     imageHint: "Add a photograph of students at the SILK plant here",
     image:
-      "/images/department/mechanical-engineering/achievements/silk1.webp",
+      asset("/images/department/mechanical-engineering/achievements/silk1.webp"),
     paragraphs: [
       "The visit gives students real industrial exposure through hands-on involvement in plant operations, maintenance practices and teamwork in a professional environment.",
       "The work is being carried out under the joint guidance of faculty members and experts from SILK.",
@@ -136,7 +136,7 @@ const achievements: Achievement[] = [
     imageLabel: "NAKSHATRA 2K26 Band Competition",
     imageHint: "Add the band competition or prize-winning photograph here",
     image:
-      "/images/department/mechanical-engineering/achievements/Band.webp",
+      asset("/images/department/mechanical-engineering/achievements/Band.webp"),
     details: [
       {
         label: "Event",

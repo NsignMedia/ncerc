@@ -8,7 +8,7 @@ import {
   Wifi,
   Zap,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
@@ -36,31 +36,31 @@ const CLASSROOM_IMAGE_BASE =
 
 const classroomImages = [
   {
-    src: `${CLASSROOM_IMAGE_BASE}/201P.jpg`,
+    src: asset(`${CLASSROOM_IMAGE_BASE}/201P.jpg`),
     alt: "Mechanical Engineering classroom 201",
     number: "01",
     label: "Classroom 201",
   },
   {
-    src: `${CLASSROOM_IMAGE_BASE}/202P.jpg`,
+    src: asset(`${CLASSROOM_IMAGE_BASE}/202P.jpg`),
     alt: "Mechanical Engineering classroom 202",
     number: "02",
     label: "Classroom 202",
   },
   {
-    src: `${CLASSROOM_IMAGE_BASE}/203P.jpg`,
+    src: asset(`${CLASSROOM_IMAGE_BASE}/203P.jpg`),
     alt: "Mechanical Engineering classroom 203",
     number: "03",
     label: "Classroom 203",
   },
   {
-    src: `${CLASSROOM_IMAGE_BASE}/216P.jpg`,
+    src: asset(`${CLASSROOM_IMAGE_BASE}/216P.jpg`),
     alt: "Mechanical Engineering classroom 216",
     number: "04",
     label: "Classroom 216",
   },
   {
-    src: `${CLASSROOM_IMAGE_BASE}/228P.jpg`,
+    src: asset(`${CLASSROOM_IMAGE_BASE}/228P.jpg`),
     alt: "Mechanical Engineering classroom 228",
     number: "05",
     label: "Classroom 228",

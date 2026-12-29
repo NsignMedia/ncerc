@@ -8,11 +8,10 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../DepartmentNav/DepartmentNav";
 import { ArrowDown, Quote } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 const BASE_PATH = "/mechanical-engineering-industry-integrated";
 
-const HOD_IMAGE =
-  "/images/dpt/mechanical-engineering/faculty/DrBennyPaul-hod.jpeg";
+const HOD_IMAGE = asset("/images/dpt/mechanical-engineering/faculty/DrBennyPaul-hod.jpeg");
 
 const departmentMessageParagraphs = [
   "Welcome to the Department of Mechanical Engineering at NCERC.",

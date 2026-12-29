@@ -13,6 +13,7 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
+import { asset } from "@/lib/asset";
 
 export const metadata = {
   title: "Mechanical Engineering Seminar Halls | NCERC",
@@ -37,13 +38,13 @@ const SEMINAR_HALL_IMAGE_BASE =
 
 const seminarHallImages = [
   {
-    src: `${SEMINAR_HALL_IMAGE_BASE}/seminar-hall-pic-1.png`,
+    src: asset(`${SEMINAR_HALL_IMAGE_BASE}/seminar-hall-pic-1.png`),
     alt: "Mechanical Engineering seminar hall view 1",
     number: "01",
     label: "Seminar Hall",
   },
   {
-    src: `${SEMINAR_HALL_IMAGE_BASE}/seminar-hall-pic-2.png`,
+    src: asset(`${SEMINAR_HALL_IMAGE_BASE}/seminar-hall-pic-2.png`),
     alt: "Mechanical Engineering seminar hall view 2",
     number: "02",
     label: "Seminar Hall",

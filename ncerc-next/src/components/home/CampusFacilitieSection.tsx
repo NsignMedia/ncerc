@@ -135,11 +135,10 @@ export const CampusFacilitieSection = () => {
 
                     {/* Description */}
                     <p className="max-w-xl font-sans  text-base leading-7 text-slate-600 sm:text-base sm:leading-relaxed">
-                        At NCERC, we believe that a great education goes
-                        beyond the classroom. Our modern campus facilities
-                        are designed to support your academic growth,
-                        personal well-being and overall development &mdash;
-                        helping you learn, connect and thrive.
+                        Recognised as one of the Best engineering colleges in Kerala, NCERC offers a modern,
+                        student-friendly campus designed to make learning rewarding. Whether you are exploring
+                        B.Tech colleges in Kerala or comparing NAAC accredited engineering colleges in Kerala,
+                        NCERC offers a vibrant campus experience.
                     </p>
 
                     {/* Responsive facilities grid */}

@@ -14,9 +14,9 @@ import NewsEventsSection from "@/components/home/NewsEventsSection";
 import FaqSection from "@/components/home/FaqSection";
 import PlacementSection from "@/components/home/PlacementSection";
 import CampusFacilitieSection from "@/components/home/CampusFacilitieSection";
-// import CommunitySection from "@/components/home/CommunitySection";
+import CommunitySection from "@/components/home/CommunitySection";
 import AnnouncementBar from "@/components/header/AnnouncementBar";
-// import AluminiSection from "@/components/home/AluminiSection";
+import AluminiSection from "@/components/home/AluminiSection";
 import CollegeInteractionSection from "@/components/home/CollegeInteractionSection";
 import FooterSection from "@/components/home/FooterSection";
 
@@ -32,11 +32,11 @@ const accreditationLogos = [
   },
   {
     name: "KTU Affiliated",
-     image: asset("/images/accreditation-logos/ktu.webp "),
+    image: asset("/images/accreditation-logos/ktu.webp "),
   },
   {
     name: "AICTE",
-     image: asset("/images/accreditation-logos/aicte.webp "),
+    image: asset("/images/accreditation-logos/aicte.webp "),
   },
   {
     name: "ISO Certified",
@@ -44,15 +44,15 @@ const accreditationLogos = [
   },
   {
     name: "NBA",
-     image: asset("/images/accreditation-logos/nba.webp "),
+    image: asset("/images/accreditation-logos/nba.webp "),
   },
   {
     name: "KIRF",
-     image: asset("/images/accreditation-logos/kirf.webp "),
+    image: asset("/images/accreditation-logos/kirf.webp "),
   },
   {
     name: "Autonomous",
-     image: asset("/images/accreditation-logos/Autonomous blk-01.webp "),
+    image: asset("/images/accreditation-logos/Autonomous blk-01.webp "),
   },
 ];
 
@@ -209,7 +209,7 @@ export default function Home() {
 
         <CampusFacilitieSection />
 
-        {/* <CommunitySection /> */}
+        <CommunitySection />
 
         {/* <AluminiSection /> */}
 

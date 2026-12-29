@@ -11,7 +11,7 @@ import {
   ShieldCheck,
   Wrench,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
@@ -30,17 +30,6 @@ export const metadata = {
   ],
   robots: { index: true, follow: true },
 };
-
-/* -------------------------------------------------------------------------- */
-/* Assets                                                                     */
-/* -------------------------------------------------------------------------- */
-
-const LAB_IMAGE_BASE = "/images/dpt/mechanical-engineering/lab";
-
-/* -------------------------------------------------------------------------- */
-/* Types                                                                      */
-/* -------------------------------------------------------------------------- */
-
 type LabImage = {
   src: string;
   alt: string;
@@ -446,7 +435,7 @@ export default function LabsPage() {
               <div className="group relative">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab19.webp"
+                    src={asset("images/dpt/mechanical-engineering/lab/lab19.webp")}
                     alt="Mechanical workshop at NCERC"
                     fill
                     loading="lazy"
@@ -472,7 +461,7 @@ export default function LabsPage() {
               <div className="group relative sm:mt-10">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab20.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab20.webp")}
                     alt="Workshop machinery and practical manufacturing facilities"
                     fill
                     loading="lazy"
@@ -580,7 +569,7 @@ export default function LabsPage() {
               <div className="group relative">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab25.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab25.webp")}
                     alt="Strength of Materials laboratory and material testing equipment"
                     fill
                     loading="lazy"
@@ -606,7 +595,7 @@ export default function LabsPage() {
               <div className="group relative sm:mt-10">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab26.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab26.webp")}
                     alt="Universal Testing Machine used for mechanical material testing"
                     fill
                     loading="lazy"
@@ -714,7 +703,7 @@ export default function LabsPage() {
               <div className="group relative">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab27.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab27.webp")}
                     alt="Thermal laboratory equipment for engine performance testing"
                     fill
                     loading="lazy"
@@ -740,7 +729,7 @@ export default function LabsPage() {
               <div className="group relative sm:mt-10">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab28.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab28.webp")}
                     alt="Thermal engineering laboratory setup for practical experiments"
                     fill
                     loading="lazy"
@@ -848,7 +837,7 @@ export default function LabsPage() {
               <div className="group">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab11.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab11.webp")}
                     alt="CNC lathe machine used for precision manufacturing in the mechanical engineering laboratory"
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
@@ -876,7 +865,7 @@ export default function LabsPage() {
               <div className="group">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab12.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab12.webp")}
                     alt="CNC milling machine setup for computer-controlled precision engineering"
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
@@ -1000,7 +989,7 @@ export default function LabsPage() {
               <div className="group relative">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab17.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab17.webp")}
                     alt="Instrumentation laboratory equipment for measuring physical parameters"
                     fill
                     loading="lazy"
@@ -1026,7 +1015,7 @@ export default function LabsPage() {
               <div className="group relative sm:mt-10">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab18.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab18.webp")}
                     alt="Instrumentation and data acquisition setup for industrial monitoring"
                     fill
                     loading="lazy"
@@ -1131,7 +1120,7 @@ export default function LabsPage() {
               <div className="group relative">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab23.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab23.webp")}
                     alt="Production laboratory equipment for studying metal cutting and manufacturing processes"
                     fill
                     loading="lazy"
@@ -1157,7 +1146,7 @@ export default function LabsPage() {
               <div className="group relative sm:mt-10">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab24.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab24.webp")}
                     alt="Precision measurement instruments used for dimensional inspection in the production laboratory"
                     fill
                     loading="lazy"
@@ -1262,7 +1251,7 @@ export default function LabsPage() {
               <div className="group relative">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab13.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab13.webp")}
                     alt="Fluid mechanics laboratory apparatus for studying flow rates and pressure variations"
                     fill
                     loading="lazy"
@@ -1288,7 +1277,7 @@ export default function LabsPage() {
               <div className="group relative sm:mt-10">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab14.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab14.webp")}
                     alt="Hydraulic machinery used to demonstrate pump and water turbine performance"
                     fill
                     loading="lazy"
@@ -1398,7 +1387,7 @@ export default function LabsPage() {
               <div className="group relative">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab15.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab15.webp")}
                     alt="Heat transfer laboratory apparatus for studying thermal conductivity and heat conduction"
                     fill
                     loading="lazy"
@@ -1424,7 +1413,7 @@ export default function LabsPage() {
               <div className="group relative sm:mt-10">
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                   <Image
-                    src="\images\dpt\mechanical-engineering\lab\lab16.webp"
+                    src={asset("/images/dpt/mechanical-engineering/lab/lab16.webp")}
                     alt="Heat exchanger apparatus used to study parallel-flow and counter-flow heat transfer"
                     fill
                     loading="lazy"
@@ -1531,7 +1520,7 @@ export default function LabsPage() {
               <div className="group relative aspect-[4/3] w-full overflow-hidden bg-[#F0ECE3] sm:aspect-[16/7]">
 
                 <Image
-                  src="\images\dpt\mechanical-engineering\lab\lab10.webp"
+                  src={asset("/images/dpt/mechanical-engineering/lab/lab10.webp")}
                   alt="Mechanical Engineering CAD laboratory"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1440px"
@@ -1614,7 +1603,6 @@ export default function LabsPage() {
 
         {/* ------mechanical engineering lab-------- */}
 
-
         <section
           id="mechanical-engineering-lab"
           className="relative overflow-hidden border-b border-[#D8D1C4] bg-[#FAF7F2]"
@@ -1655,7 +1643,7 @@ export default function LabsPage() {
               {/* Image One */}
               <div className="group relative aspect-[4/3] w-full overflow-hidden bg-[#F0ECE3] sm:aspect-[5/4]">
                 <Image
-                  src="\images\dpt\mechanical-engineering\lab\lab21.webp"
+                  src={asset("/images/dpt/mechanical-engineering/lab/lab21.webp")}
                   alt="Mechanical Engineering laboratory equipment and experimental setups"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 650px"
@@ -1678,7 +1666,7 @@ export default function LabsPage() {
               {/* Image Two — Offset Gallery */}
               <div className="group relative aspect-[4/3] w-full overflow-hidden bg-[#F0ECE3] sm:mt-10 sm:aspect-[5/4]">
                 <Image
-                  src="\images\dpt\mechanical-engineering\lab\lab22.webp"
+                  src={asset("/images/dpt/mechanical-engineering/lab/lab22.webp")}
                   alt="Students studying mechanical dynamics and machinery experiments"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 650px"
@@ -1756,10 +1744,6 @@ export default function LabsPage() {
 
           </div>
         </section>
-
-
-
-
       </main>
 
       <FooterSection />

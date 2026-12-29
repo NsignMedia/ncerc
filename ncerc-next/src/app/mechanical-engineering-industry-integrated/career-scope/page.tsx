@@ -12,7 +12,7 @@ import {
   Settings2,
   Wrench,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
@@ -290,7 +290,7 @@ export default function CareerScopePage() {
 
               <div className="relative aspect-[4/4.5] overflow-hidden bg-[#F2EFE8]">
                 <Image
-                  src="/images/dpt/mechanical-engineering/hero.jpg"
+                  src={asset("images/dpt/mechanical-engineering/hero.jpg")}
                   alt="Mechanical Engineering career opportunities"
                   fill
                   priority

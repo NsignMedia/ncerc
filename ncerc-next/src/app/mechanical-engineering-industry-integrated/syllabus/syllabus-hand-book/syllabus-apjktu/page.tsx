@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowUpRight, FileText, Landmark } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../../DepartmentNav/DepartmentNav";
@@ -178,7 +178,7 @@ export default function SyllabusApjktuPage() {
               {pdfCards.map((card, index) => (
                 <a
                   key={card.file}
-                  href={encodeURI(`${PDF_BASE}/${card.file}`)}
+                  href={encodeURI(asset(`${PDF_BASE}/${card.file}`))}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group block border border-[#D8D1C7] bg-[#FAF7F2] transition-all duration-300 hover:-translate-y-1 hover:border-[#20235A] hover:bg-white"
@@ -342,8 +342,8 @@ function DocumentStat({
   return (
     <div
       className={`flex items-center gap-5 px-6 py-7 sm:px-8 ${border
-          ? "border-b border-[#D8D1C7] sm:border-b-0 sm:border-r"
-          : ""
+        ? "border-b border-[#D8D1C7] sm:border-b-0 sm:border-r"
+        : ""
         }`}
     >
       <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#D2B87C] text-[#20235A]">

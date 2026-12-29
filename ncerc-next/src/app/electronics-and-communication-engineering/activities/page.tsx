@@ -21,7 +21,7 @@ import {
   ChevronRight,
   Maximize2,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
@@ -37,22 +37,22 @@ const bridgeonObjectives = [
 const bridgeonImages = [
   {
     number: "01",
-    img: "/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon1.webp",
+    img: asset("/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon1.webp"),
     caption: "Industrial Visit – Bridgeon, Ernakulam",
   },
   {
     number: "02",
-    img: "/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon2.webp",
+    img: asset("/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon2.webp"),
     caption: "Students during the industrial visit",
   },
   {
     number: "03",
-    img: "/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon3.webp",
+    img: asset("/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon3.webp"),
     caption: "Exploring Munnar",
   },
   {
     number: "04",
-    img: "/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon4.webp",
+    img: asset("/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon4.webp"),
     caption: "Memorable moments from the trip",
   },
 ];
@@ -368,7 +368,7 @@ export default function ActivitiesPage() {
               {/* Event Image */}
               <div className="relative min-h-[300px] overflow-hidden sm:min-h-[420px] lg:min-h-[560px]">
                 <Image
-                  src="/images/dpt/electronics-and-communication-engineering/activities/ece-activities-fdp.webp"
+                  src={asset("/images/dpt/electronics-and-communication-engineering/activities/ece-activities-fdp.webp")}
                   alt="Faculty Development Programme on Transforming AI and IoT, June 2026"
                   fill
                   sizes="(min-width: 1024px) 55vw, 100vw"
@@ -1075,7 +1075,7 @@ export default function ActivitiesPage() {
               onClick={(event) => event.stopPropagation()}
             >
               <Image
-                src={bridgeonImages[selectedImage].img}
+                src={asset(bridgeonImages[selectedImage].img)}
                 alt={bridgeonImages[selectedImage].caption}
                 fill
                 sizes="100vw"
@@ -1129,11 +1129,7 @@ export default function ActivitiesPage() {
                 <div className="space-y-5 text-sm leading-8 text-[#514C45] sm:text-[15px]">
                   <p>
                     The Department of Electronics and Communication Engineering (ECE) organized a two-day industrial and recreational trip for second-year students to Bridgeon, Ernakulam and Munnar on 20th and 21st February 2026. The journey commenced from the campus at 8:00 AM under the guidance of Asst. Prof. Jisha K V and Asst. Prof. Suresh P, ensuring a safe and enriching experience. During the industrial visit at Bridgeon, students gained valuable insights into real-time applications of engineering concepts, software development practices, industry expectations, and career opportunities. Following the industrial exposure, students proceeded to Munnar, where they explored scenic attractions including Mattupetty Dam, Echo Point, and Gap Road, enjoying the natural beauty and refreshing hill-station climate. The trip successfully combined educational learning, industrial exposure, teamwork, and recreation, making it a memorable and meaningful experience for all participants.
-
                   </p>
-
-
-
                 </div>
 
                 {/* Subtle Trip Information */}
@@ -1178,7 +1174,7 @@ export default function ActivitiesPage() {
               <div className="relative lg:pl-4">
                 <div className="relative aspect-[5/4] w-full overflow-hidden bg-[#F2EFE8]">
                   <Image
-                    src="/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon1.webp"
+                    src={asset("/images/dpt/electronics-and-communication-engineering/activities/bridgeon1.webp")}
                     alt="ECE students during the Bridgeon industrial and recreational trip"
                     fill
                     priority
@@ -1757,7 +1753,7 @@ export default function ActivitiesPage() {
                   Industrial Visit / Gallery
                 </span> */}
                 <h3 className="mt-3 font-serif text-2xl text-[#20235A] sm:text-3xl">
-                Tech Talks
+                  Tech Talks
                 </h3>
               </div>
 
@@ -1768,10 +1764,10 @@ export default function ActivitiesPage() {
 
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {[
-                "/images/dpt/electronics-and-communication-engineering/activities/activities/Tech_Talk1.webp",
-                "/images/dpt/electronics-and-communication-engineering/activities/activities/Tech_Talk2.webp",
-                "/images/dpt/electronics-and-communication-engineering/activities/activities/Tech_Talk3.webp",
-                "/images/dpt/electronics-and-communication-engineering/activities/activities/Tech_Talk4.webp",
+                asset("/images/dpt/electronics-and-communication-engineering/activities/activities/Tech_Talk1.webp"),
+                asset("/images/dpt/electronics-and-communication-engineering/activities/activities/Tech_Talk2.webp"),
+                asset("/images/dpt/electronics-and-communication-engineering/activities/activities/Tech_Talk3.webp"),
+                asset("/images/dpt/electronics-and-communication-engineering/activities/activities/Tech_Talk4.webp"),
               ].map((src, index) => (
                 <div
                   key={src}
@@ -1782,7 +1778,7 @@ export default function ActivitiesPage() {
                     alt={`ECE students industrial visit to Inker Robotics - ${index + 1}`}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                    className="object-contain "
+                    className="object-contain"
                   />
 
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#20235A]/35 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
