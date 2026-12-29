@@ -88,15 +88,13 @@ export default function McaPage() {
                                 </span>
                             </h1>
 
-                            <p className="mt-5 max-w-xl text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50">
-                                Computing • Software Development • Technology
+                            <p className="mt-5 max-w-xl text-[14px] font-semibold uppercase tracking-[0.14em] text-white/50 !text-left">
+                                Computing • Software Development •  Application Technologies
                             </p>
 
                             <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
-                                A two-year postgraduate programme combining intensive
-                                theory, practical learning, software development,
-                                contemporary computing technologies and
-                                industry-oriented applications.
+                                Are you looking for the Best MCA College in Kerala? Then our two-year postgraduate programme at NCERC is the perfect choice. Our programme is designed to build strong technical expertise in computer applications, programming, software development and emerging technologies. Combining intensive theoretical knowledge with hands-on projects, practical learning and industry exposure, the MCA programme at NCERC prepares students for professional opportunities across the evolving IT sector.
+
                             </p>
 
                             <div className="mt-10 flex w-full flex-col gap-4 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-5">
@@ -209,28 +207,22 @@ export default function McaPage() {
                                 Discover MCA
                             </span>
                             <h2 className="mt-4 font-serif text-4xl leading-tight text-[#20235A] sm:text-5xl">
-                                About the <span className="text-[#B99A5B]">Programme</span>
+                                About the <br /><span className="text-[#B99A5B]">Course</span>
                             </h2>
                             <div className="mt-6 h-[2px] w-16 bg-[#D2B87C]" />
                         </div>
 
                         <div className="text-[15px] leading-[2] text-[#625E5A] sm:text-base">
                             <p>
-                                Master of Computer Applications programme is a TWO-YEAR
-                                course of intensive theory and practical work. It is spread
-                                over a period of four semesters which enables the students
-                                to get familiar with the usage of Computer using latest
-                                programming languages and large number of Applications.
-                                The course also develops the capabilities of the students
-                                in preparation of System software. The students undergo at
-                                least one minor project to familiarize with software
-                                development processes. They also present at least One
-                                General Seminar to embrace with novel technological
-                                patterns. The placement cell helps students in finding
-                                suitable placements. During the 4th semester, students
-                                generally network with the industries and implement a real
-                                time project which is directly useful to the organization
-                                concerned.
+                                The Master of Computer Applications (MCA) at NCERC is a two-year postgraduate programme designed to develop skilled, industry-ready professionals in computing and information technology. Spread across four semesters, the programme combines intensive theoretical learning with practical training in programming languages, software development, system software and contemporary computer applications.
+                            </p>
+                            <br />
+                            <p>
+                                This course equips students to get hands-on experience through minor projects, technical seminars, club activities and MCA Association forums that encourage collaboration, creativity and continuous learning. The programme also provides opportunities to engage with industry and undertake real-time projects during the fourth semester, helping students understand practical industry requirements and software development processes. As a reputed MCA College in Thrissur, we offer a career-focused postgraduate education in computer applications.
+                            </p>
+                            <br />
+                            <p>
+                                Supported by placement assistance and a holistic learning approach, NCERC aims to establish itself as a preferred destination for students exploring the Best MCA College in South India. With our focus on technical expertise, communication skills, problem-solving and professional ethics, the programme prepares graduates for diverse opportunities in the IT sector, research and entrepreneurship.
                             </p>
                         </div>
                     </div>
