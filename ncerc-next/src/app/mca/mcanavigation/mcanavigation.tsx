@@ -17,52 +17,56 @@ const navigationItems = [
         label: "About",
         href: "/mca",
     },
-    // {
-    //     label: "Career Scope",
-    //     href: "#",
-    // },
-    // {
-    //     label: "Facilities",
-    //     href: "#",
-    // },
-    // {
-    //     label: "Activities",
-    //     href: "#",
-    // },
-    // {
-    //     label: "Achievements",
-    //     href: "#",
-    // },
-    // {
-    //     label: "Academic Excellence",
-    //     href: "#",
-    // },
-    // {
-    //     label: "Association",
-    //     href: "#",
-    // },
-    // {
-    //     label: "E-bulletin",
-    //     href: "#",
-    // },
+    {
+        label: "Career Scope",
+        href: "/mca/career-scope",
+    },
+    {
+        label: "Facilities",
+        href: "#",
+    },
+    {
+        label: "Activities",
+        href: "/mca/activities",
+    },
+    {
+        label: "Achievements",
+        href: "/mca/achievements",
+    },
+    {
+        label: "Academic Excellence",
+        href: "/mca/academic-excellence",
+    },
+    {
+        label: "Association",
+        href: "#",
+    },
+    {
+        label: "E-bulletin",
+        href: "#",
+    },
     {
         label: "Faculty Profile",
         href: "/mca/faculty-profile",
     },
-    // {
-    //     label: "E-resources",
-    //     href: "#",
-    // },
+    {
+        label: "E-resources",
+        href: "/mca/e-resources",
+    },
 
-    // {
-    //     label: "Syllabus",
-    //     href: "#",
-    // },
-    // {
-    //     label: "Placement",
-    //     href: "#",
+    {
+        label: "Syllabus",
+        href: "/mca/syllabus",
+    },
+    {
+        label: "TLP",
+        href: "#",
+    },
+    {
+        label: "Placement",
+        href: "/mca/placement",
 
-    // },
+    },
 ];
 
 const Page = () => {

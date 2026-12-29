@@ -88,7 +88,7 @@ export default function FooterSection() {
                 CTA STRIP
             ====================================================== */}
             <div className="border-b border-white/10 bg-[#D2B87C]">
-                <div className="mx-auto flex max-w-[1500px] flex-col gap-5 px-6 py-7 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-10 lg:py-8 xl:px-12">
+                <div className="mx-auto flex max-w-[1500px] flex-col items-center gap-5 px-6 py-7 text-center sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-10 lg:py-8 lg:text-left xl:px-12">
 
                     <div>
                         <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#20235A]/65">
@@ -104,7 +104,7 @@ export default function FooterSection() {
                         href="https://admissions.nehrucolleges.com/application-form"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group inline-flex w-fit items-center gap-2 border border-[#20235A] bg-[#20235A] px-6 py-3 text-xs font-bold uppercase tracking-[0.12em] text-white transition-all duration-300 hover:bg-transparent hover:text-[#20235A]"
+                        className="group inline-flex w-full items-center justify-center gap-2 border border-[#20235A] bg-[#20235A] px-6 py-3 text-xs font-bold uppercase tracking-[0.12em] text-white transition-all duration-300 hover:bg-transparent hover:text-[#20235A] lg:w-fit"
                     >
                         Apply Now
 

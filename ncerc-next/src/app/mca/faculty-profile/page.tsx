@@ -11,6 +11,7 @@ import {
     Users, FileText
 } from "lucide-react";
 import { asset } from "@/lib/asset";
+import McaFaq from "../McaFaq";
 const FACULTY_BASE =
     "/mca/faculty-profile/faculty_details";
 
@@ -321,7 +322,7 @@ export default function Page() {
             </main>
 
 
-
+            <McaFaq />
 
             <FooterSection />
         </>

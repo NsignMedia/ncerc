@@ -11,6 +11,7 @@ import {
 import McaNavigation from "./mcanavigation/mcanavigation";
 import Image from "next/image";
 import { asset } from "@/lib/asset";
+import McaFaq from "./McaFaq";
 export const metadata: Metadata = {
     title: "Best MCA Colleges in Kerala | MCA Colleges in Kerala, Thrissur",
 
@@ -56,7 +57,7 @@ export const metadata: Metadata = {
     },
 };
 
-const Page = () => {
+export default function McaPage() {
     return (
         <main className="min-h-screen overflow-x-hidden bg-[#FAF7F2] text-[#1E1917]">
             <SiteHeader />
@@ -91,17 +92,17 @@ const Page = () => {
                                 Computing • Software Development • Technology
                             </p>
 
-                            <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px]">
+                            <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
                                 A two-year postgraduate programme combining intensive
                                 theory, practical learning, software development,
                                 contemporary computing technologies and
                                 industry-oriented applications.
                             </p>
 
-                            <div className="mt-10 flex flex-wrap items-center gap-5">
+                            <div className="mt-10 flex w-full flex-col gap-4 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-5">
                                 <a
                                     href="#about"
-                                    className="group inline-flex items-center gap-3 bg-[#D2B87C] px-6 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-white"
+                                    className="group inline-flex w-full items-center justify-center gap-3 bg-[#D2B87C] px-6 py-4 text-sm font-semibold text-[#20235A] transition hover:bg-white sm:w-auto"
                                 >
                                     Explore MCA
                                     <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -109,7 +110,7 @@ const Page = () => {
 
                                 <a
                                     href="#eligibility"
-                                    className="inline-flex items-center gap-3 border border-white/25 px-6 py-4 text-sm font-semibold text-white transition hover:border-[#D2B87C] hover:text-[#D2B87C]"
+                                    className="inline-flex w-full items-center justify-center gap-3 border border-white/25 px-6 py-4 text-sm font-semibold text-white transition hover:border-[#D2B87C] hover:text-[#D2B87C] sm:w-auto"
                                 >
                                     Admission Eligibility
                                     <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1" />
@@ -326,7 +327,7 @@ const Page = () => {
                                     <span className="font-serif text-5xl leading-none text-[#D2B87C]">
                                         “
                                     </span>
-                                    <p className="font-serif text-xl italic leading-relaxed text-[#20235A] sm:text-2xl">
+                                    <p className="font-serif text-xl italic leading-relaxed text-[#20235A] sm:text-2xl ">
                                         Knowledge is the Potential.
                                         <br />
                                         Applying that knowledge is Power.
@@ -684,9 +685,10 @@ const Page = () => {
                     </div>
                 </div>
             </section>
+            <McaFaq />
             <FooterSection />
         </main>
     );
 };
 
-export default Page;
+
