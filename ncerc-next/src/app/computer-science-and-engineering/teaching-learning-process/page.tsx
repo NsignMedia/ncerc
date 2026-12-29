@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ChevronRight } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNavigation";
@@ -342,7 +342,7 @@ function BlockView({ block }: { block: Block }) {
     <figure className="mx-auto w-full max-w-3xl">
       <div className="relative h-56 w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-50 sm:h-72">
         <Image
-          src={`${IMAGE_BASE}/${block.file}`}
+          src={asset(`${IMAGE_BASE}/${block.file}`)}
           alt={block.alt}
           fill
           sizes="(min-width: 1024px) 768px, 100vw"
@@ -363,8 +363,8 @@ export default function TlpPage() {
     <>
       <SiteHeader />
 
-{/* Page Title Banner */}
-<section className="relative isolate overflow-hidden bg-[#20235A] py-16 sm:py-20 lg:py-24">
+      {/* Page Title Banner */}
+      <section className="relative isolate overflow-hidden bg-[#20235A] py-16 sm:py-20 lg:py-24">
         {/* Background gradient overlay */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/95 to-[#15183f]/90" />
 
@@ -423,9 +423,8 @@ export default function TlpPage() {
               {tlpRows.map((row, index) => (
                 <div
                   key={row.method}
-                  className={`grid grid-cols-1 border-t border-slate-200 first:border-t-0 md:grid-cols-[260px_1fr] md:border-t ${
-                    index % 2 === 0 ? "bg-white" : "bg-slate-50"
-                  }`}
+                  className={`grid grid-cols-1 border-t border-slate-200 first:border-t-0 md:grid-cols-[260px_1fr] md:border-t ${index % 2 === 0 ? "bg-white" : "bg-slate-50"
+                    }`}
                 >
                   <div className="bg-gold-500/10 px-5 py-4 font-display text-base font-bold text-navy-950 md:bg-transparent md:py-6">
                     {row.method}

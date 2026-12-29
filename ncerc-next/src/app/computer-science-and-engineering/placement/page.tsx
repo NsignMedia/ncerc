@@ -2,7 +2,6 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNavigation";
 import PlacementGallery from "./PlacementGallery/PlacementGallery";
-
 export const metadata = {
   title:
     "Top Engineering Colleges in Thrissur | Computer Science and Engineering - NCERC",

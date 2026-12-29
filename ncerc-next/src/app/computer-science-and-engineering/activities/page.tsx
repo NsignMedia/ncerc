@@ -168,7 +168,6 @@ export default function ActivitiesPage() {
 
               <div className="flex items-center gap-3 font-sans">
                 <span className="h-px w-10 bg-[#D2B87C]" />
-
                 <span className="text-sm font-medium tracking-wide text-[#66636A]">
                   10 Photographs
                 </span>
