@@ -393,7 +393,7 @@ const MTechCSEPage = () => {
 
                                 <h2 className="max-w-3xl font-serif text-[38px] font-normal leading-[1.1] tracking-[-0.025em] text-white sm:text-5xl lg:text-[60px]">
                                     Exploring the Frontiers of
-                                    <span className="text-[#D2B87C]"> Computer Science.</span>
+                                    <span className="text-[#D2B87C]"> Computing </span>
                                 </h2>
                             </div>
 
