@@ -45,7 +45,7 @@ export default function ActivitiesPage() {
 
             <main>
                 {/* ================= HERO SECTION ================= */}
-                <section className="relative isolate overflow-hidden bg-[#20235A] text-[#FAF7F2] [&_p]:text-justify">
+                <section className="relative isolate overflow-hidden bg-[#20235A] text-[#FAF7F2]">
 
                     {/* Decorative Background Elements */}
                     <div className="pointer-events-none absolute -right-24 -top-24 h-[360px] w-[360px] rounded-full border border-[#D2B87C]/15" />
@@ -103,7 +103,7 @@ export default function ActivitiesPage() {
                 {/* ================= ACTIVITIES SECTION ================= */}
                 <section
                     id="activities"
-                    className="relative overflow-hidden bg-[#FAF7F2] px-5 py-14 sm:px-8 sm:py-16 lg:px-10 lg:py-20 [&_p]:text-justify"
+                    className="relative overflow-hidden bg-[#FAF7F2] px-5 py-14 sm:px-8 sm:py-16 lg:px-10 lg:py-20"
                 >
                     {/* Background Accents */}
                     <div className="pointer-events-none absolute -right-32 top-20 h-[420px] w-[420px] rounded-full border border-[#D2B87C]/15" />
@@ -257,7 +257,7 @@ export default function ActivitiesPage() {
                 {/* ================= EXOUZIA SOFTWARE INDUSTRIAL VISIT ================= */}
                 <section
                     id="exouzia-industrial-visit"
-                    className="relative overflow-hidden bg-[#F2EFE8] px-5 py-14 sm:px-8 sm:py-16 lg:px-10 lg:py-20 [&_p]:text-justify"
+                    className="relative overflow-hidden bg-[#F2EFE8] px-5 py-14 sm:px-8 sm:py-16 lg:px-10 lg:py-20"
                 >
                     <div className="relative mx-auto max-w-[1440px]">
 

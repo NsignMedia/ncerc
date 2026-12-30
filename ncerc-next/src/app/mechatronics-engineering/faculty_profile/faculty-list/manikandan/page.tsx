@@ -601,7 +601,7 @@ export default function ManikandanFacultyPage() {
                 <div className="absolute inset-x-0 bottom-0 h-[3px] bg-[#D2B87C]" />
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white ">
                 <InnerHeader />
 
                 {/* PROFILE NAVIGATION */}
@@ -700,7 +700,7 @@ export default function ManikandanFacultyPage() {
                                 label="Email Address"
                                 value="manikandan.4700@ncerc.ac.in"
                             />
-{/* 
+                            {/* 
                             <DetailItem
                                 label="Contact Number"
                                 value="+91 9496338507"

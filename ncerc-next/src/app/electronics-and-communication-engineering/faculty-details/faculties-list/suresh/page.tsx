@@ -378,7 +378,7 @@ export default function SureshPPage() {
                 </div>
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <InnerHeader />
 
                 {/* PROFILE NAVIGATION */}

@@ -246,7 +246,7 @@ export default function RoshanSanuFacultyPage() {
                 <div className="absolute bottom-0 left-0 h-[3px] w-full bg-[#D2B87C]" />
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <InnerHeader />
 
                 {/* PROFILE NAVIGATION */}
@@ -698,7 +698,7 @@ export default function RoshanSanuFacultyPage() {
                     </div>
                 </section>
 
-               
+
             </main>
 
             <FooterSection />

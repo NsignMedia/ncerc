@@ -123,7 +123,7 @@ export default function AchievementsPage() {
       <SiteHeader />
 
       {/* Page Title Banner */}
-      <section className="relative overflow-hidden bg-[#20235A] [&_p]:text-justify">
+      <section className="relative overflow-hidden bg-[#20235A]">
         {/* Decorative circles */}
         <div className="pointer-events-none absolute -right-32 -top-36 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/10" />
         <div className="pointer-events-none absolute -right-12 -top-20 h-[340px] w-[340px] rounded-full border border-[#D2B87C]/15" />
@@ -179,7 +179,7 @@ export default function AchievementsPage() {
       </section>
 
       {/* Page Content */}
-      <main className="bg-white [&_p]:text-justify">
+      <main className="bg-white">
         {/* Inner Department Navigation */}
         <InnerHeader />
 

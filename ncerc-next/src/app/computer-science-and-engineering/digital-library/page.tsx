@@ -96,7 +96,7 @@ const labManualResources: {
         {
           title: "S4 Lab Manual",
           description: "Laboratory manual for S4 students.",
-          href: "/documents/dept/CSE/e-resources/lab-manuals/OS_Lab_Manual.pdf",
+          href: asset("/documents/dept/CSE/e-resources/lab-manuals/OS_Lab_Manual.pdf"),
         },
       ],
     },

@@ -43,7 +43,7 @@ export default function LibraryPage() {
       </section>
 
       {/* Page Content */}
-      <main className="bg-white [&_p]:text-justify">
+      <main className="bg-white">
         {/* Inner Sub-Header Navigation */}
         <InnerHeader />
         <section className="bg-[#F2EFE8] px-5 py-16 sm:px-8 sm:py-20 lg:px-14 lg:py-24 xl:px-20">

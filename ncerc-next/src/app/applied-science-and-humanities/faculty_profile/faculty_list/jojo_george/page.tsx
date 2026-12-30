@@ -431,7 +431,7 @@ export default function JojoGeorgeFacultyPage() {
                 </div>
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <DepartmentNavigation />
 
                 {/* Profile Navigation */}
@@ -475,7 +475,7 @@ export default function JojoGeorgeFacultyPage() {
 
                                 </p>
 
-                             
+
                             </div>
 
                             <div className="mt-10 border-l-2 border-[#D2B87C] bg-white px-6 py-6">

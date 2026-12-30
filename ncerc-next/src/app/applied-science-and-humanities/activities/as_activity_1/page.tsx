@@ -14,7 +14,7 @@ export default function AsActivitiesPage() {
         <>
             <SiteHeader />
 
-            <main className="overflow-hidden bg-[#FAF9F6] text-[#1E1917] [&_p]:text-justify">
+            <main className="overflow-hidden bg-[#FAF9F6] text-[#1E1917]">
 
                 {/* =========================================================
                     HERO

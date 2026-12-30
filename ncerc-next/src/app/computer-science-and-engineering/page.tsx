@@ -910,6 +910,7 @@ export default function ComputerScienceAndEngineeringPage() {
             </div>
 
             {/* PEO Cards */}
+            {/* PEO Cards */}
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {peos.map((peo, index) => {
                 const Icon = peo.icon;
@@ -917,7 +918,7 @@ export default function ComputerScienceAndEngineeringPage() {
                 return (
                   <article
                     key={peo.id}
-                    className="group relative flex min-h-[300px] flex-col overflow-hidden border border-[#20235A]/10 bg-white/60 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:bg-white sm:p-6 [&_p]:text-justify"
+                    className="group relative flex min-h-[300px] flex-col overflow-hidden border border-[#20235A]/10 bg-white/60 p-5 text-left transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:bg-white sm:p-6"
                   >
                     {/* Card Top */}
                     <div className="flex items-start justify-between">
@@ -940,7 +941,7 @@ export default function ComputerScienceAndEngineeringPage() {
                         {peo.id}
                       </p>
 
-                      <p className="mt-4 text-[14px] leading-7 text-[#1E1917]/75 sm:text-[15px] sm:leading-8 ">
+                      <p className="mt-4 text-left text-[14px] leading-7 tracking-normal text-[#1E1917]/75 sm:text-[15px] sm:leading-8">
                         {peo.description}
                       </p>
                     </div>
@@ -1004,6 +1005,7 @@ export default function ComputerScienceAndEngineeringPage() {
             </div>
 
             {/* PO Cards */}
+            {/* PO Cards */}
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {programmeOutcomes.map((po) => {
                 const Icon = po.icon;
@@ -1011,7 +1013,7 @@ export default function ComputerScienceAndEngineeringPage() {
                 return (
                   <article
                     key={po.number}
-                    className="group flex min-h-[220px] flex-col border border-[#20235A]/10 bg-[#FAF7F2] p-5 text-left transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:bg-white hover:shadow-[0_16px_40px_rgba(32,35,90,0.06)] sm:p-6 [&_p]:text-justify"
+                    className="group flex min-h-[220px] flex-col border border-[#20235A]/10 bg-[#FAF7F2] p-5 text-left transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:bg-white hover:shadow-[0_16px_40px_rgba(32,35,90,0.06)] sm:p-6"
                   >
                     {/* Card Header */}
                     <div className="flex items-center justify-between">
@@ -1038,7 +1040,7 @@ export default function ComputerScienceAndEngineeringPage() {
                         {po.title}
                       </h3>
 
-                      <p className="mt-3 text-[14px] leading-7 text-[#1E1917]/75 sm:text-[15px] sm:leading-8">
+                      <p className="mt-3 text-left text-[14px] leading-7 tracking-normal text-[#1E1917]/75 sm:text-[15px] sm:leading-8">
                         {po.description}
                       </p>
                     </div>
@@ -1102,7 +1104,7 @@ export default function ComputerScienceAndEngineeringPage() {
                 return (
                   <article
                     key={pso.id}
-                    className="group flex min-h-[220px] flex-col border border-[#20235A]/10 bg-white/60 p-5 text-left transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:bg-white hover:shadow-[0_16px_40px_rgba(32,35,90,0.06)] sm:p-6 [&_p]:text-justify"
+                    className="group flex min-h-[220px] flex-col border border-[#20235A]/10 bg-white/60 p-5 text-left transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:bg-white hover:shadow-[0_16px_40px_rgba(32,35,90,0.06)] sm:p-6"
                   >
                     {/* Card Header */}
                     <div className="flex items-center justify-between">

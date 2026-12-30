@@ -154,7 +154,7 @@ export default function AchievementsPage() {
       {/* DEPARTMENT NAVIGATION */}
       <InnerHeader />
 
-      <main className="bg-[#FAF7F2] [&_p]:text-justify">
+      <main className="bg-[#FAF7F2]">
         {/* INTRO */}
         <section className="border-b border-[#1E1917]/10">
           <div className="mx-auto max-w-[1440px] px-6 py-16 sm:px-10 sm:py-20 lg:px-16 lg:py-24">

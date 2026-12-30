@@ -340,7 +340,7 @@ export default function HarithaPHFacultyPage() {
                 </div>
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <DepartmentNavigation />
 
                 {/* Profile Navigation */}
@@ -385,7 +385,7 @@ export default function HarithaPHFacultyPage() {
                                     qualify for JRF to pursue a Ph.D.
                                 </p>
 
-                              
+
 
                             </div>
 
@@ -443,7 +443,7 @@ export default function HarithaPHFacultyPage() {
                                 label="Eligibility and Teaching Tests"
                                 value="UGC-NET in English, SET, CTET (Paper I & II), KTET"
                             /> */}
-{/* 
+                            {/* 
                             <DetailItem
                                 label="NCERC Unique ID"
                                 value="e2558"
@@ -622,8 +622,8 @@ export default function HarithaPHFacultyPage() {
                     </div>
                 </section>
 
-               
-             
+
+
             </main>
 
             <FooterSection />

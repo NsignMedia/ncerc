@@ -30,7 +30,7 @@ export default function AsActivititesPageTwo() {
         <>
             <SiteHeader />
 
-            <main className="min-h-screen bg-[#FAF9F6] [&_p]:text-justify">
+            <main className="min-h-screen bg-[#FAF9F6]">
 
 
                 {/* HERO SECTION */}
@@ -263,8 +263,8 @@ export default function AsActivititesPageTwo() {
                     </div>
                 </section>
 
-               
-               
+
+
             </main>
 
             <FooterSection />

@@ -76,7 +76,7 @@ export default function DigitalLibraryPage() {
     <>
       <SiteHeader />
 
-      <main className="min-h-screen bg-[#FAF7F2] text-[#1E1917] [&_p]:text-justify">
+      <main className="min-h-screen bg-[#FAF7F2] text-[#1E1917]">
         {/* Hero Section */}
         <section className="relative isolate overflow-hidden bg-[#20235A] text-white">
           {/* Decorative Elements */}

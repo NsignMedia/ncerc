@@ -280,7 +280,7 @@ export default function VismayaVFacultyPage() {
                 </div>
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <DepartmentNavigation />
 
                 {/* Profile Navigation */}

@@ -78,7 +78,7 @@ const Page = () => {
     <>
       <SiteHeader />
 
-      <main className="bg-[#FAF7F2] text-[#1E1917] [&_p]:text-justify">
+      <main className="bg-[#FAF7F2] text-[#1E1917]">
         {/* =========================================================
             HERO SECTION
         ========================================================== */}

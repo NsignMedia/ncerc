@@ -79,7 +79,7 @@ export default function LaboratoriesPage() {
             <SiteHeader />
 
             {/* HERO */}
-            <section className="relative isolate overflow-hidden bg-[#20235A] [&_p]:text-justify">
+            <section className="relative isolate overflow-hidden bg-[#20235A]">
                 <div className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full border border-[#D2B87C]/20" />
                 <div className="pointer-events-none absolute -right-8 -top-16 h-52 w-52 rounded-full border border-[#D2B87C]/10" />
                 <div className="pointer-events-none absolute -bottom-40 -left-32 h-96 w-96 rounded-full border border-white/5" />
@@ -183,7 +183,7 @@ export default function LaboratoriesPage() {
             {/* DEPARTMENT NAVIGATION */}
             <InnerHeader />
 
-            <main className="overflow-hidden bg-[#FAF7F2] [&_p]:text-justify">
+            <main className="overflow-hidden bg-[#FAF7F2]">
                 {/* INTRODUCTION */}
                 <section className="px-6 pb-12 pt-16 sm:px-10 sm:pb-16 sm:pt-20 lg:px-16 lg:pb-20 lg:pt-24">
                     <div className="mx-auto max-w-[1440px]">

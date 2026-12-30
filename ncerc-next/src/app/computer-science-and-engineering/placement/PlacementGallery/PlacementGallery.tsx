@@ -10,15 +10,11 @@ import {
   Images,
 } from "lucide-react";
 import { asset } from "@/lib/asset";
-const IMAGE_BASE =
-  "/images/dpt/computer-science-and-engineering/img/placement";
+
 const images: string[] = [
   asset("/images/dpt/computer-science-and-engineering/img/placement/VDSVD.jpeg"),
   asset("/images/dpt/computer-science-and-engineering/img/placement/placement-2.jpeg"),
 ];
-function toSrc(image: string) {
-  return encodeURI(`${IMAGE_BASE}/${image}`);
-}
 
 export default function PlacementGallery() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -84,7 +80,7 @@ export default function PlacementGallery() {
           >
             <div className="relative aspect-[4/3] overflow-hidden bg-[#F2EFE8]">
               <Image
-                src={toSrc(image)}
+                src={image}
                 alt={`Computer Science and Engineering placement photo ${index + 1}`}
                 fill
                 sizes="(min-width: 1024px) 560px, (min-width: 640px) 50vw, 100vw"
@@ -173,7 +169,7 @@ export default function PlacementGallery() {
             onClick={(event) => event.stopPropagation()}
           >
             <Image
-              src={toSrc(images[openIndex])}
+              src={images[openIndex]}
               alt={`Placement photo ${openIndex + 1}`}
               fill
               priority

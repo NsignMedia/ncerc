@@ -129,7 +129,7 @@ export default function HODDeskPage() {
                 </div>
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <InnerHeader />
 
                 {/* HOD INTRODUCTION */}

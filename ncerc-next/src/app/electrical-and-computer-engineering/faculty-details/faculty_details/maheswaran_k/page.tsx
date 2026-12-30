@@ -240,16 +240,16 @@ function DataTable({
                                 <tr
                                     key={rowIndex}
                                     className={`border-b border-[#EEE9E0] last:border-b-0 ${rowIndex % 2 === 0
-                                            ? "bg-white"
-                                            : "bg-[#FAF8F4]"
+                                        ? "bg-white"
+                                        : "bg-[#FAF8F4]"
                                         }`}
                                 >
                                     {row.map((cell, cellIndex) => (
                                         <td
                                             key={cellIndex}
                                             className={`whitespace-pre-line px-4 py-4 text-xs leading-6 text-[#55535B] ${cellIndex === 0
-                                                    ? "text-[#927B4D]"
-                                                    : ""
+                                                ? "text-[#927B4D]"
+                                                : ""
                                                 }`}
                                         >
                                             {cell}
@@ -479,7 +479,7 @@ export default function MaheswaranKFacultyPage() {
                 <div className="absolute inset-x-0 bottom-0 h-[3px] bg-[#D2B87C]" />
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
 
                 {/* Add your existing EEE Department Navigation component here */}
 
@@ -737,8 +737,8 @@ export default function MaheswaranKFacultyPage() {
                                     type="button"
                                     onClick={() => setActivePublication("journal")}
                                     className={`border px-5 py-2.5 text-[9px] font-medium uppercase tracking-[0.13em] transition-colors ${activePublication === "journal"
-                                            ? "border-[#20235A] bg-[#20235A] text-white"
-                                            : "border-[#E6DFD3] bg-[#FAF7F2] text-[#55535B] hover:border-[#927B4D]"
+                                        ? "border-[#20235A] bg-[#20235A] text-white"
+                                        : "border-[#E6DFD3] bg-[#FAF7F2] text-[#55535B] hover:border-[#927B4D]"
                                         }`}
                                 >
                                     Journals (11)
@@ -748,8 +748,8 @@ export default function MaheswaranKFacultyPage() {
                                     type="button"
                                     onClick={() => setActivePublication("conference")}
                                     className={`border px-5 py-2.5 text-[9px] font-medium uppercase tracking-[0.13em] transition-colors ${activePublication === "conference"
-                                            ? "border-[#20235A] bg-[#20235A] text-white"
-                                            : "border-[#E6DFD3] bg-[#FAF7F2] text-[#55535B] hover:border-[#927B4D]"
+                                        ? "border-[#20235A] bg-[#20235A] text-white"
+                                        : "border-[#E6DFD3] bg-[#FAF7F2] text-[#55535B] hover:border-[#927B4D]"
                                         }`}
                                 >
                                     Conferences (07)
@@ -850,7 +850,7 @@ export default function MaheswaranKFacultyPage() {
                     </div>
                 </section>
 
-              
+
             </main>
 
             <FooterSection />

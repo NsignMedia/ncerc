@@ -238,8 +238,8 @@ export default function TeachingLearningProcessPage() {
         <>
             <SiteHeader />
 
-            {/* HERO SECTION */} 
-            <section className="relative overflow-hidden bg-[#20235A] px-5 pb-24 pt-32 sm:px-10 lg:px-20 lg:pb-28 lg:pt-40 [&_p]:text-justify">
+            {/* HERO SECTION */}
+            <section className="relative overflow-hidden bg-[#20235A] px-5 pb-24 pt-32 sm:px-10 lg:px-20 lg:pb-28 lg:pt-40 ">
                 <div className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full border border-white/[0.08]" />
                 <div className="pointer-events-none absolute -right-20 -top-20 h-[360px] w-[360px] rounded-full border border-[#D2B87C]/20" />
                 <div className="pointer-events-none absolute -bottom-40 left-[38%] h-[420px] w-[420px] rounded-full bg-[#D2B87C]/[0.06] blur-3xl" />
@@ -317,7 +317,7 @@ export default function TeachingLearningProcessPage() {
                 </div>
             </nav>
 
-            <main className="bg-[#FAF7F2] [&_p]:text-justify">
+            <main className="bg-[#FAF7F2] ">
 
                 {/* INTRODUCTION */}
                 <section className="px-5 py-20 sm:px-10 lg:px-20 lg:py-28">
@@ -845,8 +845,8 @@ export default function TeachingLearningProcessPage() {
                     </div>
                 </section>
 
-             
-              
+
+
             </main>
 
             <FooterSection />

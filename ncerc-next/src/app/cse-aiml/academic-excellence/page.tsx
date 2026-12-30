@@ -14,7 +14,7 @@ export default function AcademicExcellencePage() {
     return (
         <>
             <SiteHeader />
-            <section className="relative overflow-hidden bg-[#20235A] text-[#FAF7F2] [&_p]:text-justify">
+            <section className="relative overflow-hidden bg-[#20235A] text-[#FAF7F2]">
                 {/* Decorative elements */}
                 <div className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full border border-[#D2B87C]/15" />
                 <div className="pointer-events-none absolute -right-10 -top-14 h-52 w-52 rounded-full border border-[#D2B87C]/10" />
@@ -60,7 +60,7 @@ export default function AcademicExcellencePage() {
                 {/* Academic Excellence Section */}
                 <section
                     id="academic-excellence"
-                    className="relative overflow-hidden bg-[#FAF7F2] px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-16 [&_p]:text-justify"
+                    className="relative overflow-hidden bg-[#FAF7F2] px-5 py-12 sm:px-8 sm:py-14 lg:px-10 lg:py-16"
                 >
                     {/* Background accents */}
                     <div className="pointer-events-none absolute -right-32 top-20 h-[420px] w-[420px] rounded-full border border-[#D2B87C]/15" />

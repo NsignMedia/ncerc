@@ -163,20 +163,18 @@ function DataTable({
                         {rows.map((row, rowIndex) => (
                             <tr
                                 key={rowIndex}
-                                className={`border-b border-[#EEE9E0] last:border-b-0 ${
-                                    rowIndex % 2 === 0
+                                className={`border-b border-[#EEE9E0] last:border-b-0 ${rowIndex % 2 === 0
                                         ? "bg-white"
                                         : "bg-[#FAF8F4]"
-                                }`}
+                                    }`}
                             >
                                 {row.map((cell, cellIndex) => (
                                     <td
                                         key={cellIndex}
-                                        className={`px-4 py-4 text-xs leading-6 text-[#55535B] ${
-                                            cellIndex === 0
+                                        className={`px-4 py-4 text-xs leading-6 text-[#55535B] ${cellIndex === 0
                                                 ? "font-semibold text-[#927B4D]"
                                                 : ""
-                                        }`}
+                                            }`}
                                     >
                                         {cell}
                                     </td>
@@ -311,7 +309,7 @@ export default function AnjanaFacultyPage() {
                 <div className="absolute inset-x-0 bottom-0 h-[3px] bg-[#D2B87C]" />
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <InnerHeader />
 
                 {/* Profile Navigation */}
@@ -344,7 +342,7 @@ export default function AnjanaFacultyPage() {
                             />
 
                             <p className="text-sm leading-8 text-[#55535B]">
-                               Enthusiastic and responsible teacher with a strong commitment to student learning and development. Skilled in delivering engaging lessons, maintaining a supportive classroom environment, and encouraging students to achieve their full potential. Dedicated to fostering curiosity, discipline, and a love for learning in every student.
+                                Enthusiastic and responsible teacher with a strong commitment to student learning and development. Skilled in delivering engaging lessons, maintaining a supportive classroom environment, and encouraging students to achieve their full potential. Dedicated to fostering curiosity, discipline, and a love for learning in every student.
 
                             </p>
                         </div>
@@ -558,8 +556,8 @@ export default function AnjanaFacultyPage() {
                     </div>
                 </section>
 
-              
-                
+
+
             </main>
 
             <FooterSection />

@@ -37,7 +37,7 @@ export default function AchievementsPage() {
 
             <main>
                 {/* ================= HERO SECTION ================= */}
-                <section className="relative isolate overflow-hidden bg-[#20235A] text-[#FAF7F2] [&_p]:text-justify">
+                <section className="relative isolate overflow-hidden bg-[#20235A] text-[#FAF7F2]">
 
                     {/* Decorative Background Elements */}
                     <div className="pointer-events-none absolute -right-24 -top-24 h-[360px] w-[360px] rounded-full border border-[#D2B87C]/15" />
@@ -93,7 +93,7 @@ export default function AchievementsPage() {
                 {/* ================= ACHIEVEMENTS SECTION ================= */}
                 <section
                     id="achievements"
-                    className="relative overflow-hidden bg-[#FAF7F2] px-5 py-14 sm:px-8 sm:py-16 lg:px-10 lg:py-20 [&_p]:text-justify"
+                    className="relative overflow-hidden bg-[#FAF7F2] px-5 py-14 sm:px-8 sm:py-16 lg:px-10 lg:py-20"
                 >
                     {/* Decorative Background Elements */}
                     <div className="pointer-events-none absolute -right-32 top-20 h-[420px] w-[420px] rounded-full border border-[#D2B87C]/15" />

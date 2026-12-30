@@ -260,16 +260,16 @@ function DataTable({
                                 <tr
                                     key={rowIndex}
                                     className={`border-b border-[#EEE9E0] last:border-b-0 ${rowIndex % 2 === 0
-                                            ? "bg-white"
-                                            : "bg-[#FAF8F4]"
+                                        ? "bg-white"
+                                        : "bg-[#FAF8F4]"
                                         }`}
                                 >
                                     {row.map((cell, cellIndex) => (
                                         <td
                                             key={cellIndex}
                                             className={`px-4 py-4 text-xs leading-6 text-[#55535B] ${cellIndex === 0
-                                                    ? "text-[#927B4D]"
-                                                    : ""
+                                                ? "text-[#927B4D]"
+                                                : ""
                                                 }`}
                                         >
                                             {cell}
@@ -326,8 +326,8 @@ function PublicationList({
                     <article
                         key={publication.title}
                         className={`grid gap-4 p-5 sm:grid-cols-[38px_1fr] sm:gap-5 sm:p-6 ${index !== items.length - 1
-                                ? "border-b border-[#EEE9E0]"
-                                : ""
+                            ? "border-b border-[#EEE9E0]"
+                            : ""
                             }`}
                     >
                         <div className="flex h-9 w-9 items-center justify-center bg-[#F5F0E6] text-[#927B4D]">
@@ -507,7 +507,7 @@ export default function AparnaAFacultyPage() {
                 <div className="absolute inset-x-0 bottom-0 h-[3px] bg-[#D2B87C]" />
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <DepartmentNavigation />
 
                 {/* PROFILE NAVIGATION */}
@@ -541,7 +541,7 @@ export default function AparnaAFacultyPage() {
 
                             <div className="space-y-5 text-sm leading-8 text-[#55535B]">
                                 <p>
-                                   Aparna A is currently serving as an Assistant Professor with two years of academic experience in higher education, presently pursuing Doctor of Philosophy (Ph.D.) at Bharathiar University, reflecting strong commitment to advancing knowledge and research in the field of computer science.
+                                    Aparna A is currently serving as an Assistant Professor with two years of academic experience in higher education, presently pursuing Doctor of Philosophy (Ph.D.) at Bharathiar University, reflecting strong commitment to advancing knowledge and research in the field of computer science.
                                 </p>
 
                                 <p>
@@ -776,7 +776,7 @@ export default function AparnaAFacultyPage() {
                     </div>
                 </section>
 
-               
+
 
                 {/* RESEARCHER PROFILES */}
                 <section
@@ -881,8 +881,8 @@ export default function AparnaAFacultyPage() {
                     </div>
                 </section>
 
-              
-           
+
+
             </main>
 
             <FooterSection />

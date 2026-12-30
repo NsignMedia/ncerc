@@ -489,7 +489,7 @@ export default function ReshmaCKFacultyPage() {
                 <div className="absolute inset-x-0 bottom-0 h-[3px] bg-[#D2B87C]" />
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <DepartmentNavigation />
 
                 {/* PROFILE NAVIGATION */}
@@ -618,7 +618,7 @@ export default function ReshmaCKFacultyPage() {
                                 </p>
 
                                 <p className="mt-4 text-sm leading-8 text-[#55535B]">
-                                   I also have a growing interest in emerging topics like ethical and responsible AI in management and human-centered artificial intelligence in business, especially how these technologies can improve organizational performance and decision-making.
+                                    I also have a growing interest in emerging topics like ethical and responsible AI in management and human-centered artificial intelligence in business, especially how these technologies can improve organizational performance and decision-making.
 
 
                                 </p>

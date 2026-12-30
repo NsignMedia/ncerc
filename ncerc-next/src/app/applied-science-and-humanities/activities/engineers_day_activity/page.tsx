@@ -149,7 +149,7 @@ export default function EngineersDayPage() {
         <>
             <SiteHeader />
 
-            <main className="min-h-screen bg-[#FAF9F6] [&_p]:text-justify">
+            <main className="min-h-screen bg-[#FAF9F6] ">
 
                 {/* HERO SECTION */}
                 <section className="relative overflow-hidden bg-[#20235A] text-[#FAF7F2]">
@@ -243,8 +243,8 @@ export default function EngineersDayPage() {
                     </div>
                 </section>
 
-              
-          
+
+
                 {/* EVENT GALLERY */}
                 <section
                     id="engineers-day-gallery"

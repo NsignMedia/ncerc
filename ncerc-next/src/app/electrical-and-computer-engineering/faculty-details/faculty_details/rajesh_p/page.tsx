@@ -170,16 +170,16 @@ function DataTable({
                                 <tr
                                     key={rowIndex}
                                     className={`border-b border-[#EEE9E0] last:border-b-0 ${rowIndex % 2 === 0
-                                            ? "bg-white"
-                                            : "bg-[#FAF8F4]"
+                                        ? "bg-white"
+                                        : "bg-[#FAF8F4]"
                                         }`}
                                 >
                                     {row.map((cell, cellIndex) => (
                                         <td
                                             key={cellIndex}
                                             className={`whitespace-pre-line px-4 py-4 text-xs leading-6 text-[#55535B] ${cellIndex === 0
-                                                    ? "text-[#927B4D]"
-                                                    : ""
+                                                ? "text-[#927B4D]"
+                                                : ""
                                                 }`}
                                         >
                                             {cell}
@@ -405,7 +405,7 @@ export default function RajeshPFacultyPage() {
                 <div className="absolute inset-x-0 bottom-0 h-[3px] bg-[#D2B87C]" />
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
 
                 {/* Add your existing EEE Department Navigation component here */}
 

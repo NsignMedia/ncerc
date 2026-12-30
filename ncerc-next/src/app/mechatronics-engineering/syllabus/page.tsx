@@ -67,7 +67,7 @@ const schemes: Scheme[] = [
                 title: "NCERC_MTR_2024_Scheme_Curriculum_and_Syllabus",
                 file: "/documents/dept/Mechatronics_Engineering/syllabus/NCERC_MTR_2024_Scheme_Curriculum_and_Syllabus.pdf",
             },
-          
+
         ],
     },
 ];
@@ -98,7 +98,7 @@ export default function SyllabusPage() {
         <>
             <SiteHeader />
 
-            <main className="bg-[#FAF7F2] text-[#1E1917] [&_p]:text-justify">
+            <main className="bg-[#FAF7F2] text-[#1E1917]">
                 {/* =========================================================
                     HERO
                 ========================================================= */}

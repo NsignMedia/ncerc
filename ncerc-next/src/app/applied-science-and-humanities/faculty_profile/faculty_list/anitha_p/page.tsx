@@ -414,7 +414,7 @@ export default function AnithaPFacultyPage() {
                 </div>
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <DepartmentNavigation />
 
                 {/* Profile Navigation */}
@@ -695,8 +695,8 @@ export default function AnithaPFacultyPage() {
                     </div>
                 </section>
 
-               
-           
+
+
 
                 {/* Researcher Profiles Section */}
                 <section

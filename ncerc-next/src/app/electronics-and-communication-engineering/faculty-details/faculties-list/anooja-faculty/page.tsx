@@ -380,7 +380,7 @@ export default function AnoojaFacultyPage() {
                 <div className="absolute inset-x-0 bottom-0 h-[3px] bg-[#D2B87C]" />
             </section>
 
-            <main className="bg-white [&_p]:text-justify">
+            <main className="bg-white">
                 <InnerHeader />
 
                 {/* Profile Navigation */}

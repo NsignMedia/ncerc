@@ -132,7 +132,7 @@ export default function CareerScopePage() {
             <SiteHeader />
 
 
-            <main className="overflow-hidden bg-[#FAF7F2] [&_p]:text-justify">
+            <main className="overflow-hidden bg-[#FAF7F2]">
 
                 {/* HERO SECTION */}
                 <section className="relative overflow-hidden bg-[#20235A] px-5 py-24 sm:px-10 lg:px-20 lg:py-32">

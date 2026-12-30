@@ -64,7 +64,7 @@ export default function AssociationPage() {
             <SiteHeader />
 
 
-            <main className="overflow-hidden bg-[#FAF7F2] [&_p]:text-justify">
+            <main className="overflow-hidden bg-[#FAF7F2]">
                 {/* HERO SECTION */}
                 <section className="relative flex min-h-[390px] items-center overflow-hidden bg-[#20235A] px-5 py-24 sm:px-10 lg:min-h-[440px] lg:px-20 ">
                     <div className="pointer-events-none absolute -right-24 -top-36 h-[420px] w-[420px] rounded-full border border-[#D2B87C]/15" />

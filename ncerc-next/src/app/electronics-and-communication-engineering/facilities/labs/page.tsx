@@ -40,7 +40,7 @@ export default function LabsPage() {
       </section>
 
       {/* Page Content */}
-      <main className="bg-white [&_p]:text-justify">
+      <main className="bg-white">
         {/* Inner Sub-Header Navigation */}
         <InnerHeader />
         {/* Digital Electronics Lab */}

@@ -21,7 +21,7 @@ export default function HODDeskPage() {
         <>
             <SiteHeader />
 
-            <main className="min-h-screen bg-[#FAF7F2] text-[#1E1917] [&_p]:text-justify">
+            <main className="min-h-screen bg-[#FAF7F2] text-[#1E1917]">
 
                 {/* HERO SECTION */}
                 <section className="relative overflow-hidden bg-[#20235A] text-white">
