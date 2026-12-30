@@ -1,6 +1,6 @@
 
 "use client";
-
+import { asset } from "@/lib/asset";
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import SiteHeader from "@/components/header/SiteHeader";
@@ -28,7 +28,7 @@ export default function AchievementsPage() {
 
     // Replace this with the actual achievements image path
     const achievementsImage =
-        "/images/dpt/cse_ai_ml/achievements/Cse_Ai_Ml_Achievements_img1.webp";
+        asset("/images/dpt/cse_ai_ml/achievements/Cse_Ai_Ml_Achievements_img1.webp");
 
     return (
         <>

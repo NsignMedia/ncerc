@@ -6,7 +6,7 @@ import {
     ArrowUpRight,
     FileText,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../DepartmentsNavigation/DepartmentsNavigation";
@@ -16,7 +16,7 @@ export default function TlpPage() {
         title: "Teaching Learning Process",
         description:
             "Explore the teaching and learning practices followed by the Department of Mechatronics Engineering.",
-        file: "/documents/dept/Mechatronics_Engineering/Tlp/NCERC_MTR_Teaching_Learning_Process.pdf",
+        file: asset("/documents/dept/Mechatronics_Engineering/Tlp/NCERC_MTR_Teaching_Learning_Process.pdf"),
     };
 
     return (

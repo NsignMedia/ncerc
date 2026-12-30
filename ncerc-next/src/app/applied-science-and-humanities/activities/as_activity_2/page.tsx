@@ -13,15 +13,15 @@ import {
     MapPin,
     Scale,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 export default function AsActivititesPageTwo() {
     const activityImages = [
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img17.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img17.webp"),
             alt: "Students attending the legal awareness class on the right to vote",
         },
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img18.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img18.webp"),
             alt: "Legal awareness session on the right to vote at NCERC",
         },
     ];

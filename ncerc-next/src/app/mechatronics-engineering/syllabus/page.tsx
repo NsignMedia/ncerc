@@ -12,7 +12,7 @@ import {
     GraduationCap,
     X,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 type SyllabusPDF = {
     title: string;
     file: string;
@@ -33,15 +33,15 @@ const schemes: Scheme[] = [
         pdfs: [
             {
                 title: "KTU_Mechatronics_2019_Scheme_S3_S4",
-                file: "/documents/dept/Mechatronics_Engineering/syllabus/KTU_Mechatronics_2019_Scheme_S3_S4_Syllabus.pdf",
+                file: asset("/documents/dept/Mechatronics_Engineering/syllabus/KTU_Mechatronics_2019_Scheme_S3_S4_Syllabus.pdf"),
             },
             {
                 title: "KTU_Mechatronics_2019_Scheme_S5_S6",
-                file: "/documents/dept/Mechatronics_Engineering/syllabus/KTU_Mechatronics_2019_Scheme_S5_S6_Syllabus.pdf",
+                file: asset("/documents/dept/Mechatronics_Engineering/syllabus/KTU_Mechatronics_2019_Scheme_S5_S6_Syllabus.pdf"),
             },
             {
                 title: "KTU_Mechatronics_2019_Scheme_S7_S8",
-                file: "/documents/dept/Mechatronics_Engineering/syllabus/KTU_Mechatronics_2019_Scheme_S7_S8_Syllabus.pdf",
+                file: asset("/documents/dept/Mechatronics_Engineering/syllabus/KTU_Mechatronics_2019_Scheme_S7_S8_Syllabus.pdf"),
             },
 
         ],
@@ -53,7 +53,7 @@ const schemes: Scheme[] = [
         pdfs: [
             {
                 title: "NCERC_MTR_2025_Scheme_S1_S2_S3_S4_Curriculum_and_Syllabus",
-                file: "/documents/dept/Mechatronics_Engineering/syllabus/NCERC_MTR_2025_Scheme_S1_S2_S3_S4_Curriculum_and_Syllabus.pdf",
+                file: asset("/documents/dept/Mechatronics_Engineering/syllabus/NCERC_MTR_2025_Scheme_S1_S2_S3_S4_Curriculum_and_Syllabus.pdf"),
             },
 
         ],
@@ -65,7 +65,7 @@ const schemes: Scheme[] = [
         pdfs: [
             {
                 title: "NCERC_MTR_2024_Scheme_Curriculum_and_Syllabus",
-                file: "/documents/dept/Mechatronics_Engineering/syllabus/NCERC_MTR_2024_Scheme_Curriculum_and_Syllabus.pdf",
+                file: asset("/documents/dept/Mechatronics_Engineering/syllabus/NCERC_MTR_2024_Scheme_Curriculum_and_Syllabus.pdf"),
             },
 
         ],

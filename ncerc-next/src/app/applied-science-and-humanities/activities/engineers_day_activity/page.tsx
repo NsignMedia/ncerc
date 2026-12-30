@@ -3,12 +3,10 @@
 
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../../departmentnavigation/DepartmentNavigation";
 import {
-    ArrowRight,
     CalendarDays,
     Lightbulb,
     Brain,
@@ -19,41 +17,42 @@ import {
     ChevronRight,
     Maximize2,
 } from "lucide-react";
+import { asset } from "@/lib/asset";
 
 export default function EngineersDayPage() {
     const [selectedImage, setSelectedImage] = useState<number | null>(null);
 
     const eventImages = [
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img19.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img19.webp"),
             alt: "Engineer's Day celebration at NCERC - Photograph 1",
         },
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img20.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img20.webp"),
             alt: "Engineer's Day celebration at NCERC - Photograph 2",
         },
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img21.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img21.webp"),
             alt: "Engineer's Day celebration at NCERC - Photograph 3",
         },
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img22.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img22.webp"),
             alt: "Engineer's Day celebration at NCERC - Photograph 4",
         },
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img23.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img23.webp"),
             alt: "Engineer's Day celebration at NCERC - Photograph 5",
         },
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img24.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img24.webp"),
             alt: "Engineer's Day celebration at NCERC - Photograph 6",
         },
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img25.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img25.webp"),
             alt: "Engineer's Day celebration at NCERC - Photograph 7",
         },
         {
-            src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img26.webp",
+            src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img26.webp"),
             alt: "Engineer's Day celebration at NCERC - Photograph 8",
         },
     ];

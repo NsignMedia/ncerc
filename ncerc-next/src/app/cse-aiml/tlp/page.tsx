@@ -2,7 +2,6 @@
 "use client";
 
 import {
-    ArrowDown,
     ArrowUpRight,
     BookOpen,
     BrainCircuit,
@@ -10,7 +9,6 @@ import {
     CheckCircle2,
     ClipboardCheck,
     GraduationCap,
-    Lightbulb,
     MessagesSquare,
     Microscope,
     RefreshCw,

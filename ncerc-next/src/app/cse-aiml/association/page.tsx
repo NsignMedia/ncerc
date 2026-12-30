@@ -16,28 +16,28 @@ import {
     Mic2,
     Sparkles,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 const eventImages = [
     {
-        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img1.webp",
+        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img1.webp"),
         alt: "Cypher 2025 Artificial Intelligence and Deep Learning session",
     },
     {
-        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img2.webp",
+        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img2.webp"),
         alt: "Participants attending the Cypher 2025 technical session",
     },
     {
-        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img3.webp",
+        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img3.webp"),
         alt: "Participants attending the Cypher 2025 technical session",
     },
     {
-        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img4.webp",
+        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img4.webp"),
         alt: "Participants attending the Cypher 2025 technical session",
     }, {
-        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img5.webp",
+        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img5.webp"),
         alt: "Participants attending the Cypher 2025 technical session",
     }, {
-        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img6.webp",
+        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img6.webp"),
         alt: "Participants attending the Cypher 2025 technical session",
     },
 ];
@@ -568,11 +568,11 @@ export default function AssociationPage() {
                             <div className="grid gap-6 md:grid-cols-2">
                                 {[
                                     {
-                                        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img7.webp",
+                                        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img7.webp"),
                                         alt: "CYPHER 2025 inauguration ceremony",
                                     },
                                     {
-                                        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img8.webp",
+                                        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img8.webp"),
                                         alt: "CYPHER 2025 inauguration event at NCERC",
                                     },
                                 ].map((image, index) => (
@@ -740,11 +740,11 @@ export default function AssociationPage() {
                             <div className="grid gap-6 md:grid-cols-2">
                                 {[
                                     {
-                                        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img8.webp",
+                                        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img8.webp"),
                                         alt: "MoU signing between Exouzia and NCERC",
                                     },
                                     {
-                                        src: "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img9.webp",
+                                        src: asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img9.webp"),
                                         alt: "Exouzia and NCERC representatives during the MoU signing",
                                     },
                                 ].map((image, index) => (
@@ -831,7 +831,7 @@ export default function AssociationPage() {
                                     type="button"
                                     onClick={() =>
                                         setActiveImage(
-                                            "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img12.webp"
+                                            asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img12.webp")
                                         )
                                     }
                                     aria-label="View inaugural ceremony image 1"
@@ -839,7 +839,7 @@ export default function AssociationPage() {
                                 >
                                     <div className="relative aspect-[16/9] overflow-hidden">
                                         <Image
-                                            src="/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img12.webp"
+                                            src={("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img12.webp")}
                                             alt="CYPHER 2025 inaugural ceremony - Photograph 1"
                                             fill
                                             sizes="(max-width: 768px) 100vw, 70vw"
@@ -867,7 +867,7 @@ export default function AssociationPage() {
                                     type="button"
                                     onClick={() =>
                                         setActiveImage(
-                                            "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img14.webp"
+                                            asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img14.webp")
                                         )
                                     }
                                     aria-label="View inaugural ceremony image 2"
@@ -875,7 +875,7 @@ export default function AssociationPage() {
                                 >
                                     <div className="relative h-full min-h-[230px] aspect-[4/3] md:aspect-auto">
                                         <Image
-                                            src="/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img14.webp"
+                                            src={("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img14.webp")}
                                             alt="CYPHER 2025 inaugural ceremony - Photograph 2"
                                             fill
                                             sizes="(max-width: 768px) 100vw, 30vw"
@@ -904,7 +904,7 @@ export default function AssociationPage() {
                                     type="button"
                                     onClick={() =>
                                         setActiveImage(
-                                            "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img11.webp"
+                                            asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img11.webp")
                                         )
                                     }
                                     aria-label="View inaugural ceremony image 3"
@@ -912,7 +912,7 @@ export default function AssociationPage() {
                                 >
                                     <div className="relative h-full min-h-[230px] aspect-[4/3] md:aspect-auto">
                                         <Image
-                                            src="/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img11.webp"
+                                            src={("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img11.webp")}
                                             alt="CYPHER 2025 inaugural ceremony - Photograph 3"
                                             fill
                                             sizes="(max-width: 768px) 100vw, 30vw"
@@ -937,7 +937,7 @@ export default function AssociationPage() {
                                     type="button"
                                     onClick={() =>
                                         setActiveImage(
-                                            "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img13.webp"
+                                            asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img13.webp")
                                         )
                                     }
                                     aria-label="View inaugural ceremony image 4"
@@ -945,7 +945,7 @@ export default function AssociationPage() {
                                 >
                                     <div className="relative aspect-[16/9] overflow-hidden">
                                         <Image
-                                            src="/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img13.webp"
+                                            src={("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img13.webp")}
                                             alt="CYPHER 2025 inaugural ceremony - Photograph 4"
                                             fill
                                             sizes="(max-width: 768px) 100vw, 70vw"
@@ -1084,7 +1084,7 @@ export default function AssociationPage() {
                                 type="button"
                                 onClick={() =>
                                     setActiveImage(
-                                        "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img15.webp"
+                                        asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img15.webp")
                                     )
                                 }
                                 aria-label="View workshop image 1"
@@ -1092,7 +1092,7 @@ export default function AssociationPage() {
                             >
                                 <div className="relative aspect-[16/8] overflow-hidden sm:aspect-[16/7]">
                                     <Image
-                                        src="/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img15.webp"
+                                        src={("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img15.webp")}
                                         alt="Introduction of new EXE-COM members"
                                         fill
                                         sizes="100vw"
@@ -1120,7 +1120,7 @@ export default function AssociationPage() {
                                 type="button"
                                 onClick={() =>
                                     setActiveImage(
-                                        "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img16.webp"
+                                        asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img16.webp")
                                     )
                                 }
                                 aria-label="View workshop image 2"
@@ -1128,7 +1128,7 @@ export default function AssociationPage() {
                             >
                                 <div className="relative aspect-[16/8] overflow-hidden sm:aspect-[16/7]">
                                     <Image
-                                        src="/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img16.webp"
+                                        src={asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img16.webp")}
                                         alt="Artificial Intelligence Tools workshop session"
                                         fill
                                         sizes="100vw"
@@ -1159,7 +1159,7 @@ export default function AssociationPage() {
                                     type="button"
                                     onClick={() =>
                                         setActiveImage(
-                                            "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img17.webp"
+                                            asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img17.webp")
                                         )
                                     }
                                     aria-label="View workshop image 3"
@@ -1167,7 +1167,7 @@ export default function AssociationPage() {
                                 >
                                     <div className="relative aspect-[16/9] overflow-hidden">
                                         <Image
-                                            src="/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img17.webp"
+                                            src={("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img17.webp")}
                                             alt="Students attending the Artificial Intelligence Tools workshop"
                                             fill
                                             sizes="(max-width: 768px) 100vw, 70vw"
@@ -1195,7 +1195,7 @@ export default function AssociationPage() {
                                     type="button"
                                     onClick={() =>
                                         setActiveImage(
-                                            "/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img18.webp"
+                                            asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img18.webp")
                                         )
                                     }
                                     aria-label="View workshop image 4"
@@ -1203,7 +1203,7 @@ export default function AssociationPage() {
                                 >
                                     <div className="relative h-full min-h-[230px] aspect-[4/3] md:aspect-auto">
                                         <Image
-                                            src="/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img18.webp"
+                                            src={asset("/images/dpt/cse_ai_ml/association/Cse_Ai_Ml_Association_img18.webp")}
                                             alt="Workshop participants and resource person"
                                             fill
                                             sizes="(max-width: 768px) 100vw, 30vw"

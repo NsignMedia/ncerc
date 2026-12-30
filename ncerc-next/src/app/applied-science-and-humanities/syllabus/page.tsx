@@ -30,12 +30,12 @@ const academicCalendarDocuments: DocumentItem[] = [
     {
         title: "Academic Calendar S4",
         description: "Academic schedule and important dates for S4.",
-        file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/Academic-Calendar-S4-2024-Admission.xlsx",
+        file: asset("/documents/dept/Applied_Science_And_Humanities/Syllabus/Academic-Calendar-S4-2024-Admission.xlsx"),
     },
     {
         title: "Academic Calendar S2",
         description: "Academic schedule for S2.",
-        file: "/documents/dept/Applied_Science_And_Humanities/Syllabus/Academic-Calendar-S2-2025-2029-Batch.pdf",
+        file: asset("/documents/dept/Applied_Science_And_Humanities/Syllabus/Academic-Calendar-S2-2025-2029-Batch.pdf"),
     },
 ];
 const syllabusDocuments: DocumentItem[] = [
@@ -484,7 +484,6 @@ export default function SyllabusPage() {
                     </div>
                 )}
             </main>
-
             <FooterSection />
         </>
     );

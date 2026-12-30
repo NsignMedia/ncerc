@@ -7,6 +7,7 @@ import SiteHeader from "@/components/header/SiteHeader";
 import DepartmentNav from "../DepartmentNav/DepartmentNavigation";
 import FooterSection from "@/components/home/FooterSection";
 import { X, Maximize2, MapPin, CalendarDays, GraduationCap } from "lucide-react";
+import { asset } from "@/lib/asset";
 
 export default function ActivitiesPage() {
     const [activeImage, setActiveImage] = useState<string | null>(null);
@@ -14,11 +15,11 @@ export default function ActivitiesPage() {
     // Replace these paths with the actual image paths
     const activityImages = [
         {
-            src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img1.webp",
+            src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img1.webp"),
             alt: "S4 AIML students during the industrial visit to Radio Astronomy Centre, Ooty",
         },
         {
-            src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img2.webp",
+            src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img2.webp"),
             alt: "Students exploring the Radio Astronomy Centre, Ooty",
         },
     ];
@@ -356,19 +357,19 @@ export default function ActivitiesPage() {
 
                                 {[
                                     {
-                                        src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img3.webp",
+                                        src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img3.webp"),
                                         alt: "S4 CSE AI and ML students during the Exouzia Software industrial visit",
                                     },
                                     {
-                                        src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img4.webp",
+                                        src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img4.webp"),
                                         alt: "Students exploring software development practices at Exouzia Software",
                                     },
                                     {
-                                        src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img5.webp",
+                                        src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img5.webp"),
                                         alt: "Industrial visit activities at Exouzia Software Company",
                                     },
                                     {
-                                        src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img6.webp",
+                                        src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img6.webp"),
                                         alt: "S4 students during the industrial visit to Exouzia Software",
                                     },
                                 ].map((image, index) => (
@@ -528,7 +529,7 @@ export default function ActivitiesPage() {
                                     type="button"
                                     onClick={() =>
                                         setActiveImage(
-                                            "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img7.webp"
+                                            asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img7.webp")
                                         )
                                     }
                                     aria-label="View national level research conference image in full screen"
@@ -537,7 +538,7 @@ export default function ActivitiesPage() {
                                     <div className="relative aspect-[16/9] min-h-[280px] w-full sm:min-h-[380px] lg:min-h-[520px]">
 
                                         <Image
-                                            src="/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img7.webp"
+                                            src={("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img7.webp")}
                                             alt="Mr. Roshan Sanu Y participating in the National Level Research Conference"
                                             fill
                                             sizes="(min-width: 1024px) 90vw, 100vw"
@@ -628,7 +629,7 @@ export default function ActivitiesPage() {
                                     type="button"
                                     onClick={() =>
                                         setActiveImage(
-                                            "/images/dpt/cse_ai_ml/activities/cypher_android_app_img1.webp"
+                                            asset("/images/dpt/cse_ai_ml/activities/cypher_android_app_img1.webp")
                                         )
                                     }
                                     aria-label="View Cypher Android app development image in full screen"
@@ -637,7 +638,7 @@ export default function ActivitiesPage() {
                                     <div className="relative aspect-[16/9] min-h-[280px] w-full sm:min-h-[380px] lg:min-h-[520px]">
 
                                         <Image
-                                            src="/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img8.webp"
+                                            src={asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img8.webp")}
                                             alt="Cypher Android App Development using Kotlin activity"
                                             fill
                                             sizes="(min-width: 1024px) 90vw, 100vw"
@@ -735,19 +736,19 @@ export default function ActivitiesPage() {
 
                             {[
                                 {
-                                    src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img9.webp",
+                                    src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img9.webp"),
                                     alt: "Inauguration of the CSE AI and ML club Cypher",
                                 },
                                 {
-                                    src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img10.webp",
+                                    src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img10.webp"),
                                     alt: "CSE AI and ML club inauguration ceremony",
                                 },
                                 {
-                                    src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img11.webp",
+                                    src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img11.webp"),
                                     alt: "Faculty and students during the Cypher club inauguration",
                                 },
                                 {
-                                    src: "/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img12.webp",
+                                    src: asset("/images/dpt/cse_ai_ml/activities/Cse_Ai_Ml_Activities_img12.webp"),
                                     alt: "Moments from the Cypher club activities inauguration",
                                 },
                             ].map((image, index) => (
@@ -853,7 +854,6 @@ export default function ActivitiesPage() {
                     </div>
                 </div>
             )}
-
             <FooterSection />
         </>
     );

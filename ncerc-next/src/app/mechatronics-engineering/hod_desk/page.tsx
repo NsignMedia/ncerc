@@ -8,16 +8,12 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../DepartmentsNavigation/DepartmentsNavigation";
 import { ArrowDown, Quote } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 const BASE_PATH = "/departments/mechatronics_engineering";
-
 export default function HodDeskPage() {
     return (
         <>
             <SiteHeader />
-
-
-
             {/* Hero Section */}
             <section className="relative overflow-hidden bg-[#20235A] text-white">
                 {/* Decorative circles */}
@@ -130,7 +126,7 @@ export default function HodDeskPage() {
                                     */}
 
                                     <Image
-                                        src="\images\dpt\mechatronics-engineering\hod-image\Geetha_Ramdas_Hod_Mechatronics.webp"
+                                        src={asset("/images/dpt/mechatronics-engineering/hod-image/Geetha_Ramdas_Hod_Mechatronics.webp")}
                                         alt="Dr. Geetha Ramadas - Head of the Department"
                                         fill
                                         priority

@@ -8,7 +8,7 @@ import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../../departmentnavigation/DepartmentNavigation";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, CalendarDays, Clock, MapPin } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 export default function AsActivitiesPage() {
     return (
         <>
@@ -207,7 +207,7 @@ export default function AsActivitiesPage() {
 
                                 <div className="relative min-h-[400px] flex-1 overflow-hidden bg-[#F2EFE8] lg:min-h-0">
                                     <Image
-                                        src="/images/dpt/applied_science_and_humanities/activities/Ash_Activites_Img1.webp"
+                                        src={asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activites_Img1.webp")}
                                         alt="Expert talk on Why Mathematics is the Queen of Sciences"
                                         fill
                                         sizes="(max-width: 1024px) 100vw, 50vw"
@@ -349,7 +349,7 @@ export default function AsActivitiesPage() {
                                 <div className="relative min-h-[400px] flex-1 overflow-hidden bg-[#FAF9F6] lg:min-h-0">
 
                                     <Image
-                                        src="/images/dpt/applied_science_and_humanities/activities/Ash_Activites_Img1.webp"
+                                        src={asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activites_Img1.webp")}
                                         alt="A Journey through Atmospheric Science seminar"
                                         fill
                                         sizes="(max-width: 1024px) 100vw, 50vw"
@@ -396,7 +396,7 @@ export default function AsActivitiesPage() {
                         <div className="mx-auto max-w-5xl">
                             <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#F2EFE8]">
                                 <Image
-                                    src="/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img3.webp"
+                                    src={asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img3.webp")}
                                     alt="Expert talk on navigating B.Tech skills for success and developing human values"
                                     fill
                                     sizes="(max-width: 1024px) 100vw, 900px"
@@ -474,7 +474,7 @@ export default function AsActivitiesPage() {
                             <div className="flex flex-col">
                                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#FAF9F6]">
                                     <Image
-                                        src="/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img4.webp"
+                                        src={asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img4.webp")}
                                         alt="ECE students during the environmental visit to Seethargundu Waterfalls, Palakkad"
                                         fill
                                         sizes="(max-width: 1024px) 100vw, 50vw"
@@ -518,7 +518,7 @@ export default function AsActivitiesPage() {
                             <div className="flex flex-col">
                                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F2EFE8]">
                                     <Image
-                                        src="/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img5.webp"
+                                        src={asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img5.webp")}
                                         alt="Students during the environmental visit to Dhoni Waterfalls, Palakkad"
                                         fill
                                         sizes="(max-width: 1024px) 100vw, 50vw"
@@ -636,7 +636,7 @@ export default function AsActivitiesPage() {
                             <div className="flex flex-col">
                                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#FAF9F6]">
                                     <Image
-                                        src="/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img6.webp"
+                                        src={asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img6.webp")}
                                         alt="AI and ML students during their environmental visit to Meenavallam, Palakkad"
                                         fill
                                         sizes="(max-width: 1024px) 100vw, 50vw"
@@ -689,7 +689,7 @@ export default function AsActivitiesPage() {
 
                                 <div className="relative mb-5 aspect-[4/3] w-full overflow-hidden bg-[#FAF9F6]">
                                     <Image
-                                        src="/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img7.webp"
+                                        src={asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img7.webp")}
                                         alt="EEE and ECE students during their industrial visit"
                                         fill
                                         sizes="(max-width: 1024px) 100vw, 50vw"
@@ -735,7 +735,7 @@ export default function AsActivitiesPage() {
 
                                 <div className="relative mb-5 aspect-[4/3] w-full overflow-hidden bg-[#FAF9F6]">
                                     <Image
-                                        src="/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img8.webp"
+                                        src={asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img8.webp")}
                                         alt="Mechanical Engineering students during their industrial visit"
                                         fill
                                         sizes="(max-width: 1024px) 100vw, 50vw"
@@ -779,35 +779,35 @@ export default function AsActivitiesPage() {
                         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
                             {[
                                 {
-                                    src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img9.webp",
+                                    src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img9.webp"),
                                     alt: "MTR industrial visit photograph 1",
                                 },
                                 {
-                                    src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img10.webp",
+                                    src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img10.webp"),
                                     alt: "MTR industrial visit photograph 2",
                                 },
                                 {
-                                    src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img11.webp",
+                                    src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img11.webp"),
                                     alt: "MTR industrial visit photograph 3",
                                 },
                                 {
-                                    src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img12.webp",
+                                    src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img12.webp"),
                                     alt: "MTR industrial visit photograph 4",
                                 },
                                 {
-                                    src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img13.webp",
+                                    src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img13.webp"),
                                     alt: "MTR industrial visit photograph 5",
                                 },
                                 {
-                                    src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img14.webp",
+                                    src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img14.webp"),
                                     alt: "MTR industrial visit photograph 6",
                                 },
                                 {
-                                    src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img15.webp",
+                                    src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img15.webp"),
                                     alt: "MTR industrial visit photograph 7",
                                 },
                                 {
-                                    src: "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img16.webp",
+                                    src: asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img16.webp"),
                                     alt: "MTR industrial visit photograph 8",
                                 },
                             ].map((image, index) => (
@@ -838,17 +838,7 @@ export default function AsActivitiesPage() {
                         </div>
                     </div>
                 </section>
-
-
-
-
-
-
-
-
-
             </main>
-
             <FooterSection />
         </>
     );

@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNav from "../DepartmentNav/DepartmentNavigation";
-
+import { asset } from "@/lib/asset";
 import Image from "next/image";
 import { Award, GraduationCap, Sparkles, X } from "lucide-react";
 
@@ -106,7 +106,7 @@ export default function AcademicExcellencePage() {
                                 <div className="relative aspect-[16/9] min-h-[280px] sm:min-h-[380px] lg:min-h-[520px]">
 
                                     <Image
-                                        src="/images/dpt/cse_ai_ml/academic_excellence/academic_excellence_img1.webp"
+                                        src={asset("/images/dpt/cse_ai_ml/academic_excellence/academic_excellence_img1.webp")}
                                         alt="Academic Excellence - Computer Science and Engineering"
                                         fill
                                         priority
@@ -232,7 +232,7 @@ export default function AcademicExcellencePage() {
                                 onClick={(e) => e.stopPropagation()}
                             >
                                 <Image
-                                    src="/images/dpt/cse_ai_ml/academic_excellence/academic_excellence_img1.webp"
+                                    src={asset("/images/dpt/cse_ai_ml/academic_excellence/academic_excellence_img1.webp")}
                                     alt="Academic Excellence - Computer Science and Engineering"
                                     fill
                                     sizes="100vw"

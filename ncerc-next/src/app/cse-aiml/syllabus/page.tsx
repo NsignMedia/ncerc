@@ -10,7 +10,7 @@ import {
     GraduationCap,
     X,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNavigation";
@@ -31,7 +31,7 @@ const syllabusDocuments: SyllabusDocument[] = [
         subtitle: "University Curriculum",
         description:
             "Explore the university-prescribed curriculum, academic structure, and syllabus details for the programme.",
-        pdf: "/documents/dept/CSE_AI_Ml/syllabus/SE_AI_ML_S1-S8_Syllabus.pdf",
+        pdf: asset("/documents/dept/CSE_AI_Ml/syllabus/SE_AI_ML_S1-S8_Syllabus.pdf"),
         label: "KTU Syllabus",
     },
     {
@@ -40,7 +40,7 @@ const syllabusDocuments: SyllabusDocument[] = [
         subtitle: "Programme Syllabus",
         description:
             "Access the complete syllabus for the Artificial Intelligence and Machine Learning programme.",
-        pdf: "/documents/dept/CSE_AI_Ml/syllabus/AIML_Complete_Syllabus.pdf",
+        pdf: asset("/documents/dept/CSE_AI_Ml/syllabus/AIML_Complete_Syllabus.pdf"),
         label: "AIML Complete Syllabus",
     },
 ];

@@ -3,7 +3,6 @@
 
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "../../departmentnavigation/DepartmentNavigation";
@@ -14,12 +13,12 @@ import {
     X,
     Maximize2,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 export default function TeacherDayActivityPage() {
     const [isImageOpen, setIsImageOpen] = useState(false);
 
     const imageSrc =
-        "/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img27.webp";
+        asset("/images/dpt/applied_science_and_humanities/activities/Ash_Activities_img27.webp");
 
     useEffect(() => {
         if (!isImageOpen) return;
@@ -232,8 +231,8 @@ export default function TeacherDayActivityPage() {
                     </div>
                 </section>
 
-              
-              
+
+
             </main>
 
             <FooterSection />
