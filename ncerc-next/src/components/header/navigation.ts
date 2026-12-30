@@ -180,7 +180,7 @@ export const primaryNavigation: NavItem[] = [
   },
   {
     label: "RTI",
-    href: "/documents/rti/RTI.pdf",
+    href: asset("/documents/rti/RTI.pdf"),
     external: true,
   },
   {
@@ -188,11 +188,11 @@ export const primaryNavigation: NavItem[] = [
     children: [
       {
         label: "2026-2027",
-        href: "/naac/1",
+        href: "#",
       },
       {
         label: "2025-2026",
-        href: "/documents/rti/R&Dcell.pdf",
+        href: asset("/documents/rti/R&Dcell.pdf"),
         external: true,
       },
     ],
