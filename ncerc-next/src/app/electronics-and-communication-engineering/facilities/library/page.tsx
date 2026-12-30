@@ -4,11 +4,10 @@ import {
   BookOpen,
   Library,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
-
 
 export default function LibraryPage() {
   return (
@@ -58,7 +57,7 @@ export default function LibraryPage() {
 
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E5DC]">
                     <Image
-                      src="\images\dpt\electronics-and-communication-engineering\facilities\Facilities_Dept_Library.webp"
+                      src={asset("/images/dpt/electronics-and-communication-engineering/facilities/Facilities_Dept_Library.webp")}
                       alt="Department Library"
                       fill
                       className="object-cover"

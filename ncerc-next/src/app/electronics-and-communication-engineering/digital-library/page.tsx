@@ -235,6 +235,8 @@ export default function DigitalLibraryPage() {
                   <Link
                     key={card.number}
                     href={card.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="group relative flex min-h-[290px] flex-col overflow-hidden border border-[#EAE5DC] bg-[#FAF7F2] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:bg-white hover:shadow-[0_16px_40px_rgba(32,35,90,0.08)] sm:p-8"
                   >
                     {/* Card Number */}

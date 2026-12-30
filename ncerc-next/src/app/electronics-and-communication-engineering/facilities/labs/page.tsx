@@ -1,7 +1,7 @@
 
 import Image from "next/image";
 import { ArrowUpRight, Cpu, CircuitBoard, AudioWaveform, RadioTower, Wrench } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
@@ -96,7 +96,7 @@ export default function LabsPage() {
 
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E5DC]">
                     <Image
-                      src="\images\dpt\electronics-and-communication-engineering\facilities\Facilities_Digital_Electronics_lab.webp"
+                      src={asset("/images/dpt/electronics-and-communication-engineering/facilities/Facilities_Digital_Electronics_lab.webp")}
                       alt="Digital Electronics Laboratory"
                       fill
                       priority
@@ -132,7 +132,7 @@ export default function LabsPage() {
 
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E5DC]">
                     <Image
-                      src="\images\dpt\electronics-and-communication-engineering\facilities\Facilities_Electronic_Circuit_lab.webp"
+                      src={asset("/images/dpt/electronics-and-communication-engineering/facilities/Facilities_Electronic_Circuit_lab.webp")}
                       alt="Electronic Circuits Laboratory"
                       fill
                       sizes="(max-width: 1024px) 100vw, 55vw"
@@ -248,7 +248,7 @@ export default function LabsPage() {
 
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E5DC]">
                     <Image
-                      src="\images\dpt\electronics-and-communication-engineering\facilities\Facilities_Linear_Integrated_Circuit_lab.webp"
+                      src={asset("/images/dpt/electronics-and-communication-engineering/facilities/Facilities_Linear_Integrated_Circuit_lab.webp")}
                       alt="Linear Integrated Circuits Laboratory"
                       fill
                       sizes="(max-width: 1024px) 100vw, 55vw"
@@ -283,7 +283,7 @@ export default function LabsPage() {
 
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E5DC]">
                     <Image
-                      src="\images\dpt\electronics-and-communication-engineering\facilities\Facilities_Communication_lab.webp"
+                      src={asset("/images/dpt/electronics-and-communication-engineering/facilities/Facilities_Communication_lab.webp")}
                       alt="Communication Laboratory"
                       fill
                       sizes="(max-width: 1024px) 100vw, 55vw"
@@ -400,7 +400,7 @@ export default function LabsPage() {
 
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E5DC]">
                     <Image
-                      src="\images\dpt\electronics-and-communication-engineering\facilities\Facilities_Microprocessor_And_Microcontroller_Lab.webp"
+                      src={asset("/images/dpt/electronics-and-communication-engineering/facilities/Facilities_Microprocessor_And_Microcontroller_Lab.webp")}
                       alt="Microprocessor and Microcontroller Laboratory"
                       fill
                       sizes="(max-width: 1024px) 100vw, 55vw"
@@ -435,7 +435,7 @@ export default function LabsPage() {
 
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E5DC]">
                     <Image
-                      src="\images\dpt\electronics-and-communication-engineering\facilities\Facilities_Project_Laboratory.webp"
+                      src={asset("/images/dpt/electronics-and-communication-engineering/facilities/Facilities_Project_Laboratory.webp")}
                       alt="Electronics Engineering Workshop and Project Laboratory"
                       fill
                       sizes="(max-width: 1024px) 100vw, 55vw"
@@ -559,7 +559,7 @@ export default function LabsPage() {
 
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E5DC]">
                     <Image
-                      src="\images\dpt\electronics-and-communication-engineering\facilities\Facilities_Electronic_Simulation_Lab.webp"
+                      src={asset("images/dpt/electronics-and-communication-engineering/facilities/Facilities_Electronic_Simulation_Lab.webp")}
                       alt="Electronic Simulation Lab"
                       fill
                       className="object-cover"

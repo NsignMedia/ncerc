@@ -1272,7 +1272,7 @@ export default function AssociationPage() {
                                             }`}
                                     >
                                         <Image
-                                            src={asset(image.src)}
+                                            src={image.src}
                                             alt={image.alt}
                                             fill
                                             className="object-contain"

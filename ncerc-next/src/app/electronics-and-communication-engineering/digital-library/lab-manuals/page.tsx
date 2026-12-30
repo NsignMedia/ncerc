@@ -1,6 +1,5 @@
 
 "use client";
-
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import {
@@ -12,11 +11,10 @@ import {
     FileText,
     X,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../../DepartmentNav/DepartmentNav";
-
 type ManualPDF = {
     id: string;
     title: string;
@@ -52,7 +50,7 @@ const ktu2019Semesters: Semester[] = [
                 id: "2019-s3-1",
                 title: "S3 Laboratory Manual",
                 description: "KTU 2019 Scheme - Semester 3",
-                file: "/documents/dept/ECE/digital-library/S3_AUTONOMOUS_LAB_ MANUAL_FINAL.pdf",
+                file: asset("/documents/dept/ECE/digital-library/S3_AUTONOMOUS_LAB_ MANUAL_FINAL.pdf"),
             },
         ],
     },
@@ -64,13 +62,13 @@ const ktu2019Semesters: Semester[] = [
                 id: "2019-s4-1",
                 title: "ECL 202 ANALOG CIRCUITS AND SIMULATION LAB",
                 description: "KTU 2019 Scheme - Semester 4",
-                file: "/documents/dept/ECE/digital-library/ECL-202-lab-manual-final.pdf",
+                file: asset("/documents/dept/ECE/digital-library/ECL-202-lab-manual-final.pdf"),
             },
             {
                 id: "2019-s4-2",
                 title: "ECL 204 MICROCONTROLLERS AND SIMULATION LAB",
                 description: "KTU 2019 Scheme - Semester 4",
-                file: "/documents/dept/ECE/digital-library/ECL-204- MICROCON-TROLLERS-  LAB-MANUAL.pdf",
+                file: asset("/documents/dept/ECE/digital-library/ECL-204- MICROCON-TROLLERS-  LAB-MANUAL.pdf"),
             },
         ],
     },
@@ -82,7 +80,7 @@ const ktu2019Semesters: Semester[] = [
                 id: "2019-s5-1",
                 title: "ECL 333 DIGITAL SIGNAL PROCESSING LABORATORY",
                 description: "KTU 2019 Scheme - Semester 5",
-                file: "/documents/dept/ECE/digital-library/ECL-333-DSP-LAB- MANUAL-FINAL.pdf",
+                file: asset("/documents/dept/ECE/digital-library/ECL-333-DSP-LAB- MANUAL-FINAL.pdf"),
             },
         ],
     },
@@ -111,13 +109,13 @@ const schemes: Scheme[] = [
                 id: "2024-1",
                 title: "LINEAR INTEGRATED CIRCUITS AND SIMULATION LAB MANUAL",
                 description: "Laboratory manual and practical experiments.",
-                file: "/documents/dept/ECE/digital-library/ECLIL408_LIC.pdf",
+                file: asset("/documents/dept/ECE/digital-library/ECLIL408_LIC.pdf"),
             },
             {
                 id: "2024-2",
                 title: "ECL307 - ELECTRONIC CIRCUITS AND SIMULATION LAB",
                 description: "Digital electronics experiments and procedures.",
-                file: "/documents/dept/ECE/digital-library/S3_AUTONOMOUS_LAB_ MANUAL_FINAL.pdf",
+                file: asset("/documents/dept/ECE/digital-library/S3_AUTONOMOUS_LAB_ MANUAL_FINAL.pdf"),
             },
         ],
     },

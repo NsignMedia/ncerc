@@ -12,7 +12,7 @@ import {
   FileText,
   ArrowUpRight,
 } from "lucide-react";
-
+import { asset } from "@/lib/asset";
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import InnerHeader from "../DepartmentNav/DepartmentNav";
@@ -23,12 +23,12 @@ const ACADEMIC_CALENDAR_PDFS = [
   {
     title: "2025-26 KTU EVEN SEMESTER ACADEMIC CALENDAR",
     subtitle: "Semester 8",
-    href: "/documents/dept/ECE/syllabus/academic-calender/2025-2026KTU-EVEN_SEM.pdf",
+    href: asset("/documents/dept/ECE/syllabus/academic-calender/2025-2026KTU-EVEN_SEM.pdf"),
   },
   {
     title: "2025-26 KTU ODD SEMESTER ACADEMIC CALENDAR",
     subtitle: "Semesters 6 and 4",
-    href: "/documents/dept/ECE/syllabus/academic-calender/2096-2025-KTU-ODD-SEM.pdf",
+    href: asset("/documents/dept/ECE/syllabus/academic-calender/2096-2025-KTU-ODD-SEM.pdf"),
   },
 ];
 
