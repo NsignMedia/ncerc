@@ -131,120 +131,97 @@ export default function LibraryPage() {
                 {/* =========================================================
                     HERO
                 ========================================================= */}
-                <section className="relative bg-[#20235A]">
+           {/* HERO */}
+<section className="relative isolate overflow-hidden bg-[#20235A]">
 
-                    <div className="absolute inset-0 overflow-hidden">
+    {/* Background */}
+    <div className="absolute inset-0 -z-10 overflow-hidden">
 
-                        {/* Decorative circles */}
-                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+        {/* Decorative circles */}
+        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
 
-                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
+        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
 
-                    </div>
+        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
 
+        {/* Subtle dot pattern */}
+        <div
+            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+            style={{
+                backgroundImage:
+                    "radial-gradient(#D2B87C 1px, transparent 1px)",
+                backgroundSize: "18px 18px",
+            }}
+        />
+    </div>
 
-                    <div className="relative mx-auto max-w-7xl px-5 pb-16 pt-24 sm:px-6 sm:pb-20 sm:pt-28 lg:px-8 lg:pb-24 lg:pt-36">
+    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
 
-                        <div className="grid items-end gap-12 lg:grid-cols-[1.15fr_0.85fr]">
+        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                            {/* =================================================
-                                HERO CONTENT
-                            ================================================= */}
-                            <div>
+            {/* LEFT CONTENT */}
+            <div>
 
-                                <div className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-sm">
+                <div className="mb-7 flex items-center gap-4">
+                    <span className="h-px w-12 bg-[#D2B87C]" />
 
-                                    <span className="h-px w-10 bg-[#D2B87C] sm:w-12" />
+                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                        NCERC Library
+                    </span>
+                </div>
 
-                                    NCERC Library
+                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
+                    A place where
 
-                                </div>
+                    <span className="block text-[#D2B87C]">
+                        knowledge lives.
+                    </span>
+                </h1>
 
+                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
+                    The NCERC Central Library is a dedicated academic
+                    environment supporting learning, research, discovery
+                    and access to knowledge for the entire campus community.
+                </p>
 
-                                <h1 className="mt-7 max-w-4xl font-display text-5xl leading-[0.98] tracking-tight text-white sm:text-6xl lg:text-8xl">
+            </div>
 
-                                    A place where
+            {/* RIGHT EDITORIAL STATEMENT */}
+            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
 
-                                    <span className="block text-[#D2B87C]">
-                                        knowledge lives.
-                                    </span>
+                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                    Central Library
+                </p>
 
-                                </h1>
+                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                    Learning beyond
+                    <span className="block italic text-[#D2B87C]">
+                        the classroom.
+                    </span>
+                </h2>
 
+                <p className="mt-5 text-sm leading-7 text-white/50">
+                    A space for curiosity, independent thinking and
+                    lifelong learning, bringing academic resources
+                    and knowledge closer to every learner.
+                </p>
 
-                                <p className="mt-8 max-w-2xl text-base leading-8 text-white/65 sm:text-lg">
-                                    The NCERC Central Library is a dedicated academic
-                                    environment supporting learning, research, discovery
-                                    and access to knowledge for the entire campus community.
-                                </p>
+                <div className="mt-7 flex items-center gap-3">
+                    <span className="h-px w-8 bg-[#D2B87C]/60" />
 
-                            </div>
+                    <span className="text-xs font-medium tracking-wide text-white/60">
+                        Brahmagupta Block
+                    </span>
+                </div>
 
+            </div>
 
-                            {/* =================================================
-                                HERO SIDE PANEL
-                            ================================================= */}
-                            <div className="lg:pl-10">
+        </div>
 
-                                <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm sm:p-9">
-
-                                    <div className="absolute right-0 top-0 h-28 w-28 rounded-full bg-[#D2B87C]/10 blur-2xl" />
-
-                                    <div className="relative">
-
-                                        <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D2B87C] text-[#20235A]">
-
-                                            <LibraryBig className="h-7 w-7" />
-
-                                        </div>
-
-
-                                        <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-white/45">
-                                            Central Library
-                                        </p>
-
-
-                                        <p className="mt-3 font-display text-3xl leading-tight text-white">
-                                            Learning beyond the classroom.
-                                        </p>
-
-
-                                        <div className="mt-8 flex items-center justify-between border-t border-white/10 pt-6">
-
-                                            <div>
-
-                                                <p className="text-xs text-white/35">
-                                                    Location
-                                                </p>
-
-                                                <p className="mt-1 text-sm font-medium text-white/75">
-                                                    Brahmagupta Block
-                                                </p>
-
-                                            </div>
-
-
-                                            <div className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-[#D2B87C]">
-
-                                                <ArrowUpRight className="h-4 w-4" />
-
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </section>
+    </div>
+</section>
 
 
                 {/* =========================================================

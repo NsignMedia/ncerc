@@ -103,130 +103,140 @@ const page = () => {
                     HERO
                 ================================================= */}
 
-                <section className="relative overflow-hidden bg-[#20235A] text-white">
+                {/* HERO */}
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
 
-                    {/* Decorative circles */}
+                    {/* Background */}
+                    <div className="absolute inset-0 -z-10 overflow-hidden">
 
-                    <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full border border-[#D2B87C]/20" />
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                    <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full border border-[#D2B87C]/10" />
+                        {/* Decorative circles */}
+                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
 
-                    <div className="absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-[#D2B87C]/5 blur-3xl" />
+                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
 
-                    <div className="relative mx-auto grid min-h-[610px] max-w-7xl items-center gap-16 px-6 py-24 lg:grid-cols-[1.1fr_.9fr] lg:px-8">
+                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
 
-                        {/* Hero Content */}
+                        {/* Dot pattern */}
+                        <div
+                            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+                            style={{
+                                backgroundImage:
+                                    "radial-gradient(#D2B87C 1px, transparent 1px)",
+                                backgroundSize: "18px 18px",
+                            }}
+                        />
+                    </div>
 
-                        <div>
+                    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
 
-                            <div className="mb-7 flex items-center gap-3">
+                        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                                <span className="h-px w-12 bg-[#D2B87C]" />
+                            {/* LEFT CONTENT */}
+                            <div>
 
-                                <span className="text-xs font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                                    NCERC Library
-                                </span>
+                                <div className="mb-7 flex items-center gap-4">
+                                    <span className="h-px w-12 bg-[#D2B87C]" />
 
-                            </div>
-
-                            <h1 className="max-w-3xl font-serif text-5xl leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-                                Online Public
-                                <span className="block text-[#D2B87C]">
-                                    Access Catalogue.
-                                </span>
-                            </h1>
-
-                            <p className="mt-8 max-w-2xl text-lg leading-8 text-white/70">
-                                Discover and search library resources through
-                                the online catalogues of the NCERC Central
-                                Library and PG Library.
-                            </p>
-
-                            <div className="mt-10 flex flex-wrap gap-4">
-
-                                <a
-                                    href="#opac-portals"
-                                    className="inline-flex items-center gap-3 rounded-full bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
-                                >
-                                    Explore OPAC
-                                    <ArrowRight size={17} />
-                                </a>
-
-                                <Link
-                                    href="/academics/library"
-                                    className="inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-[#D2B87C]/50 hover:text-[#D2B87C]"
-                                >
-                                    Library Overview
-                                    <ArrowUpRight size={17} />
-                                </Link>
-
-                            </div>
-
-                        </div>
-
-                        {/* Hero Visual */}
-
-                        <div className="relative">
-
-                            <div className="absolute -inset-6 rounded-[2.5rem] border border-[#D2B87C]/10" />
-
-                            <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm">
-
-                                <div className="flex items-center justify-between">
-
-                                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D2B87C] text-[#20235A]">
-                                        <Search size={25} />
-                                    </div>
-
-                                    <span className="rounded-full border border-[#D2B87C]/20 bg-[#D2B87C]/10 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                                        OPAC
+                                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                        NCERC Library
                                     </span>
-
                                 </div>
 
-                                <div className="mt-12">
+                                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
+                                    Online Public
 
-                                    <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
-                                        Search • Discover • Access
-                                    </p>
+                                    <span className="block text-[#D2B87C]">
+                                        Access Catalogue.
+                                    </span>
+                                </h1>
 
-                                    <h2 className="mt-4 font-serif text-4xl leading-tight">
-                                        Find the resources
-                                        <span className="block text-[#D2B87C]">
-                                            you need.
-                                        </span>
-                                    </h2>
+                                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
+                                    Discover and search library resources through
+                                    the online catalogues of the NCERC Central
+                                    Library and PG Library.
+                                </p>
 
-                                    <p className="mt-5 text-sm leading-7 text-white/60">
-                                        Connect directly to the appropriate
-                                        online catalogue and explore the
-                                        library collection.
-                                    </p>
+                                {/* CTA BUTTONS */}
+                                <div className="mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
 
-                                </div>
+                                    <a
+                                        href="#opac-portals"
+                                        className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F] sm:w-fit"
+                                    >
+                                        Explore OPAC
 
-                                <div className="mt-10 grid grid-cols-2 gap-3">
-
-                                    <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
-                                        <LibraryBig
-                                            size={19}
-                                            className="text-[#D2B87C]"
+                                        <ArrowRight
+                                            size={17}
+                                            className="transition-transform group-hover:translate-x-1"
                                         />
+                                    </a>
 
-                                        <p className="mt-3 text-xs font-semibold text-white">
-                                            Central Library
-                                        </p>
+                                    <Link
+                                        href="/academics/library"
+                                        className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/20 px-6 py-3.5 text-sm font-medium text-white transition hover:border-[#D2B87C]/60 hover:text-[#D2B87C] sm:w-fit"
+                                    >
+                                        Library Overview
+
+                                        <ArrowUpRight size={16} />
+                                    </Link>
+
+                                </div>
+
+                            </div>
+
+                            {/* RIGHT EDITORIAL STATEMENT */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
+
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                    Online Public Access Catalogue
+                                </p>
+
+                                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                                    Find the resources
+                                    <span className="block italic text-[#D2B87C]">
+                                        you need.
+                                    </span>
+                                </h2>
+
+                                <p className="mt-5 text-sm leading-7 text-white/50">
+                                    Search, discover and access academic resources
+                                    through the online catalogues of the Central
+                                    Library and PG Library.
+                                </p>
+
+                                {/* LIBRARY CATALOGUES */}
+                                <div className="mt-7 space-y-4 border-t border-white/10 pt-6">
+
+                                    <div className="flex items-center gap-3">
+                                        <span className="h-9 w-9 rounded-xl bg-[#D2B87C]/10 flex items-center justify-center text-[#D2B87C]">
+                                            <LibraryBig size={18} />
+                                        </span>
+
+                                        <div>
+                                            <p className="text-sm font-medium text-white/85">
+                                                Central Library
+                                            </p>
+                                            <p className="mt-0.5 text-xs text-white/40">
+                                                Online Catalogue
+                                            </p>
+                                        </div>
                                     </div>
 
-                                    <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
-                                        <GraduationCap
-                                            size={19}
-                                            className="text-[#D2B87C]"
-                                        />
+                                    <div className="flex items-center gap-3">
+                                        <span className="h-9 w-9 rounded-xl bg-[#D2B87C]/10 flex items-center justify-center text-[#D2B87C]">
+                                            <GraduationCap size={18} />
+                                        </span>
 
-                                        <p className="mt-3 text-xs font-semibold text-white">
-                                            PG Library
-                                        </p>
+                                        <div>
+                                            <p className="text-sm font-medium text-white/85">
+                                                PG Library
+                                            </p>
+                                            <p className="mt-0.5 text-xs text-white/40">
+                                                Postgraduate Catalogue
+                                            </p>
+                                        </div>
                                     </div>
 
                                 </div>
@@ -236,7 +246,6 @@ const page = () => {
                         </div>
 
                     </div>
-
                 </section>
 
                 {/* =================================================
@@ -665,7 +674,7 @@ const page = () => {
                             </Link>
 
                             <Link
-                                href="/academics/library/photo-gallery"
+                                href="/academics/library/gallery"
                                 className="group rounded-[1.75rem] bg-[#20235A] p-8 text-white transition duration-500 hover:-translate-y-1"
                             >
 

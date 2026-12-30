@@ -442,7 +442,7 @@ export default function InfrastructurePage() {
 
                 <div className="mt-7 h-px w-20 bg-[#D2B87C]" />
 
-                <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg hyphens-auto">
+                <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
                   Discover an eco-friendly campus designed to support
                   academic excellence, research, student life, and
                   holistic development through thoughtfully developed

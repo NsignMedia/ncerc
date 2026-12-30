@@ -18,20 +18,20 @@ import {
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import Image from "next/image";
-
+import { asset } from "@/lib/asset";
 const projectImages = [
     {
-        src: "/images/mpd/upcoming_pic_1.jpg",
+        src: asset("/images/mpd/upcoming_pic_1.jpg"),
         title: "Upcoming Project 01",
         category: "Upcoming Projects",
     },
     {
-        src: "/images/mpd/upcoming_pic_2.jpg",
+        src: asset("/images/mpd/upcoming_pic_2.jpg"),
         title: "Upcoming Project 02",
         category: "Upcoming Projects",
     },
     {
-        src: "/images/mpd/completed_pic_1.jpg",
+        src: asset("/images/mpd/completed_pic_1.jpg"),
         title: "Completed Project 01",
         category: "Completed Projects",
     },
@@ -145,98 +145,108 @@ const Page = () => {
                     HERO
                 ===================================================== */}
 
-                <section className="relative overflow-hidden bg-[#20235A]">
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
+                    {/* Background Decorations */}
+                    <div className="absolute inset-0 -z-10 overflow-hidden">
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                    <div className="pointer-events-none absolute inset-0">
-                        <div className="absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/10" />
-                        <div className="absolute -right-16 -top-16 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
-                        <div className="absolute bottom-0 left-0 h-72 w-72 rounded-full bg-[#D2B87C]/10 blur-3xl" />
-                        <div className="absolute right-[30%] top-[30%] h-32 w-32 rounded-full bg-[#D2B87C]/5 blur-3xl" />
+                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
+
+                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+
+                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
+
+                        <div
+                            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+                            style={{
+                                backgroundImage:
+                                    "radial-gradient(#D2B87C 1px, transparent 1px)",
+                                backgroundSize: "18px 18px",
+                            }}
+                        />
                     </div>
 
-                    <div className="relative mx-auto max-w-7xl px-6 pb-16 pt-24 sm:px-8 lg:px-12 lg:pb-20 lg:pt-28">
+                    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+                        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                        <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
-
-                            {/* Hero Content */}
-
+                            {/* Main Hero Content */}
                             <div>
-                                <div className="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                                <div className="mb-7 flex items-center gap-4">
                                     <span className="h-px w-12 bg-[#D2B87C]" />
-                                    NCERC
+                                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                        NCERC
+                                    </span>
                                 </div>
 
-                                <h1 className="mt-7 max-w-3xl font-serif text-4xl leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+                                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
                                     Media & Publications
                                     <span className="block text-[#D2B87C]">
                                         Division.
                                     </span>
                                 </h1>
 
-                                <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
-                                    A dedicated in-house division focused on
-                                    developing quality publications, creative
-                                    content and institutional knowledge resources.
+                                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
+                                    A dedicated in-house division focused on developing
+                                    quality publications, creative content and
+                                    institutional knowledge resources.
                                 </p>
 
-                                <div className="mt-8 flex flex-wrap items-center gap-3">
+                                <div className="mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
                                     <a
                                         href="#about-mpd"
-                                        className="group inline-flex items-center gap-3 rounded-full bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-white"
+                                        className="inline-flex w-full items-center justify-center gap-3 bg-[#D2B87C] px-7 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-white sm:w-fit"
                                     >
                                         Explore MPD
-                                        <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                                        <ArrowUpRight className="h-4 w-4" />
                                     </a>
 
                                     <a
                                         href="#publications"
-                                        className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-[#D2B87C] hover:text-[#D2B87C]"
+                                        className="inline-flex w-full items-center justify-center border border-white/20 px-7 py-3.5 text-sm font-semibold text-white transition hover:border-[#D2B87C] hover:text-[#D2B87C] sm:w-fit"
                                     >
                                         Publications
                                     </a>
                                 </div>
                             </div>
 
-                            {/* Hero Image */}
+                            {/* Editorial Side Content */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                    Institutional Division
+                                </p>
 
-                            <div className="lg:pl-10">
-                                <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-5 backdrop-blur-sm sm:p-7">
+                                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                                    Stories that inform,
+                                    <span className="block italic text-[#D2B87C]">
+                                        ideas that inspire.
+                                    </span>
+                                </h2>
 
-                                    <div className="overflow-hidden rounded-[1.5rem] bg-white">
-                                        <Image
-                                            src="/images/mpd/MPD%20NCERC%20LOG.jpg"
-                                            alt="NCERC Media and Publication Division"
-                                            className="h-auto w-full object-cover"
-                                            width={800}
-                                            height={600}
-                                            sizes="(max-width: 1024px) 100vw, 50vw"
-                                            priority
-                                        />
-                                    </div>
+                                <p className="mt-5 text-sm leading-7 text-white/50">
+                                    Supporting the academic community through creative
+                                    communication, meaningful publications and the
+                                    development of institutional knowledge resources.
+                                </p>
 
-                                    <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-5">
-                                        <div>
-                                            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/50">
-                                                Institutional Division
-                                            </p>
-
-                                            <p className="mt-2 font-serif text-xl text-white">
-                                                Media & Publication Division
-                                            </p>
-                                        </div>
-
-                                        <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#D2B87C] text-[#20235A]">
-                                            <BookOpen className="h-5 w-5" />
-                                        </div>
-                                    </div>
-
+                                <div className="mt-7 border-t border-white/10 pt-5">
+                                    <p className="text-sm font-medium text-white/75">
+                                        Media & Publication Division
+                                    </p>
+                                    <p className="mt-1 text-[10px] uppercase tracking-[0.2em] text-white/40">
+                                        Nehru College of Engineering & Research Centre
+                                    </p>
                                 </div>
+
+                                <div className="mt-5 h-px w-16 bg-[#D2B87C]/50" />
+
+                                <p className="mt-4 text-[10px] font-medium uppercase tracking-[0.2em] text-white/40">
+                                    Create · Communicate · Publish
+                                </p>
                             </div>
 
                         </div>
                     </div>
                 </section>
-
                 {/* =====================================================
                     INTRODUCTION / STATS
                 ===================================================== */}
@@ -371,7 +381,7 @@ const Page = () => {
 
                                 <div className="relative mt-6 min-h-[280px] flex-1 overflow-hidden rounded-2xl bg-[#E3DED4] lg:min-h-0">
                                     <Image
-                                        src="/images/mpd/MPD%20NCERC%20LOG.jpg"
+                                        src={asset("/images/mpd/MPD NCERC LOG.jpg")}
                                         alt="Media and Publications Division"
                                         width={1000}
                                         height={750}

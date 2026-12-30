@@ -90,37 +90,54 @@ const page = () => {
                 {/* =====================================================
                     HERO
                 ===================================================== */}
-                <section className="relative bg-[#20235A]">
-                    <div className="absolute inset-0 overflow-hidden">
-                        <div className="absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full border border-[#D2B87C]/10" />
+                {/* HERO */}
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
 
-                        <div className="absolute -right-20 -top-20 h-[360px] w-[360px] rounded-full border border-[#D2B87C]/10" />
+                    {/* Background */}
+                    <div className="absolute inset-0 -z-10 overflow-hidden">
 
-                        <div className="absolute bottom-0 left-0 h-72 w-72 rounded-full bg-[#D2B87C]/10 blur-3xl" />
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                        <div className="absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#D2B87C]/[0.03] blur-3xl" />
+                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
+
+                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+
+                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
+
+                        <div
+                            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+                            style={{
+                                backgroundImage:
+                                    "radial-gradient(#D2B87C 1px, transparent 1px)",
+                                backgroundSize: "18px 18px",
+                            }}
+                        />
                     </div>
 
-                    <div className="relative mx-auto max-w-7xl px-6 pb-16 pt-24 sm:px-8 lg:px-12 lg:pb-20 lg:pt-28">
+                    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
 
-                        <div className="grid gap-12 lg:grid-cols-[1fr_0.7fr] lg:items-end">
+                        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                            {/* Hero Content */}
+                            {/* LEFT CONTENT */}
                             <div>
 
-                                <div className="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.25em] text-[#D2B87C]">
+                                <div className="mb-7 flex items-center gap-4">
                                     <span className="h-px w-12 bg-[#D2B87C]" />
-                                    Recognition & Excellence
+
+                                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                        Recognition & Excellence
+                                    </span>
                                 </div>
 
-                                <h1 className="mt-7 max-w-4xl font-serif text-5xl leading-[1] tracking-tight text-white sm:text-6xl lg:text-8xl">
+                                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
                                     Certifications
+
                                     <span className="block text-[#D2B87C]">
                                         & Accreditations.
                                     </span>
                                 </h1>
 
-                                <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
                                     Explore the certifications, accreditations and
                                     recognitions that reflect NCERC&apos;s commitment to
                                     quality, academic excellence and continuous
@@ -129,32 +146,30 @@ const page = () => {
 
                             </div>
 
+                            {/* RIGHT EDITORIAL STATEMENT */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
 
-                            {/* Hero Side Panel */}
-                            <div className="lg:pl-10">
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                    Institutional Recognition
+                                </p>
 
-                                <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm sm:p-9">
+                                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                                    A commitment to
+                                    <span className="block italic text-[#D2B87C]">
+                                        recognised standards.
+                                    </span>
+                                </h2>
 
-                                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D2B87C] text-[#20235A]">
-                                        <Award className="h-7 w-7" />
-                                    </div>
+                                <p className="mt-5 text-sm leading-7 text-white/50">
+                                    Certifications and accreditations that document
+                                    the institution&apos;s academic, administrative
+                                    and quality initiatives.
+                                </p>
 
-                                    <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
-                                        Institutional Recognition
+                                <div className="mt-7 border-t border-white/10 pt-5">
+                                    <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/40">
+                                        Quality • Excellence • Progress
                                     </p>
-
-                                    <p className="mt-3 font-serif text-3xl leading-tight text-white">
-                                        A commitment to recognised standards.
-                                    </p>
-
-                                    <div className="mt-7 border-t border-white/10 pt-6">
-                                        <p className="text-sm leading-7 text-white/60">
-                                            Certifications and accreditations that
-                                            document the institution&apos;s academic,
-                                            administrative and quality initiatives.
-                                        </p>
-                                    </div>
-
                                 </div>
 
                             </div>
@@ -535,50 +550,7 @@ const page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    DOCUMENT ACCESS CTA
-                ===================================================== */}
-                <section className="bg-[#20235A]">
-
-                    <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-24">
-
-                        <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
-
-                            <div>
-
-                                <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                                    Official Documentation
-                                </p>
-
-                                <h2 className="mt-4 max-w-2xl font-serif text-3xl leading-tight text-white sm:text-4xl">
-                                    Explore the complete certification records.
-                                </h2>
-
-                                <p className="mt-4 max-w-2xl text-sm leading-7 text-white/60">
-                                    Select any certification above to view its official
-                                    document in PDF format.
-                                </p>
-
-                            </div>
-
-
-                            <div className="flex shrink-0 items-center gap-3">
-
-                                <Link
-                                    href="#certifications"
-                                    className="inline-flex items-center gap-2 rounded-full bg-[#D2B87C] px-6 py-3 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
-                                >
-                                    Explore Documents
-                                    <ArrowUpRight className="h-4 w-4" />
-                                </Link>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </section>
+               
 
             </main>
 

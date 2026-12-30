@@ -95,7 +95,7 @@ export default function SpeciallyAbledPersonsPage() {
         <section className="py-14 sm:py-16 lg:py-20">
           <div className="mx-auto max-w-7xl px-6">
             <Link
-              href="/about/facilities"
+              href="/about-ncerc/facilities"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950 transition hover:text-gold-600"
             >
               <ArrowLeft size={14} />

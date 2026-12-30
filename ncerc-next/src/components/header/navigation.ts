@@ -85,7 +85,7 @@ export const primaryNavigation: NavItem[] = [
       // { label: "NGI Smart", href: "https://ncerc.ac.in/ngi-smart/", external: true, target: "_blank", },
       {
         label: "Antiragging",
-        href: "/documents/antiragging/antiragging.pdf",
+        href: asset("/documents/antiragging/antiragging.pdf"),
         target: "_blank",
         external: true,
       },

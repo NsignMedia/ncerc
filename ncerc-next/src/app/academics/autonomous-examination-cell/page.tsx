@@ -19,79 +19,132 @@ const page = () => {
                 {/* =====================================================
                     HERO
                 ====================================================== */}
-                <section className="relative overflow-hidden bg-[#20235A]">
+             
+<section className="relative isolate overflow-hidden bg-[#20235A]">
 
-                    {/* Decorative Elements */}
-                    <div className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full border border-[#D2B87C]/20" />
+    {/* Background Gradient */}
+    <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                    <div className="pointer-events-none absolute -right-16 -top-16 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+    {/* Decorative Circles */}
+    <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15"
+    />
 
-                    <div className="pointer-events-none absolute bottom-[-180px] left-[-180px] h-[420px] w-[420px] rounded-full border border-white/5" />
+    <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/10"
+    />
 
-                    {/* Decorative Line */}
-                    <div className="pointer-events-none absolute left-[8%] top-[30%] hidden h-32 w-px rotate-[25deg] bg-[#D2B87C]/20 lg:block" />
+    <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full border border-white/5"
+    />
 
-                    <div className="relative mx-auto max-w-7xl px-5 pb-16 pt-28 sm:px-6 sm:pb-20 sm:pt-32 lg:px-8 lg:pb-24 lg:pt-36">
+    {/* Decorative Dots */}
+    <div
+        aria-hidden="true"
+        className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-30 lg:block"
+        style={{
+            backgroundImage:
+                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+            backgroundSize: "14px 14px",
+        }}
+    />
 
-                        <div className="max-w-4xl">
+    {/* Hero Content */}
+    <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
 
-                            <div className="mb-7 flex items-center gap-4">
+        <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                                <span className="h-px w-10 bg-[#D2B87C] sm:w-12" />
+            {/* Main Heading */}
+            <div>
 
-                                <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C] sm:text-xs sm:tracking-[0.28em]">
-                                    Autonomous Academics
-                                </span>
+                <div className="flex items-center gap-3">
+                    <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
 
-                            </div>
+                    <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                        Autonomous Academics
+                    </span>
+                </div>
 
+                <h1
+                    id="page-title"
+                    className="m-0 mt-5 max-w-4xl font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]"
+                >
+                    Autonomous
+                    <span className="block text-[#D2B87C]">
+                        Examination Cell.
+                    </span>
+                </h1>
 
-                            <h1 className="font-display text-5xl leading-[0.95] tracking-[-0.04em] text-white sm:text-6xl md:text-7xl lg:text-8xl">
+                <div
+                    aria-hidden="true"
+                    className="mt-6 h-px w-20 bg-[#D2B87C]"
+                />
 
-                                Autonomous
+                <p className="m-0 mt-6 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                    An academic examination framework dedicated to
+                    maintaining transparency, efficiency and integrity
+                    throughout the examination process at NCERC.
+                </p>
 
-                                <span className="block text-[#D2B87C]">
-                                    Examination Cell
-                                </span>
+                {/* Hero Button */}
+                <div className="mt-8 flex w-full flex-col gap-3 sm:mt-10 sm:w-auto sm:flex-row sm:flex-wrap">
 
-                            </h1>
+                    <a
+                        href="/academics/controller-of-examination"
+                     
+                        rel="noopener noreferrer"
+                        className="inline-flex w-full items-center justify-center gap-3 border border-[#D2B87C] bg-[#D2B87C] px-6 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-[#20235A] transition hover:bg-white sm:w-fit"
+                    >
+                        Controller of Examination
 
+                        <ArrowUpRight className="h-4 w-4" />
+                    </a>
 
-                            <p className="mt-7 max-w-2xl text-[15px] leading-7 text-white/65 sm:mt-8 sm:text-lg sm:leading-8">
-                                An academic examination framework dedicated to maintaining
-                                transparency, efficiency and integrity throughout the
-                                examination process at NCERC.
-                            </p>
+                    <div className="inline-flex w-full items-center justify-center gap-2 border border-white/15 px-5 py-3.5 text-xs font-medium uppercase tracking-[0.12em] text-white/55 sm:w-fit">
 
-                        </div>
+                        <ShieldCheck className="h-4 w-4 text-[#D2B87C]" />
 
-
-                        <div className="mt-10 flex flex-col gap-4 sm:mt-14 sm:flex-row sm:flex-wrap sm:items-center">
-
-                            <a
-                                href="/academics/controller-of-examination"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex w-fit items-center gap-3 bg-[#D2B87C] px-6 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-[#20235A] transition hover:bg-[#D2B87C]/90"
-                            >
-                                Controller of Examination
-                                <ArrowUpRight className="h-4 w-4" />
-                            </a>
-
-
-                            <div className="flex items-center gap-2 text-xs font-medium uppercase tracking-[0.16em] text-white/50">
-
-                                <ShieldCheck className="h-4 w-4 text-[#D2B87C]" />
-
-                                Academic Administration
-
-                            </div>
-
-                        </div>
+                        Academic Administration
 
                     </div>
 
-                </section>
+                </div>
+
+            </div>
+
+            {/* Hero Statement */}
+            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6">
+
+                <p className="m-0 text-xs font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                    Examination Governance
+                </p>
+
+                <h2 className="m-0 mt-4 font-serif text-[30px] font-normal leading-tight text-white">
+                    Transparency.
+                    <br />
+                    Integrity.
+                    <span className="block italic text-[#D2B87C]">
+                        Excellence.
+                    </span>
+                </h2>
+
+                <p className="m-0 mt-4 max-w-[260px] text-sm leading-[1.9] text-white/70">
+                    Upholding academic standards through fair evaluation,
+                    responsible administration and reliable examination
+                    practices.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
 
 
                 {/* =====================================================
@@ -319,7 +372,7 @@ const page = () => {
 
                                     <a
                                         href="/academics/controller-of-examination"
-                                        target="_blank"
+                                       
                                         rel="noopener noreferrer"
                                         className="inline-flex shrink-0 items-center justify-center gap-2 border border-[#20235A] px-5 py-3 text-xs font-bold uppercase tracking-[0.12em] text-[#20235A] transition hover:bg-[#20235A] hover:text-white"
                                     >
@@ -340,59 +393,7 @@ const page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    CTA
-                ====================================================== */}
-                <section className="bg-[#20235A]">
-
-                    <div className="mx-auto max-w-7xl px-5 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-
-                        <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
-
-                            <div className="max-w-3xl">
-
-                                <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                                    Examination Services
-                                </span>
-
-
-                                <h2 className="mt-4 font-display text-4xl leading-tight text-white sm:text-5xl">
-
-                                    Access official examination
-
-                                    <span className="text-[#D2B87C]">
-                                        {" "}information.
-                                    </span>
-
-                                </h2>
-
-
-                                <p className="mt-5 max-w-2xl text-sm leading-7 text-white/55">
-                                    Visit the Controller of Examination section for the latest
-                                    examination-related information and academic procedures.
-                                </p>
-
-                            </div>
-
-
-                            <a
-                                href="/academics/controller-of-examination"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex w-fit shrink-0 items-center gap-3 border border-[#D2B87C] px-6 py-4 text-xs font-bold uppercase tracking-[0.12em] text-[#D2B87C] transition hover:bg-[#D2B87C] hover:text-[#20235A]"
-                            >
-                                Open Examination Cell
-
-                                <ArrowUpRight className="h-4 w-4" />
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </section>
-
+              
             </main>
 
 

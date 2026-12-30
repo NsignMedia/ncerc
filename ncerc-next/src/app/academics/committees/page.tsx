@@ -189,107 +189,91 @@ const page = () => {
                     HERO
                 ===================================================== */}
 
-                <section className="relative overflow-hidden bg-[#20235A]">
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
+                    {/* Background Decorations */}
+                    <div className="absolute inset-0 -z-10 overflow-hidden">
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                    {/* Decorative Background */}
+                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
 
-                    <div className="pointer-events-none absolute inset-0">
+                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
 
-                        <div className="absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full border border-[#D2B87C]/10" />
+                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
 
-                        <div className="absolute -right-20 -top-20 h-[360px] w-[360px] rounded-full border border-[#D2B87C]/10" />
-
-                        <div className="absolute bottom-0 left-0 h-72 w-72 rounded-full bg-[#D2B87C]/10 blur-3xl" />
-
-                        <div className="absolute right-[25%] top-[30%] h-32 w-32 rounded-full bg-[#D2B87C]/5 blur-3xl" />
-
+                        <div
+                            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+                            style={{
+                                backgroundImage:
+                                    "radial-gradient(#D2B87C 1px, transparent 1px)",
+                                backgroundSize: "18px 18px",
+                            }}
+                        />
                     </div>
 
-                    <div className="relative mx-auto max-w-7xl px-6 pb-16 pt-24 sm:px-8 lg:px-12 lg:pb-20 lg:pt-28">
+                    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+                        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                        <div className="grid gap-12 lg:grid-cols-[1fr_0.7fr] lg:items-end">
-
-                            {/* Hero Content */}
-
+                            {/* Main Hero Content */}
                             <div>
-
-                                <div className="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.25em] text-[#D2B87C]">
-
+                                <div className="mb-7 flex items-center gap-4">
                                     <span className="h-px w-12 bg-[#D2B87C]" />
-
-                                    Institutional Governance
-
+                                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                        Institutional Governance
+                                    </span>
                                 </div>
 
-                                <h1 className="mt-7 max-w-4xl font-serif text-5xl leading-[1] tracking-tight text-white sm:text-6xl lg:text-8xl">
-
+                                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
                                     Committees
-
                                     <span className="block text-[#D2B87C]">
                                         & Councils.
                                     </span>
-
                                 </h1>
 
-                                <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
-
+                                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
                                     Explore the institutional committees responsible
                                     for academic coordination, student welfare,
                                     governance, quality assurance and campus
                                     development at NCERC.
-
                                 </p>
-
                             </div>
 
-                            {/* Hero Side Panel */}
+                            {/* Editorial Side Content */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                    Institutional Framework
+                                </p>
 
-                            <div className="lg:pl-10">
+                                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                                    Structured governance
+                                    <span className="block italic text-[#D2B87C]">
+                                        for a stronger institution.
+                                    </span>
+                                </h2>
 
-                                <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm sm:p-9">
+                                <p className="mt-5 text-sm leading-7 text-white/50">
+                                    A coordinated framework of committees and councils
+                                    supporting institutional governance, academic
+                                    excellence and the overall development of NCERC.
+                                </p>
 
-                                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D2B87C] text-[#20235A]">
+                                <div className="mt-7 flex items-center gap-4 border-t border-white/10 pt-5">
+                                    <span className="font-display text-4xl leading-none text-[#D2B87C]">
+                                        18
+                                    </span>
 
-                                        <BellRing className="h-7 w-7" />
-
+                                    <div>
+                                        <p className="text-sm font-medium text-white/80">
+                                            Listed Committees
+                                        </p>
+                                        <p className="mt-1 text-[10px] uppercase tracking-[0.2em] text-white/40">
+                                            NCERC Governance
+                                        </p>
                                     </div>
-
-                                    <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
-
-                                        Institutional Framework
-
-                                    </p>
-
-                                    <p className="mt-3 font-serif text-3xl leading-tight text-white">
-
-                                        Structured governance for a stronger institution.
-
-                                    </p>
-
-                                    <div className="mt-7 border-t border-white/10 pt-6">
-
-                                        <div className="flex items-center justify-between">
-
-                                            <span className="text-sm text-white/60">
-                                                Listed Committees
-                                            </span>
-
-                                            <span className="font-serif text-3xl text-[#D2B87C]">
-                                                18
-                                            </span>
-
-                                        </div>
-
-                                    </div>
-
                                 </div>
-
                             </div>
 
                         </div>
-
                     </div>
-
                 </section>
 
 

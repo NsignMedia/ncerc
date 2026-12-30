@@ -88,8 +88,7 @@ export default function CommunitySection() {
                     {/* Description */}
 
                     <p className="max-w-xl text-base leading-relaxed text-slate-600">
-                        Here at NCERC, being one of the best engineering colleges in Kerala,
-                        community means more than belonging. We create a collaborative environment
+                        Here at NCERC, community means more than belonging. We create a collaborative environment
                         with fellow students, faculty, and alumni that encourages learning, innovation,
                         and lifelong connections, making us a preferred choice among the top engineering
                         colleges in Thrissur.

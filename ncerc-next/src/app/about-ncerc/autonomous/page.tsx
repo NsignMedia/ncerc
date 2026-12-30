@@ -179,7 +179,7 @@ export default function AutonomousPage() {
                                 <div className="mt-10 flex flex-wrap items-center gap-7 max-[640px]:flex-col max-[640px]:items-start">
                                     <Link
                                         href="#about-autonomy"
-                                        className="group inline-flex items-center gap-4 bg-[#d2b87c] px-7 py-4 font-[family-name:var(--font-sans)] text-[10px] font-semibold tracking-[0.18em] text-[#20235a] uppercase transition-all duration-300 hover:bg-white"
+                                        className="group inline-flex w-full items-center justify-center gap-4 bg-[#d2b87c] px-7 py-4 font-[family-name:var(--font-sans)] text-[10px] font-semibold tracking-[0.18em] text-[#20235a] uppercase transition-all duration-300 hover:bg-white sm:w-fit"
                                     >
                                         Explore Autonomy
                                         <ArrowUpRight
@@ -322,7 +322,7 @@ export default function AutonomousPage() {
                             <div className="relative">
                                 <div className="relative aspect-[4/4.3] overflow-hidden bg-[#20235a]">
                                     <Image
-                                       src={asset("/images/aboutus/autonomous/campus_two.webp")}
+                                        src={asset("/images/aboutus/autonomous/campus_two.webp")}
                                         alt="NCERC campus building"
                                         fill
                                         sizes="(min-width: 900px) 550px, 100vw"

@@ -121,68 +121,97 @@ const page = () => {
                 {/* =====================================================
                     HERO
                 ===================================================== */}
-                <section className="relative bg-[#20235A]">
-                    <div className="absolute inset-0 overflow-hidden">
-                        <div className="absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full border border-[#D2B87C]/10" />
-                        <div className="absolute -right-20 -top-20 h-[360px] w-[360px] rounded-full border border-[#D2B87C]/10" />
-                        <div className="absolute bottom-0 left-0 h-72 w-72 rounded-full bg-[#D2B87C]/10 blur-3xl" />
+                {/* HERO */}
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
+
+                    {/* Background */}
+                    <div className="absolute inset-0 -z-10 overflow-hidden">
+
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
+
+                        {/* Decorative circles */}
+                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
+
+                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+
+                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
+
+                        {/* Dot pattern */}
+                        <div
+                            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+                            style={{
+                                backgroundImage:
+                                    "radial-gradient(#D2B87C 1px, transparent 1px)",
+                                backgroundSize: "18px 18px",
+                            }}
+                        />
                     </div>
 
-                    <div className="relative mx-auto max-w-7xl px-6 pb-16 pt-24 sm:px-8 lg:px-12 lg:pb-20 lg:pt-28">
-                        <div className="grid gap-12 lg:grid-cols-[1fr_0.7fr] lg:items-end">
+                    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
 
-                            {/* Hero Content */}
+                        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+
+                            {/* LEFT CONTENT */}
                             <div>
-                                <div className="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.25em] text-[#D2B87C]">
+
+                                <div className="mb-7 flex items-center gap-4">
                                     <span className="h-px w-12 bg-[#D2B87C]" />
-                                    Library
+
+                                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                        Library
+                                    </span>
                                 </div>
 
-                                <h1 className="mt-7 max-w-4xl font-serif text-5xl leading-[1] tracking-tight text-white sm:text-6xl lg:text-8xl">
+                                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
                                     PG
+
                                     <span className="block text-[#D2B87C]">
                                         Library.
                                     </span>
                                 </h1>
 
-                                <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
                                     Dedicated academic resources supporting postgraduate
                                     learning, research and knowledge development across
                                     MBA and MCA programmes.
                                 </p>
+
                             </div>
 
-                            {/* Hero Side Panel */}
-                            <div className="lg:pl-10">
-                                <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm sm:p-9">
+                            {/* RIGHT EDITORIAL STATEMENT */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
 
-                                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D2B87C] text-[#20235A]">
-                                        <BookMarked className="h-7 w-7" />
-                                    </div>
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                    Postgraduate Library
+                                </p>
 
-                                    <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
-                                        Postgraduate Library
-                                    </p>
+                                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                                    Resources for
+                                    <span className="block italic text-[#D2B87C]">
+                                        advanced learning.
+                                    </span>
+                                </h2>
 
-                                    <p className="mt-3 font-serif text-3xl leading-tight text-white">
-                                        Resources for advanced learning.
-                                    </p>
+                                <p className="mt-5 text-sm leading-7 text-white/50">
+                                    Supporting postgraduate students with specialized
+                                    collections, academic references and resources
+                                    across management and computer applications.
+                                </p>
 
-                                    <div className="mt-7 border-t border-white/10 pt-6">
-                                        <p className="text-sm leading-7 text-white/60">
-                                            Supporting postgraduate students with
-                                            collections across management and
-                                            computer applications.
-                                        </p>
-                                    </div>
+                                <div className="mt-7 flex items-center gap-3">
+                                    <span className="h-px w-8 bg-[#D2B87C]/60" />
 
+                                    <span className="text-xs font-medium tracking-wide text-white/60">
+                                        MBA & MCA Resources
+                                    </span>
                                 </div>
+
                             </div>
 
                         </div>
+
                     </div>
                 </section>
-
 
                 {/* =====================================================
                     LIBRARY NAVIGATION
@@ -645,48 +674,7 @@ const page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    QUICK ACCESS
-                ===================================================== */}
-                <section className="bg-[#20235A]">
-                    <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-24">
-
-                        <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
-
-                            <div>
-                                <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                                    Explore More
-                                </p>
-
-                                <h2 className="mt-4 font-serif text-3xl text-white sm:text-4xl">
-                                    Discover more library services.
-                                </h2>
-                            </div>
-
-                            <div className="flex flex-wrap gap-3">
-
-                                <Link
-                                    href="/academics/library/digital-library"
-                                    className="inline-flex items-center gap-2 rounded-full bg-[#D2B87C] px-6 py-3 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
-                                >
-                                    Digital Library
-                                    <ArrowRight className="h-4 w-4" />
-                                </Link>
-
-                                <Link
-                                    href="/academics/library/opac"
-                                    className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white transition hover:border-[#D2B87C] hover:text-[#D2B87C]"
-                                >
-                                    Search OPAC
-                                    <Search className="h-4 w-4" />
-                                </Link>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-                </section>
+             
 
 
                 <FooterSection />

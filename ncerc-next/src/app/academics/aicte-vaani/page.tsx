@@ -19,7 +19,7 @@ import {
 
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
-
+import { asset } from "@/lib/asset";
 type GalleryImage = {
   src: string;
   alt: string;
@@ -32,7 +32,7 @@ type GalleryImage = {
 // public/images/aictevaani/ -> /images/aictevaani/
 // =========================================================
 
-const IMAGE_BASE = "/images/aictevaani";
+const IMAGE_BASE = asset("/images/aictevaani");
 
 const inauguralImages: GalleryImage[] = [
   {
@@ -216,127 +216,122 @@ export default function Page() {
             HERO
         ===================================================== */}
 
-        <section className="relative overflow-hidden bg-[#20235A]">
-          <div className="pointer-events-none absolute -right-40 -top-40 h-[420px] w-[420px] rounded-full border border-[#D2B87C]/15 sm:h-[560px] sm:w-[560px]" />
-          <div className="pointer-events-none absolute -right-16 -top-16 h-[300px] w-[300px] rounded-full border border-white/[0.07] sm:h-[400px] sm:w-[400px]" />
-          <div className="pointer-events-none absolute -bottom-48 -left-36 h-[380px] w-[380px] rounded-full border border-[#D2B87C]/10" />
+        <section className="relative isolate overflow-hidden bg-[#20235A]">
+          {/* Background Decorations */}
+          <div className="absolute inset-0 -z-10 overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-          <div className="relative mx-auto max-w-[1400px] px-5 pb-9 pt-6 sm:px-8 sm:pb-12 sm:pt-7 lg:px-10">
-            <div className="flex flex-col gap-3 border-b border-white/10 pb-4 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex items-center gap-3">
-                <span className="h-2 w-2 shrink-0 rounded-full bg-[#D2B87C]" />
-                <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-white/55 sm:text-xs sm:tracking-[0.18em]">
+            <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
+
+            <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+
+            <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
+
+            <div
+              className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+              style={{
+                backgroundImage:
+                  "radial-gradient(#D2B87C 1px, transparent 1px)",
+                backgroundSize: "18px 18px",
+              }}
+            />
+          </div>
+
+          <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+
+            {/* Institutional Header */}
+            <div className="mb-10 flex flex-col gap-4 border-b border-white/10 pb-6 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-center gap-4">
+                <span className="h-px w-12 bg-[#D2B87C]" />
+                <p className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
                   Nehru College of Engineering &amp; Research Centre
                 </p>
               </div>
 
-              <span className="w-fit rounded-full border border-[#D2B87C]/30 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-[#D2B87C] sm:text-[10px]">
+              <span className="w-fit border border-[#D2B87C]/30 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
                 AICTE Sponsored Event
               </span>
             </div>
 
-            <div className="grid items-center gap-8 py-9 sm:py-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 lg:py-14">
-              <div className="relative z-10">
-                <div className="mb-5 flex items-center gap-3">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#D2B87C]/40 text-[#D2B87C]">
-                    <Sparkles size={17} />
-                  </span>
+            <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                  <div>
-                    <p className="text-[9px] uppercase tracking-[0.18em] text-white/40">
-                      Three-day seminar
-                    </p>
-                    <p className="mt-1 text-sm font-medium text-white/75">
-                      05 — 07 November 2025
-                    </p>
-                  </div>
+              {/* Main Hero Content */}
+              <div>
+                <div className="mb-7 flex items-center gap-4">
+                  <span className="h-px w-12 bg-[#D2B87C]" />
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                    Indian Knowledge Systems
+                  </span>
                 </div>
 
-                <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C] sm:text-xs">
-                  Indian Knowledge Systems
-                </p>
+                <div className="mb-5">
+                  <p className="text-sm font-medium text-white/65">
+                    Three-day seminar · 05 — 07 November 2025
+                  </p>
+                </div>
 
-                <h1 className="font-serif text-[3.5rem] leading-[0.92] tracking-[-0.045em] text-white sm:text-6xl md:text-7xl lg:text-[5.5rem]">
+                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
                   AICTE
-                  <span className="mt-1 block pl-4 text-[#D2B87C] sm:pl-7">
-                    VAANI<span className="text-white/30">.</span>
+                  <span className="block text-[#D2B87C]">
+                    VAANI.
                   </span>
                 </h1>
 
-                <div className="mt-6 flex items-center gap-3">
-                  <span className="h-px w-12 bg-[#D2B87C]" />
-                  <span className="text-[9px] font-semibold uppercase tracking-[0.15em] text-white/45 sm:text-[10px] sm:tracking-[0.2em]">
-                    Language · Heritage · Innovation
-                  </span>
-                </div>
+                <p className="mt-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/45 sm:text-xs">
+                  Language · Heritage · Innovation
+                </p>
 
-                <p className="mt-5 max-w-lg font-serif text-lg leading-relaxed text-white/75 sm:text-xl lg:text-2xl">
+                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
                   Nurturing Indian Languages with Indian Knowledge Systems to
                   explore Engineering Management Models.
                 </p>
 
-                <div className="mt-7 flex flex-wrap items-center gap-4">
+                <div className="mt-9">
                   <a
                     href="#about-event"
-                    className="inline-flex items-center gap-2.5 rounded-full bg-[#D2B87C] px-5 py-3 text-xs font-semibold text-[#20235A] transition hover:bg-white sm:text-sm"
+                    className="inline-flex w-full items-center justify-center gap-3 bg-[#D2B87C] px-7 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-white sm:w-fit"
                   >
                     Explore the event
                     <ArrowUpRight size={16} />
                   </a>
-
-                  <span className="text-[11px] text-white/40">
-                    A visual story from NCERC
-                  </span>
                 </div>
               </div>
 
-              <button
-                onClick={() => openImage(inauguralImages[0])}
-                className="group relative block w-full text-left"
-                aria-label="View inaugural session photograph"
-              >
-                <div className="absolute -inset-2.5 rounded-[1.8rem] border border-[#D2B87C]/20 sm:-inset-3 sm:rounded-[2rem]" />
+              {/* Editorial Side Content */}
+              <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                  Indian Knowledge Systems
+                </p>
 
-                <div className="relative overflow-hidden rounded-[1.5rem] border border-white/10 bg-white/5 p-1.5 sm:rounded-[1.8rem]">
-                  <div className="relative overflow-hidden rounded-[1.1rem] sm:rounded-[1.4rem]">
-                    <Image
-                      src={inauguralImages[0].src}
-                      alt={inauguralImages[0].alt}
-                      width={1200}
-                      height={900}
-                      priority
-                      sizes="(max-width: 1024px) 100vw, 55vw"
-                      className="h-[280px] w-full object-cover transition duration-700 group-hover:scale-[1.035] sm:h-[380px] lg:h-[450px]"
-                    />
+                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                  Celebrating language,
+                  <span className="block italic text-[#D2B87C]">
+                    knowledge and innovation.
+                  </span>
+                </h2>
 
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#15183E]/95 via-[#20235A]/10 to-transparent" />
+                <p className="mt-5 text-sm leading-7 text-white/50">
+                  A platform to explore the richness of Indian languages
+                  and traditional knowledge while connecting heritage
+                  with contemporary engineering and management practices.
+                </p>
 
-                    <div className="absolute left-4 top-4 flex items-center gap-2 rounded-full border border-white/20 bg-[#20235A]/40 px-3 py-1.5 backdrop-blur-md sm:left-5 sm:top-5">
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#D2B87C]" />
-                      <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-white">
-                        NCERC · 2025
-                      </span>
-                    </div>
-
-                    <div className="absolute bottom-0 left-0 right-0 p-4 sm:p-6">
-                      <div className="flex items-end justify-between gap-3">
-                        <div>
-                          <p className="text-[9px] font-semibold uppercase tracking-[0.18em] text-[#D2B87C]">
-                            A gathering of ideas
-                          </p>
-                          <h2 className="mt-2 max-w-sm font-serif text-xl leading-tight text-white sm:text-2xl lg:text-3xl">
-                            Celebrating language, knowledge and innovation.
-                          </h2>
-                        </div>
-
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#D2B87C] text-[#20235A] transition group-hover:rotate-45 sm:h-12 sm:w-12">
-                          <ArrowUpRight size={19} />
-                        </span>
-                      </div>
-                    </div>
-                  </div>
+                <div className="mt-7 border-t border-white/10 pt-5">
+                  <p className="text-sm font-medium text-white/75">
+                    05 — 07 November 2025
+                  </p>
+                  <p className="mt-1 text-[10px] uppercase tracking-[0.2em] text-white/40">
+                    Three-day AICTE Sponsored Seminar
+                  </p>
                 </div>
-              </button>
+
+                <div className="mt-5 h-px w-16 bg-[#D2B87C]/50" />
+
+                <p className="mt-4 text-[10px] font-medium uppercase tracking-[0.2em] text-white/40">
+                  Heritage · Research · Progress
+                </p>
+              </div>
+
             </div>
           </div>
         </section>

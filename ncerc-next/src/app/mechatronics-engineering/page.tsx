@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-
 import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import DepartmentNavigation from "./DepartmentsNavigation/DepartmentsNavigation";
@@ -20,8 +19,6 @@ import {
     Settings,
     ShieldCheck,
     Sparkles,
-    Target,
-    Wrench,
 } from "lucide-react";
 import React from "react";
 import { asset } from "@/lib/asset";
@@ -147,7 +144,7 @@ export default function MechatronicsPage() {
         <>
             <SiteHeader />
 
-            <main className="bg-[#FAF7F2] text-[#1E1917]">
+            <main className="bg-[#FAF7F2] text-[#1E1917] ">
                 {/* =========================================================
                     HERO
                 ========================================================== */}
@@ -177,7 +174,7 @@ export default function MechatronicsPage() {
                                     Multidisciplinary Engineering  • Robotics  • Intelligent Automation
                                 </p>
 
-                                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] hyphens-auto">
+                                <p className="mt-8 max-w-2xl text-[16px] leading-8 text-white/70 sm:text-[17px] ">
 
                                     Explore the world of intelligent machines with Mechatronics Engineering at NCERC, an interdisciplinary programme integrating mechanical, electrical and electronics engineering, robotics, computer science and control systems to develop smart technologies. Build the knowledge and practical skills to shape the future of automation, robotics and Industry 4.0 at one of the Best Mechatronics Engineering Colleges in Kerala.
 
@@ -1005,9 +1002,6 @@ export default function MechatronicsPage() {
                 </section>
 
 
-
-                {/* VISION OF THE DEPARTMENT */}
-
                 {/* VISION OF THE DEPARTMENT */}
                 <section
                     id="department-vision"
@@ -1073,11 +1067,6 @@ export default function MechatronicsPage() {
                         </div>
                     </div>
                 </section>
-
-
-
-
-                {/* --------Program Outcomes Starts------- */}
 
                 {/* PROGRAM OUTCOMES & PROGRAM SPECIFIC OUTCOMES */}
                 <section
@@ -1421,12 +1410,6 @@ export default function MechatronicsPage() {
                         </div>
                     </div>
                 </section>
-
-
-
-
-
-
             </main>
 
             <FooterSection />

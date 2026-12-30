@@ -3,10 +3,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
     ArrowDownToLine,
+    ArrowRight,
     ArrowUpRight,
-    BarChart3,
     FileText,
-    Landmark,
     ShieldCheck,
 } from "lucide-react";
 
@@ -103,36 +102,55 @@ export default function BalanceSheetsPage() {
         <>
             <SiteHeader />
 
-            <main className="min-h-screen overflow-hidden bg-[#FAF7F2] text-[#1E1917]">
-                {/* =================================================
-                    HERO
-                ================================================= */}
+            <main className="min-h-screen bg-[#FAF7F2]">
 
-                <section className="relative overflow-hidden bg-[#20235A] text-white">
-                    <div className="absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full border border-[#D2B87C]/10" />
-                    <div className="absolute -right-20 -top-20 h-[360px] w-[360px] rounded-full border border-[#D2B87C]/10" />
-                    <div className="absolute bottom-0 left-0 h-96 w-96 rounded-full bg-[#D2B87C]/5 blur-3xl" />
-                    <div className="absolute left-1/2 top-1/2 h-96 w-96 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#D2B87C]/5 blur-3xl" />
+                {/* HERO */}
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
 
-                    <div className="relative mx-auto max-w-7xl px-6 pb-20 pt-24 sm:px-8 lg:px-12 lg:pb-24 lg:pt-32">
-                        <div className="grid gap-14 lg:grid-cols-[1fr_0.75fr] lg:items-end">
+                    <div className="absolute inset-0 -z-10 overflow-hidden">
+
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
+
+                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
+
+                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+
+                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
+
+                        <div
+                            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+                            style={{
+                                backgroundImage:
+                                    "radial-gradient(#D2B87C 1px, transparent 1px)",
+                                backgroundSize: "18px 18px",
+                            }}
+                        />
+                    </div>
+
+                    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+
+                        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+
+                            {/* LEFT CONTENT */}
                             <div>
-                                <div className="flex items-center gap-3">
+
+                                <div className="mb-7 flex items-center gap-4">
                                     <span className="h-px w-12 bg-[#D2B87C]" />
 
-                                    <span className="text-xs font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
+                                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
                                         Financial Information
                                     </span>
                                 </div>
 
-                                <h1 className="mt-7 max-w-4xl font-serif text-5xl leading-[1] tracking-tight sm:text-6xl lg:text-8xl">
+                                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
                                     Balance
+
                                     <span className="block text-[#D2B87C]">
                                         Sheets.
                                     </span>
                                 </h1>
 
-                                <p className="mt-8 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
                                     Access the annual balance sheet documents
                                     of Nehru College of Engineering and
                                     Research Centre. Select the relevant
@@ -140,234 +158,325 @@ export default function BalanceSheetsPage() {
                                     document.
                                 </p>
 
-                                <div className="mt-10 flex flex-wrap gap-3">
+                                <div className="mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
+
                                     <Link
                                         href="#balance-sheets"
-                                        className="inline-flex items-center gap-3 rounded-full bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
+                                        className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F] sm:w-fit"
                                     >
                                         View Balance Sheets
-                                        <ArrowDownToLine size={17} />
+
+                                        <ArrowDownToLine
+                                            size={17}
+                                            className="transition-transform group-hover:translate-y-0.5"
+                                        />
                                     </Link>
+
                                 </div>
+
                             </div>
 
-                            {/* Hero Information Panel */}
+                            {/* RIGHT EDITORIAL STATEMENT */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
 
-                            <div>
-                                <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm sm:p-9">
-                                    <div className="absolute -right-20 -top-20 h-48 w-48 rounded-full bg-[#D2B87C]/5 blur-3xl" />
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                    Official Financial Records
+                                </p>
 
-                                    <div className="relative">
-                                        <div className="flex items-center justify-between">
-                                            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D2B87C] text-[#20235A]">
-                                                <BarChart3 size={25} />
-                                            </div>
+                                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                                    Financial records,
+                                    <span className="block italic text-[#D2B87C]">
+                                        year by year.
+                                    </span>
+                                </h2>
 
-                                            <span className="rounded-full border border-[#D2B87C]/20 bg-[#D2B87C]/10 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                                                Official Records
-                                            </span>
-                                        </div>
+                                <p className="mt-5 text-sm leading-7 text-white/50">
+                                    Access the available annual balance
+                                    sheet documents through the NCERC
+                                    financial records centre.
+                                </p>
 
-                                        <p className="mt-10 text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
-                                            Institutional Financial Records
+                                <div className="mt-7 grid grid-cols-2 gap-6 border-t border-white/10 pt-6">
+
+                                    <div>
+                                        <p className="font-display text-3xl text-white">
+                                            {balanceSheets.length}
                                         </p>
 
-                                        <h2 className="mt-3 font-serif text-4xl leading-tight text-white">
-                                            Financial records,
-                                            <span className="block text-[#D2B87C]">
-                                                year by year.
-                                            </span>
-                                        </h2>
-
-                                        <p className="mt-5 text-sm leading-7 text-white/60">
-                                            Access the available annual
-                                            balance sheet documents through
-                                            the NCERC financial records centre.
+                                        <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/40">
+                                            Available Documents
                                         </p>
-
-                                        <div className="mt-8 grid grid-cols-2 gap-3">
-                                            <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
-                                                <p className="font-serif text-3xl text-white">
-                                                    {balanceSheets.length}
-                                                </p>
-
-                                                <p className="mt-1 text-xs text-white/50">
-                                                    Available Documents
-                                                </p>
-                                            </div>
-
-                                            <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
-                                                <p className="font-serif text-3xl text-white">
-                                                    2020–25
-                                                </p>
-
-                                                <p className="mt-1 text-xs text-white/50">
-                                                    Financial Years
-                                                </p>
-                                            </div>
-                                        </div>
                                     </div>
+
+                                    <div>
+                                        <p className="font-display text-3xl text-white">
+                                            2020–25
+                                        </p>
+
+                                        <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/40">
+                                            Financial Years
+                                        </p>
+                                    </div>
+
                                 </div>
+
+                                <p className="mt-6 text-[10px] font-semibold uppercase tracking-[0.22em] text-white/40">
+                                    Transparency • Records • Accountability
+                                </p>
+
                             </div>
+
                         </div>
+
                     </div>
                 </section>
 
-                {/* =================================================
-                    INTRODUCTION
-                ================================================= */}
 
-                <section className="px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
-                    <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:items-end">
+                {/* INTRODUCTION */}
+                <section className="bg-[#FAF7F2] px-6 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
+
+                    <div className="mx-auto grid max-w-[1280px] gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-end lg:gap-16">
+
                         <div>
-                            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8F7746]">
-                                Financial Documents
-                            </p>
 
-                            <h2 className="mt-4 font-serif text-4xl leading-tight text-[#20235A] sm:text-5xl">
+                            <div className="mb-5 flex items-center gap-3">
+                                <span className="h-px w-10 bg-[#A88A4E]" />
+
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#A88A4E]">
+                                    Financial Documents
+                                </p>
+                            </div>
+
+                            <h2 className="font-display text-3xl leading-tight tracking-tight text-[#20235A] sm:text-4xl lg:text-[42px]">
                                 Institutional
-                                <span className="block text-[#6B6257]">
-                                    financial records.
+                                <span className="block text-[#A88A4E]">
+                                    Financial Records.
                                 </span>
                             </h2>
+
                         </div>
 
                         <div className="max-w-2xl lg:ml-auto">
-                            <p className="text-xl leading-9 text-[#1E1917]">
+
+                            <p className="text-base leading-8 text-[#33313A] sm:text-lg">
                                 Explore the annual balance sheets of NCERC
                                 across different financial years.
                             </p>
 
-                            <p className="mt-5 text-base leading-8 text-[#6B6257]">
+                            <p className="mt-4 text-sm leading-7 text-[#77747A] sm:text-base">
                                 Each document is provided as a PDF for easy
                                 access. Select a financial year below to open
                                 its corresponding balance sheet in a new tab.
                             </p>
+
                         </div>
+
                     </div>
+
                 </section>
 
-                {/* =================================================
-                    BALANCE SHEET DOCUMENTS
-                ================================================= */}
 
+                {/* BALANCE SHEET DOCUMENTS */}
                 <section
                     id="balance-sheets"
-                    className="bg-white"
+                    className="bg-white py-16 sm:py-20 lg:py-24"
                 >
-                    <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-24">
-                        <div className="mb-12 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+
+                    <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
+
+                        {/* SECTION HEADING */}
+                        <div className="mb-12 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+
                             <div>
-                                <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8F7746]">
-                                    Annual Financial Statements
-                                </p>
 
-                                <h2 className="mt-3 font-serif text-4xl text-[#20235A] sm:text-5xl">
-                                    Balance Sheet Documents
-                                </h2>
+                                <div className="mb-4 flex items-center gap-3">
+                                    <span className="h-px w-9 bg-[#A88A4E]" />
 
-                                <p className="mt-4 max-w-2xl text-sm leading-7 text-[#6B6257] sm:text-base">
-                                    Select a financial year to view the
-                                    corresponding official balance sheet.
-                                </p>
-                            </div>
-
-                            <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#D2B87C]/40 bg-[#FAF7F2] px-4 py-2 text-sm font-medium text-[#20235A]">
-                                <FileText className="h-4 w-4 text-[#A88A4E]" />
-                                {balanceSheets.length} Documents
-                            </div>
-                        </div>
-
-                        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-                            {balanceSheets.map((sheet) => (
-                                <article
-                                    key={sheet.id}
-                                    className="group relative flex flex-col overflow-hidden rounded-3xl border border-[#E3DED4] bg-[#FAF7F2] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:shadow-xl"
-                                >
-                                    {sheet.latest && (
-                                        <div className="absolute right-0 top-0 rounded-bl-2xl bg-[#D2B87C] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.16em] text-[#20235A]">
-                                            Latest
-                                        </div>
-                                    )}
-
-                                    <div className="flex items-start justify-between">
-                                        <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#20235A] text-[#D2B87C] transition-transform duration-300 group-hover:scale-105">
-                                            <FileText className="h-6 w-6" />
-                                        </div>
-
-                                        <span className="font-serif text-2xl font-semibold text-[#C8C0B3]">
-                                            {sheet.id}
-                                        </span>
-                                    </div>
-
-                                    <div className="mt-8">
-                                        <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#A88A4E]">
-                                            Financial Year
-                                        </p>
-
-                                        <h3 className="mt-2 font-serif text-3xl font-semibold text-[#20235A]">
-                                            {sheet.year}
-                                        </h3>
-
-                                        <p className="mt-3 text-sm leading-6 text-[#6B6257]">
-                                            {sheet.title}
-                                        </p>
-                                    </div>
-
-                                    <div className="mt-auto pt-8">
-                                        <Link
-                                            href={sheet.href}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#20235A] px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#303477] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2"
-                                        >
-                                            <ArrowDownToLine className="h-4 w-4 text-[#D2B87C]" />
-                                            View Balance Sheet
-                                            <ArrowUpRight className="ml-auto h-4 w-4 text-[#D2B87C]" />
-                                        </Link>
-                                    </div>
-                                </article>
-                            ))}
-                        </div>
-                    </div>
-                </section>
-
-                {/* =================================================
-                    INFORMATION PANEL
-                ================================================= */}
-
-                <section className="bg-[#FAF7F2] px-6 py-20 sm:px-8 lg:px-12 lg:py-24">
-                    <div className="mx-auto max-w-7xl">
-                        <div className="relative overflow-hidden rounded-[2rem] bg-[#20235A] p-8 text-white sm:p-10 lg:p-12">
-                            <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full border border-[#D2B87C]/10" />
-                            <div className="absolute bottom-0 left-0 h-48 w-48 rounded-full bg-[#D2B87C]/5 blur-3xl" />
-
-                            <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center">
-                                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#D2B87C] text-[#20235A]">
-                                    <ShieldCheck className="h-7 w-7" />
+                                    <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#A88A4E]">
+                                        Annual Financial Statements
+                                    </p>
                                 </div>
 
+                                <h2 className="font-display text-3xl leading-tight tracking-tight text-[#20235A] sm:text-4xl lg:text-[42px]">
+                                    Balance Sheet
+                                    <span className="text-[#A88A4E]">
+                                        {" "}Documents.
+                                    </span>
+                                </h2>
+
+                                <p className="mt-4 max-w-2xl text-sm leading-7 text-[#77747A] sm:text-base">
+                                    Select a financial year to access the
+                                    corresponding official balance sheet.
+                                </p>
+
+                            </div>
+
+                            <div className="flex items-center gap-3 border-l-2 border-[#D2B87C] py-1 pl-4">
+
+                                <FileText
+                                    size={22}
+                                    className="text-[#A88A4E]"
+                                />
+
                                 <div>
-                                    <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                                    <p className="text-sm font-semibold text-[#20235A]">
+                                        {balanceSheets.length} Documents
+                                    </p>
+
+                                    <p className="mt-1 text-[10px] uppercase tracking-[0.16em] text-[#99939A]">
+                                        Available Records
+                                    </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        {/* DOCUMENT CARDS */}
+                        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+
+                            {balanceSheets.map((sheet) => (
+
+                                <article
+                                    key={sheet.id}
+                                    className="group relative flex flex-col overflow-hidden border border-[#E9E2D7] bg-[#FAF7F2] transition-all duration-300 hover:-translate-y-1 hover:border-[#D2B87C] hover:shadow-[0_18px_45px_rgba(32,35,90,0.08)]"
+                                >
+
+                                    {/* Top accent */}
+                                    <div className="h-[3px] w-full bg-[#D2B87C] transition-all duration-300 group-hover:h-1" />
+
+                                    <div className="flex flex-1 flex-col p-6 sm:p-7">
+
+                                        {/* Card header */}
+                                        <div className="flex items-center justify-between">
+
+                                            <div className="flex h-12 w-12 items-center justify-center bg-[#20235A] text-[#D2B87C] transition-colors duration-300 group-hover:bg-[#D2B87C] group-hover:text-[#20235A]">
+                                                <FileText size={22} />
+                                            </div>
+
+                                            {sheet.latest ? (
+
+                                                <span className="border border-[#D2B87C]/50 bg-[#D2B87C]/15 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.18em] text-[#8F7746]">
+                                                    Latest
+                                                </span>
+
+                                            ) : (
+
+                                                <span className="font-display text-3xl text-[#D2B87C]/60">
+                                                    {sheet.id}
+                                                </span>
+
+                                            )}
+
+                                        </div>
+
+                                        {/* Card content */}
+                                        <div className="mt-8 flex-1">
+
+                                            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#A88A4E]">
+                                                Financial Year
+                                            </p>
+
+                                            <h3 className="mt-3 font-display text-3xl leading-tight text-[#20235A]">
+                                                {sheet.year}
+                                            </h3>
+
+                                            <p className="mt-3 text-sm leading-7 text-[#77747A]">
+                                                {sheet.title}
+                                            </p>
+
+                                        </div>
+
+                                        {/* Document link */}
+                                        <div className="mt-8 border-t border-[#E9E2D7] pt-5">
+
+                                            <Link
+                                                href={sheet.href}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="group/link inline-flex w-full items-center justify-between gap-3 bg-[#20235A] px-5 py-3.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#303477] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] focus-visible:ring-offset-2"
+                                            >
+
+                                                <span className="inline-flex items-center gap-2">
+                                                    <ArrowDownToLine
+                                                        size={16}
+                                                        className="text-[#D2B87C]"
+                                                    />
+
+                                                    View Balance Sheet
+                                                </span>
+
+                                                <ArrowUpRight
+                                                    size={17}
+                                                    className="text-[#D2B87C] transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5"
+                                                />
+
+                                            </Link>
+
+                                        </div>
+
+                                    </div>
+
+                                </article>
+
+                            ))}
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                {/* INFORMATION PANEL */}
+                <section className="bg-[#FAF7F2] px-6 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
+
+                    <div className="mx-auto max-w-[1280px]">
+
+                        <div className="relative overflow-hidden bg-[#20235A] px-7 py-9 sm:px-10 sm:py-11 lg:px-12 lg:py-12">
+
+                            {/* Decorative background */}
+                            <div className="absolute -right-32 -top-40 h-[420px] w-[420px] rounded-full border border-[#D2B87C]/15" />
+
+                            <div className="absolute -right-20 -top-28 h-[300px] w-[300px] rounded-full border border-[#D2B87C]/10" />
+
+                            <div className="absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-white/[0.03] blur-3xl" />
+
+                            <div className="relative flex flex-col gap-7 sm:flex-row sm:items-center">
+
+                                <div className="flex h-14 w-14 shrink-0 items-center justify-center bg-[#D2B87C]/10 text-[#D2B87C]">
+                                    <ShieldCheck size={26} />
+                                </div>
+
+                                <div className="max-w-3xl">
+
+                                    <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
                                         Official Institutional Records
                                     </p>
 
-                                    <h3 className="mt-3 font-serif text-2xl leading-tight sm:text-3xl">
+                                    <h3 className="mt-3 font-display text-2xl leading-tight text-white sm:text-3xl">
                                         Access the available financial
                                         statements of NCERC.
                                     </h3>
 
-                                    <p className="mt-3 max-w-3xl text-sm leading-7 text-white/60">
+                                    <p className="mt-3 text-sm leading-7 text-white/55">
                                         The documents listed on this page
                                         provide access to the annual balance
                                         sheets published for the respective
                                         financial years.
                                     </p>
+
                                 </div>
+
                             </div>
+
                         </div>
+
                     </div>
+
                 </section>
+
             </main>
 
             <FooterSection />

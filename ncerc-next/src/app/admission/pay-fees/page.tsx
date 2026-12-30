@@ -24,14 +24,14 @@ import SiteHeader from "@/components/header/SiteHeader";
 import FooterSection from "@/components/home/FooterSection";
 import Studentpic from "../../../../public/images/home/studenttwo.jpg";
 import StudenImg from "../../../../public/images/home/studentsthree.jpg";
-
+import { asset } from "@/lib/asset";
 /* ============================================================
    CONSTANTS
 ============================================================ */
 
 // Adjust these two paths to wherever the files live inside /public
-const GRAYQUEST_IMAGE = "/images/Grey Quest Pop-up.webp";
-const BANK_DETAILS_IMAGE = "/images/NCERC-Bank-Details.webp";
+const GRAYQUEST_IMAGE = asset("/images/Grey Quest Pop-up.webp");
+const BANK_DETAILS_IMAGE = asset("/images/NCERC-Bank-Details.webp");
 
 const HOTLINE_DISPLAY = "+91 9656000005";
 const HOTLINE_HREF = "tel:+919656000005";
@@ -117,74 +117,74 @@ const quickFacts: {
   label: string;
   target: "methods" | "guidelines";
 }[] = [
-  {
-    icon: CreditCard,
-    value: "3",
-    label: "Ways to pay: iCampuz, Offline and GrayQuest",
-    target: "methods",
-  },
-  {
-    icon: Mail,
-    value: "Email",
-    label: "Confirmation sent after a successful payment",
-    target: "guidelines",
-  },
-  {
-    icon: Clock,
-    value: "3 days",
-    label: "Working days to wait before retrying a failed payment",
-    target: "guidelines",
-  },
-];
+    {
+      icon: CreditCard,
+      value: "3",
+      label: "Ways to pay: iCampuz, Offline and GrayQuest",
+      target: "methods",
+    },
+    {
+      icon: Mail,
+      value: "Email",
+      label: "Confirmation sent after a successful payment",
+      target: "guidelines",
+    },
+    {
+      icon: Clock,
+      value: "3 days",
+      label: "Working days to wait before retrying a failed payment",
+      target: "guidelines",
+    },
+  ];
 
 const guidelines: {
   icon: ElementType;
   title: string;
   items: { label: string; text: string }[];
 }[] = [
-  {
-    icon: Mail,
-    title: "Keep a record",
-    items: [
-      {
-        label: "Note the details",
-        text: "Please make a note of Reference/Transaction Details in case of Net banking or Card payment.",
-      },
-      {
-        label: "Confirmation email",
-        text: "If the payment is successful, you will get a payment confirmation email and the student has to keep the same for reference.",
-      },
-    ],
-  },
-  {
-    icon: ShieldCheck,
-    title: "Privacy & cancellation",
-    items: [
-      {
-        label: "Your data",
-        text: "All data shall be kept secure, and shall not be revealed to anyone or utilized for any other purpose. The data provided shall be used in connection with online payments.",
-      },
-      {
-        label: "No cancellation",
-        text: "There is no cancellation option for the students / parents.",
-      },
-    ],
-  },
-  {
-    icon: RotateCcw,
-    title: "If something goes wrong",
-    items: [
-      {
-        label: "Failed transaction",
-        text: "If the transaction has failed for some reasons, you are requested to wait for three working days before trying for payment again. Please contact the accounts department for any discrepancy of online fee faced by you with reference to any of your transaction.",
-      },
-      {
-        label: "Duplicate payment",
-        text: "In case of duplicate payment, the end user can approach the accounts department in the college for clarification or refund with proof of the transaction. Based on submission of proof of transaction, it shall be verified and refunded.",
-      },
-    ],
-  },
-];
+    {
+      icon: Mail,
+      title: "Keep a record",
+      items: [
+        {
+          label: "Note the details",
+          text: "Please make a note of Reference/Transaction Details in case of Net banking or Card payment.",
+        },
+        {
+          label: "Confirmation email",
+          text: "If the payment is successful, you will get a payment confirmation email and the student has to keep the same for reference.",
+        },
+      ],
+    },
+    {
+      icon: ShieldCheck,
+      title: "Privacy & cancellation",
+      items: [
+        {
+          label: "Your data",
+          text: "All data shall be kept secure, and shall not be revealed to anyone or utilized for any other purpose. The data provided shall be used in connection with online payments.",
+        },
+        {
+          label: "No cancellation",
+          text: "There is no cancellation option for the students / parents.",
+        },
+      ],
+    },
+    {
+      icon: RotateCcw,
+      title: "If something goes wrong",
+      items: [
+        {
+          label: "Failed transaction",
+          text: "If the transaction has failed for some reasons, you are requested to wait for three working days before trying for payment again. Please contact the accounts department for any discrepancy of online fee faced by you with reference to any of your transaction.",
+        },
+        {
+          label: "Duplicate payment",
+          text: "In case of duplicate payment, the end user can approach the accounts department in the college for clarification or refund with proof of the transaction. Based on submission of proof of transaction, it shall be verified and refunded.",
+        },
+      ],
+    },
+  ];
 
 /* ============================================================
    HELPERS
@@ -216,9 +216,8 @@ function SectionHeading({
   return (
     <div className={centered ? "text-center" : ""}>
       <div
-        className={`flex items-center gap-3 ${
-          centered ? "justify-center" : ""
-        }`}
+        className={`flex items-center gap-3 ${centered ? "justify-center" : ""
+          }`}
       >
         <span aria-hidden="true" className="h-px w-8 bg-[#D2B87C]" />
         <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
@@ -235,9 +234,8 @@ function SectionHeading({
 
       <div
         aria-hidden="true"
-        className={`mt-4 h-0.5 w-12 bg-[#D2B87C] ${
-          centered ? "mx-auto" : ""
-        }`}
+        className={`mt-4 h-0.5 w-12 bg-[#D2B87C] ${centered ? "mx-auto" : ""
+          }`}
       />
     </div>
   );
@@ -561,18 +559,16 @@ export default function PayFeesPage() {
                     aria-selected={isActive}
                     aria-controls="method-panel"
                     onClick={() => setActiveMethod(item.key)}
-                    className={`relative flex items-center gap-4 overflow-hidden rounded-2xl border p-4 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] sm:p-5 ${
-                      isActive
-                        ? "border-[#D2B87C] bg-[#20235A] text-white shadow-lg"
-                        : "border-[#E9DFC6] bg-white text-[#20235A] hover:-translate-y-0.5 hover:border-[#D2B87C] hover:shadow-md"
-                    }`}
+                    className={`relative flex items-center gap-4 overflow-hidden rounded-2xl border p-4 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2B87C] sm:p-5 ${isActive
+                      ? "border-[#D2B87C] bg-[#20235A] text-white shadow-lg"
+                      : "border-[#E9DFC6] bg-white text-[#20235A] hover:-translate-y-0.5 hover:border-[#D2B87C] hover:shadow-md"
+                      }`}
                   >
                     <span
-                      className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border ${
-                        isActive
-                          ? "border-[#D2B87C]/70 text-[#D2B87C]"
-                          : "border-[#D2B87C]/60 bg-[#FAF7F2] text-[#8F7746]"
-                      }`}
+                      className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border ${isActive
+                        ? "border-[#D2B87C]/70 text-[#D2B87C]"
+                        : "border-[#D2B87C]/60 bg-[#FAF7F2] text-[#8F7746]"
+                        }`}
                     >
                       <Icon size={22} strokeWidth={1.5} />
                     </span>
@@ -582,9 +578,8 @@ export default function PayFeesPage() {
                         {item.label}
                       </span>
                       <span
-                        className={`mt-0.5 block text-xs leading-snug ${
-                          isActive ? "text-white/70" : "text-slate-500"
-                        }`}
+                        className={`mt-0.5 block text-xs leading-snug ${isActive ? "text-white/70" : "text-slate-500"
+                          }`}
                       >
                         {item.tagline}
                       </span>
@@ -592,9 +587,8 @@ export default function PayFeesPage() {
 
                     <span
                       aria-hidden="true"
-                      className={`absolute inset-x-0 bottom-0 h-1 bg-[#D2B87C] transition-opacity duration-200 ${
-                        isActive ? "opacity-100" : "opacity-0"
-                      }`}
+                      className={`absolute inset-x-0 bottom-0 h-1 bg-[#D2B87C] transition-opacity duration-200 ${isActive ? "opacity-100" : "opacity-0"
+                        }`}
                     />
                   </button>
                 );

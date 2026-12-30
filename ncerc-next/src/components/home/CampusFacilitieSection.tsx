@@ -135,9 +135,8 @@ export const CampusFacilitieSection = () => {
 
                     {/* Description */}
                     <p className="max-w-xl font-sans  text-base leading-7 text-slate-600 sm:text-base sm:leading-relaxed">
-                        Recognised as one of the Best engineering colleges in Kerala, NCERC offers a modern,
-                        student-friendly campus designed to make learning rewarding. Whether you are exploring
-                        B.Tech colleges in Kerala or comparing NAAC accredited engineering colleges in Kerala,
+                        Recognised as one of the Best B-tech engineering colleges in Kerala, NCERC offers a modern,
+                        student-friendly campus designed to make learning rewarding. If you are looking for a  NAAC accredited engineering colleges in Kerala,
                         NCERC offers a vibrant campus experience.
                     </p>
 

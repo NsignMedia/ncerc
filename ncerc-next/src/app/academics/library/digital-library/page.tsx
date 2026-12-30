@@ -154,121 +154,131 @@ const page = () => {
                 {/* =====================================================
                     HERO
                 ===================================================== */}
-                <section className="relative overflow-hidden bg-[#20235A] text-white">
+                {/* HERO */}
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
 
-                    {/* Decorative Elements */}
-                    <div className="pointer-events-none absolute -left-32 -top-32 h-80 w-80 rounded-full border border-[#D2B87C]/10" />
+                    {/* Background */}
+                    <div className="absolute inset-0 -z-10 overflow-hidden">
 
-                    <div className="pointer-events-none absolute -right-40 bottom-0 h-[28rem] w-[28rem] rounded-full border border-[#D2B87C]/10" />
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                    <div className="pointer-events-none absolute right-1/4 top-20 h-40 w-40 rounded-full bg-[#D2B87C]/5 blur-3xl" />
+                        {/* Decorative circles */}
+                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
 
-                    <div className="mx-auto grid max-w-7xl gap-14 px-6 py-24 sm:px-8 lg:grid-cols-[1.2fr_0.8fr] lg:px-12 lg:py-32">
+                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
 
-                        {/* Hero Content */}
-                        <div className="flex flex-col justify-center">
+                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
 
-                            <div className="mb-6 flex items-center gap-3">
+                        {/* Dot pattern */}
+                        <div
+                            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+                            style={{
+                                backgroundImage:
+                                    "radial-gradient(#D2B87C 1px, transparent 1px)",
+                                backgroundSize: "18px 18px",
+                            }}
+                        />
+                    </div>
 
-                                <span className="h-px w-10 bg-[#D2B87C]" />
+                    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
 
-                                <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#D2B87C]">
-                                    NCERC Library
-                                </span>
+                        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+
+                            {/* LEFT CONTENT */}
+                            <div>
+
+                                <div className="mb-7 flex items-center gap-4">
+                                    <span className="h-px w-12 bg-[#D2B87C]" />
+
+                                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                        NCERC Library
+                                    </span>
+                                </div>
+
+                                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
+                                    Digital
+
+                                    <span className="block text-[#D2B87C]">
+                                        Library.
+                                    </span>
+                                </h1>
+
+                                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
+                                    A connected academic environment providing digital
+                                    resources, e-journals, e-books, internet access and
+                                    technology-enabled library services for learning
+                                    and research.
+                                </p>
+
+                                {/* CTA BUTTONS */}
+                                <div className="mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
+
+                                    <Link
+                                        href="#resources"
+                                        className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F] sm:w-fit"
+                                    >
+                                        Explore E-Resources
+
+                                        <ArrowRight
+                                            size={17}
+                                            className="transition-transform group-hover:translate-x-1"
+                                        />
+                                    </Link>
+
+                                    <Link
+                                        href="/academics/library/opac"
+                                        className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/20 px-6 py-3.5 text-sm font-medium text-white transition hover:border-[#D2B87C]/60 hover:text-[#D2B87C] sm:w-fit"
+                                    >
+                                        Search OPAC
+
+                                        <ArrowUpRight size={16} />
+                                    </Link>
+
+                                </div>
 
                             </div>
 
-                            <h1 className="max-w-4xl font-serif text-5xl leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-                                Digital
-                                <span className="block text-[#D2B87C]">
-                                    Library.
-                                </span>
-                            </h1>
+                            {/* RIGHT EDITORIAL STATEMENT */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
 
-                            <p className="mt-8 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
-                                A connected academic environment providing
-                                digital resources, e-journals, e-books,
-                                internet access and technology-enabled
-                                library services for learning and research.
-                            </p>
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                    Digital Access
+                                </p>
 
-                            <div className="mt-10 flex flex-wrap gap-4">
+                                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                                    Knowledge without
+                                    <span className="block italic text-[#D2B87C]">
+                                        boundaries.
+                                    </span>
+                                </h2>
 
-                                <Link
-                                    href="#resources"
-                                    className="group inline-flex items-center gap-3 rounded-full bg-[#D2B87C] px-6 py-3 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
-                                >
-                                    Explore E-Resources
+                                <p className="mt-5 text-sm leading-7 text-white/50">
+                                    Technology-enabled resources designed to support
+                                    continuous learning, research and academic
+                                    exploration.
+                                </p>
 
-                                    <ArrowRight
-                                        size={17}
-                                        className="transition-transform group-hover:translate-x-1"
-                                    />
-                                </Link>
+                                {/* RESOURCE STATISTICS */}
+                                <div className="mt-7 grid grid-cols-2 gap-6 border-t border-white/10 pt-6">
 
-                                <Link
-                                    href="/academics/library/opac"
-                                    className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-medium text-white transition hover:border-[#D2B87C]/50 hover:text-[#D2B87C]"
-                                >
-                                    Search OPAC
+                                    <div>
+                                        <p className="font-display text-3xl text-white">
+                                            15,706
+                                        </p>
 
-                                    <ArrowUpRight size={16} />
-                                </Link>
-
-                            </div>
-
-                        </div>
-
-
-                        {/* Hero Side Card */}
-                        <div className="flex items-end lg:justify-end">
-
-                            <div className="relative w-full max-w-md overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.04] p-8 backdrop-blur">
-
-                                <div className="absolute right-0 top-0 h-40 w-40 rounded-full bg-[#D2B87C]/10 blur-3xl" />
-
-                                <div className="relative">
-
-                                    <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D2B87C] text-[#20235A]">
-                                        <Monitor size={26} />
+                                        <p className="mt-1 text-xs font-medium tracking-wide text-white/45">
+                                            E-Books
+                                        </p>
                                     </div>
 
-                                    <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#D2B87C]">
-                                        Digital Access
-                                    </p>
+                                    <div>
+                                        <p className="font-display text-3xl text-white">
+                                            20
+                                        </p>
 
-                                    <h2 className="mt-3 font-serif text-3xl leading-tight">
-                                        Knowledge without boundaries.
-                                    </h2>
-
-                                    <p className="mt-5 text-sm leading-7 text-white/60">
-                                        Technology-enabled resources designed
-                                        to support continuous learning,
-                                        research and academic exploration.
-                                    </p>
-
-                                    <div className="mt-8 grid grid-cols-2 gap-4 border-t border-white/10 pt-6">
-
-                                        <div>
-                                            <p className="font-serif text-3xl text-white">
-                                                15,706
-                                            </p>
-
-                                            <p className="mt-1 text-xs text-white/50">
-                                                E-Books
-                                            </p>
-                                        </div>
-
-                                        <div>
-                                            <p className="font-serif text-3xl text-white">
-                                                20
-                                            </p>
-
-                                            <p className="mt-1 text-xs text-white/50">
-                                                Systems
-                                            </p>
-                                        </div>
-
+                                        <p className="mt-1 text-xs font-medium tracking-wide text-white/45">
+                                            Systems
+                                        </p>
                                     </div>
 
                                 </div>
@@ -279,7 +289,6 @@ const page = () => {
 
                     </div>
                 </section>
-
 
                 {/* =====================================================
                     LIBRARY NAVIGATION
@@ -717,69 +726,7 @@ const page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    QUICK ACCESS
-                ===================================================== */}
-                <section className="bg-[#20235A]">
-
-                    <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-24">
-
-                        <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
-
-                            <div>
-
-                                <div className="flex items-center gap-3">
-
-                                    <span className="h-px w-8 bg-[#D2B87C]" />
-
-                                    <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#D2B87C]">
-                                        Quick Access
-                                    </span>
-
-                                </div>
-
-                                <h2 className="mt-5 font-serif text-4xl leading-tight text-white sm:text-5xl">
-                                    Explore More
-                                </h2>
-
-                                <p className="mt-5 max-w-xl text-sm leading-7 text-white/60">
-                                    Continue exploring the NCERC Library and
-                                    access additional academic services.
-                                </p>
-
-                            </div>
-
-
-                            <div className="flex flex-wrap gap-3">
-
-                                <Link
-                                    href="/academics/library/pg-library"
-                                    className="group inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[0.04] px-5 py-3 text-sm font-medium text-white transition hover:border-[#D2B87C]/30 hover:bg-white/[0.08]"
-                                >
-                                    PG Library
-
-                                    <ArrowUpRight
-                                        size={16}
-                                        className="text-[#D2B87C] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                                    />
-                                </Link>
-
-                                <Link
-                                    href="/academics/library/opac"
-                                    className="group inline-flex items-center gap-3 rounded-full bg-[#D2B87C] px-5 py-3 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
-                                >
-                                    OPAC
-
-                                    <Search size={16} />
-                                </Link>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </section>
+              
 
             </main>
 

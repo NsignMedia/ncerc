@@ -37,9 +37,9 @@ const images = {
 };
 
 const officialLinks = {
-    kirf: "https://ncerc.ac.in/news/848",
-    nirf: "https://ncerc.ac.in/nirf",
-    accreditation: "https://ncerc.ac.in/accreditations.php",
+    // kirf: "https://ncerc.ac.in/news/848",
+    // nirf: "https://ncerc.ac.in/nirf",
+    // accreditation: "https://ncerc.ac.in/accreditations.php",
     autonomy: "https://ncerc.ac.in/autonomous.php",
     nba: "https://ncerc.ac.in/news/852",
     rankHolders:
@@ -56,8 +56,8 @@ const recognitionItems = [
             "NCERC secured the 21st rank in the Kerala Institutional Ranking Framework (KIRF), instituted by the Kerala State Higher Education Council under the Department of Higher Education, Government of Kerala.",
         label: "KIRF · 2026",
         icon: Medal,
-        href: officialLinks.kirf,
-        linkText: "Read the announcement",
+        // href: officialLinks.kirf,
+        // linkText: "Read the announcement",
         image: images.recognition,
         imageAlt: "Students collaborating on an academic project",
     },
@@ -68,8 +68,8 @@ const recognitionItems = [
             "Explore NCERC's published NIRF submissions across available years and categories, including Engineering, Management, Innovation and Overall.",
         label: "NIRF REPORTS",
         icon: TrendingUp,
-        href: officialLinks.nirf,
-        linkText: "Explore NIRF reports",
+        // href: officialLinks.nirf,
+        // linkText: "Explore NIRF reports",
         image: images.research,
         imageAlt: "Research equipment representing academic research",
     },
@@ -80,8 +80,8 @@ const recognitionItems = [
             "Review the institution's published accreditation information, programme-level recognition and official institutional documents.",
         label: "ACCREDITATION",
         icon: ShieldCheck,
-        href: officialLinks.accreditation,
-        linkText: "View accreditation details",
+        // href: officialLinks.accreditation,
+        // linkText: "View accreditation details",
         image: images.academics,
         imageAlt: "Students attending an academic event",
     },
@@ -200,118 +200,104 @@ const achievementHighlights = [
     },
 ];
 
-export default function Page(){
+export default function Page() {
     return (
         <>
             <SiteHeader />
 
             <main className="min-h-screen overflow-hidden bg-[#FAF7F2] text-[#1E1917]">
                 {/* HERO */}
-                <section className="relative isolate overflow-hidden bg-[#20235A] text-white">
-                    {/* Background image and overlay */}
-                    <div className="pointer-events-none absolute inset-0 z-0">
-                        <Image
-                            src={images.hero}
-                            alt="University campus architecture"
-                            fill
-                            priority
-                            sizes="100vw"
-                            className="object-cover object-center opacity-20"
-                        />
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
+                    {/* Background Decorations */}
+                    <div className="absolute inset-0 -z-10 overflow-hidden">
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                        <div className="absolute inset-0 bg-gradient-to-r from-[#20235A] via-[#20235A]/95 to-[#20235A]/70" />
+                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
+
+                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+
+                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
+
+                        <div
+                            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+                            style={{
+                                backgroundImage: "radial-gradient(#D2B87C 1px, transparent 1px)",
+                                backgroundSize: "18px 18px",
+                            }}
+                        />
                     </div>
 
-                    {/* Decorative circles */}
-                    <div className="pointer-events-none absolute -right-24 -top-28 z-0 h-80 w-80 rounded-full border border-white/10 sm:h-[28rem] sm:w-[28rem]" />
+                    {/* Hero Content */}
+                    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+                        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                    <div className="pointer-events-none absolute -right-8 -top-12 z-0 h-56 w-56 rounded-full border border-[#D2B87C]/30 sm:h-80 sm:w-80" />
+                            {/* Left Content */}
+                            <div>
+                                <div className="mb-7 flex items-center gap-4">
+                                    <span className="h-px w-12 bg-[#D2B87C]" />
 
-                    {/* Hero content */}
-                    <div className="relative z-10 mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-16 lg:px-12 lg:py-28">
-                        {/* Left content */}
-                        <div className="relative z-10 min-w-0">
-                            <div className="mb-8 flex flex-wrap items-center gap-3">
-                                <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
+                                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                        Nehru College of Engineering and Research Centre
+                                    </span>
+                                </div>
 
-                                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#D2B87C] sm:tracking-[0.2em]">
-                                    Nehru College of Engineering and Research Centre
+                                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
+                                    Reputation
+                                    <span className="block text-[#D2B87C]">
+                                        &amp; Rankings.
+                                    </span>
+                                </h1>
+
+                                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
+                                    Discover the recognitions, accreditation records, ranking
+                                    submissions and academic achievements that form part of
+                                    NCERC&apos;s institutional journey.
+                                </p>
+
+                                <div className="mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
+                                    <a
+                                        href="#recognition"
+                                        className="inline-flex w-full items-center justify-center gap-3 bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition-colors hover:bg-white sm:w-fit"
+                                    >
+                                        Explore recognition
+                                        <ArrowRight size={17} />
+                                    </a>
+
+                                    <a
+                                        href="#official-records"
+                                        className="inline-flex w-full items-center justify-center gap-3 border border-white/30 px-6 py-3.5 text-sm font-medium text-white transition-colors hover:border-[#D2B87C] hover:text-[#D2B87C] sm:w-fit"
+                                    >
+                                        Official records
+                                        <ArrowDownRight size={17} />
+                                    </a>
+                                </div>
+                            </div>
+
+                            {/* Right Editorial Content */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                    Institutional Recognition
+                                </p>
+
+                                <div className="mt-5 flex items-end gap-4">
+                                    <span className="font-display text-7xl leading-none text-white sm:text-8xl">
+                                        21
+                                    </span>
+
+                                    <span className="max-w-[150px] pb-1 text-sm leading-6 text-white/65">
+                                        in the Kerala Institutional Ranking Framework
+                                    </span>
+                                </div>
+
+                                <div className="mt-6 h-px w-full bg-white/20" />
+
+                                <p className="mt-4 text-sm leading-7 text-white/50">
+                                    KIRF ranking announcement published on 3 March 2026.
                                 </p>
                             </div>
-
-                            <h1 className="max-w-3xl font-serif text-4xl font-medium leading-[1.12] tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-                                Reputation
-                                <br />
-                                <span className="text-[#D2B87C]">
-                                    &amp; Rankings
-                                </span>
-                            </h1>
-
-                            <p className="mt-7 max-w-2xl  text-pretty text-base leading-8 text-white/75 sm:text-lg">
-                                Discover the recognitions, accreditation
-                                records, ranking submissions and academic
-                                achievements that form part of NCERC&apos;s
-                                institutional journey.
-                            </p>
-
-                            <div className="mt-9 flex flex-wrap gap-3">
-                                <a
-                                    href="#recognition"
-                                    className="inline-flex items-center gap-3 bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition-colors hover:bg-white"
-                                >
-                                    Explore recognition
-                                    <ArrowRight size={17} />
-                                </a>
-
-                                <a
-                                    href="#official-records"
-                                    className="inline-flex items-center gap-3 border border-white/30 px-6 py-3.5 text-sm font-medium text-white transition-colors hover:border-[#D2B87C] hover:text-[#D2B87C]"
-                                >
-                                    Official records
-                                    <ArrowDownRight size={17} />
-                                </a>
-                            </div>
-                        </div>
-
-                        {/* Right content */}
-                        <div className="relative z-10 min-w-0 border-l border-white/25 pl-6 sm:pl-8 lg:ml-auto lg:max-w-sm">
-                            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                                Institutional recognition
-                            </p>
-
-                            <div className="mt-5 flex items-end gap-4">
-                                <span className="font-serif text-7xl leading-none text-white sm:text-8xl">
-                                    21
-                                </span>
-
-                                <span className="max-w-[150px] pb-1 text-sm leading-6 text-white/75">
-                                    in the Kerala Institutional Ranking Framework
-                                </span>
-                            </div>
-
-                            <div className="mt-6 h-px w-full bg-white/20" />
-
-                            <p className="mt-4 text-sm leading-6 text-white/65">
-                                KIRF ranking announcement published on
-                                3 March 2026.
-                            </p>
-
-                            <a
-                                href={officialLinks.kirf}
-                                target="_blank"
-                                rel="noreferrer"
-                                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#D2B87C] hover:text-white"
-                            >
-                                Read the official announcement
-                                <ArrowRight size={15} />
-                            </a>
                         </div>
                     </div>
-
-                    {/* Bottom accent line */}
-                    <div className="relative z-10 h-1 w-full bg-[#D2B87C]" />
                 </section>
-
                 {/* INTRODUCTION */}
                 <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
                     <div className="grid items-center gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
@@ -426,7 +412,7 @@ export default function Page(){
                                                 {item.description}
                                             </p>
 
-                                            <a
+                                            {/* <a
                                                 href={item.href}
                                                 target="_blank"
                                                 rel="noreferrer"
@@ -437,7 +423,7 @@ export default function Page(){
                                                     size={17}
                                                     className="shrink-0 transition-transform group-hover:translate-x-1"
                                                 />
-                                            </a>
+                                            </a> */}
                                         </div>
                                     </article>
                                 );
@@ -469,7 +455,7 @@ export default function Page(){
                                 the relevant details and validity periods.
                             </p>
 
-                            <a
+                            {/* <a
                                 href={officialLinks.accreditation}
                                 target="_blank"
                                 rel="noreferrer"
@@ -477,7 +463,7 @@ export default function Page(){
                             >
                                 View official accreditation records
                                 <ExternalLink size={16} />
-                            </a>
+                            </a> */}
 
                             {/* FIX: relative image container */}
                             <div className="relative mt-9 aspect-[4/3] overflow-hidden">
@@ -613,7 +599,7 @@ export default function Page(){
                                         ))}
                                     </div>
 
-                                    <a
+                                    {/* <a
                                         href={officialLinks.nirf}
                                         target="_blank"
                                         rel="noreferrer"
@@ -621,7 +607,7 @@ export default function Page(){
                                     >
                                         View available reports
                                         <ArrowRight size={16} />
-                                    </a>
+                                    </a> */}
                                 </article>
                             ))}
                         </div>
@@ -893,20 +879,20 @@ export default function Page(){
 
                         <div className="space-y-3">
                             {[
-                                {
-                                    title: "NIRF submissions",
-                                    description:
-                                        "Published reports and year-wise documents",
-                                    href: officialLinks.nirf,
-                                    icon: FileText,
-                                },
-                                {
-                                    title: "Accreditations",
-                                    description:
-                                        "Institutional and programme-level details",
-                                    href: officialLinks.accreditation,
-                                    icon: Award,
-                                },
+                                // {
+                                //     title: "NIRF submissions",
+                                //     description:
+                                //         "Published reports and year-wise documents",
+                                //     href: officialLinks.nirf,
+                                //     icon: FileText,
+                                // },
+                                // {
+                                //     title: "Accreditations",
+                                //     description:
+                                //         "Institutional and programme-level details",
+                                //     href: officialLinks.accreditation,
+                                //     icon: Award,
+                                // },
                                 {
                                     title: "Autonomous status",
                                     description:

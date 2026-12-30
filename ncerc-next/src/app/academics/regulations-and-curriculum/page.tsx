@@ -82,65 +82,116 @@ const page = () => {
                 {/* =====================================================
                     HERO
                 ====================================================== */}
-                <section className="relative overflow-hidden bg-[#20235A]">
 
-                    {/* Decorative rings */}
-                    <div className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full border border-[#D2B87C]/20" />
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
 
-                    <div className="pointer-events-none absolute -right-16 -top-16 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+                    {/* Background Gradient */}
+                    <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                    <div className="pointer-events-none absolute bottom-[-180px] left-[-180px] h-[420px] w-[420px] rounded-full border border-white/5" />
+                    {/* Decorative Circles */}
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15"
+                    />
 
-                    {/* Decorative vertical line */}
-                    <div className="pointer-events-none absolute left-[8%] top-[30%] hidden h-32 w-px rotate-[25deg] bg-[#D2B87C]/20 lg:block" />
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/10"
+                    />
 
-                    <div className="relative mx-auto max-w-7xl px-5 pb-16 pt-28 sm:px-6 sm:pb-20 sm:pt-32 lg:px-8 lg:pb-24 lg:pt-36">
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full border border-[#D2B87C]/10"
+                    />
 
-                        <div className="max-w-5xl">
+                    {/* Decorative Dots */}
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-30 lg:block"
+                        style={{
+                            backgroundImage:
+                                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+                            backgroundSize: "14px 14px",
+                        }}
+                    />
 
-                            <div className="mb-7 flex items-center gap-4">
+                    {/* Hero Content */}
+                    <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
 
-                                <span className="h-px w-10 bg-[#D2B87C] sm:w-12" />
+                        <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                                <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D2B87C] sm:text-xs sm:tracking-[0.28em]">
-                                    Academic Resources
-                                </span>
+                            {/* Main Heading */}
+                            <div>
+
+                                <div className="flex items-center gap-3">
+                                    <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
+
+                                    <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
+                                        Academic Resources
+                                    </span>
+                                </div>
+
+                                <h1
+                                    id="page-title"
+                                    className="m-0 mt-5 max-w-4xl font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]"
+                                >
+                                    Regulations
+                                    <span className="block text-[#D2B87C]">
+                                        &amp; Curriculum.
+                                    </span>
+                                </h1>
+
+                                <div
+                                    aria-hidden="true"
+                                    className="mt-6 h-px w-20 bg-[#D2B87C]"
+                                />
+
+                                <p className="m-0 mt-6 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                                    Access the academic regulations and curriculum
+                                    documents for NCERC programmes across different
+                                    academic schemes and years.
+                                </p>
 
                             </div>
 
+                            {/* Hero Statement */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6">
 
-                            <h1 className="font-display text-5xl leading-[0.95] tracking-[-0.04em] text-white sm:text-6xl md:text-7xl lg:text-8xl">
+                                <p className="m-0 text-xs font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                                    Academic Framework
+                                </p>
 
-                                Regulations
+                                <h2 className="m-0 mt-4 font-serif text-[30px] font-normal leading-tight text-white">
+                                    Structure. Standards.
+                                    <br />
+                                    <span className="italic text-[#D2B87C]">
+                                        Excellence.
+                                    </span>
+                                </h2>
 
-                                <span className="block text-[#D2B87C]">
-                                    &amp; Curriculum
-                                </span>
+                                <p className="m-0 mt-4 max-w-[260px] text-sm leading-[1.9] text-white/70">
+                                    Supporting academic progression through structured
+                                    curricula, transparent regulations and quality
+                                    educational standards.
+                                </p>
 
-                            </h1>
-
-
-                            <p className="mt-7 max-w-2xl text-[15px] leading-7 text-white/65 sm:mt-8 sm:text-lg sm:leading-8">
-                                Access the academic regulations and curriculum documents for
-                                NCERC programmes across different academic schemes and years.
-                            </p>
+                            </div>
 
                         </div>
 
-
-                        <div className="mt-10 flex flex-col gap-3 sm:mt-14 sm:flex-row sm:flex-wrap">
+                        {/* Hero Buttons */}
+                        <div className="mt-8 flex w-full flex-col gap-3 sm:mt-10 sm:w-auto sm:flex-row sm:flex-wrap">
 
                             <a
                                 href="#regulations"
-                                className="inline-flex w-fit items-center gap-2 bg-[#D2B87C] px-5 py-3 text-xs font-bold uppercase tracking-[0.12em] text-[#20235A] transition hover:bg-[#D2B87C]/90"
+                                className="inline-flex w-full items-center justify-center gap-2 border border-[#D2B87C] bg-[#D2B87C] px-5 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#20235A] transition hover:bg-white sm:w-fit"
                             >
                                 View Documents
 
                                 <ArrowUpRight className="h-4 w-4" />
                             </a>
 
-
-                            <div className="inline-flex w-fit items-center gap-2 border border-white/15 px-5 py-3 text-xs font-medium uppercase tracking-[0.12em] text-white/55">
+                            <div className="inline-flex w-full items-center justify-center gap-2 border border-white/15 px-5 py-3 text-xs font-medium uppercase tracking-[0.12em] text-white/55 sm:w-fit">
 
                                 <FileText className="h-4 w-4 text-[#D2B87C]" />
 
@@ -153,6 +204,7 @@ const page = () => {
                     </div>
 
                 </section>
+
 
 
                 {/* =====================================================
@@ -490,57 +542,7 @@ const page = () => {
                 </section>
 
 
-                {/* =====================================================
-                    CTA
-                ====================================================== */}
-                <section className="bg-[#20235A]">
-
-                    <div className="mx-auto max-w-7xl px-5 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-
-                        <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
-
-                            <div className="max-w-3xl">
-
-                                <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#D2B87C]">
-                                    Academic Resources
-                                </span>
-
-
-                                <h2 className="mt-4 font-display text-4xl leading-tight text-white sm:text-5xl">
-
-                                    Stay informed about your
-
-                                    <span className="text-[#D2B87C]">
-                                        {" "}academic framework.
-                                    </span>
-
-                                </h2>
-
-
-                                <p className="mt-5 max-w-2xl text-sm leading-7 text-white/55">
-                                    Refer to the applicable regulations and curriculum documents
-                                    for programme-specific academic information.
-                                </p>
-
-                            </div>
-
-
-                            <a
-                                href="#regulations"
-                                className="inline-flex w-fit shrink-0 items-center gap-3 border border-[#D2B87C] px-6 py-4 text-xs font-bold uppercase tracking-[0.12em] text-[#D2B87C] transition hover:bg-[#D2B87C] hover:text-[#20235A]"
-                            >
-                                Browse Documents
-
-                                <ArrowUpRight className="h-4 w-4" />
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </section>
-
+             
             </main>
 
 

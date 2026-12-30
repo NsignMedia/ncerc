@@ -10,7 +10,6 @@ import {
     CheckCircle2,
     Clock3,
 } from "lucide-react"
-import Image from 'next/image'
 
 export const metadata: Metadata = {
     title: "Best Engineering Course in Kerala | B.Tech Engineering College in Thrissur",
@@ -145,63 +144,90 @@ const page = () => {
                 {/* =========================================================
                     HERO
                 ========================================================= */}
-                <section className="relative overflow-hidden bg-[#20235A]">
 
-                    {/* Decorative Background Elements */}
-                    <div className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full border border-[#D2B87C]/20" />
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
 
-                    <div className="pointer-events-none absolute -right-16 -top-16 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
+                    {/* Background Gradient */}
+                    <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                    <div className="pointer-events-none absolute bottom-[-180px] left-[-180px] h-[420px] w-[420px] rounded-full border border-white/5" />
+                    {/* Decorative Circles */}
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -right-32 -top-32 h-72 w-72 rounded-full border border-[#D2B87C]/15"
+                    />
 
-                    {/* Small Decorative Line */}
-                    <div className="pointer-events-none absolute left-[8%] top-[30%] hidden h-32 w-px rotate-[25deg] bg-[#D2B87C]/20 lg:block" />
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full border border-[#D2B87C]/10"
+                    />
 
-                    <div className="relative mx-auto max-w-7xl px-5 pb-12 pt-24 sm:px-6 sm:pb-16 sm:pt-28 lg:px-8 lg:pb-20 lg:pt-32 xl:pb-24 xl:pt-36">
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full border border-[#D2B87C]/10"
+                    />
 
-                        <div className="grid items-center gap-10 md:gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14 xl:gap-16">
+                    {/* Decorative Dots */}
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute right-[12%] top-12 hidden h-32 w-32 opacity-30 lg:block"
+                        style={{
+                            backgroundImage:
+                                "radial-gradient(#D2B87C 1.5px, transparent 1.5px)",
+                            backgroundSize: "14px 14px",
+                        }}
+                    />
 
-                            {/* =================================================
-                                HERO CONTENT
-                            ================================================= */}
-                            <div className="relative z-10">
+                    {/* Hero Content */}
+                    <div className="mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
 
-                                <div className="mb-6 flex items-center gap-3 sm:mb-7 sm:gap-4">
-                                    <span className="h-px w-8 bg-[#D2B87C] sm:w-12" />
+                        <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
 
-                                    <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#D2B87C] sm:text-xs sm:tracking-[0.28em]">
+                            {/* Main Heading */}
+                            <div>
+
+                                <div className="flex items-center gap-3">
+                                    <span className="h-px w-10 shrink-0 bg-[#D2B87C]" />
+
+                                    <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
                                         Academic Programmes
                                     </span>
                                 </div>
 
-                                <h1 className="font-display text-[3.25rem] leading-[0.92] tracking-[-0.055em] text-white sm:text-6xl md:text-7xl lg:text-6xl xl:text-[74px]">
-
+                                <h1
+                                    id="page-title"
+                                    className="m-0 mt-5 max-w-4xl font-display text-[44px] font-semibold leading-[1.03] tracking-[-0.025em] text-white sm:text-[56px] lg:text-[66px]"
+                                >
                                     Courses
-
                                     <span className="block text-[#D2B87C]">
-                                        &amp; Programmes
+                                        &amp; Programmes.
                                     </span>
-
                                 </h1>
 
-                                <p className="mt-6 max-w-xl text-[15px] leading-7 text-white/65 sm:mt-8 sm:text-base sm:leading-8 lg:text-lg">
-                                    Explore undergraduate, postgraduate and professional programmes
-                                    designed to build strong academic foundations, practical
-                                    expertise and industry-ready skills.
+                                <div
+                                    aria-hidden="true"
+                                    className="mt-6 h-px w-20 bg-[#D2B87C]"
+                                />
+
+                                <p className="m-0 mt-6 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+                                    Explore undergraduate, postgraduate and professional
+                                    programmes designed to build strong academic
+                                    foundations, practical expertise and industry-ready
+                                    skills.
                                 </p>
 
-                                <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:flex-wrap">
+                                {/* Hero Buttons */}
+                                <div className="mt-8 flex w-full flex-col gap-3 sm:mt-10 sm:w-auto sm:flex-row sm:flex-wrap">
 
                                     <a
                                         href="#ug-courses"
-                                        className="inline-flex w-fit items-center justify-center gap-2 border border-[#D2B87C] bg-[#D2B87C] px-5 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#20235A] transition hover:bg-[#D2B87C]/90"
+                                        className="inline-flex w-full items-center justify-center gap-2 border border-[#D2B87C] bg-[#D2B87C] px-5 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#20235A] transition hover:bg-white sm:w-fit"
                                     >
                                         Explore Courses
 
                                         <ArrowUpRight className="h-4 w-4" />
                                     </a>
 
-                                    <div className="inline-flex w-fit items-center gap-2 border border-white/15 px-5 py-3 text-xs font-medium uppercase tracking-[0.12em] text-white/55">
+                                    <div className="inline-flex w-full items-center justify-center gap-2 border border-white/15 px-5 py-3 text-xs font-medium uppercase tracking-[0.12em] text-white/55 sm:w-fit">
                                         <GraduationCap className="h-4 w-4 text-[#D2B87C]" />
 
                                         UG · PG · Professional
@@ -211,55 +237,26 @@ const page = () => {
 
                             </div>
 
+                            {/* Hero Statement */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6">
 
-                            {/* =================================================
-                                HERO IMAGE
-                            ================================================= */}
-                            <div className="relative w-full min-w-0">
+                                <p className="m-0 text-xs font-semibold uppercase tracking-[0.16em] text-[#D2B87C]">
+                                    Learning Beyond Boundaries
+                                </p>
 
-                                {/* Image Frame */}
-                                <div className="relative w-full overflow-hidden border border-white/10 bg-white/5 p-2 sm:p-3">
-
-                                    {/* Image */}
-                                    <div className="relative aspect-[4/3] w-full overflow-hidden sm:aspect-[16/10] lg:aspect-[4/3]">
-
-                                        <Image
-                                            src="https://presidencyuniversity.in/uploads/department/64f868c0dc9cf1694001344.webp"
-                                            alt="Students engaged in academic and engineering learning"
-                                            fill
-                                            sizes="(min-width: 1024px) 330px, 100vw"
-                                            className="absolute inset-0 h-full w-full object-cover object-[50%_42%] sm:object-[50%_45%] lg:object-center"
-                                            loading="eager"
-                                        />
-
-                                        {/* Subtle Overlay */}
-                                        <div className="pointer-events-none absolute inset-0 bg-[#20235A]/10" />
-
-                                        {/* Gold Inner Frame */}
-                                        <div className="pointer-events-none absolute inset-3 border border-[#D2B87C]/35 sm:inset-5 lg:inset-6" />
-
-                                        {/* Bottom Gradient */}
-                                        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#20235A]/35 to-transparent" />
-
-                                    </div>
-
-                                </div>
-
-
-                                {/* Image Caption */}
-                                <div className="mt-3 flex items-center gap-3 sm:mt-4 sm:gap-4">
-
-                                    <span className="shrink-0 text-[9px] font-semibold uppercase tracking-[0.18em] text-white/40 sm:text-[10px] sm:tracking-[0.2em]">
-                                        Academic Excellence
+                                <h2 className="m-0 mt-4 font-serif text-[30px] font-normal leading-tight text-white">
+                                    Knowledge. Skills.
+                                    <br />
+                                    <span className="italic text-[#D2B87C]">
+                                        Opportunities.
                                     </span>
+                                </h2>
 
-                                    <span className="h-px min-w-0 flex-1 bg-white/10" />
-
-                                    <span className="shrink-0 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#D2B87C]/70 sm:text-[10px] sm:tracking-[0.2em]">
-                                        NCERC
-                                    </span>
-
-                                </div>
+                                <p className="m-0 mt-4 max-w-[260px] text-sm leading-[1.9] text-white/70">
+                                    Building academic excellence through quality
+                                    education, practical learning and professional
+                                    development.
+                                </p>
 
                             </div>
 
@@ -267,6 +264,7 @@ const page = () => {
 
                     </div>
                 </section>
+
 
 
                 {/* =========================================================
@@ -761,13 +759,10 @@ const page = () => {
                     FINAL CTA
                 ========================================================= */}
                 <section className="bg-[#FAF7F2]">
-
                     <div className="mx-auto max-w-7xl px-5 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-
                         <div className="flex flex-col justify-between gap-8 border-t border-[#20235A]/10 pt-8 md:flex-row md:items-end">
 
                             <div>
-
                                 <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#8F7746]">
                                     Start Your Journey
                                 </span>
@@ -775,24 +770,19 @@ const page = () => {
                                 <h2 className="mt-3 max-w-2xl font-display text-4xl leading-tight text-[#20235A] sm:text-5xl">
                                     Find the programme that can shape your future.
                                 </h2>
-
                             </div>
 
                             <a
                                 href="/admission/admission-center"
-                                className="inline-flex w-fit shrink-0 items-center gap-3 bg-[#20235A] px-6 py-4 text-xs font-bold uppercase tracking-[0.12em] text-white transition hover:bg-[#D2B87C] hover:text-[#20235A]"
+                                className="inline-flex w-full shrink-0 items-center justify-center gap-3 bg-[#20235A] px-6 py-4 text-xs font-bold uppercase tracking-[0.12em] text-white transition hover:bg-[#D2B87C] hover:text-[#20235A] md:w-fit"
                             >
-
                                 Admissions
 
                                 <ArrowUpRight className="h-4 w-4" />
-
                             </a>
 
                         </div>
-
                     </div>
-
                 </section>
 
             </main>

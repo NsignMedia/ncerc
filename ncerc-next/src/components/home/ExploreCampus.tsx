@@ -146,7 +146,7 @@ const ExploreCampus = () => {
                 {/* =================================================
                     CONTENT BELOW IMAGE
                 ================================================== */}
-                <div className="mx-auto mt-14 max-w-2xl text-center">
+                <div className="mx-auto mt-14 max-w-2xl ">
 
                     {/* Section Label */}
                     <div className="flex items-center justify-center gap-3">
@@ -262,6 +262,7 @@ const ExploreCampus = () => {
                                 duration-300
                                 hover:bg-navy-900
                                 hover:shadow-lg
+                                text-center
                             "
                         >
                             360&deg; View of the College

@@ -151,102 +151,116 @@ const page = () => {
                     HERO
                 ================================================= */}
 
-                <section className="relative overflow-hidden bg-[#20235A] text-white">
+                {/* HERO */}
+                <section className="relative isolate overflow-hidden bg-[#20235A]">
 
-                    {/* Decorative Elements */}
-                    <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full border border-[#D2B87C]/20" />
-                    <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full border border-[#D2B87C]/10" />
-                    <div className="absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-[#D2B87C]/5 blur-3xl" />
+                    {/* Background */}
+                    <div className="absolute inset-0 -z-10 overflow-hidden">
 
-                    <div className="relative mx-auto grid min-h-[620px] max-w-7xl items-center gap-16 px-6 py-24 lg:grid-cols-[1.05fr_.95fr] lg:px-8">
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#20235A]/95 via-[#20235A]/90 to-[#15183f]/95" />
 
-                        {/* Hero Content */}
-                        <div>
+                        {/* Decorative circles */}
+                        <div className="absolute -right-32 -top-40 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/15" />
 
-                            <div className="mb-7 flex items-center gap-3">
-                                <span className="h-px w-12 bg-[#D2B87C]" />
+                        <div className="absolute -right-20 -top-28 h-[350px] w-[350px] rounded-full border border-[#D2B87C]/10" />
 
-                                <span className="text-xs font-semibold uppercase tracking-[0.28em] text-[#D2B87C]">
-                                    NCERC Library
-                                </span>
+                        <div className="absolute -bottom-48 -left-32 h-[450px] w-[450px] rounded-full bg-white/[0.03] blur-3xl" />
+
+                        {/* Dot pattern */}
+                        <div
+                            className="absolute bottom-0 right-0 hidden h-72 w-72 opacity-[0.12] lg:block"
+                            style={{
+                                backgroundImage:
+                                    "radial-gradient(#D2B87C 1px, transparent 1px)",
+                                backgroundSize: "18px 18px",
+                            }}
+                        />
+                    </div>
+
+                    <div className="relative mx-auto max-w-[1280px] px-6 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+
+                        <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+
+                            {/* LEFT CONTENT */}
+                            <div>
+
+                                <div className="mb-7 flex items-center gap-4">
+                                    <span className="h-px w-12 bg-[#D2B87C]" />
+
+                                    <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                        NCERC Library
+                                    </span>
+                                </div>
+
+                                <h1 className="max-w-4xl font-display text-[44px] leading-[1.05] tracking-tight text-white sm:text-[56px] lg:text-[66px]">
+                                    Library
+
+                                    <span className="block text-[#D2B87C]">
+                                        Photo Gallery.
+                                    </span>
+                                </h1>
+
+                                <p className="mt-7 max-w-2xl text-sm leading-7 text-white/65 sm:text-base sm:leading-8">
+                                    Explore moments, spaces and resources from the
+                                    Central Library of Nehru College of Engineering
+                                    and Research Centre.
+                                </p>
+
+                                {/* CTA BUTTONS */}
+                                <div className="mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
+
+                                    <Link
+                                        href="#gallery"
+                                        className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F] sm:w-fit"
+                                    >
+                                        Explore Gallery
+
+                                        <ArrowRight
+                                            size={17}
+                                            className="transition-transform group-hover:translate-x-1"
+                                        />
+                                    </Link>
+
+                                    <Link
+                                        href="/academics/library"
+                                        className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/20 px-6 py-3.5 text-sm font-medium text-white transition hover:border-[#D2B87C]/60 hover:text-[#D2B87C] sm:w-fit"
+                                    >
+                                        Library Overview
+
+                                        <ArrowUpRight size={16} />
+                                    </Link>
+
+                                </div>
+
                             </div>
 
-                            <h1 className="max-w-3xl font-serif text-5xl leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-                                Library
-                                <span className="block text-[#D2B87C]">
-                                    Photo Gallery.
-                                </span>
-                            </h1>
+                            {/* RIGHT EDITORIAL STATEMENT */}
+                            <div className="max-w-sm border-l-2 border-[#D2B87C] py-2 pl-6 lg:mb-2">
 
-                            <p className="mt-8 max-w-2xl text-lg leading-8 text-white/70">
-                                Explore moments, spaces and resources from the
-                                Central Library of Nehru College of Engineering
-                                and Research Centre.
-                            </p>
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D2B87C] sm:text-xs">
+                                    Library Gallery
+                                </p>
 
-                            <div className="mt-10 flex flex-wrap gap-4">
+                                <h2 className="mt-5 font-display text-[28px] leading-tight text-white sm:text-[32px]">
+                                    Moments of learning,
+                                    <span className="block italic text-[#D2B87C]">
+                                        spaces of discovery.
+                                    </span>
+                                </h2>
 
-                                <Link
-                                    href="#gallery"
-                                    className="inline-flex items-center gap-3 rounded-full bg-[#D2B87C] px-6 py-3.5 text-sm font-semibold text-[#20235A] transition hover:bg-[#C4A96F]"
-                                >
-                                    Explore Gallery
-                                    <ArrowRight size={17} />
-                                </Link>
+                                <p className="mt-5 text-sm leading-7 text-white/50">
+                                    A visual journey through the Central Library,
+                                    capturing the learning spaces, academic
+                                    environment and resources that support
+                                    the NCERC community.
+                                </p>
 
-                                <Link
-                                    href="/academics/library"
-                                    className="inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-[#D2B87C]/50 hover:text-[#D2B87C]"
-                                >
-                                    Library Overview
-                                    <ArrowUpRight size={17} />
-                                </Link>
+                                <div className="mt-7 flex items-center gap-3">
+                                    <span className="h-px w-8 bg-[#D2B87C]/60" />
 
-                            </div>
-
-                        </div>
-
-
-                        {/* Featured Image */}
-                        <div className="relative">
-
-                            <div className="absolute -inset-5 rounded-[2rem] border border-[#D2B87C]/10" />
-
-                            <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 p-2 shadow-2xl">
-
-                                <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem]">
-
-
-                                    <Image
-                                        src="https://images.unsplash.com/photo-1526243741027-444d633d7365?auto=format&fit=crop&w=1200&q=85"
-                                        alt="NCERC Central Library"
-                                        width={100}
-                                        height={100}
-                                        sizes="(max-width: 1024px) 100vw, 50vw"
-                                        className="h-full w-full object-cover"
-                                    />
-
-
-                                    <div className="absolute inset-0 bg-gradient-to-t from-[#20235A]/80 via-transparent to-transparent" />
-
-                                    <div className="absolute bottom-0 left-0 right-0 p-7">
-
-                                        <div className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D2B87C]">
-                                            <Camera size={15} />
-                                            Featured
-                                        </div>
-
-                                        <h2 className="font-serif text-3xl">
-                                            Central Library
-                                        </h2>
-
-                                        <p className="mt-2 text-sm text-white/70">
-                                            A space designed for learning,
-                                            discovery and academic exploration.
-                                        </p>
-
-                                    </div>
-
+                                    <span className="text-xs font-medium tracking-wide text-white/60">
+                                        Explore Our Library
+                                    </span>
                                 </div>
 
                             </div>
@@ -254,9 +268,7 @@ const page = () => {
                         </div>
 
                     </div>
-
                 </section>
-
 
                 {/* =================================================
                     LIBRARY NAVIGATION
