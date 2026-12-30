@@ -8,11 +8,6 @@ import { ROLES, USER_STATUS } from '../constants/roles';
 
 type Provider = 'google' | 'facebook';
 
-/**
- * - existing social id        -> that user
- * - existing user with email  -> link the provider to it
- * - otherwise                 -> create a PENDING admin (super admin must approve)
- */
 const findOrCreateSocialUser = async (provider: Provider, profile: Profile) => {
   const idField = provider === 'google' ? 'googleId' : 'facebookId';
   const email = profile.emails?.[0]?.value?.toLowerCase();

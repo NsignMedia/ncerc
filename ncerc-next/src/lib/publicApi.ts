@@ -1,5 +1,5 @@
 export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:5000/api').replace(/\/$/, '');
-
+import { fetchRetry } from './fetchRetry';
 export const FALLBACK_IMAGE = '/images/empty_image.jpg';
 export interface PublicEvent {
     id: string;
@@ -26,7 +26,7 @@ export interface PublicPagination {
 }
 
 async function request(path: string, signal?: AbortSignal) {
-    const res = await fetch(`${API_URL}/public${path}`, { signal });
+    const res = await fetchRetry(`${API_URL}/public${path}`, { signal });
     const json = await res.json().catch(() => null);
     if (!res.ok || !json?.success) {
         const err = new Error(json?.message ?? 'Could not load content.') as Error & { status?: number };

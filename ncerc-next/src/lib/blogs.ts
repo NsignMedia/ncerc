@@ -1,7 +1,7 @@
 const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:5000/api').replace(/\/$/, '');
 const BASE = `${API_URL}/public/blogs`;
 const TZ = 'Asia/Kolkata';
-
+import { fetchRetry } from './fetchRetry';
 /* ---------------------------------- types --------------------------------- */
 export interface BlogLink {
     label: string;
@@ -59,7 +59,7 @@ export class BlogApiError extends Error {
 
 /* --------------------------------- request -------------------------------- */
 async function request(path: string, signal?: AbortSignal) {
-    const res = await fetch(`${BASE}${path}`, { signal, cache: 'no-store' });
+    const res = await fetchRetry(`${BASE}${path}`, { signal, cache: 'no-store' });
     const json = await res.json().catch(() => null);
     if (!res.ok || !json?.success) {
         throw new BlogApiError(json?.message ?? 'Could not load blogs.', res.status);

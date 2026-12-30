@@ -1,6 +1,6 @@
 const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:5000/api').replace(/\/$/, '');
 const BASE = `${API_URL}/public/gallery`;
-
+import { fetchRetry } from './fetchRetry';
 const CDN = (process.env.NEXT_PUBLIC_ASSET_URL ?? 'https://dyjws44yo4y63.cloudfront.net').replace(/\/$/, '');
 const S3_HOST = 'https://ngi-group-bucket.s3.ap-southeast-2.amazonaws.com';
 
@@ -33,8 +33,7 @@ const withCdn = (g: Gallery): Gallery => ({
 });
 
 async function request(path: string, signal?: AbortSignal) {
-    const res = await fetch(`${BASE}${path}`, { signal, cache: 'no-store' });
-    const json = await res.json().catch(() => null);
+    const res = await fetchRetry(`${BASE}${path}`, { signal, cache: 'no-store' }); const json = await res.json().catch(() => null);
     if (!res.ok || !json?.success) throw new Error(json?.message ?? 'Could not load the gallery.');
     return json;
 }
