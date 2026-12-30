@@ -105,22 +105,22 @@ function BridgeonImagePlaceholder({
 
 const inkerImages = [
   {
-    src: "/images/dpt/electronics-and-communication-engineering/activities/activities/ece_iv_inker_robotics1.webp",
+    src: asset("/images/dpt/electronics-and-communication-engineering/activities/activities/ece_iv_inker_robotics1.webp"),
     alt: "ECE students during the industrial visit to Inker Robotics",
     caption: "Industrial visit to Inker Robotics",
   },
   {
-    src: "/images/dpt/electronics-and-communication-engineering/activities/activities/ece_iv_inker_robotics2.webp",
+    src: asset("/images/dpt/electronics-and-communication-engineering/activities/activities/ece_iv_inker_robotics2.webp"),
     alt: "Students observing robotic technologies at Inker Robotics",
     caption: "Exploring robotic technologies",
   },
   {
-    src: "/images/dpt/electronics-and-communication-engineering/activities/activities/ece_iv_inker_robotics3.webp",
+    src: asset("/images/dpt/electronics-and-communication-engineering/activities/activities/ece_iv_inker_robotics3.webp"),
     alt: "Live demonstration of robotic equipment",
     caption: "Hands-on robotics demonstrations",
   },
   {
-    src: "/images/dpt/electronics-and-communication-engineering/activities/activities/ece_iv_inker_robotics4.webp",
+    src: asset("/images/dpt/electronics-and-communication-engineering/activities/activities/ece_iv_inker_robotics4.webp"),
     alt: "ECE students during the Inker Robotics visit",
     caption: "Students during the visit",
   },
@@ -1174,7 +1174,7 @@ export default function ActivitiesPage() {
               <div className="relative lg:pl-4">
                 <div className="relative aspect-[5/4] w-full overflow-hidden bg-[#F2EFE8]">
                   <Image
-                    src={asset("/images/dpt/electronics-and-communication-engineering/activities/bridgeon1.webp")}
+                    src={asset("/images/dpt/electronics-and-communication-engineering/activities/activities/bridgeon1.webp")}
                     alt="ECE students during the Bridgeon industrial and recreational trip"
                     fill
                     priority

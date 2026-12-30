@@ -283,23 +283,23 @@ const sixDayFdpSchedule = [
 
 const sixDayFdpScreenshots = [
     {
-        src: asset(`${IMAGE_BASE}/Ece_Fdp_img9.webp`),
+        src: asset("/images/dpt/electronics-and-communication-engineering/association/Ece_Fdp_img9.webp"),
         alt: "Six-Day FDP online session screenshot 1",
     },
     {
-        src: asset(`${IMAGE_BASE}/Ece_Fdp_img10.webp`),
+        src: asset("/images/dpt/electronics-and-communication-engineering/association/Ece_Fdp_img10.webp"),
         alt: "Six-Day FDP online session screenshot 2",
     },
     {
-        src: asset(`${IMAGE_BASE}/Ece_Fdp_img11.webp`),
+        src: asset("/images/dpt/electronics-and-communication-engineering/association/Ece_Fdp_img11.webp"),
         alt: "Six-Day FDP online session screenshot 3",
     },
     {
-        src: asset(`${IMAGE_BASE}/Ece_Fdp_img12.webp`),
+        src: asset("/images/dpt/electronics-and-communication-engineering/association/Ece_Fdp_img12.webp"),
         alt: "Six-Day FDP online session screenshot 4",
     },
     {
-        src: asset(`${IMAGE_BASE}/Ece_Fdp_img13.webp`),
+        src: asset("/images/dpt/electronics-and-communication-engineering/association/Ece_Fdp_img13.webp"),
         alt: "Six-Day FDP online session screenshot 5",
     },
 ];
@@ -331,8 +331,6 @@ const outcomes = [
     "Strengthened industry-academia interaction through expert guidance.",
 ];
 
-
-
 export default function AssociationPage() {
     return (
         <main className="min-h-screen overflow-x-clip bg-[#FAF7F2] [&_p]:text-justify">
@@ -346,7 +344,6 @@ export default function AssociationPage() {
                 <div className="pointer-events-none absolute -right-32 -top-36 h-[500px] w-[500px] rounded-full border border-[#D2B87C]/10" />
                 <div className="pointer-events-none absolute -right-12 -top-20 h-[340px] w-[340px] rounded-full border border-[#D2B87C]/15" />
                 <div className="pointer-events-none absolute bottom-[-180px] left-[-140px] h-[400px] w-[400px] rounded-full border border-white/5" />
-
                 <div className="relative mx-auto max-w-[1440px] px-6 py-20 sm:px-10 sm:py-24 lg:px-16 lg:py-28 [&_p]:text-justify">
                     <div className="max-w-4xl">
                         <div className="mb-8 flex flex-wrap items-center gap-4">

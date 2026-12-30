@@ -67,6 +67,17 @@ body {
   }
 }
 
+/* Remove stretched word gaps across the whole project */
+body {
+  word-spacing: normal;
+}
+
 p {
-  text-align: justify;
+  text-wrap: pretty;
+  /* tidier line endings in supported browsers */
+}
+
+/* Override justify classes used inside components, including md:text-justify etc. */
+[class*="text-justify"] {
+  text-align: left !important;
 }
