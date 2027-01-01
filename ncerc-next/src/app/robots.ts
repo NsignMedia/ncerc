@@ -7,5 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             { userAgent: "OAI-SearchBot", allow: "/", disallow: "/api/" },
             { userAgent: "GPTBot", allow: "/", disallow: "/api/" },
         ],
+        sitemap: "https://ncerc.ac.in/sitemap.xml",
     };
 }
