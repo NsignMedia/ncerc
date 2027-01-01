@@ -18,6 +18,10 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ncerc.ac.in"),
+  alternates: {
+    canonical: "./",
+  },
   title: "Best Engineering Colleges in Kerala | Top B.Tech Engineering Colleges in Thrissur",
   description:
     "Nehru College of Engineering & Research Centre, a NAAC accredited autonomous college, ranks among Kerala’s Best engineering colleges, offering B.Tech, M.Tech, MCA and MBA admissions.",
