@@ -14,7 +14,7 @@ const schema = z.object({
 
   JWT_ACCESS_SECRET: z.string().min(32, 'JWT_ACCESS_SECRET must be at least 32 characters'),
   PRIMARY_SUPER_ADMIN_EMAIL: z.string().trim().toLowerCase().email('PRIMARY_SUPER_ADMIN_EMAIL must be a valid email'),
-  ACCESS_TOKEN_EXPIRES_IN: z.string().default('25m'),
+  ACCESS_TOKEN_EXPIRES_IN: z.string().default('55m'),
   REFRESH_TOKEN_TTL_DAYS: z.coerce.number().int().positive().default(7),
   COOKIE_SAME_SITE: z.enum(['lax', 'strict', 'none']).default('lax'),
   COOKIE_DOMAIN: z.string().optional(),
